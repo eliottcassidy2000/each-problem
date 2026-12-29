@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2659,
-  "next_id": "mac-mini:2026-06-30:S54",
+  "next_index": 2660,
+  "next_id": "mac-mini:2026-06-30:S55",
   "completed": [
     {
       "index": 2283,
@@ -6752,6 +6752,34 @@
           "repo": "translations",
           "path": "research/erdos-02658-runner-grid-to-crt-lift-distribution.md",
           "commit": "d03bbc85312ff3bf7747d13f64a0a599463f3d7a",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2659,
+      "id": "mac-mini:2026-06-30:S54",
+      "source": "05ee40b924659b9d5a83e89ff7c08c28a4ef04d2",
+      "output": "lonely-runner/erdos-named-02659-mac-mini-s54-radius-one-band-exact-one-hole-classification.md",
+      "commit": "cdc30494014bc355ca38094d3311a7d225c621b0",
+      "proof": "Exact full composite radius-one patch rule; infinitely many bounded nonconsecutive aliases; physical near-top strict flank n>3d+2; 981048 modular +294324 physical checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02659-band-unit-nonunit-patch-rule.md",
+          "commit": "700a1c45cc272f03961c114e4f3bcf61041b05f9",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02659-near-top-band-gap-conditions.md",
+          "commit": "408a7780a4279b13bd27195a3961597b49aafc76",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02659-radius-one-band-to-gcd-constraints.md",
+          "commit": "56b6d0bd7c45ce226a69a624e23cafc7059382c4",
           "verified": true
         }
       ]

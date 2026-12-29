@@ -1,0 +1,9 @@
+# Exact Pfaffian digital register of the skew sign matrix
+
+Source https://github.com/eliottcassidy2000/math/commit/bbf953fb21378a22384bcf2c3a706c4ddb482e36 . Finite S_n quotient does not subtract n−1 from real sphere dimension, and a fixed Hamilton spine is not a fundamental domain (many charts per class). The archival Plucker analogy can nevertheless be repaired by an exact marked Pfaffian theorem.
+
+Let S be the skew sign matrix of an even-order tournament n=2k, upper entry s_ij=±1. Every even principal Pfaffian is odd: modulo2 it is the sum of (2r−1)!! perfect matching monomials, all equal1. Thus every such principal submatrix is nonsingular over Q and F2; even S has full rank, odd S has rank n−1 from its largest even principal minor and skew parity. A decomposable 2-form has rank at most2, so no n≥4 tournament sign form is decomposable regardless of cyclic triangles. Also tr(S³)=0 for every skew S.
+
+In the forward transitive chart write s_ij=1−2x_ij, x∈{0,1}. Pfaffian of the all-forward skew sign array of any even order is exactly 1 by expansion along first row with alternating signs. Multilinearity along perfect matching monomials gives mod8
+Pf(S) ≡ 1 − 2 Σ_{i<j} (−1)^(i+j+1)x_ij +4 Σ_{unordered disjoint edges e,f} x_e x_f (mod8).
+For the linear term expansion coefficient is signed Pf of the ordered complementary transitive submatrix; for disjoint pairs it is ±1, whose sign disappears mod8 after multiplying 4; pairs sharing a vertex cannot occur; and larger selections give multiples of8. Consequently Pf(S) mod4 = (−1)^{Σ x_e}, and its next digit has the literal disjoint-edge quadratic register. This holds for every even order and includes all six tetrahedral arcs in the smallest nontrivial case. Global relabel multiplies Pf by permutation sign, converse by (−1)^k, so this is a marked-label observer, not an unlabeled orientation invariant absent a gauge.

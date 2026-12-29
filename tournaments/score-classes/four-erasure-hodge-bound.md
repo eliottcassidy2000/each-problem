@@ -1,0 +1,11 @@
+# Four erasures force a quartic-scale read bank
+
+Let g>1 divide n. By the [root-free Hodge read criterion](https://github.com/eliottcassidy2000/each-problem/commit/412d8be7c9f7fb24ce465b2dc6be5313a751cdcf), after any four edge erasures the bank must be connected or split into exactly two parts with sizes coprime to g. For n≥5 every such bank needs at least ceil((3n−1)/2) reads, and 2n reads suffice. For even g we improve the lower bound to 12n/7−O(1).
+
+The general lower bound is immediate from isolating two vertices: if their degrees have sum at most four, erasing their incident edges isolates them both. Thus there is at most one degree-two vertex; a leaf forces all others to have degree at least four; a disconnected initial bank requires at least 5-edge-connectivity in every nonsingleton component. This gives the stated lower bound.
+
+For even g a stronger lower bound holds. In a connected bank all degree-three sites are pairwise nonadjacent: the two-vertex cut around adjacent degree-three sites has size four and detaches a forbidden pair. Their independence gives an edge incidence count. In detail, if a counts degree-three vertices and at most one exceptional vertex has degree below three, then M≥3a and also 2M≥4n−a−O(1). Combine to get M≥12n/7−O(1). This applies to disconnected banks as well by the preceding degree condition.
+
+For a universal upper bound for n≥5, a suitable 4-regular graph must have only singleton cuts up to size four; the square of the n-cycle works for n≥7. In a nontrivial cut, the step-one cycle crosses at least twice. If it crosses exactly twice, each side is an interval with at least two sites, so the step-two edges contribute four. If it crosses at least four, the step-two edges either contribute at least two more or the cut is the parity decomposition at even n, in which case all n step-one edges cross. Thus the only cuts of size ≤4 are singleton cuts, and four deletions cannot isolate two singleton vertices. For n=5,6 the same argument works as well (the step-one and step-two undirected edge sets are distinct). Therefore the bank uses 2n edges, as claimed.
+
+This follows the [exact three-erasure classification](https://github.com/eliottcassidy2000/each-problem/commit/01ca60a0be2ea64066df3c566e98eef7476f610f). The four-erasure optimum remains open here.

@@ -1,0 +1,15 @@
+# All-component contraction proof of the OCF Walsh identity
+
+Transfer of [opus S35c / THM-076](https://github.com/eliottcassidy2000/math/commit/3d72ca09cf120fafa1a9e2ad58cc6727ef5e689e). The archive had checked up to three path components and left general r algebraic proof open. The identity H(T)=I(Omega(T),2) itself is known (Grinberg–Stanley); this is a direct coefficient proof, not a claim to a new identity.
+
+For a Walsh monomial on required edges S of r disjoint nontrivial even-length paths, let d=|S| and b=n-d. Contract each such path to one distinguishable atom; remaining vertices are singleton atoms. Each contracted atom has odd size. A cycle collection contributing to the Walsh coefficient must cover every required path completely within a single cycle because cycles are vertex-disjoint. Each path atom has two traversal orientations, with identical sign in that monomial. Contracting every such cycle yields an odd atom cycle of length l, and expanding atoms produces precisely the original odd cycle. A singleton cycle on a path atom is permitted: it closes the endpoints of an even path, giving an odd cycle of length>=3. A singleton ordinary atom is an unused vertex, not a counted cycle. Thus the covering configurations are exactly permutations of the b atoms with all cycle lengths odd; there is no overcount beyond the independently named 2^r orientations. In particular the singleton classification avoids the archived last-rung half-term issue.
+
+A cycle containing atoms of total original size l plus their contracted edges has probability 2^(-original size) for all its oriented edges to occur under uniform independent signs, and weight 2 in I(Omega,2). Factoring 2^-d over all nontrivial path atoms leaves weight 2^(1-l) for every odd atom-cycle. The formula assigns weight one to a singleton ordinary atom, as desired. The common Walsh sign epsilon_S follows by fixing a traversal for each path. Hence
+```
+hat I[S] = epsilon_S 2^(r-d) b! [z^b] exp(sum_{l odd >=1} 2^(1-l) z^l/l)
+         = epsilon_S 2^(r-d) b! [z^b] (1+z/2)/(1-z/2)
+         = epsilon_S 2^r (n-d)! / 2^(n-1)   (b>=1).
+```
+The coefficient for H is identical: path contraction gives b! orders and 2^r orientations, each with expansion denominator 2^(n-1). Constant term uses r=d=0.
+
+All omitted supports vanish. If a component is an odd-edge path, reversing just that traversal in its cycle negates the sign and pairs contributing terms, holding other traversals fixed. If S contains an entire cycle component, any contributing cycle collection covers it as that same cycle; even cycles are forbidden and odd cycles cancel against reversal. A required support with degree >=3 cannot lie in a disjoint cycle collection or Hamilton path. On H all non-path supports are absent and odd paths cancel by reversing the corresponding block. This exhausts S, giving equality of Walsh expansions. The all-r covering lemma follows with a one-line generating function, rather than assuming each covering type telescopes separately.

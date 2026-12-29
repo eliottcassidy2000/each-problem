@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2664,
-  "next_id": "mac-mini:2026-06-30:S59",
+  "next_index": 2665,
+  "next_id": "mac-mini:2026-06-30:S60",
   "completed": [
     {
       "index": 2283,
@@ -6892,6 +6892,34 @@
           "repo": "translations",
           "path": "research/erdos-02663-unit-inversion-to-strip-arrangement.md",
           "commit": "ae554db02dd49c3d60fd524e10ca439558ac834c",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2664,
+      "id": "mac-mini:2026-06-30:S59",
+      "source": "c8e1dda3061360ad75b2c04333131e8b8377452a",
+      "output": "lonely-runner/erdos-named-02664-mac-mini-s59-two-outlier-component-bound.md",
+      "commit": "bbfb0725a222e4e4151773d3eeb577cf0a2e6367",
+      "proof": "All-height missing-1 runner theorem n>=9 for arbitrary distinct outliers, n>=6 fixed killer; complete finite CRT witness bank can be killed. Open danger component width bound; 64884 exact rational replay checks.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02664-two-outlier-component-bound.md",
+          "commit": "eb04f9e80ba60ffd27a39358e1c1affc581fbb85",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02664-missing-one-14-bound.md",
+          "commit": "6f304845917725b090034a623edddea0c7951d04",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02664-two-outlier-component-bound.md",
+          "commit": "6d0680d8c369d8380c640fa517d97ff0d0c9ab4e",
           "verified": true
         }
       ]

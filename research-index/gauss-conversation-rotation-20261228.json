@@ -1957,7 +1957,20 @@
         "aliquot 7p",
         "perspective windows"
       ]
+    },
+    {
+      "id": "T19.3",
+      "commit": "52d36cd1e0ad4415067729872aefa35b82c14f64",
+      "topics": [
+        "Chan–Pak fixed-height port",
+        "dyadic SCC rays",
+        "additive multiplicative transfer",
+        "Fibonacci unit switches",
+        "Catalan",
+        "polygonal simplex Moore",
+        "Schanuel conditional scope"
+      ]
     }
   ],
-  "next": "T19.3"
+  "next": "T29.2"
 }

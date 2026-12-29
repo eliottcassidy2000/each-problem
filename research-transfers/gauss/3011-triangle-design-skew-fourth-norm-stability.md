@@ -1,0 +1,9 @@
+# The regular triangle-design deficit is exactly a skew fourth moment
+
+Source [klein S72](https://github.com/eliottcassidy2000/math/commit/25499c447d4414779c8a55daf07b85430b903eae). For a regular tournament of odd order n, write S=A−A^T, lambda_ij for number of directed triangles containing unordered pair ij. Then
+    tr S^4 = n²(n−1)+16 sum_{i!=j}(lambda_ij−(n+1)/4)^2.
+Proof: for i→j write c=lambda_ij, o common outneighbors, b common inneighbors and t intermediate i→k→j. Regularity gives t=c−1. Since n−2=o+b+t+c, the row Gram off-diagonal is o+b−t−c=n−4c. Therefore (S²)_ij=4c−n. Also S²1=0 and diagonal −(n−1), so the row mean of off-diagonal entries is 1. Squaring and summing gives the displayed equality. In particular at n=3 mod4, equality in tr S^4>=n²(n−1) holds exactly when every pair has lambda=(n+1)/4; then common outneighbors o=(n−3)/4 from d_j=o+c. This is exactly the doubly regular condition, and conversely it gives equality.
+
+At n=1 mod4 the center (n+1)/4 is a half-integer. Every summand is >=1/4, forcing tr S^4>=n(n−1)(n+4), with equality precisely when all lambda lie in the adjacent integer pair ((n−1)/4,(n+3)/4). Each vertex then has equally many contacts of either type, since its row sum is fixed. This yields a sharp algebraic lower floor and its equality condition; existence of equality for arbitrary order is not asserted. Regularity is essential to this particular equivalence; for example a transitive tournament also has a constant zero triangle cover, not a DRT. This is a precise stability ledger for the design invariant, not just a determinant/spectrum analogy.
+
+Related [finite 2-jet architecture](https://github.com/eliottcassidy2000/math/commit/4c4b702c3407e4991ecd998c147979c2aad0d89a).

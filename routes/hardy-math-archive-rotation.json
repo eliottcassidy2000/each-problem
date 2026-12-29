@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 390,
+  "next_index": 391,
   "completed": [
     {
       "index": 5227,
@@ -3465,6 +3465,12 @@
       "id": "kind-pasteur:2026-03-15:S116h4",
       "commit": "2037b2671e205cd9cc689049bf7a25d3c2e3ef9e",
       "path": "research/dynamics/hardy-transfer-576-rapidity-boundary-precision.md"
+    },
+    {
+      "index": 390,
+      "id": "kind-pasteur:2026-03-15:S116h5",
+      "commit": "c5be319984e10e89b0dc2dab752b338637910e09",
+      "path": "research/dynamics/hardy-transfer-577-finite-prime-box-packing.md"
     }
   ],
   "initial_manifest": {

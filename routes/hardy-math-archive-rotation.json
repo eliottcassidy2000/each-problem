@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 371,
+  "next_index": 372,
   "completed": [
     {
       "index": 5227,
@@ -3351,6 +3351,12 @@
       "id": "S116d",
       "commit": "2760365d714ba79d28dc8daa9d026f05d147f908",
       "path": "graph-theory/hardy-s116d-carbon-tree-line-graph-path-enumerator.md"
+    },
+    {
+      "index": 371,
+      "id": "S116d2",
+      "commit": "1b2b31c0d86d7826d4519376f5dc26af1b9e26f6",
+      "path": "algebra/hardy-s116d2-cyclotomic-transfer-exact-parameter-fields.md"
     }
   ],
   "initial_manifest": {

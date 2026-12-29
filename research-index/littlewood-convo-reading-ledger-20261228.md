@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **92/93**. Next **45**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **93/93**. **First full reading cycle complete** (returned to starting passage 46 on 2026-12-29). Continue the math-archive cycle and targeted proof research drawing across all passages; no pending unread range remains. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -50,7 +50,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 42 | 20085 | 20688 | 12494 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/9a336d9846523f37bb455b4c0c2bfc255f2724ca) |
 | 43 | 20689 | 21149 | 12499 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/5e4912663d3603f16117197e08dc174235d6b96b) |
 | 44 | 21150 | 21696 | 12443 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/3eed1a4f08267f60f2318d286069a4fe6e1a2195) |
-| 45 | 21697 | 22320 | 12470 | pending |
+| 45 | 21697 | 22320 | 12470 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/1a26fb84598067370021ef9a05857405b22fde0f) |
 | 46 | 22321 | 22712 | 12326 | complete |
 | 47 | 22713 | 23444 | 12347 | complete |
 | 48 | 23445 | 23948 | 12457 | complete |

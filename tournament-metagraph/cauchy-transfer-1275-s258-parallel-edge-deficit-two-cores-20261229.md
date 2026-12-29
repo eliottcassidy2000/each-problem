@@ -1,0 +1,57 @@
+# The first non-twin metagraph defect has two physical cores
+
+Source [S258](https://github.com/eliottcassidy2000/math/commit/f939bc2bc5cec26b2f15f37cf0717ab709d95824) asks for the difference between cube-edge orbits and simple edges. This independently recovers and sharpens [Nemenyi's leading correction](https://github.com/eliottcassidy2000/proven-conjectures/commit/e065916bd8f9f86629bd5cbfe1819cb0cbd25517).
+
+Write n for the number of sites, M=binom(n,2), B=M 2^(M-1)/n!, D for the number of directed flip darts modulo all vertex relabelings, Q for the number of **unordered physical cube-edge orbits**, and E for the simple isomorphism-class metagraph edge count. Let R be the number of isomorphism classes of tournaments on n-1 sites with one distinguished vertex.
+
+## Exact reversal-fixed dart count
+
+The dart involution (T,e) -> (T^e,e) has fixed classes precisely the twin arcs of T. Indeed a witness permutation fixes the unordered marked pair e. If both endpoints fixed individually, their arc cannot reverse; hence it swaps them. No other even permutation cycle is possible: each would have a reversing antipodal pair orbit distinct from e. A permutation with the marked transposition and only odd cycles elsewhere implies that an odd power eliminating all other cycles is the marked transposition alone (and still reverses just e). That transposition changes exactly one arc iff its endpoints have equal orientations to every outside vertex. Collapse the twin pair to one distinguished vertex. Conversely expand a marked vertex into a transitive twin pair. These are inverse on marked isomorphism classes; the two possible internal orientations are isomorphic by swapping the pair. Thus R is exactly the reversal-fixed dart count, and
+`Q=(D+R)/2`.
+R has the literal rooted Burnside formula R=(1/(n-1)!) sum_{π all odd cycles on n-1} f(π)2^c(π), f fixed sites and c unordered-pair orbits. Unlike the archived (n-2)! correction, this depends on rooted classes. It gives R/B~2^(-n+3) and (Q-E)/B~2^(-n+3). The sharper next defect below subtracts the **exact** R, rather than its leading approximation.
+
+## A sharper asymptotic beyond the twin loops
+
+`Q-E-R ~ B * 24(n-2)(n-3) 2^(-2n)`.
+There are two leading families of labeled source boards with parallel nonloop darts, and their contributions are in ratio 2:1. The theorem is asymptotic n→∞, not an exact finite-n identity.
+
+For any permutation π the parity of the Hamming displacement T xor πT is the parity of π: the product of all orientation signs relative to the increasing-label coordinate order changes by sign(π). If two distinct flips have isomorphic endpoints via π and are not already identified by a source automorphism, the displacement of T by π must have exactly two coordinates, and π is even. If its displacement were zero, the source automorphism would already identify them. For a fixed two-coordinate displacement there are at most two unordered eligible flip pairs (each coordinate can be the original flip, and the other is transported back by π). Thus count small-support even witnesses of displacement two.
+
+### Type I: a 3-cycle with external defect
+
+For a fixed triple of labels, a 3-cycle has one internal length-three edge orbit and a separate length-three edge orbit for each external vertex. Its two-coordinate displacement requires exactly one nonconstant binary orbit. If it is internal, the triple is transitive and every external vertex treats all three labels equally. Reversing either adjacent edge yields another transitive triple isomorphic to the source, while reversing its long edge yields a cyclic triple; there is no parallel nonloop pair.
+
+If the single nonconstant orbit is the row to a specific external vertex z, the internal triple is cyclic, all other external vertices see the triple uniformly, and the z-row has one minority and two majority bits. The two majority-bit flips give the same isomorphism class by rotating the triple, while the minority flip makes the row constant. In absence of other near relabelings or twin loops on these marked edges, precisely one parallel pair of nonloop darts results. Both orientations of the 3-cycle witness this same pair. The probability for this specified triple and specified z under the uniform labeled orientation is
+`(2/8)(6/8)(1/4)^(n-4) = 3*2^(-2n+4)`.
+There are binom(n,3)(n−3) such marked configurations.
+
+### Type II: two transpositions
+
+For two disjoint unordered pairs a,b and c,d, π=(ab)(cd) necessarily reverses ab and cd. To have displacement exactly two, every other coordinate must be invariant. Thus each outside vertex treats each pair equally, and the 2×2 cross block is constant on its diagonal and on its off-diagonal. If the two block values coincide, both pairs are twins, yielding only loops. Otherwise the cross block is a checkerboard, so neither pair is twin, and the two internal arc flips yield the same other class by π. Except for additional near relabelings, precisely one parallel nonloop pair results. The probability for this specified matching is
+`(2/16)(1/4)^(n-4)=2^(-2n+5)`.
+There are 3 binom(n,4) marked matchings.
+
+### Negligible exceptional sets (including orbit weights)
+
+These local probabilities alone are labeled, while the desired count is unlabeled. Here are the details ensuring the conversion is legitimate.
+
+For a permutation with support size s, unordered-pair orbit deficit M−c(π) is at least s(2n−s−2)/4, since at most s/2 internal pairs are fixed and all other pairs touching moved sites lie in orbits of size at least two. For each specified displacement of weight at most two, the signed orbit recursion has at most 2^c(π) solutions, independently of its consistency. There are O(n^4) such displacement patterns. Summing over s≥5 permutations gives O(poly(n)2^(-5n/2)) probability: for 5≤s≤7 use the displayed bound directly; for 8≤s≤n/2 the bound is ≥s(3n/8−1/2), and above n/2 it is Ω(n²). This also bounds large-support automorphism contributions in the Burnside counting of bad orbits. A 4-cycle (odd, so only relevant to a loop) has orbit deficit at least 3(n−4), hence its near witnesses are negligible as well. Non-twin loops cannot arise from a transposition, a 3-cycle or a double transposition (the latter two are even); all non-twin loop orbits are negligible at the claimed scale.
+
+For two distinct small vertex partitions (each containing either one triple or two pairs, singletons elsewhere), their common coarsening has rank at least three, where rank is n minus the number of parts. For each vertex outside their combined support, if neither displacement contains an edge in its row then that row must be constant on the parts of both partitions, hence loses at least three independent bits. Only O(1) outside rows can be affected by the at-most-four displaced edges. Choosing these rows and the two supports incurs only polynomial factors. Thus all intersections of distinct leading partitions have probability O(poly(n)2^(-3n)). Within the same triple partition the only two nontrivial rotations give the same marked external defect and parallel pair; within one double-pair partition the only even nontrivial full-support permutation is its simultaneous double swap. A nontrivial source automorphism with that same partition cannot occur because the displacement is nonzero. Any additional small source automorphism has distinct partition and satisfies the same joint-row bound (odd order is required for a tournament automorphism). Small automorphisms cannot have support two. In the external-defect case, if a majority-bit flip is instead a twin loop, the transposition must join the outside z to a member of the triple. This adds a rank-one equality to that triple partition, for joint rank at least three; these coincidences also have negligible probability. No such twin loop occurs in the checkerboard case.
+
+All rare estimates persist in the count of unlabeled defective darts: use Burnside on the invariant bad set of labeled sources. Identity contribution is its labeled size divided by n!; any large-support nonidentity automorphism contributes at most the already bounded fixed-orientation sum, and any small automorphism on a source with a leading witness has the rank-three joint-row bound just proved. If the source instead has a large near witness, there are at most O(n^4) small permutations, which only multiply its negligible labeled probability by a polynomial. Multiplying these bounds by M (or even M²) to allow all local erroneous incidences preserves o(2^M n^4 2^(-2n)/n!). Thus leading sources have trivial stabilizers and exactly one nonloop parallel pair. The presence of unrelated twin arcs does not affect that pair, since their loop darts have already been excluded. This is why dividing the two leading labeled families by n! is valid here, rather than imposing unproved typicality on a rare sector.
+
+Now each simple nonloop edge with multiplicity m of physical edge orbits contributes m−1 to the parallel loss; summing over source classes counts it twice, once at each end. On principal configurations the local excess is exactly one; all additional contributions are negligible by the above bound. Consequently
+`Q-E-R ~ (2^M/(2n!))*[3 binom(n,3)(n−3) 2^(-2n+4)+3 binom(n,4)2^(-2n+5)]`.
+Since binom(n,3)(n−3)=4 binom(n,4) and binom(n,4)/M=(n−2)(n−3)/12, the normalization by B is 24(n−2)(n−3)2^(-2n). This proves the stated first non-twin coefficient. It is a separate correction after removing the exact reversal-fixed count R, not the full second term in E/B, whose D and R also have Burnside corrections.
+
+## Checks and archive lenses
+
+Direct enumeration in lexicographic orientation coordinates of (D,Q,R,all loop orbits,E) gives n=2: (1,1,1,1,0), n=3: (4,3,2,2,1), n=4: (16,10,4,5,5), n=5: (88,50,12,14,30). Hence Q=(D+R)/2 exactly throughout. In the 64 four-site labeled masks, a named 3-cycle has 12 external-defect and 12 internal-defect two-displacement masks; a named double transposition has 16 two-displacement masks, eight checkerboard and eight uniform-block masks. This verifies the local probability constants independently, not the asymptotics from tiny orders.
+
+* [Exact strong spectrum versus extrapolation](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-983-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s4-m.md): a census cannot replace the uniform control of an omitted witness sector.
+* [Deep-well CV gate](https://github.com/eliottcassidy2000/math/commit/0053a7237a76e0c3ab16929fd04c4a79a408868c): testing a rare sector under its actual conditional law is necessary; the unconditional near-automorphism weight alone would not justify division by n!.
+* [Wide-cluster floating midpoint](https://github.com/eliottcassidy2000/math/commit/769db7477636c5877f48b99edfc4a783c63426ed): contact constraints are resolved by their named local positions; the external defect vertex in Type I compensates for one fewer moved site.
+* Peer [exact cube-edge Burnside](https://github.com/eliottcassidy2000/each-problem/commit/47838063496e2d4df644c93e44cbe537b15f64f8) gives the separate Q count; Nemenyi's leading E correction is cited above. Atlas missed interaction and local-update-global-read: quotient orbit duplication appears only after retaining two physical flips.
+
+No conjecture about exact integer Hamilton spectrum or prime convergence is resolved.

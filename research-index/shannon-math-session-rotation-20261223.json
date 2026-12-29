@@ -3416,10 +3416,18 @@
       "output": "chan-pak/shannon-s426-low-height-strong-core-graded-census.md",
       "commit": "d1b07c05099bb4f13ae12c2815780e75f231e883",
       "proof": "435 strong classes H<=99, 573 stripped cores, 85810 extensions, exact all-order graded multiplicities. H7 and H21 exclusions known; all other 3..99 strong."
+    },
+    {
+      "index": 119,
+      "raw_index": 120,
+      "id": "opus:2026-03-07:S40",
+      "output": "chan-pak/shannon-s427-odd-cycle-budget-complete-polynomial-census.md",
+      "commit": "ae832257b14a72eca798bee108eeb886d24c4eb2",
+      "proof": "Odd-cycle conflict components exactly nontrivial SCCs. Complete <=10 odd-cycle all-order polynomial bank, 20 strong classes, 1136 extensions; 33 polynomials and 424 cores at c=10."
     }
   ],
-  "next_index": 119,
-  "next_id": "opus:2026-03-07:S40",
+  "next_index": 120,
+  "next_id": "opus:2026-03-07:S41",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3448,6 +3456,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 120,
+  "raw_next_index": 121,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

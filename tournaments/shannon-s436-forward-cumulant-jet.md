@@ -5,14 +5,14 @@ Transfer 436: [opus S46c](https://github.com/eliottcassidy2000/math/commit/8afc3
 Let F count forward arcs f along a uniform permutation of n vertices. Put P_h=sum 2^q over vertex-disjoint packings of q directed odd cycles of total support e, with h=(e-q)/2; P_0=1. Set a_h=P_h/(n)_{2h}. The falling factorial is literal, and only nonzero packing indices are used. A nonempty packing has 2h<=n-1.
 
 **Theorem.** Form U(t)=2 sinh(t/2)/t, with U(0)=1. As an identity of Taylor jets through degree n,
-[
+$
  \log \mathbf E e^{t(F-(n-1)/2)}
  = (n+1)\log U(t)+\log\bigl(\sum_h a_h t^{2h}\bigr)\pmod {t^{n+1}}.
-]
+$
 Thus for 2k<=n,
-[
+$
  \kappa_{2k}=\frac{(n+1) B_{2k}}{2k}+(2k)! [z^k]\log\bigl(\sum_h a_h z^h\bigr).
-]
+$
 Odd centered cumulants vanish exactly by reversal. The fourth and sixth formulas, valid respectively for n>=4 and n>=6, are:
 - kappa4=-(n+1)/120+24(a2-a1^2/2).
 - kappa6=(n+1)/252+720(a3-a1*a2+a1^3/3).
@@ -28,4 +28,4 @@ Sharpness of the polynomial basis (not necessarily of the smallest sufficient de
 
 Archive lenses: [finite score correction](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8), [finite Fredholm logarithm](https://github.com/eliottcassidy2000/math/commit/58ef3967b451589ea4ab9e1d5140b5dbc6099114), [physical onset of disjoint pairs](https://github.com/eliottcassidy2000/math/commit/b66eb408775ab49f6558e8fd25e759adc8978a81). The peer's exterior resolvent for the signed polynomial keeps the very same disjointness but retains the orientation signs, which the present ordinary moment jet does not.
 
-The quantitative limitation is exact: since F has degree n-1, the permitted even jet through n already recovers its distribution; no finite collection of low-order cumulants that remains below the final packing rung can substitute for the full formal vector in general. No unrestricted Hamilton height coverage follows.
+The quantitative limitation is exact: since F has degree n-1, the permitted even jet through n already recovers its distribution; no universal linear recovery of the full formal packing vector is possible from fewer linear packing coordinates. This linear statement alone does not exclude nonlinear reconstruction on a restricted physical class. No unrestricted Hamilton height coverage follows.

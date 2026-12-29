@@ -26,3 +26,99 @@ In degree p−1, for each invariant orbit of an oriented p-face t, the deviation
 Since the single-orbit H_(p−1) on A is zero, these last deviations generate all mixed H_(p−1). Each minimum orbit has exactly one rotating p-face orbit. The deviations have distinct short-face markers e_B−e_A modulo p. Indeed f takes the short face to the corresponding short face in A and the h term, built from (p−1)-site faces and their images, cannot contain a p-site face entirely in one non-A orbit or entirely in A (there are at most p−1 distinct images and original A sites). Every invariant boundary from a (p+1)-site face has coefficient divisible by p at any minimum short-face marker: the p-rotation that preserves the short face cannot fix any additional vertex (all vertex orbit lengths are >=m), so the stabilizer of the coface is smaller by a factor p. At any other proper stabilizer the contribution remains divisible by p. Thus the marker differences prove independence. This gives the augmentation module of the minimum P-orbits over F_p. Orient each short face by the generator of P around its p-point cycle, so K permutes the marker coordinates with no orientation signs. The K action has one orbit per original minimum-valuation vertex cycle. Its order is prime to p, so exact averaging gives invariants of dimension r−1 (the orbit sizes are units). When v=0 there is a fixed vertex for P and its cone contracts everything directly.
 
 The next degree p is not addressed. This is an exact early-dimensional prime-dependent classification, not a claim about arbitrary directed tournament homology.
+
+## Literal finite checks at p=3,5,7
+
+Formed the signed positive simplex-orbit boundary matrices in actual invariant orbit coordinates through the next degree and performed Gaussian elimination modulo p. Cases below all have v<=1, so the universal coefficient contribution from H_(p−2) is zero; the displayed mod-p dimensions in both degrees therefore agree with the two integral primary formulas.
+[
+  {
+    "p": 3,
+    "l": [
+      3,
+      3
+    ],
+    "modHdown": 0,
+    "modHup": 1
+  },
+  {
+    "p": 3,
+    "l": [
+      3,
+      6
+    ],
+    "modHdown": 0,
+    "modHup": 1
+  },
+  {
+    "p": 5,
+    "l": [
+      5
+    ],
+    "modHdown": 0,
+    "modHup": 0
+  },
+  {
+    "p": 5,
+    "l": [
+      5,
+      5
+    ],
+    "modHdown": 0,
+    "modHup": 1
+  },
+  {
+    "p": 5,
+    "l": [
+      5,
+      10
+    ],
+    "modHdown": 0,
+    "modHup": 1
+  },
+  {
+    "p": 5,
+    "l": [
+      5,
+      5,
+      5
+    ],
+    "modHdown": 0,
+    "modHup": 2
+  },
+  {
+    "p": 5,
+    "l": [
+      5,
+      1
+    ],
+    "modHdown": 0,
+    "modHup": 0
+  },
+  {
+    "p": 7,
+    "l": [
+      7
+    ],
+    "modHdown": 0,
+    "modHup": 0
+  },
+  {
+    "p": 7,
+    "l": [
+      7,
+      7
+    ],
+    "modHdown": 0,
+    "modHup": 1
+  },
+  {
+    "p": 7,
+    "l": [
+      7,
+      1
+    ],
+    "modHdown": 0,
+    "modHup": 0
+  }
+]
+These finite tests verify dimensions, not torsion exponents independently.

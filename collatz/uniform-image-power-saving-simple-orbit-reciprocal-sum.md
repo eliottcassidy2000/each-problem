@@ -34,3 +34,6 @@ An injective infinite orbit similarly has convergent total log correction Σ log
 
 ## Why this is a real uniform transfer
 A density bound at fixed r alone is not enough to derive any power saving. The explicit error 2·3^r+((3/2)^r−1)/3 is the missing growing-clock estimate. The exponent above is small but strictly positive. The same physical-image argument applies to every injective set for all forward iterates, not merely cycles with equal blocks.
+
+## Comparison with archived thin-orbit work (scope correction)
+The [composition of the thin-orbit count with reciprocal carry summability](https://github.com/eliottcassidy2000/math/commit/09b19c8122892b2cdb75af82da0f3029b69fb8f7) already gives summability using a **stronger asymptotic exponent** 0.9499555..., with logarithmic savings. The result here is not an improvement of that exponent or a claim of first discovery of summability. Its distinct contribution is the elementary growing-depth image error and fully explicit constants, giving the concrete equal-clock K ceiling at M≥2^30 without importing an unspecified thin-orbit constant. These two proofs control the same simple-orbit geometry from different representations.

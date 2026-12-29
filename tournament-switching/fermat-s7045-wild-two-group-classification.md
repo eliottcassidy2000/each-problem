@@ -48,7 +48,7 @@ The proof also applies to Sylow 2-subgroups of an arbitrary class-stabilizing gr
 
 ## Replay and archive connections
 
-The independent binary linear-equation replay verifies 22 regular and multiple-orbit cyclic/dihedral cases through 32 labels, including Q8,Q16,C2^3 and a nonfree C4 exclusion. It solves sign constraints directly, rather than using the theorem to generate a representative.
+The independent binary linear-equation replay verifies 20 regular and multiple-orbit cyclic/dihedral cases through 32 labels, plus four exclusions Q8, Q16, C2^3 and nonfree C4. It solves sign constraints directly, rather than using the theorem to generate a representative.
 
 - [Native re-marking guard hierarchy](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session70_attachment_guard_alignment_20261026/session70-vitali/REPORT.md): growing Boolean zeta rank persists even on rigid sources. Here the residual character is precisely the sidecar needed to count choices after gauge.
 - [Plane-chart contact-tree resonant de Rham law](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-3802-plane-chart-contact-tree-resonant-de-rham-law.md): actual overlaps are a hypothesis and the resonant jet retains the obstruction to a global Darboux pair. Here the central-extension relation retains the obstruction to a global invariant representative. This is an analogy, not a proof about surfaces from tournaments.

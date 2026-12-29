@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 407,
+  "next_index": 408,
   "completed": [
     {
       "index": 5227,
@@ -3577,6 +3577,13 @@
       "source_commit": "61f68d4f81028974f3cbad88293ecb1f9195aab0",
       "commit": "690a6ed6eb35f27e8306124722c3eb4f94cb19e6",
       "path": "tournaments/hardy-s72d-repeated-root-kills-fourth-homology.md"
+    },
+    {
+      "index": 407,
+      "id": "opus:2026-03-15:S89c",
+      "source_commit": "8cc63f72a76c0033acf507f8ab1edde7cbac1fd4",
+      "commit": "44203631ed5ffb4d8d92ad842d99f5e7c2c56550",
+      "path": "tournaments/hardy-s89c-critical-antisuccession-cluster-tail.md"
     }
   ],
   "initial_manifest": {

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **680 = kind-pasteur:2026-03-21:S16b**, completed **1082/5432**.
+The audit recovery is complete. Current next index **683 = kind-pasteur:2026-03-21:S17**, completed **1085/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1512,3 +1512,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1080 | 677 | kind-pasteur:2026-03-21:S14 | [sharp regular fourth-trace congruence fence](../tournaments/regular-fourth-trace-sharp-mod-four-20261229.md) — 8d194fcbe0518478b9156961bf66f51d46192ca9 |
 | 1081 | 678 | kind-pasteur:2026-03-21:S15 | [first converse-odd invariant is the score cubic](../tournaments/converse-odd-invariant-first-cubic-20261229.md) — eb6338dfc6bdb61fd83d0cb65b19339644a5bc1a |
 | 1082 | 679 | kind-pasteur:2026-03-21:S16 | [exact oriented permutation overlap and Poisson law](../tournaments/permutation-pair-oriented-overlap-poisson-20261229.md) — 696abe6239cda5aa0a761edb282cd1af6bbcfdce |
+| 1083 | 680 | kind-pasteur:2026-03-21:S16b | [global exact OCR minimum](../tournaments/ocr-global-minimum-seven-eight-20261229.md) — 3b8cd3567bb2cd0aa64126d5ba4ea2d7401851c4 |
+| 1084 | 681 | kind-pasteur:2026-03-21:S16c | [short exact variance recurrence and eventual rise](../tournaments/ocr-factorial-composition-recurrence-20261229.md) — 7a08de5fe40e5889abe2ed6b38822802862eb3b3 |
+| 1085 | 682 | kind-pasteur:2026-03-21:S16d | [weighted factorial prime clock and denominator counterexample](../number-theory/ocr-weighted-factorial-modular-clock-20261229.md) — 915c9e059eca5e550deb349688ff734415251497 |

@@ -1318,9 +1318,20 @@
       "path": "arithmetic-geometry/shannon-C014-petersen-golden-integral-splitting.md",
       "finding": "Petersen golden affine integral gluing quotient Z/2 + (Z/3)^4 + (Z/5)^2; index 4050.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 68,
+      "range": [
+        29343,
+        29910
+      ],
+      "commit": "10c7382cc97b35f51e5e70dde7e76d2a397996f1",
+      "path": "number-theory/shannon-C068-fermat-primitive-square-second-representation.md",
+      "finding": "Primitive Fermat extra-representation/divisor bijection and exact mod8/mod32 leg fence.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 68
+  "next_chunk": 29
 }

@@ -1,0 +1,5 @@
+# S4: exact general-rung Dedekind law and the zero-sign transition
+
+Archive https://github.com/eliottcassidy2000/math/commit/1b14f2ac6bec40693b51d2244daad99c02313671. Let n≥3,k≥1,q=k(n−1)+1,M=k/q. The classical Dedekind reciprocity formula s(k,q)+s(q,k)=−1/4+(k/q+q/k+1/(kq))/12, with s(q,k)=s(1,k)=(k−1)(k−2)/(12k), yields exactly
+12 s(k,q)=(n−1−k)(1−1/q).
+Proof: substitute q/k=n−1+1/k and simplify. Equivalently s(k,q)=(n−1−k)(n−1)M/12. Since k(n−1)≡−1 mod q, inversion and oddness give s(n−1,q)=−s(k,q). The defect sign is positive for k<n−1, zero at k=n−1, negative beyond; this is an exact transition within the rung parameter, not a proof that rungs occur geometrically. In particular the positive clearance margin M−1/n=(k−1)/(nq) is NONZERO at k=n−1 where the Dedekind sum vanishes. So no common proportionality between the raw Dedekind read and margin can persist through all rungs. At k=n the sign is negative, s=−(q−1)/(12q); the earlier positive normalized margin uses a different scaling/sign. This answers the archived general-rung reciprocity question without asserting covering-min attainment or a self-concordance theorem.

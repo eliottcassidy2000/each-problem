@@ -1516,9 +1516,20 @@
       "path": "fermat-primes/shannon-convo-C082-euler-two-power-certificate-rigidity.md",
       "finding": "Exact Euler two-power Fermat certificate classification; no higher power-of-two degree repair.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 55,
+      "range": [
+        23050,
+        23602
+      ],
+      "commit": "b7fc356f9e275f7f1994bc6793a690c0cfae30a2",
+      "path": "research/shannon/C055-marked-converse-hamilton-spine-spectrum-20261229.md",
+      "finding": "Marked converse Hamilton count minimum, exact one-cross 1+2^a3^b construction, 7 and 21 marked not ordinary.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 55
+  "next_chunk": 48
 }

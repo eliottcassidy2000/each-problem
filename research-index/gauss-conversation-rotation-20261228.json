@@ -2291,7 +2291,21 @@
         "signed Collatz adjacent pairs",
         "triangular perfect rungs"
       ]
+    },
+    {
+      "id": "T31.2",
+      "commit": "4cd3be0faeb59e391a1d5c64c9c83486ef816be0",
+      "topics": [
+        "root-pinned integral Laplacian",
+        "coherent gradient circulation states",
+        "quantum Fourier compression",
+        "prime-power elementary divisors",
+        "forest gluing repair",
+        "square-sum matching determinant",
+        "Zeckendorf",
+        "synthetic arithmetic cohomology"
+      ]
     }
   ],
-  "next": "T31.2"
+  "next": "T11.3"
 }

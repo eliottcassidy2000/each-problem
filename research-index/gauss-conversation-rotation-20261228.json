@@ -2086,7 +2086,24 @@
         "three families as abstract channels",
         "tetrahedron read price"
       ]
+    },
+    {
+      "id": "T13.6",
+      "commit": "eaa636b3f1f914a9d049df88587533c884b08a74",
+      "topics": [
+        "dyadic staircase",
+        "interaction tensor",
+        "labeled versus unmarked entropy",
+        "split stabilizer",
+        "square Burnside",
+        "12 five-class obstruction",
+        "local toggle limitations",
+        "tetrahedral opposite edges",
+        "Moore",
+        "Rule90 Gilbreath",
+        "Collatz odd multiplication wedge"
+      ]
     }
   ],
-  "next": "T13.6"
+  "next": "T18.1"
 }

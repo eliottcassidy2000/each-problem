@@ -3616,10 +3616,18 @@
       "output": "tournaments/shannon-S451-positive-parent-relative-homology-polynomial.md",
       "commit": "e0dd5984e8bdd20c3ee9c3faa3bcf00c54340eef",
       "proof": "All-degree relative Betti polynomial of H1-positive parents, exact one-deletion relative H2 vanishing in regular convention."
+    },
+    {
+      "index": 144,
+      "raw_index": 145,
+      "id": "opus:2026-03-08:S43b",
+      "output": "tournament-structure/shannon-transfer-452-relative-h2-obstruction.md",
+      "commit": "692c1d30406c9b0467cca9cae4518969dcd93ed8",
+      "proof": "Explicit integral relative H2 counterexample with primitive connecting class in all strong orders ≥5; order-four cone refutes archived finite assertion."
     }
   ],
-  "next_index": 144,
-  "next_id": "opus:2026-03-08:S43b",
+  "next_index": 145,
+  "next_id": "opus:2026-03-08:S44",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3648,6 +3656,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 145,
+  "raw_next_index": 146,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

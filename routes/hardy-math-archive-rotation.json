@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 358,
+  "next_index": 359,
   "completed": [
     {
       "index": 5227,
@@ -3273,6 +3273,12 @@
       "id": "S86",
       "commit": "727804f981d3d16ee908917d98bb46ef2bd18c72",
       "path": "arithmetic-structures/hardy-s86-oblong-prime-power-clock-trace-loss.md"
+    },
+    {
+      "index": 358,
+      "id": "S87",
+      "commit": "df60a761bf6a800622d71505faa8cc2c79db4e75",
+      "path": "tournament-structure/hardy-s87-matching-design-seven-site-packing-cutoff.md"
     }
   ],
   "initial_manifest": {

@@ -1314,6 +1314,19 @@
         "S27 alternating position trace",
         "Cassidy calibration and common phase mean square"
       ]
+    },
+    {
+      "chunk": 94,
+      "lines": [
+        37601,
+        38000
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/f1d1612aee8d8d5dcea149ef3b8ba3d1d03682d9",
+      "topics": [
+        "weighted odd-cycle defect transform and physical strong probes",
+        "named odd-subset reconstruction",
+        "Cassidy maximal physical increments"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

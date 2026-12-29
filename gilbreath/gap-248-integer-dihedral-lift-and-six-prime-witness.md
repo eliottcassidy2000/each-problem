@@ -1,0 +1,15 @@
+# The gap 2/4/8 cube unwraps to an infinite dihedral ladder, with a six-prime marked witness
+
+Lift the [mod-24 colored cube](https://github.com/eliottcassidy2000/each-problem/commit/295100a5f40a1d52b7a8ea84c8ce87999df5c65f) to the integers coprime to 6, with F_g the unique actual move x±g that stays coprime to 6. For x≡1 mod6 the three moves of colors 2,4,8 are −2,+4,−8; for x≡5 mod6 the signs reverse. In the two named rails X_i=x+6i and Y_i=x−2+6i, the three contacts from X_i are Y_i,Y_(i+1),Y_(i−1). This shows that F₂,F₄ generate D_infinity (their product is translation by six on one shore and minus six on the other), F₈=F₂F₄F₂, and mod 24 is the quotient by a four-rung translation. The commutator and its inverse shift a point by +12 and −12 (in some order, with signs changing under the shore switch). Thus [F₂,F₄] is not an involution on the physical integers despite being the mod-24 half-turn.
+
+**Prime witness with named commutator.** Take x≡1 mod6. The written sequence of colors 2,4,2,4 (applied in that order) has offsets 0,−2,−6,−8,−12. Include all three first-step neighbors by adding +4 (the direct gap-eight neighbor −8 is already present). The allowed offset set {−12,−8,−6,−2,0,4} misses one class mod 5 and one mod 7. Both conditions are x≡4 mod the corresponding prime, so the starts at the 2,3,5,7 wheel are exactly x≡109 mod210. At x=109 this is an actual all-prime witness: the commutator path is 109→107→103→101→97, with the missing color-four contact 109→113 and color-eight contact 109→101. In particular 109,107,103,101 make a literal colored square, via the relation F₂F₄F₂=F₈. Primality of the six values follows by checking prime divisors up to their square roots.
+
+The opposite commutator direction, *if all three start neighbors are kept*, instead requires offsets {0,4,6,10,12,−2,−8}, exhausting mod 5 and hence admitting no full prime tuple above 5. The inverse word itself still has a finite-sieve lift if those extra contacts are not requested. For the surviving six-offset tuple, all differences are even and at most 16, so at p≥11 the offsets are distinct modulo p. The exact density through any finite prime cutoff Y≥7 is
+[
+(1/210) prod_{11≤p≤Y}(1−6/p).
+]
+This is a finite CRT statement, not an infinitude claim.
+
+**The whole cube cannot be lifted with all colored edges.** The alternating 2/4 octagon returns to its residue modulo 24 but translates by ±24 as an actual path. Even if closure is ignored, its eight consecutive physical positions cover all residues mod 5: for the positive traversal from the first shore they have offsets {6i,6i+4:0≤i≤3}. The negative traversal is a reflection and translation of the same offset pattern, and starting on the other shore only changes the cyclic phase or direction. Thus a marked square and half-turn path survive on actual primes while the full eight-step wrapped comparison does not.
+
+This identifies a finite prime-gap witness, but does not assert all listed gaps are consecutive-prime edges, a prime distribution asymptotic, or Gilbreath.

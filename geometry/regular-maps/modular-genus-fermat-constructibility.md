@@ -1,0 +1,13 @@
+# A geometric Fermat boundary and the unexpected genus 133
+
+Archive [S18o](https://github.com/eliottcassidy2000/math/commit/1d98b0e2fae094ce52082900ef2c5fd42b6f9d98) compares the {3,q} hierarchy, the Platonic edge counts, and Fermat constructibility. Constructibility and spherical curvature are not equivalent. A precise uniform carrier is obtained by the modular quotient.
+
+For odd prime p>=3, in G=PSL(2,F_p), take S from [[0,-1],[1,0]], R from [[0,-1],[1,1]]. They have projective orders 2 and 3, and SR is projectively [[1,1],[0,1]], of order p. They generate G: SR and its conjugate by S are upper and lower elementary unipotents, whose powers generate all coefficients in F_p, and Gaussian elimination generates SL2. On the group itself let right multiplications by S and R be the edge reversal and face rotation permutations on oriented darts. Since the pair generates G, the oriented combinatorial map is connected. Its edges, faces and vertices are the orbits of S,R,SR (up to inverse/conjugacy depending on the rotation convention). All have respective sizes 2,3,p by the regular action.
+
+Since |G|=p(p²-1)/2, the resulting closed oriented surface has V=|G|/p, E=|G|/2, F=|G|/3. From Euler characteristic,
+[
+g=1+\frac{(p²-1)(p-6)}{24}=\frac{(p-3)(p-5)(p+2)}{24}.
+]
+This gives p=3: genus0, tetrahedral counts 4/6/4; p=5: genus0, icosahedral counts 12/30/20; p=7: genus3, 24/84/56, Klein-map counts. p=11 gives genus26, p=13 genus50, p=17 genus133, p=19 genus196. The Fermat prime 17 has a constructible regular 17-gon but its modular {3,17} map is hyperbolic, genus 133. This is an exact occurrence of dim(E7)=133, not an E7 action on the surface. The genus polynomial is strictly increasing for p>=7, so 17 is the unique prime realizing that particular numerical echo. p=19 gives 196=14². The giant known Fermat primes 257 and 65537 are likewise hyperbolic in this family.
+
+The geometric cutoff is explained by 1/3+1/p versus 1/2, not a primality or constructibility condition. In the flat p=6 case there are triangular torus quotients (but the displayed PSL2 prime construction is not claimed at composite p). The map uses the *literal dart action* before any projection, much like the newly audited named Hamming-rung orbit counts. It gives a clean bridge between the Platonic edge numbers, PSL(2) torsion and the archived 3->5 transition, without identifying it with Moore graph existence or the exactly-five Fermat-prime conjecture.

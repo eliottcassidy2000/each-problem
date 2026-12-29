@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **776 = opus:2026-03-21:S141**, completed **1178/5432**.
+The audit recovery is complete. Current next index **779 = opus:2026-03-21:S144**, completed **1181/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1608,3 +1608,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1176 | 773 | opus:2026-03-21:S138 | [Seven Fano line bits have a four-dimensional octonion gauge orbit](../tournament-structure/nemenyi-1176-fano-sign-gauge.md) — 22e9d18ca0bab3eb5e44613fb5d7b65332f96f02 |
 | 1177 | 774 | opus:2026-03-21:S139 | [The triangle has an order-six spin lift, distinct from quarter-turn units](../algebra/nemenyi-1177-triangle-spin-and-cubic.md) — 51055559d30ec80e17bbad7b25cfa6b0f8213410 |
 | 1178 | 775 | opus:2026-03-21:S140 | [All non-Perron k-nacci roots have a unique polar clock and cubic damping scale](../algebra/nemenyi-1178-knacci-polar-root-clock.md) — b15d9c655e466a49f94097e3e152d2d9d1e21c7c |
+| 1179 | 776 | opus:2026-03-21:S141 | [The exact depth-doubling map lands strictly between k-nacci rungs 2k−1 and 2k](../algebra/nemenyi-1179-depth-doubling.md) — 08c76bfc99131a4a1a32cb7be39fd6c58ec4d143 |
+| 1180 | 777 | opus:2026-03-21:S142 | [A strong tournament family has an exponentially accurate shifted-binomial packing law](../tournament-structure/nemenyi-1180-phase-packing-law.md) — 6fb4b745133f15ffeb806c289575874c5b4d60a9 |
+| 1181 | 778 | opus:2026-03-21:S143 | [Carousel skew spectra recover all even zeta moments through an exact finite determinant](../tournament-structure/nemenyi-1181-carousel-zeta-even-moments.md) — 39f36049f924de2bccd502555d8c475ea2c5742b |

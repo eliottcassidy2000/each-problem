@@ -1779,6 +1779,20 @@
         "exterior nilpotence",
         "zeta frequencies"
       ]
+    },
+    {
+      "chunk": 2,
+      "lines": [
+        801,
+        1200
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/62eabc56cc2f2f2ccb8403a23a77fb2cd5aa6138",
+      "topics": [
+        "pointed circle and covering history",
+        "mod-2/mod-3/mod-8 clock",
+        "singular Collatz compactification",
+        "exact finite-window shadowing"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -2131,7 +2131,19 @@
         "exact ascent density exponent",
         "conditional prefix laws"
       ]
+    },
+    {
+      "id": "T35.3",
+      "commit": "d564535f93d9e762f6d6847eb0baaab177104ed3",
+      "topics": [
+        "pentagonal even-subset and Petersen register",
+        "marked binary Hamilton spine",
+        "mod-9 cubing",
+        "square-zero divided-power clock",
+        "Gilbreath parity",
+        "circular variance"
+      ]
     }
   ],
-  "next": "T35.3"
+  "next": "T22.1"
 }

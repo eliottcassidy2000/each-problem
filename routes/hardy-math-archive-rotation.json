@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 384,
+  "next_index": 385,
   "completed": [
     {
       "index": 5227,
@@ -3429,6 +3429,12 @@
       "id": "kind-pasteur:2026-03-15:S116g3",
       "commit": "326053a46286a406b2a95fafd6f6afb40c52cc91",
       "path": "research/number-theory/hardy-s116g3-superparticular-entropy-capacity.md"
+    },
+    {
+      "index": 384,
+      "id": "kind-pasteur:2026-03-15:S116g4",
+      "commit": "6f1a7d1c2cd29dda756b9acc47138f180ce0b328",
+      "path": "research/tournaments/hardy-s116g4-ranking-adjacent-gap-fiber-law.md"
     }
   ],
   "initial_manifest": {

@@ -3864,10 +3864,18 @@
       "output": "research/shannon/S482-odd-relative-Betti-Paley-tensor-counterexample-20261229.md",
       "commit": "6c6619fa41e3ab94629525edee06a0ba4d584c2a",
       "proof": "Distinct-vertex ordinal Paley tensor: H9 rank36 and relative rank42; integral unit-pivot block audit."
+    },
+    {
+      "index": 175,
+      "raw_index": 176,
+      "id": "opus:2026-03-09:S53",
+      "output": "research/shannon/S483-Paley-seven-clock-integral-tensor-module-20261229.md",
+      "commit": "3db7ccdd29ad26e718846bafa2a25a2f6c5fe49f",
+      "proof": "Exact Paley7 H4 cyclotomic module, characteristic-seven Jordan block and diagonal tensor coinvariant torsion."
     }
   ],
-  "next_index": 175,
-  "next_id": "opus:2026-03-09:S53",
+  "next_index": 176,
+  "next_id": "opus:2026-03-09:S54",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3896,6 +3904,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 176,
+  "raw_next_index": 177,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

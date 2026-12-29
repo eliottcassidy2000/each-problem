@@ -1,0 +1,9 @@
+# Exact last failure of a rational single-level ruler
+
+Source [S5](https://github.com/eliottcassidy2000/math/commit/68d4086cb9d725e72f8efbfbe2b4eb88024a9902) emphasizes that a shape certificate can encode infinitely many physical speeds. For a rational fixed safe time arc [a,b], a<b, and acceptable phase interval [c,d] mod 1 (nonwrapping representative, width <=1), there exists t in [a,b] with Vt mod1 in the phase arc iff
+N(V)=floor(Vb-c)-ceil(Va-d)+1>0.
+This is just intersection of [Va,Vb] with integer translates of [c,d]. The nonnegative integer N counts translates intersected, not the mass or distinct time cells. Fixed target phase is c=d.
+
+If Q is a common denominator of a,b and V is nonnegative integer, N(V+Q)=N(V)+Q(b-a). This is an exact positive integer increment independent of c,d. Hence on each residue r mod Q, every V>=r+Q is feasible, and V=r is feasible exactly when N(r)>0. The last failing physical integer V>=1 is therefore max {r in 1,...,Q-1: N(r)=0}, or zero if none. The sharper universal cap is V(b-a)+(d-c)>=1, which guarantees N(V)>0 even for arbitrary endpoint translation. This allows a finite audit much smaller than enumerating the speeds above a loose certified bound; list all missing V directly. Multiple phase arcs can be combined by OR, and multiple certificate rows for one shape by union of their feasible sets. For rational endpoints the exact initial holes, not just the far tail, survive this operation.
+
+Integer replay: Q=2..30, a=A/Q,b=B/Q with 0<=A<B<=Q, fixed c=C/Q for C=0,3,6,...<Q. For all r=0..Q-1 check N(r)>=0 and N(r+Q)=N(r)+B-A>0. All 949398 comparisons pass. This is a ruler-placement theorem; it does not certify that a chosen shape's arcSafe hypotheses hold, nor a finite global shape cover.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 403,
+  "next_index": 404,
   "completed": [
     {
       "index": 5227,
@@ -3549,6 +3549,13 @@
       "source_commit": "e086b99cee9cfe39c8fb49ce6520c41c8cb10274",
       "commit": "72b2e3408b839e3afa9e45d96b0172d8fa701a91",
       "path": "tournaments/hardy-full-arc-cube-hamilton-symmetry-rigidity.md"
+    },
+    {
+      "index": 403,
+      "id": "opus:2026-03-15:S72",
+      "source_commit": "a1e8d50acdbbc6112222e1c3e395704ef2ba6191",
+      "commit": "cdbde5297d659012607ab883e55c00d75a543bd5",
+      "path": "tournaments/hardy-endpoint-check-twin-forest-and-homology-four-deck.md"
     }
   ],
   "initial_manifest": {

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2695,
-  "next_id": "kind-pasteur:2026-07-01:S3",
+  "next_index": 2696,
+  "next_id": "kind-pasteur:2026-07-01:S4",
   "completed": [
     {
       "index": 2283,
@@ -7760,6 +7760,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02694-closed-interval-to-integer-danger-tooth.md",
           "commit": "346972e80ab75ce38f028dd38ca2a023b2691329",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2695,
+      "id": "kind-pasteur:2026-07-01:S3",
+      "source": "140365413694e807100bdc22213fe75ab472f22b",
+      "output": "lonely-runner/erdos-02695-multifar-weighted-union-certificate.md",
+      "commit": "234f43f7470c91c0f54c39dad8b49fd9a4b2ea52",
+      "proof": "Sharp periodic comb discrepancy 6/49W; exact weighted union bound closes six named stress cores all far heights including 174 weighted intervals on six-far core, not unrestricted LRC",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/weighted-cover/erdos-02695-positive-dual-comb-cover.md",
+          "commit": "1e97450af3008a5f18d66523a96b2039fbae9432",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02695-six-far-one-seventh-fence.md",
+          "commit": "6916dd2153c4c0af54d98052ad549d503231694f",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02695-localized-comb-dual-translation.md",
+          "commit": "91b9ab1030e90b1b48cc316e0c6a8635a7e7d2dc",
           "verified": true
         }
       ]

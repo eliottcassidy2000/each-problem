@@ -1,0 +1,7 @@
+# Single-tail cited-window threshold
+
+Source: [kind-pasteur July 2 S18](https://github.com/eliottcassidy2000/math/commit/08cdd51a95f46af829015c1b2ad48820364bdd48). The archived Lean peel uses the full unit of fast phase (91 ratio for 12 slow speeds). This note is a written extension, not a new Lean build or an assertion of the citation.
+
+Let k slow speeds be bounded by B, and suppose some t0 gives each clearance >= g>h. The whole closed window I=[t0-(g-h)/B,t0+(g-h)/B] retains clearance h. A fast runner w fails only in open intervals of length 2h/w. Thus every closed interval of length 2h/w contains a safe point, and this uniform-in-phase guarantee is sharp: a shorter interval can lie entirely inside one bad interval. Consequently w/B >= h/(g-h) suffices, including equality. With h=1/14, g=1/(k+1), the exact sufficient ratio is (k+1)/(13-k). For k=12 this is 13 rather than 91. The improvement is not necessarily optimal for common physical phases; it is sharp for the arbitrary-interval transport argument. No unconstrained LRC conclusion.
+
+This recovers the danger-tooth mechanism in [later ratio work](https://github.com/eliottcassidy2000/math/commit/181d8bcbe0eb133096b58257b1ae8a3d0dfb9063), with an explicit general g,h threshold. It also applies to an externally translated fast phase and to a supplied safe interval, without a lower-rank conjecture in those cases.

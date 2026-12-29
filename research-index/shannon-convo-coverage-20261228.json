@@ -1108,9 +1108,20 @@
       "path": "chan-pak/shannon-convo-056-all-modulus-strong-coverage-and-invisible-decks.md",
       "finding": "Every compatible count residue at every sufficiently large order by direct strong one-apex words; preserve full bounded induced and rooted deck modulo M. Independent peer verification and 34,214 checks.",
       "status": "proved scoped modular coverage; not exact Chan–Pak"
+    },
+    {
+      "chunk": 18,
+      "range": [
+        6186,
+        6669
+      ],
+      "commit": "132b5eb8cfc926aee6f67681e45849963dc9b09e",
+      "path": "fibonacci/shannon-convo-018-golden-dyadic-orbit-and-valuation-loss.md",
+      "finding": "Complete primitive dyadic Fibonacci orbit classification by signed norm and one mod-4 bit; exact shared valuation loss min(j,k−j−2); 349488 checks.",
+      "status": "proved finite orbit theorem, not dynamical convergence"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 18
+  "next_chunk": 35
 }

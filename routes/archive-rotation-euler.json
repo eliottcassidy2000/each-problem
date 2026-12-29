@@ -4507,9 +4507,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20ao",
       "path": "comparison-search/march22-s20ao-optimal-egg-drop-trees.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ap",
+      "path": "tournaments/hamilton-paths/march22-s20ap-query-and-move-budgets.md"
     }
   ],
-  "next": "d674becc8282ccae4ac5691794c49a1f30360f63",
+  "next": "8a9aee6b75062f8ca787d8edd166a469890ad197",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4530,7 +4534,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ap",
+  "next_session_id": "kind-pasteur:2026-03-22:S20aq",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

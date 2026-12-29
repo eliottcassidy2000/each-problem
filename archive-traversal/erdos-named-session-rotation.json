@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2638,
-  "next_id": "klein:2026-06-30:S60",
+  "next_index": 2639,
+  "next_id": "mac-mini:2026-06-30:S34",
   "completed": [
     {
       "index": 2283,
@@ -6164,6 +6164,34 @@
           "repo": "eliottcassidy2000/each-problem",
           "path": "tournaments/score-classes/erdos-asymmetric-fourier-erasure-spectrum-20261229.md",
           "commit": "10ad6d2fa3cbdc8946c8325955683584d8551420",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2638,
+      "id": "klein:2026-06-30:S60",
+      "source": "607126a8dcd9b0bb5b80ab4b11a147749caf2d67",
+      "output": "lonely-runner/erdos-named-02638-klein-s60-exact-covering-branch-proof.md",
+      "commit": "220b2cb021283263f50803048194a8f68eaf59ab",
+      "proof": "Independent exact positive-clause branch certificate confirms bounded covering minima n12–14 and extends n12 to V60; primitivity hostile control.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/guarded-computation/erdos-02638-exact-positive-cover-branches.md",
+          "commit": "22c1417cc924c007ded541c08e94db5a9de30143",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02638-height-sixty-covering-minimum.md",
+          "commit": "e613f2ab88f28806a6fcec4bbd8caefd88ae2bd9",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02638-runner-strict-grid-cover-certificate.md",
+          "commit": "827fe665da3e3b95a168d743a1e4c4062604e873",
           "verified": true
         }
       ]

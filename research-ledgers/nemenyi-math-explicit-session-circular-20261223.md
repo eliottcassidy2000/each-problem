@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **938 = opus:2026-03-22:S208**, completed **1340/5432**.
+The audit recovery is complete. Current next index **941 = opus:2026-03-22:S211**, completed **1343/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1773,3 +1773,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1338 | 935 | opus:2026-03-22:S205 | [Regular five-site interchange is an S4 Cayley graph with six added cyclic squares](../tournaments/nemenyi-transfer-1338-s205.md) — cd35353cbb0ae5294855bc2f47d47fc942aa9598 |
 | 1339 | 936 | opus:2026-03-22:S206 | [Every non-Paley Fano orientation has a unique one-line Paley repair](../tournaments/nemenyi-transfer-1339-s206.md) — 31a17ce1d2537829f99b0daf51b6656eb7968aeb |
 | 1340 | 937 | opus:2026-03-22:S207 | [Equal comparison density and confidence permit sharply distinct ranking limits](../tournaments/nemenyi-transfer-1340-s207.md) — 4d17e34571b36f8aa49b3e0e2be0ce254e338494 |
+| 1341 | 938 | opus:2026-03-22:S208 | [Complete affine-plane nine orientation census rules out STS optimality even after optimizing signs](../tournaments/nemenyi-transfer-1341-s208.md) — 43946bd29bcebcf47f19f8051fb0d156dc146b0b |
+| 1342 | 939 | opus:2026-03-22:S209 | [Regular disjoint-triangle packing differs from the doubly regular value by an exact edge variance](../tournaments/nemenyi-transfer-1342-s209.md) — 8787487b961674af84c8397f24500745b7da7eb3 |
+| 1343 | 940 | opus:2026-03-22:S210 | [The actual five-site metagraph automorphism group is just converse](../tournaments/nemenyi-transfer-1343-s210.md) — 171d082936acdd60ad901831865ab4df32d1d075 |

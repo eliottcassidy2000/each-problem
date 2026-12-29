@@ -3632,10 +3632,18 @@
       "output": "tournament-structure/shannon-transfer-453-relative-badface-graph-contraction.md",
       "commit": "d2b6c6498d41711f0e65c70eb6cb00a5b66e7b27",
       "proof": "Exact integral relative forbidden graph contraction; 840/5120 order-five relative H2 groups are Z, all others zero; unit-pivot census."
+    },
+    {
+      "index": 146,
+      "raw_index": 147,
+      "id": "opus:2026-03-08:S45",
+      "output": "tournament-path-homology/shannon-s454-endpoint-circuit-obstruction.md",
+      "commit": "c675125d22a8e4d59aada9f05f7fd7aeef2dff02",
+      "proof": "Unbounded primitive endpoint circuits, integral DT elimination and corrected arc-flip path counts."
     }
   ],
-  "next_index": 146,
-  "next_id": "opus:2026-03-08:S45",
+  "next_index": 147,
+  "next_id": "opus:2026-03-08:S48",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3664,6 +3672,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 147,
+  "raw_next_index": 148,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

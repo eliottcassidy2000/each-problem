@@ -1,0 +1,19 @@
+# Finite selection obstruction and the next p-adic packing register
+
+Archive [S18l](https://github.com/eliottcassidy2000/math/commit/3a2fd3eca02d9f9f0faf1844e373166e929af28e) likens tournament orientation to a Vitali selector. A finite selector never creates a measure-theoretic paradox, but exact symmetry-defect costs can be calculated.
+
+Let G be a finite abelian group of odd order, K a subgroup of Aut(G), and D a skew subset, choosing one from each inverse pair outside zero. K permutes the inverse pairs. There exists K-invariant D iff K has odd order. Indeed odd order prevents any g in K from exchanging d and -d (their 2-cycle would divide its order). Thus choose either one of each pair of distinct K-orbits O and -O. Conversely if K has even order, it contains a nonidentity involution g; choose x with gx!=x, so d=gx-x is nonzero and gd=-d. No invariant skew choice is then possible.
+
+Let d_pair(D,gD) count the antipodal pairs where the choices differ. The exact minimum over skew D of E_{g uniform K} d_pair(D,gD) is
+[
+\frac14\sum_{O=-O}|O|,
+]
+summing all nonzero self-negative K-orbits. To see it, write the disagreement as half the number of individual sites with differing membership. For a K-orbit O of size L and membership fraction r in D, expected individual disagreement is 2Lr(1-r). If O=-O, r=1/2 forced. Otherwise the paired orbit -O has complementary fraction; choosing a constant on each makes the contribution zero. This is an exact average cost, not a minimax value. For involution g each self-negative orbit is a two-cycle on a nonzero d with gd=-d, so the exact minimum worst (also individual nontrivial) distance is (|ker(g+I)|-1)/2. For K=F_p^* acting on the additive group F_p, every D has average distance (p-1)/4. Compare [physical edge-orbit counts](https://github.com/eliottcassidy2000/each-problem/commit/99d2106f74cfeb5b08eb99188d2b13092dd835b4): a marked orbit is essential, and aggregate orientation counts lose it.
+
+## Higher p-adic lift of the preceding packing residue
+
+Let G=Z/p^a, 1<=s<=a. A translation orbit of packings not fixed by the unique subgroup H of order p^{a-s+1} has cardinality divisible by p^s. Hence P_T(z) mod p^s is exactly the enumerator of H-invariant packings. On the quotient G/H of order p^{s-1}, such a packing is a permutation of a subset of cosets, together with a choice of directed step d in D from each coset to its successor. For a quotient cycle of length ell let v be the sum of its named steps, in H. The lifted permutation has |H|/ord(v) cycles of length ell*ord(v), with ord(0)=1. Keep only odd lengths >=3 and weight by z raised to the total number of lifted cycles. Proof: a fixed nonempty partial permutation commutes with H, so its domain is a union of cosets and the step from each coset is constant. Conversely such choices give an equivariant successor, and iterating ell times translates by v. This is a small quotient exact enumeration for every p-power precision, not just reduction mod p.
+
+At n=9, direct subset dynamic programming gives D={1,2,3,4}: P=1+837z+354z²+22z³, and D={1,7,3,4}: P=1+885z+273z²+37z³. Both reduce to 1+z³ mod3; mod9 they are respectively 1+3z²+4z³ and 1+3z+3z²+z³. The entire 16-choice roster exhibits exactly these two residues mod9. Thus the very next precision distinguishes the choice of step even though the orbit-averaged first residue cannot. Replay: count each directed odd cycle on a named subset by fixing its least vertex and permuting the remaining vertices; for a subset S with least vertex a set P(S)=P(S-a)+z sum_{C subset S, a in C} c(C)P(S-C), P(empty)=1. This counts every packing exactly once.
+
+The finite translation model is an exact orbit obstruction and a new marked lift, not a Vitali nonmeasurability theorem or a proof that a missing Hamilton count is controlled by exceptional Lie algebras.

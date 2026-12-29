@@ -21,12 +21,10 @@ Consequently the uniform TV error is O(r³/n²) in the subcritical regime. This 
 For a uniformly random labeled tournament, E F(s)=E H * G_n(s), where
 G_n(s)=sum_{k=1}^{min(n,s)} binom(n-1,k-1) binom(s,k) 2^(k-1)
 by counting permutations with cuts into unordered paths. For r>=8,
-G_n(r) <= (8+64 n²/r²) G_n(r-2).
+G_n(r) <= (8+512 n²/r²) G_n(r-2).
 Proof: for k<r/2, compare with the same k term at r-2; the binomial ratio r(r-1)/((r-k)(r-k-1)) is <=8. For k>=r/2, compare with k-2 (which is at least 2 and at most n,r-2). The binomial slot factors have ratio r(r-1)/(k(k-1)), at most 8; more exactly the total term ratio is
 4 * r(r-1)/[k(k-1)] * (n-k+2)(n-k+1)/[(k-1)(k-2)].
-The preceding estimate must therefore be adjusted to 512 n²/r² with these simple bounds (r>=8, k>=4, k-2>=r/4, k-1>=r/4). We use the safe bound
-G_n(r) <= (8+512 n²/r²) G_n(r-2).
-Here the two groups each inject into terms of G_n(r-2), so the sum is valid even when the images overlap. (The sharper numerical coefficient 64 was tested, not proved, and is not required.)
+This is at most 512 n²/r² with these simple bounds (r>=8, k>=4, k-2>=r/4, k-1>=r/4). Here the two groups each inject into terms of G_n(r-2), so the sum is valid even when the images overlap. (The sharper numerical coefficient 64 was tested, not proved, and is not required.)
 Weighted averaging with weights F_T(r)>0 gives at least one actual T such that
 F_T(r-2)/F_T(r) >= 1/(8+512 n²/r²) >= q²/520,
 since n+r-1>=max(n,r) and (8+512 n²/r²) r²/(n+r-1)²<=520.

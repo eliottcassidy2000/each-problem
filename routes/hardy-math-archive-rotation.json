@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 347,
+  "next_index": 348,
   "completed": [
     {
       "index": 5227,
@@ -3207,6 +3207,12 @@
       "id": "opus:2026-03-14:S75",
       "commit": "3f021db5b2a294c2ec1935b901768e97a26c1c10",
       "path": "tournaments/hardy-archive-00346-s75-odd-pack-inequality-sharp-failure.md"
+    },
+    {
+      "index": 347,
+      "id": "opus:2026-03-14:S76",
+      "commit": "e1f5e2177556c5e4370ab7373ac223a097bf0d3d",
+      "path": "tournaments/hardy-archive-00347-s76-sierpinski-path-cover-determinant.md"
     }
   ],
   "initial_manifest": {

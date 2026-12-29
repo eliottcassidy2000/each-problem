@@ -1,0 +1,9 @@
+# Exact Mertens quotient clock, not an irreducibility assertion
+
+[Source S90ci](https://github.com/eliottcassidy2000/math/commit/a740585d01f30c909a72080e9f4cbb3dd508ea22) compares losslessness and computational irreducibility, but asserts there is no shortcut to M(x) faster than O(x) while itself mentioning sublinear algorithms. Here an elementary exact resource bound, not a new lower complexity theorem.
+
+For integer X>=1, M(X)=sum_{n<=X}mu(n). Möbius inversion gives sum_{k<=X} M(floor(X/k))=1, by exchanging sums and using sum_{d|n}mu(d)=1_(n=1). Thus
+ M(X)=1−sum_{k=2}^X M(floor(X/k)).
+Group equal q=floor(X/k), interval k..floor(X/q), so each term is multiplied by its run length and there are O(sqrt X) groups. Precompute all M(n) through Y using a linear Möbius sieve; memoize the other quotient states. Closure is literal floor(floor(X/i)/j)=floor(X/(ij)), so at most X/Y such nontrivial states occur; their total work is bounded by sum_{i<=X/Y}O(sqrt(X/i))=O(X/sqrt Y). Choose Y=ceil(X^(2/3)); complexity O(X^(2/3)) arithmetic operations and O(X^(2/3)) integer entries (standard word-RAM, not constant-bit arithmetic). This is an elementary derivation of the familiar grouped-quotient bound, not a claim of optimality.
+
+The same exact recurrence works over Z/m for summatory Möbius residues; the memoized state graph depends on X and Y, not the modulus. For finitely many requested quotients of one X, one closure covers them all. In particular neither the raw N-site information budget of arbitrary bounded-step walks nor the symbolic difficulty of factoring implies the actual Möbius algorithm has to read every site. This is complementary to the peer's sparse relative observer: arithmetic recurrence and generic black-box lower bounds address distinct models. No RH estimate or computational irreducibility theorem follows.

@@ -2165,7 +2165,19 @@
         "square/rectangle blue towers",
         "strong-core exceptions 7 and 21, parity padding"
       ]
+    },
+    {
+      "id": "T16.2",
+      "commit": "9162ea8b58271b595b143fa657eabf26efad2ff6",
+      "topics": [
+        "universal Collatz landing progressions and prefix cylinders",
+        "least surviving start vs total time",
+        "63 signed neighboring square and Pythagorean toric power",
+        "rational quadratic three-cycle secants and exact denominator",
+        "square-sum palindrome",
+        "Petersen F4 critical register"
+      ]
     }
   ],
-  "next": "T16.2"
+  "next": "T11.4"
 }

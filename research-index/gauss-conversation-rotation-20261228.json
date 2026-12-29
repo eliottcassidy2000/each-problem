@@ -2277,7 +2277,21 @@
         "half integer norm coordinates",
         "conjugate Collatz"
       ]
+    },
+    {
+      "id": "T15.2",
+      "commit": "2eaeab7b53c89eaeee0c71f0fa51a2c917434af6",
+      "topics": [
+        "Petersen binary critical factor",
+        "F4 triality",
+        "order15 clock",
+        "semilinear group and invariant forms",
+        "Moore degree 57",
+        "Chan–Pak multiplicative generators",
+        "signed Collatz adjacent pairs",
+        "triangular perfect rungs"
+      ]
     }
   ],
-  "next": "T15.2"
+  "next": "T31.2"
 }

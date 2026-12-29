@@ -1,0 +1,9 @@
+# Walsh degree regression and the misleading lazy scale
+
+Historical source: https://github.com/eliottcassidy2000/math/commit/b9c1443d4c7c553829b1bae49fb08264faab1dcd (S20y).
+
+Let H count directed Hamilton paths, h=H/(n!/2^{n-1}), M=binom(n,2). Under independent fair arc signs, the coefficient of a k-edge monomial vanishes unless its edges are disjoint paths of positive even lengths. Indeed an oriented occurrence in a permutation can be contracted into blocks; the two directions of any odd block cancel. For r even-length blocks the nonzero coefficient has modulus 2^r(n-k)!/n!. The number of supports is (n)!/[2^r r!(n-k-r)!] times binom(k/2-1,r-1), by ordering lengths, naming and then forgetting path directions and block order. Thus the exact energy is
+W_k = sum_{r=1}^{min(k/2,n-k)} binom(k/2-1,r-1) 2^r (n-k)!^2/[n! (n-k-r)! r!].
+For odd k it is zero.
+
+Let mu and nu be the first and second moments of k under weights W_k/sum W_k. The single arc flip operator eigenvalue at k is 1-2k/M. Hence regression of neighbor average h onto h has slope 1-2mu/M and R^2=(1-2mu/M)^2/(1-4mu/M+4nu/M^2). But regression of the actual Laplacian displacement onto h has R^2=mu^2/nu. The latter is invariant under changing the time unit, the former is not. At n=5 the weights are 3/10,1/60, giving mu=40/19 and displacement R²=400/418. At n=6 weights 4/15,1/45, giving mu=28/13 and displacement R²=49/52; neighbor R²=0.99016040588 while displacement R²=0.9423076923. At n=8 the latter drops to 0.9334838548 even as neighbor R² rises to 0.9976002813. These are exact finite formulas, not a global landscape convergence proof. Also for the one-parameter Gibbs family P_beta proportional exp(beta H), Fisher information is Var_beta H and d E_beta H/d beta=Var_beta H>0 at beta=0 for n≥3. Thus the natural gradient of expected H is 1, not zero; permutation symmetry only constrains individual arc-coordinate gradients at the uniform point.

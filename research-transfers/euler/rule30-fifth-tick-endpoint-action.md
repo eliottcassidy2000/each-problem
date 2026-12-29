@@ -24,7 +24,7 @@ T(2,2) =
  [ -8,-10,-10,-10],
  [  8, 10, 10, 10]].
 ```
-Its characteristic polynomial is λ³(λ+2), which gives the gap-9 law. In contrast K=T(1,1)=[[-40,-40],[40,40]] is square-zero by the [general maximal-gap result](https://github.com/eliottcassidy2000/each-problem/commit/d58435050f1590c71b9aab771cf95ea40ba5ed28). Put P_a=T(1,a)T(a,1) for a=2,3,4 and Q=T(1,2)T(2,2)T(2,1). Direct multiplication gives P_2=K, tr(P_3)=0, tr(P_4)=16, tr(KP_3)=0 and tr(Q)=0. In particular the mixed gap 10,7 is detected by tracking *all four* bits of the wider shared endpoint, not by multiplying copies of the one-bit transfer.
+Its characteristic polynomial is λ³(λ+2), which gives the gap-9 law. In contrast K=T(1,1)=[[-40,-40],[40,40]] is square-zero by the [general maximal-gap result](https://github.com/eliottcassidy2000/each-problem/commit/d58435050f1590c71b9aab771cf95ea40ba5ed28). Put P_a=T(1,a)T(a,1) for a=2,3,4 and Q=T(1,2)T(2,2)T(2,1). Direct multiplication gives P_2=Q=0, P_3=−16K, and tr(P_4)=16. In particular the mixed gap 10,7 is detected by tracking *all four* bits of the wider shared endpoint, not by multiplying copies of the one-bit transfer.
 
 For total deficit ≤2 from gaps all 10, gaps above 10 vanish by left permutivity and any consecutive 10's kill the product (K²=0). A single shorter gap gives either P_2 or P_3 up to adjacent K factors, so contributes zero. Two gaps of 9 give: tr(T(2,2)²)=4 at k=2; tr(Q)=0 at k=3; and tr(P_2²)=0 in the only nonconsecutive-10 possibility at k=4. For larger k there are consecutive 10's. This proves the uniform obstruction.
 

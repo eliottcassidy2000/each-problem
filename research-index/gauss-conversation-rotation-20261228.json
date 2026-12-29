@@ -1946,7 +1946,18 @@
         "abelian quotient obstruction",
         "regular groups"
       ]
+    },
+    {
+      "id": "T35.1",
+      "commit": "675ee38f45d960e10716c23666b0d1cc55783d39",
+      "topics": [
+        "integral color arithmetic",
+        "octagon nonagon",
+        "affine clock dimension",
+        "aliquot 7p",
+        "perspective windows"
+      ]
     }
   ],
-  "next": "T35.1"
+  "next": "T19.3"
 }

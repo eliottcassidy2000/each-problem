@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 47,
+  "next_chunk": 48,
   "completed": [
     {
       "chunk": 66,
@@ -701,6 +701,15 @@
       ],
       "commit": "707cdc6358d07e90406454213124a7d6d50a1d91",
       "topic": "Fibonacci opposite sum-product switch all-index cutoff and exact rational slope phase register"
+    },
+    {
+      "chunk": 47,
+      "lines": [
+        23001,
+        23500
+      ],
+      "commit": "3360ded9bb3e57920846c6e05a68a536eb2b9521",
+      "topic": "Exact additive cyclic torus address for the (2,b) apex odd cycles and affine symmetry obstruction"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

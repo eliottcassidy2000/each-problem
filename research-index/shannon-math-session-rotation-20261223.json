@@ -4024,10 +4024,18 @@
       "output": "research/shannon/S502-carousel-two-three-disjoint-support-generating-laws-20261229.md",
       "commit": "9ec033bafffc40a9ac50a7fab243b3f92f87e8a1",
       "proof": "Exact bivariate/trivariate bad support polynomials and all-size disjoint cyclic support counts; 283 literal subset checks."
+    },
+    {
+      "index": 195,
+      "raw_index": 196,
+      "id": "kind-pasteur:2026-03-12:S59c",
+      "output": "research/shannon/S503-carousel-spectral-head-tail-majorization-obstruction-20261229.md",
+      "commit": "e966b51b330a1ffbd41f25246a69209810ea5d71",
+      "proof": "All-odd-order unique spectral head maximum; positive-density family of odd-order tail majorization counterexamples and exact p11 rational certificate."
     }
   ],
-  "next_index": 195,
-  "next_id": "kind-pasteur:2026-03-12:S59c",
+  "next_index": 196,
+  "next_id": "kind-pasteur:2026-03-12:S60",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4056,6 +4064,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 196,
+  "raw_next_index": 197,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

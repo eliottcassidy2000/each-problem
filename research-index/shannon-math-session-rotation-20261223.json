@@ -3432,10 +3432,18 @@
       "output": "chan-pak/shannon-s428-cycle-rich-minimum-and-component-price.md",
       "commit": "7fcf892fd8d24dd20e53c242ece67c5d7aa8d6be",
       "proof": "Cycle-rich all-order minimum, fixed k exact price and second height with labeled counts, deduction from Busch's strong min theorem."
+    },
+    {
+      "index": 121,
+      "raw_index": 122,
+      "id": "opus:2026-03-07:S42",
+      "output": "chan-pak/shannon-s429-good-deletion-depth-and-matching-budget.md",
+      "commit": "867b8da2fa27d38a6ddc50c67039fc35292a3253",
+      "proof": "Good deletion terminal iff SCCs all triangles; maximal depth n-3k; exact attainable induced sizes; matching tau<=r sharp minimum g(n,r) through n=7r+1."
     }
   ],
-  "next_index": 121,
-  "next_id": "opus:2026-03-07:S42",
+  "next_index": 122,
+  "next_id": "opus:2026-03-07:S43",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3464,6 +3472,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 122,
+  "raw_next_index": 123,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

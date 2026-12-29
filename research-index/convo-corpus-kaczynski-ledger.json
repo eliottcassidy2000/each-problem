@@ -1596,6 +1596,22 @@
         "integral spectral Pell factor",
         "positive logarithmic-width zero bank filter"
       ]
+    },
+    {
+      "chunk": 89,
+      "lines": [
+        35601,
+        36000
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/1d4b6c15a4c9f67c621e46ce75c1f22127b12711",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/8c8bc31f258109859207c34899d48acd7c945a60",
+      "topics": [
+        "PG(2,7) 456 flags versus F3² triple carrier",
+        "central-involution symmetry fixed-count obstruction",
+        "Fermat/Chan-Pak marked realization distinction",
+        "odd-base right-height refinement",
+        "inverse halving pressure"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

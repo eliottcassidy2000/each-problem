@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2591,
-  "next_id": "mac-mini:2026-06-29:S12",
+  "next_index": 2592,
+  "next_id": "mac-mini:2026-06-29:S13",
   "completed": [
     {
       "index": 2283,
@@ -4842,6 +4842,34 @@
           "repo": "translations",
           "path": "tournament-metagraph/erdos-mac-s11-stabilization-to-minimum-loss-multiplicity.md",
           "commit": "2ec39f75f8d864a5287b1224d8998a31a9c1abe2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2591,
+      "id": "mac-mini:2026-06-29:S12",
+      "source": "bc4875b25dbd44234269c141b03d45c86d0d665b",
+      "output": "chan-pak/erdos-named-02591-mac-mini-s12-graded-parity-query-and-bipartite-bias.md",
+      "commit": "46daa9128d0d5a12a283de3d64cf0e4734a27331",
+      "proof": "All-order marked chain derivative factorization, exact clean and one-lie raw-coordinate query budget, bipartite conditional signed bias reduction recovering classical proportions",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/guarded-computation/erdos-mac-s12-chain-derivative-and-lie-budget.md",
+          "commit": "a46a57af23879279943cd44e8dc3a30a581a03ba",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "3991/erdos-mac-s12-bipartite-descent-parity-bias.md",
+          "commit": "cc38af0fbd83059a5a341ebb4dd40093bb4d82d3",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "chan-pak/erdos-mac-s12-oriented-type-parity-to-boolean-lattice.md",
+          "commit": "bcb2098db0acd5aaaafbcfc755df16d6dd32a59c",
           "verified": true
         }
       ]

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **911 = opus:2026-03-22:S181**, completed **1313/5432**.
+The audit recovery is complete. Current next index **914 = opus:2026-03-22:S184**, completed **1316/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1746,3 +1746,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1311 | 908 | opus:2026-03-22:S178 | [Universal ordered tournament complex contracts by a source](../tournaments/nemenyi-transfer-1311-s178.md) — f311b473ee50827dd485b6a12c81178c369d22a7 |
 | 1312 | 909 | opus:2026-03-22:S179 | [Twenty-four is three distinct symmetry carriers; the five-metagraph is not an icosahedron](../tournaments/nemenyi-transfer-1312-s179.md) — a59a59f140d27a6e945cd73994e3091b8b5b9fa2 |
 | 1313 | 910 | opus:2026-03-22:S180 | [Finite tournament skeletons have exactly one homology degree and a 2-adic Euler clock](../tournaments/nemenyi-transfer-1313-s180.md) — e0c3c3aaaede02b5006237d569f26892d9923c08 |
+| 1314 | 911 | opus:2026-03-22:S181 | [Full-chord flip Hamilton paths are compositions with no adjacent singleton parts](../tournaments/nemenyi-transfer-1314-s181.md) — 196f4c298672d23273557331f00c2b660bb789fa |
+| 1315 | 912 | opus:2026-03-22:S182 | [Exact three-cycle automorphism intensity in the uniform spine chart](../tournaments/nemenyi-transfer-1315-s182.md) — ce83f6dc0c453118d08bb36cdc4ef232d0f34e1e |
+| 1316 | 913 | opus:2026-03-22:S183 | [Reflection and antipodal flip give an exact two-action chart orbit register](../tournaments/nemenyi-transfer-1316-s183.md) — b228ea4c4249dc7ccc2c0de6ee03e917994126ca |

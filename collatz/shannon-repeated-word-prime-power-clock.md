@@ -1,0 +1,21 @@
+# Repeated Collatz words: exact prime-power clock and multiplicity histogram
+
+This extends the [E005 prime-junction obstruction](https://github.com/eliottcassidy2000/each-problem/commit/23c6abce71044f08376ab69c0af5a862be05fdea) and the peer stride observation (2026-12-29, thread 1798446397.496429) to every precision. Take the positive accelerated repeated word from E005, P=3^m, Q=2^E, D=P-Q>0, B=4C-D; h'= (Ph+B)/Q. The seed physical cylinder for L marks is one progression, freely ranging modulo every odd ℓ≥5 power (the step is a power of two). Let A=P/Q, b=B/Q in Z_ℓ and let d=ord_ℓ(A), s=v_ℓ(b). Set F(h)=Ah+b. B is nonzero in the E005 case (even last exponent); if b=0 all zero-orbits are fixed.
+
+## Exact period of zero modulo ℓ^a
+
+Let τ_a be the orbit length of zero. If a≤s, τ_a=1. Otherwise:
+* d=1: τ_a=ℓ^(a-s).
+* d>1: write c=v_ℓ(A^d-1), then τ_a=d·ℓ^max(0,a-s-c).
+
+Proof: F^j(0)=b(1+A+...+A^(j-1)). If A≡1 mod ℓ, the valuation of the geometric sum is v_ℓ(j), by the binomial/LTE lifting law for odd ℓ (also true for A=1). If A≠1 mod ℓ, the valuation is zero unless d divides j, and then c+v_ℓ(j/d). This follows by factoring A^j−1 and lifting at A^d. The least j with v_ℓ(F^j(0))≥a gives the formula. The same equation computes pairwise agreement depth of all forbidden seed residues, since F is a bijective isometry of Z_ℓ: v_ℓ(F^(-i)(0)-F^(-j)(0))=v_ℓ(F^(|i-j|)(0)). This describes an actual nested refinement tree, not independent bins.
+
+## Joint local count
+
+At precision a write L=qτ_a+r, 0≤r<τ_a. Among the ℓ^a possible seed residues there are r giving q+1 divisible marked labels, τ_a−r giving q, and ℓ^a−τ_a giving zero. The two zero bins are merged when q=0. Indeed the backward orbit visits distinct residues until its period, and each occurrence selects exactly one seed. Hence the exact maximum valuation distribution is P(max_i v_ℓ(h_i)≥a)=min(L,τ_a)/ℓ^a. The stride-k version uses τ_a/gcd(τ_a,k) in both formulas, with no new patching assumptions. In particular a translation prime (d=1,s=0) has period ℓ^a; stride k freezes all residues up to precision v_ℓ(k), and resumes the full ℓ-adic clock above it. The obstruction removed modulo ℓ by striding does not imply a random prime-power profile: all those early digits are the same across the marked block. At a=1 this recovers precisely the peer's translation-prime cutoff. The counts combine independently across distinct primes by CRT, not across powers of the same prime.
+
+An affine progression whose zero has period τ modulo ℓ^a must contain a multiple of ℓ^a in each τ-length marking window only when τ=ℓ^a; otherwise seed residues outside the orbit avoid every mark. For translation primes with s=0 this gives a sharp deterministic multiple-of-ℓ^a fence. For the (1^3,2) word, D=49, B=211, ℓ=7, so every 7^a consecutive marked junctions has exactly one divisible label mod 7^a, with all intermediate precision multiplicities determined. On stride 7^k and precision a≤k, either every marked label is divisible or none; for a>k only 7^(a-k) seed orbit residues can be hit. It is a physical statement on the allowed cylinder and not a proof of any global prime-frequency bound or Collatz convergence.
+
+Exact independent replay: p=5,7,11,13,17,19, a=1,2,3, 1≤A,b<min(p^a,35), gcd(A,p)=1; literal orbit of zero against the lifting formula: 13,052 cases passed, using modular integer arithmetic. Each local orbit ≤p^a; zero unchanged at a≤s. The proof covers rational A,b with p-unit denominator.
+
+Three archive lenses: [unit-excess product incidence](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L70267-L70273), [named doubling-pair upgrade](https://github.com/eliottcassidy2000/math/commit/2914e7115b3bb834cea938cf4c082999d2dc2d61), [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). The latter explains the gap between exact local counts and actual primality/descent. Peer [joint parity lanes](https://github.com/eliottcassidy2000/each-problem/commit/999f1607d0aba758c02e954a1765ff270130572c) likewise keeps named marks: here their joint valuations are computable without primality assumptions.

@@ -28,3 +28,44 @@ Replay method: for each subset S compute H(S) by endpoint subset DP. For every s
 Three source-pinned lenses: [Bernoulli corrected 6→42→1806 fixed point](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/bernoulli-fixed-point.md) requires the entire divisor list; [Paley two-Fano decomposition](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_mod6_20260922_paley_fano_octonion_design.md) distinguishes 14 cycles from 42 marked rotations; [−1 repair algebra](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/repair_algebra_minus_one_and_wilson_dictionary_20261014.md) retains the primitive collision after suffix cancellation. The [Weil singleton SCC neutral interval](https://github.com/eliottcassidy2000/each-problem/commit/e401ebb06f4d36611e6c0a06b1c298f05a5373ae) similarly prices the joint marked interaction instead of multiplying two responses blindly. 
 
 Next test: advance beyond the archive's already certified fourth level and determine whether there exists a compatible edit family retaining the named ports. General signed-child closure remains open.
+
+
+## New beyond the archived four-level closure: fifth-level bank
+
+For any distinct i,j, let e_ij be the sum of even-cardinality path complement H for paths from i to j. Then E_M=sum_{i,j in M} e_ij, e_ii=0. Every pair incurs 2(e_ij+e_ji)>=2H(C−{i,j})>=2, since its directed edge is one such path. Hence the full marked attachment height is strictly submodular for incomparable mark sets: the deficit from combining two disjoint nonempty mark edits is at least 2|A||B|, exactly 2 sum of cross-pair weights. This is independent of spacer count. It is a precise reason that marginally legal edits cannot be treated as a distributive independent union.
+
+The fifth-layer intercepts are 257,259,...,319 with common term 21*2^(k+5). Using the same formula, found the following 29/32 literal profiles on eight or nine core sites. For each row use s=k+5−j spacers. All 29 therefore work for every k>=4; the rows with j<=6 already work for k>=2, and those with j<=5 for k>=1. Each row independently verified by literal directed-path enumeration, not merely an inferred response. The 3 remaining fifth-layer profiles are 277,293,319; this is NOT an exclusion of their scalar heights.
+
+|Intercept|Core outgoing row masks|Marks bitmask|H(C)|E_M|j (R=21*2^j)|
+|---:|---|---:|---:|---:|---:|
+|257|126,232,202,112,230,4,160,41|64|257|0|4|
+|259|210,224,179,231,170,65,20,96|128|259|0|4|
+|261|234,212,17,214,161,14,52,100|144|473|106|6|
+|263|118,204,208,21,194,222,136,9|8|263|0|4|
+|265|42,80,163,6,141,218,29,75|9|489|112|6|
+|267|170,164,89,146,131,92,155,36|160|511|122|6|
+|269|6,184,194,85,229,141,35,73|65|513|122|6|
+|271|242,68,57,131,138,154,188,6|20|423|76|6|
+|273|232,5,209,198,171,206,146,2|8|273|0|5|
+|275|8,149,169,50,69,147,175,25|4|275|0|5|
+|279|80,125,33,21,164,201,28,79|1|279|0|4|
+|281|242,164,17,183,66,212,142,20|4|281|0|4|
+|283|10,80,19,166,9,23,189,55|32|283|0|5|
+|285|234,8,75,48,135,214,154,14|64|285|0|5|
+|287|20,297,186,401,34,9,191,51,245|144|785|249|7|
+|289|56,153,171,80,4,346,407,57,159|44|1177|444|8|
+|291|188,237,200,224,46,196,17,80|128|291|0|4|
+|295|218,228,105,178,102,129,40,84|192|495|100|6|
+|297|174,124,160,196,13,216,149,18|192|461|82|6|
+|299|214,240,98,231,44,193,144,20|128|299|0|4|
+|301|52,69,112,167,74,82,137,55|20|497|98|6|
+|303|10,60,9,192,13,157,55,87|1|303|0|4|
+|305|164,181,152,3,105,140,47,88|132|501|98|6|
+|307|138,80,139,130,173,79,157,34|128|307|0|4|
+|309|186,96,139,162,46,68,29,114|72|427|59|6|
+|311|24,77,201,208,166,79,17,99|144|409|49|6|
+|313|168,205,65,52,167,6,57,108|96|469|78|6|
+|315|170,148,169,2,141,154,63,72|8|315|0|4|
+|317|166,52,248,83,1,88,19,122|8|317|0|5|
+
+Discovery: 50,000 seeded eight-site cores yielded 27 profiles (8,175,300 marks evaluated); 99,414 local flip profiles did not add the missing five. A further 16,000 nine-site random cores yielded 287 and 289 (7,772,310 marks). All 29 checked independently by enumerating each marked path and its complement H. The random search is discovery only; row masks and the identity certify all stated depths. No claim that these three absences from the sample are impossible. Next: target the remaining three with marked nine-/ten-core search and fill finite k<4 exceptions; check the next archived package in full before asserting priority.

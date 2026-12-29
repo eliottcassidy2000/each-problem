@@ -1,0 +1,11 @@
+# At two-bit widths the folded height-four apex has exact read cost k−1
+
+Independent starting points: [Pascal's exception count](https://github.com/eliottcassidy2000/each-problem/commit/fba9778ea50c6783d72240e4e3e2faaba2138de5) and [the affine-bound formulation](https://github.com/eliottcassidy2000/each-problem/commit/cee18de2c4fb487e57c53261be30ceb23b069e9f). At width k=2^a+2^b with a>b>=0 and equal marks 4, the two exceptional tapes are exactly a leading or trailing block of 2^b ones, with all other bits zero. The apex uses exactly k−1 literal interval parity reads, even adaptively. The same exact total is attained by pair comparisons of half-gap bits with one absolute bit anchor; comparisons without an anchor cannot determine the apex.
+
+Proof. There is just one non-prefix nonzero submask of k, namely 2^b. In the left bank parameter t=j−1 from the affine-bound formulation, this is t=2^b−1, so the nonzero left ledger bit has index s=k−1−t=2^a. Pascal inversion is self-inverse mod 2 and the corresponding x_i=binom(i,s) mod 2, for 0<=i<k. This is the final block of 2^b ones, and reflection gives the initial block. The exceptional height-2 transcript must fit in this two-point set, giving k−1 even for unrestricted parity queries.
+
+Let w be the XOR of the two exceptional tapes. Its translation exchanges the two exceptions and preserves the underlying Pascal bit since that bit vanishes at both exceptions. Thus the entire apex depends only on x modulo span(w). For half-gap pair comparisons, connect the support of w by a tree and its complement by a tree; one absolute anchor in the complement kills the extra toggle. There are k−2 comparisons and one anchor. Without an anchor, global complement is invisible but sends either exceptional tape outside the exceptional pair: k>2·2^b.
+
+For literal intervals, pass to prefix bits y_j=x_0+...+x_(j−1) with y_0=0, so each interval read is a pair difference of prefix bits. The prefix vector of w is zero at 0 and divides the k+1 prefix sites into two nonempty parts. Connect each part with a tree, no extra anchor. Their only remaining toggle (since y_0 is fixed) is precisely the prefix image of w. This uses k−1 interval reads.
+
+These are exact synthetic-tape query costs, without an assertion that the offending tapes occur among actual prime half-gaps.

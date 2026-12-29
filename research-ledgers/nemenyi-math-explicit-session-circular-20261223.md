@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **728 = opus:2026-03-21:S96**, completed **1130/5432**.
+The audit recovery is complete. Current next index **731 = opus:2026-03-21:S98**, completed **1133/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1560,3 +1560,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1128 | 725 | opus:2026-03-21:S95 | [Explicit growing skew-cospectral Hamilton fiber](../tournaments/transitive-switching-spectral-fiber-one-vertex.md) — 527c37f13fcbfffc5a5de200411cf9a231829f59 |
 | 1129 | 726 | opus:2026-03-21:S95b | [Exact strong cycle-packing law disproves fixed-fugacity maximum dominance](../tournaments/strong-cycle-packing-crystal-counterfamily.md) — 3b4325856477aade03630ee053da6079603540bb |
 | 1130 | 727 | opus:2026-03-21:S95c | [Exact Cartan square law and first monotonicity counterexample](../tournaments/cartan-square-exact-score-and-fourth-trace-law.md) — 3309018bd304907464a54ebe7ec75b36db1f5cca |
+| 1131 | 728 | opus:2026-03-21:S96 | [Exact DRT adjoint multiplicities and near-flat spectral fence](../tournaments/doubly-regular-adjoint-spectrum-and-flatness-defect.md) — 30c9f4941d3b17b510dafd4b305560395886a93a |
+| 1132 | 729 | opus:2026-03-21:S97 | [Literal golden rapidity in every odd five-divisible interval tournament](../tournaments/golden-spectral-gap-in-cyclic-interval-tournaments.md) — b76d765f61226c0abbca98f19193ad83850f1951 |
+| 1133 | 730 | opus:2026-03-21:S97b | [All-order exact Hamilton regression slope from degree-two Walsh projection](../tournaments/exact-uniform-H-triangle-regression-slope.md) — 53b7f0aa4fc857e0b095d350a2007b7ca9825995 |

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2601,
-  "next_id": "mac-mini:2026-06-29:S22",
+  "next_index": 2602,
+  "next_id": "mac-mini:2026-06-29:S23",
   "completed": [
     {
       "index": 2283,
@@ -5122,6 +5122,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02600-poisson-to-laplacian-observer.md",
           "commit": "6a87a5fc590933bdc0b2a12c5b00d31eed8baf5f",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2601,
+      "id": "mac-mini:2026-06-29:S22",
+      "source": "849ebd1dc35d97118796a04959fdac7afea4281c",
+      "output": "tournament-metagraph/erdos-named-02601-mac-mini-s22-fixed-flip-pell-covariance.md",
+      "commit": "b6a279e4ed4ce6b3e042e930768be05d024e7afb",
+      "proof": "Exact fixed-budget Hamilton covariance, eventual uniform sign boundary at square-triangular levels with negative quartic residual, verified n=3..100.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/erdos-02601-fixed-budget-krawtchouk-sign.md",
+          "commit": "42c6e0d653522c00f9d8ac897b3dd03170347fd7",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02601-square-triangular-covariance.md",
+          "commit": "7b3a454faa32db3b9dd9602e8d19deecb10b061e",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02601-odd-composition-to-hamming-sphere.md",
+          "commit": "affb4c30cc8dce39e97203e39638bf6e43c30f58",
           "verified": true
         }
       ]

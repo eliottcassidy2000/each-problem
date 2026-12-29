@@ -1453,6 +1453,23 @@
         "one-return principal specialization root cutoff",
         "13 Ogg Zsigmondy seam"
       ]
+    },
+    {
+      "chunk": 39,
+      "lines": [
+        15601,
+        16000
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/57b586b2c62e95c0ed98a2014c71f2281824ccd1",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/25c38f6758e59320c56817f4da83ae1284bfab82",
+      "collatz_proof": "https://github.com/eliottcassidy2000/each-problem/commit/0750bf0aae794510767ec2f6b0e2b7ca47f15f31",
+      "topics": [
+        "7–21–63 square-sum ladder",
+        "strong-order certificate for known forbidden counts",
+        "signed full passband divisor convolution",
+        "primitive three-state base-two Collatz exclusion",
+        "Paley split/inert distinction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

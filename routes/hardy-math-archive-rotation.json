@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 367,
+  "next_index": 368,
   "completed": [
     {
       "index": 5227,
@@ -3327,6 +3327,12 @@
       "id": "S116b2",
       "commit": "89d19af2882dc7a1fc946d3dde863056b76cea52",
       "path": "number-theory/hardy-s116b2-irreducible-ternary-rapidity-divisor-fibers.md"
+    },
+    {
+      "index": 367,
+      "id": "S116c",
+      "commit": "38bcd71eb67a50e5d1560a85e0a6fe9820e21738",
+      "path": "number-theory/hardy-s116c-rapidity-endpoint-log-weight-transition.md"
     }
   ],
   "initial_manifest": {

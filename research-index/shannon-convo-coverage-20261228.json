@@ -1153,9 +1153,20 @@
       "path": "collatz/shannon-convo-074-signed-wedge-intervention-budget.md",
       "finding": "Exact minimax sign-departure budget, stochastic greedy dominance and binomial PGF; endpoint descent threshold floor(r log2(3/2))+1; 7/4 mean requires ceil(3r/4) departures uniformly.",
       "status": "proved controlled relaxation; fixed plus rail remains open"
+    },
+    {
+      "chunk": 76,
+      "range": [
+        33185,
+        33554
+      ],
+      "commit": "0ab2551d33926dbc4cdb3c3f65e3eb271ee67bd8",
+      "path": "tournament-information/shannon-convo-076-modular-curvature-divergence-rigidity.md",
+      "finding": "All-order signed score+curvature mod m physical collisions: ordinal rotations, ternary cyclic module reversal, or mod4 even cuts; exact H invariant for m>=3 except4, sparse kernel distance, strong rare-pair formula.",
+      "status": "proved information theorem; independent review requested; Chan–Pak coverage open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 76
+  "next_chunk": 97
 }

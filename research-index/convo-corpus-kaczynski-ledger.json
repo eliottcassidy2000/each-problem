@@ -1740,6 +1740,18 @@
         "actual twenty mediator",
         "Fermat norm-one circle constructibility"
       ]
+    },
+    {
+      "chunk": 55,
+      "lines": "22001–22400",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/342c4576e3cb172a221e998aebd6027e259f4319",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/00e70cb9982a4df440702087653903df4fa2fbab",
+      "topics": [
+        "modular versus integer Chan Pak coverage",
+        "factorial-weighted Poisson transform",
+        "odd tournament residue sine cancellation",
+        "Cassidy rho residual bits"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

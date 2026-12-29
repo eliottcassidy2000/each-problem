@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **806 = kind-pasteur:2026-03-22:S20aq**, completed **1208/5432**.
+The audit recovery is complete. Current next index **809 = kind-pasteur:2026-03-22:S20at**, completed **1211/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1638,3 +1638,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1206 | 803 | kind-pasteur:2026-03-22:S20an | [Exact staircase susceptibility versus actual sorting information](../tournament-structure/nemenyi-transfer-1206-s20an.md) — 2531c9c3162399d24102be5c60263538142ab6e4 |
 | 1207 | 804 | kind-pasteur:2026-03-22:S20ao | [Nonadaptive top-k comparison certificate and correct five-item sorting](../tournament-structure/nemenyi-transfer-1207-s20ao.md) — 438e10fc9e74fd1279c601efefb4896f17a59a2f |
 | 1208 | 805 | kind-pasteur:2026-03-22:S20ap | [Hamilton path optimal query order and exact triangle pivotality](../tournament-structure/nemenyi-transfer-1208-s20ap.md) — 7418c96a3bbfbe393763e2726c91ab43d2c3f005 |
+| 1209 | 806 | kind-pasteur:2026-03-22:S20aq | [Named score and endpoint-star collision for Hamilton flip gradients](../tournament-structure/nemenyi-transfer-1209-s20aq.md) — 67c7d2db858c0ee3eee2b115d5eecfd1514f07e4 |
+| 1210 | 807 | kind-pasteur:2026-03-22:S20ar | [True entropy cost of the named score compression register](../tournament-structure/nemenyi-transfer-1210-s20ar.md) — 33ba3ecd16aa1ef63f762157f8adebb150346cdb |
+| 1211 | 808 | kind-pasteur:2026-03-22:S20as | [Bayes-optimal named score decoder and exact edge-distortion asymptotic](../tournament-structure/nemenyi-transfer-1211-s20as.md) — 50fc9cacdfb23140e67f29ad58416f43b9f1becc |

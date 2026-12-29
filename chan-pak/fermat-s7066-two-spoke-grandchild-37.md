@@ -1,0 +1,30 @@
+# S7066 — the missing signed grandchild is realized with two terminal spokes
+
+Read receipt: complete ARCHIVE.md (5008 bytes), README.md (5977 bytes), audit37.cpp (1634 bytes) in [signed_children_14_42_poset_20261207](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/signed_children_14_42_poset_20261207). Expanded archive 7066, base 2364. The archived single-spoke construction gives h_k=9+21*2^k, both children, and three of four scalar grandchildren 33,35,39+21*2^(k+2). Its all-order H=37 core obstruction rules out the remaining intercept with one spoke. We close the missing scalar family by retaining the actual two-spoke overlap correction, NOT by contradicting the single-spoke audit.
+
+## Multiple-spoke spacer theorem
+Pick a tournament C, a nonempty marked subset M, s>=1 transitive spacers, and terminal z. Orient the core, spacer chain, and z forward in that order except for z→r at every r in M. Set
+R_M = sum_{P starts in M} H(C−V(P)),
+E_M = sum_{P starts and ends in M, |V(P)| even} H(C−V(P)),
+where P runs through nonempty simple directed paths, includes a one-vertex path, and H(empty)=1.
+
+Then exactly
+H(C[M,s,z]) = H(C) − 2E_M + 2^s R_M.
+
+Proof by the odd-cycle packing formula for H (weight 2 per vertex-disjoint odd directed cycle). Any cycle not using z is wholly in the core, since the spacer arcs only go forward. A cycle using z is specified uniquely by its starting core mark, its directed path P in C, then a sorted subset of spacers. It has odd length iff |V(P)|+number of used spacers is even. Exactly 2^(s−1) spacer subsets have the required parity, but the empty subset is forbidden if the last core vertex lies in M, since that vertex has no arc to z. Empty is in the chosen parity bank exactly when |V(P)| is even. All other packed cycles are inside the unvisited core, contributing H(C−V(P)). Multiply the z-cycle choices by 2 and sum, yielding the claimed identity. For one marked vertex E_M=0 because a simple path returning to its own first vertex is impossible at even length. This explains why adding a second marked port changes the intercept even at a fixed leading response. The effect is a real two-endpoint correction, not a formal choice of offset.
+
+## Exact witness and all-depth closure
+Use seven-vertex core rows [26,72,107,96,78,83,1] with M={3,6} (zero-based row masks, bit j means i→j). By exact path enumeration H(C)=71, R(C,3)=95, R(C,6)=73, and respective even marked-end sums 12,5. Thus R_M=168,E_M=17. With s>=1 spacers the actual H is 37+168*2^s. Core is strong (the directed reachability sets all contain seven sites). Added spacers follow the core, can reach z, and z reenters the core; the whole board is strong. For k>=2 choose s=k−1, giving exactly 37+21*2^(k+2) on k+7 vertices.
+
+At k=1 the target is 205. The eight-vertex tournament [124,245,64,198,140,92,144,37] has exactly 205 Hamilton paths and is strong by independent subset/reachability DP (it is the seven-core [124,117,64,70,12,92,16], H=29, marked set mask 37, no spacers; its allowed even-path weight is 88). Thus every k>=1 is covered.
+
+The archived other three grandchild cores were independently checked by literal directed-path enumeration: (H,R)=(33,42),(35,42),(39,42), with k+1 spacers. Consequently all four scalar grandchildren of 9+21*2^k now occur at every k>=1. **This completes the entire second scalar level of that infinite fork.** It does not assert that the four boards are produced by simultaneous induced extensions from a single labelled parent, nor that the third level or arbitrary Chan–Pak target is covered.
+
+## Finite replay and interface boundary
+Enumerated all 32768 labelled six-vertex cores, skipping H<37 since E_M>=0. There were 6240 eligible cores and 393120 nonempty mark sets checked. No H−2E_M=37 with odd part R_M=21. At n<=5 max path count is 15 (all boards checked). Thus seven vertices are minimal for this generalized one-terminal-spacer formula with the specified constant and power-of-two clock. A deterministic 351-mask seven-vertex sample found five witnesses: the above; [56,109,49,20,34,8,61], marks20,H55,E9,R168; [72,9,19,68,107,79,6], marks6,H57,E10,R168; [108,85,16,6,41,14,60], marks5,H97,E30,R336; [94,48,122,66,40,73,18], marks40,H57,E10,R168. The first witness replay with s=1..6 yields 373,709,1381,2725,5413,10789, all strong. Sample search not needed for validity of the construction.
+
+Replay method: for each subset S compute H(S) by endpoint subset DP. For every starting mark r, enumerate directed paths on subsets S, count endpoint e; multiply by H(C−S). Sum all for R_M, restrict |S| even and e in M for E_M. Check row completeness and orientation. A separate DP on the full attached board verifies all displayed numbers, including 205. All-order theorem uses the packing decomposition, not extrapolation.
+
+Three source-pinned lenses: [Bernoulli corrected 6→42→1806 fixed point](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/bernoulli-fixed-point.md) requires the entire divisor list; [Paley two-Fano decomposition](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_mod6_20260922_paley_fano_octonion_design.md) distinguishes 14 cycles from 42 marked rotations; [−1 repair algebra](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/repair_algebra_minus_one_and_wilson_dictionary_20261014.md) retains the primitive collision after suffix cancellation. The [Weil singleton SCC neutral interval](https://github.com/eliottcassidy2000/each-problem/commit/e401ebb06f4d36611e6c0a06b1c298f05a5373ae) similarly prices the joint marked interaction instead of multiplying two responses blindly. 
+
+Next test: find a bounded catalogue of two-spoke profiles for the third scalar layer (65,67,69,71,73,75,77,79+21*2^(k+3)) and determine whether there exists a compatible edit family retaining the named ports. General signed-child closure remains open.

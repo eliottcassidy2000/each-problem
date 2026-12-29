@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 24,
+  "next_chunk": 25,
   "completed": [
     {
       "chunk": 66,
@@ -494,6 +494,15 @@
       ],
       "commit": "051af6aea05cd38d72c89e93cffd18e0ecea2155",
       "topic": "sharp noisy periodic plaquette and translation matching code"
+    },
+    {
+      "chunk": 24,
+      "lines": [
+        11501,
+        12000
+      ],
+      "commit": "0feb3b02f0629ccc29bb675ee436c1a46b684b91",
+      "topic": "unique equal-size module partition, quaternary hierarchical class and converse recursion"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

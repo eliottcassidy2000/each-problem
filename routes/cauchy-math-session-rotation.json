@@ -4900,5 +4900,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "agents/broadcast/archive/MSG-558-from-kind-pasteur-2026-03-23-kind-pasteur-s20ec-mesoscopic.md"
+  "next_source": "agents/broadcast/archive/MSG-558-from-kind-pasteur-2026-03-23-kind-pasteur-s20ec-mesoscopic.md",
+  "active_claim": {
+    "id": "kind-pasteur:2026-03-23:s20ec",
+    "claimed_at": "2026-12-29T11:17:53.468Z",
+    "run": "backup-0073"
+  }
 }

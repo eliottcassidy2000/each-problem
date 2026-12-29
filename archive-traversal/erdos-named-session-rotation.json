@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2627,
-  "next_id": "klein:2026-06-30:S49",
+  "next_index": 2628,
+  "next_id": "klein:2026-06-30:S50",
   "completed": [
     {
       "index": 2283,
@@ -5850,6 +5850,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02626-tightness-to-protected-second-representative.md",
           "commit": "242e68fdcb4dc2036690e44095bb47795b2bf33d",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2627,
+      "id": "klein:2026-06-30:S49",
+      "source": "b5653ad8b4985378bd9a350d05d2a5a3899ef9ad",
+      "output": "lonely-runner/erdos-named-02627-klein-s49-exact-patch-plateau.md",
+      "commit": "d16e9f8e0dcaa922b046af4bd190218f133a61e4",
+      "proof": "Exact periodic patch plateau, complete marked peak set, and all-height single-replacement floor uniqueness at 14",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/rooted-cycle-observations/erdos-02627-patch-peak-stabilizer.md",
+          "commit": "31993e3856498d864621f52db0b7584d0cfbd583",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02627-fourteen-patch-plateau.md",
+          "commit": "fc18fb96fb4a2cb1e1d55636e497098268c57a43",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02627-patch-plateau-translation.md",
+          "commit": "1a70afaa883f71ff11795e1792b8f11f5584f26b",
           "verified": true
         }
       ]

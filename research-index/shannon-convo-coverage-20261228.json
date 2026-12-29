@@ -1340,9 +1340,20 @@
       "path": "binary-matrices/shannon-C029-affine-matching-plaquette-rank.md",
       "finding": "Affine matching relational rank odd q full, q=2^m rank 3^m−q; exact 30-bit nonaffine repair q8.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 90,
+      "range": [
+        39209,
+        39517
+      ],
+      "commit": "51b926759f14a95781e5d10017ec5236c67f15dd",
+      "path": "number-theory/shannon-C090-triangular-factorial-wilson-sieve-10million.md",
+      "finding": "Exact Wilson-offset quadratic nonresidue certificate excludes all triangular factorials other than 1,6,120 for 1≤n≤10,000,000.",
+      "status": "proved finite theorem; global problem open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 90
+  "next_chunk": 102
 }

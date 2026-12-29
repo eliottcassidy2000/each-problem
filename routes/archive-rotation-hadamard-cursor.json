@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 379,
-  "next_index": 91,
+  "completed": 380,
+  "next_index": 92,
   "completed_records": [
     {
       "index": 5125,
@@ -3454,6 +3454,15 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/b351500aa308a93d4025cae6654b0975137eab17",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/c8df44578511312e00e3f44deb742965f47a5d43",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/c2fa622339455bde3ad3e33717c8c2868e5cfbcf"
+    },
+    {
+      "index": 91,
+      "raw_index": 91,
+      "id": "kind-pasteur:2026-03-07:S29",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/c6a02533d07c5bd449cbd34d7564fafb836fb263",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/521920903452ae1c250ed9e85cb6a49d9ab8b69f",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/c72c794034c035c3ed6cef23cb651fa00bde2879",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/3f67e66d5ca5b4008bdf5f276439d9bdbdbaf529"
     }
   ],
   "initial_manifest_count": 378,
@@ -3472,6 +3481,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 91,
-  "next_id": "kind-pasteur:2026-03-07:S29"
+  "raw_next_index": 92,
+  "next_id": "kind-pasteur:2026-03-07:S30"
 }

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 46,
+  "next_chunk": 47,
   "completed": [
     {
       "chunk": 66,
@@ -692,6 +692,15 @@
       ],
       "commit": "102f5f7887ac25e0f1adbd87be64a982c7403579",
       "topic": "factorial-weighted residual observer exact prefix separation, alphabet threshold and zero-dimensional metric entropy"
+    },
+    {
+      "chunk": 46,
+      "lines": [
+        22501,
+        23000
+      ],
+      "commit": "707cdc6358d07e90406454213124a7d6d50a1d91",
+      "topic": "Fibonacci opposite sum-product switch all-index cutoff and exact rational slope phase register"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

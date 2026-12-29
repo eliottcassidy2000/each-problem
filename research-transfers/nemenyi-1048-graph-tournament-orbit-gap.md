@@ -1,0 +1,11 @@
+# Transfer 1048 — corrected graph/tournament crossing
+Source: [S10](https://github.com/eliottcassidy2000/math/commit/4b0a2cc1ca95fb7624a3a25ff74d8d33423fdd37).
+Let G_n,T_n be the numbers of unlabeled simple graphs and tournaments of order n. N=binom(n,2). Then
+G_n/T_n=1+N·2^{−n+2}+3 binom(n,4)·2^{−2n+6}+O(n^6 2^{−3n}).
+This quantifies the symmetry difference rather than fitting a small-order ratio.
+
+Proof. Both Burnside counts have a common normalization Q=2^N/n!. The graph sum includes all permutations with weight 2^{−L(σ)}, where L=N−number of unordered-pair orbits. The tournament sum includes exactly permutations with all vertex-cycle lengths odd, with exactly the same weights: an even cycle reverses an antipodal arc, and odd cycles cannot reverse an unordered pair. Therefore (G−T)/Q is the even-cycle permutation bank. A transposition has loss n−2, N choices. Two disjoint transpositions have loss 2n−6: each fixed vertex contributes 2, and the four moved vertices' six pairs have four orbits. There are 3 binom(n,4) choices. A four-cycle has loss 3(n−4)+4=3n−8 and is in the remainder. All moved supports k=5,6 in the even-cycle bank have at most k−3 nontrivial cycles, hence fixed-vertex loss at least 3(n−k), O(n^6 2^{-3n}).
+
+For k≥7 each fixed vertex contributes at least ceil(k/2) lost pair orbits. Inside the moved set at most k/2 unordered pairs can be pointwise fixed as sets, so the internal loss is at least (binom(k,2)−k/2)/2. For 7≤k≤8 the first bound gives O(n^8 2^{-4n}); for 9≤k≤n/4 it gives ≥3kn/8. Summing at most n^k permutations on each support gives o(n^6 2^{-3n}) by a geometric ratio for large n. For k≥n/4 the internal loss is Ω(n²), dominating n!. Thus the claimed remainder holds. The same argument on odd nonidentity permutations gives T/Q=1+O(n³2^{-2n}) (leading support3 a 3-cycle losing 2n−4); dividing changes the difference by O(n^5 2^{-3n}). 
+
+This isolates the transposition and double-transposition shells as actual symmetry terms. Compare the peer's SC blue-black inversion e6f44bd2edc271575a550ca299a50a12d1014c00: both are marked permutation-defect accounting, but here the pair-orbit loss is literal and exact, not a conditional anti-involution probability.

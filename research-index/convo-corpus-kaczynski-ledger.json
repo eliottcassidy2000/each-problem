@@ -1340,6 +1340,21 @@
         "apex signature census",
         "physical moving-cutoff four-character increment Gram"
       ]
+    },
+    {
+      "chunk": 74,
+      "lines": [
+        29601,
+        30000
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/85429f067c2165d99164c14bbcf7fd17ea985712",
+      "topics": [
+        "first-four-primes framed rectangle",
+        "marked trijection and symmetry groups",
+        "complete eight-site apex bank",
+        "central factorial master",
+        "dyadic fruit valuations"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

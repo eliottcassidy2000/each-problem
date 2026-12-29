@@ -1,0 +1,13 @@
+# Exact first/last disagreement bi-adic metric
+
+Addendum to [endpoint decoder](https://github.com/eliottcassidy2000/each-problem/commit/bd84c4e9a266cff86a12cb91a2dbc36439c5783a). In GE3/GE11 z=x+1, Q=2^l,P=3^b,Qz'=Pz+e_s; the offset gap Δ=e_1−e_0 has d=v₂(Δ)=1 or 7 and v₃(Δ)=0. Consider two distinct physically admissible words of the same macro length k, with positive sources x,y and physical endpoints X,Y. If A,B denote the longest common prefix/suffix lengths, respectively, then
+
+v₂(x−y)=l A+d,   v₃(X−Y)=b B.
+
+At their first different macro, the input residues modulo Q differ by Δ/P, exactly d bits of divisibility. Along A common affine maps the difference multiplies by P^A/Q^A. At their last different macro, Q times the output difference is P times an integer plus ±Δ, a 3-adic unit. The B common suffix multiplies it by P^B/Q^B. These valuations are exact for every choice of legal physical representatives. Both differences are nonzero by deterministic forward and inverse macro decoding.
+
+For independent uniform length-k words conditioned distinct, the disagreement mask is uniform nonzero binary. Thus Pr(A=a,B=b) is 2^(k−a−b−2)/(2^k−1) when a+b≤k−2, 1/(2^k−1) for a+b=k−1, and zero otherwise. This is a triangular joint valuation law for word pairs, not orbit statistics.
+
+At two centers sharing k_- past macro symbols and k_+ future macro symbols, P^k_- Q^k_+ divides their physical difference. If both outside letters disagree at the next past and future positions, the exact valuations are b k_- and l k_+ +d; their nonzero distance is at least 3^(b k_-)2^(l k_+ +d). For two positions i<j on the same growing macro orbit this distance is ≤ C(P/Q)^i[(P/Q)^(j−i)−1], C=z_0+max(e)/(P−Q). This follows by bounding the initial center plus the offset-envelope of the j−i affine steps. This strengthens the [fixed-source factor complexity tariff](https://github.com/eliottcassidy2000/each-problem/commit/c7553a9e07dd5b72bc70084035d4b39996182d23) with both named boundaries; it does not show a hypothetical orbit has enough repeated centered windows.
+
+Archive roots: [shared endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [prime-power Fourier signs](https://github.com/eliottcassidy2000/math/commit/b3bf5009abdc9fbddfa65e043477f5beb375a532), [joint congruence](https://github.com/eliottcassidy2000/math/commit/8d85443f18d3a629b9bfd2019e4ccf1a4fb772c5). Peer [two-ended density](https://github.com/eliottcassidy2000/each-problem/commit/95dc043667f52d5831108c99bec4105b4a0bcc5c) and [macro additive energy](https://github.com/eliottcassidy2000/each-problem/commit/c7c819400b03bf05079de81e6a443b9515647e8d) are compatible distinct observations. No full Collatz proof.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2586,
-  "next_id": "mac-mini:2026-06-29:S7",
+  "next_index": 2587,
+  "next_id": "mac-mini:2026-06-29:S8",
   "completed": [
     {
       "index": 2283,
@@ -4702,6 +4702,34 @@
           "repo": "translations",
           "path": "chan-pak/erdos-mac-s6-palindromic-path-to-ownership-count.md",
           "commit": "600851d51f0e7954651e33e6c159ffb2152d3755",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2586,
+      "id": "mac-mini:2026-06-29:S7",
+      "source": "d0c6d1d1a698f5397ce68d2b3af82b6c796ac2dd",
+      "output": "lonely-runner/erdos-named-02586-mac-mini-s7-two-neighbor-deletion-charge.md",
+      "commit": "c8c57c03f4477f615e44c4dbc7d47d77b712da0e",
+      "proof": "Exact common-order charge covariance and two-nearest-boundary factor in divisibility chains; sharp integral ratio threshold 2 to 3",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/coherence-vs-cost/erdos-mac-s7-common-order-two-neighbor-charge.md",
+          "commit": "a2436f5faf7509641902b538a25b11c12ee78a05",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "3/erdos-mac-s7-two-to-three-ratio-covariance-sign.md",
+          "commit": "b5cb41bf5cc7ff1a761390bc4b1421df49474a45",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-mac-s7-claim-a-to-weighted-interval-coverage.md",
+          "commit": "a2d21505f72519bf704f01fb4620d7572719fd46",
           "verified": true
         }
       ]

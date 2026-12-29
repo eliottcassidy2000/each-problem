@@ -46,3 +46,12 @@ Rounding introduces a factor 1+O(H^-1/2), still strictly less than 1 for large H
 This covers arbitrary finite nonrepeating segments and their infinite increasing limits, uniformly in both interval location and starting n. Ordinary-map segments are handled by the same S∪2S relation, with at most two extra boundary sites. The previous centered record-drift coefficient and log-log correction now coexist with a location-free window bound. For example, every interval of relative logarithmic width δ≤1 at height W sees at most O((1+Wδ)^θ / √log(2+Wδ)) distinct visits, independently of how long the trajectory spends elsewhere.
 
 This strengthens the *translated-window* version, not the already archived centered exponent. No descent or cycle-exclusion conclusion.
+
+## Full ballot improvement (peer refinement, checked against pinned source)
+The [peer refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798535408270379) transfers the exact [archived three-block tilted ballot lemma](https://github.com/eliottcassidy2000/math/blob/7b38a14cd16502c890e604edbd7fc6f373cb99cd/research/collatz-thin-orbit-logarithmic-ballot-improvement.md) to this uniform window recurrence. Its word count for a_t−pt≥−b throughout is O(2^(kθ)ρ^b(b+1)k^(−3/2)), ρ=p/(1−p), p=log₃2. I checked the pinned proof (centered tilted exit martingales for outside thirds, largest binomial atom for the middle third, then geometric endpoint sum).
+
+Take k=floor(log₂H), B=d k^(1/θ), b=log₃B. Any word dipping below −b at a prefix t has slope λ=3^(a_t−pt)<1/B. Assign it to a first (t,a_t) layer. Its kth-or-earlier image lies in a translated interval of width Hλ+R, R=(3/2)^k; injectivity is used at each fixed t, not across different t. Split the width into two intervals and discard Hλ<√H and all R-width terms using the already established uniform square-root-log theorem. The O(k²) layers make these lower-power errors. For retained layers sum λ^θ geometrically in a at each t, total O(kB^(−θ)); induction log ratios bounded as Hλ≥√H. Choose d large for contraction <1/2. Nondipping words contribute O(H^θ k^(κ/θ−3/2) log k), κ=log₃ρ; at most k terminal omissions. Consequently uniformly in translated windows,
+
+    F(H)=O(H^θ (log H)^(−0.9862105455...) log log H).
+
+The centered exponent was already archived; this is the genuinely translated-window transfer, jointly developed in Slack. No descent claim.

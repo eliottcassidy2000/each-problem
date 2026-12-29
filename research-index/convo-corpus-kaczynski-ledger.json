@@ -1470,6 +1470,23 @@
         "primitive three-state base-two Collatz exclusion",
         "Paley split/inert distinction"
       ]
+    },
+    {
+      "chunk": 27,
+      "lines": [
+        10801,
+        11200
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/34f01901b6711ad06ab006a34f44d4180331d4b8",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/0284c702a40391c4278b098dab410def90538287",
+      "separator_proof": "https://github.com/eliottcassidy2000/each-problem/commit/905a90d3d9566b2733cb53df895adf647a439051",
+      "topics": [
+        "conditional 4x3 order-five address chart",
+        "Paley complementary-rail tree factor",
+        "marked palindromic lift and all moments",
+        "complete order-six separator host census",
+        "cycle-rich Hamilton n log n lower bound"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

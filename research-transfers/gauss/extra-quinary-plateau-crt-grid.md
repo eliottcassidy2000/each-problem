@@ -1,0 +1,15 @@
+# A quinary plateau and exact CRT grid budget
+
+Start with core 5{1,...,b−1}, with 60|b, add distinct positive speeds w coprime to 5. Put Q=5b. The least count that strictly reduces M below 1/b is
+
+  φ(Q) / [2 max(φ(Q)/φ(Q/4), φ(Q)/φ(Q/3))].
+
+Equivalently it is φ(Q)/8 if 8|b; φ(Q)/6 if 8∤b but 9|b; and φ(Q)/4 otherwise.
+
+Proof. As in the ternary transfer, exact equality times t=k/Q are precisely the unit residues k (since 5|b). Identify opposite signs using G=(Z/Q)^×/{±1}, or normalize each residue to one sign using the full unit CRT and use the sign quotient. A tail kills iff wk≡±1,±2,±3,±4 mod Q; zero excluded. Since 12|Q, these four absolute numbers have distinct gcds with Q: 1,2,3,4. A tail with d=gcd(w,Q) in {1,2,3,4} is w=du, and kills one full fiber of G→(Z/(Q/d))^×/{±1}, namely the preimage of the sign class u^−1. The reduction is onto by CRT. Other tails kill nothing. These fibers are cosets of kernels K_d; K1≤K2≤K4, so only K3 and K4 matter for minimization.
+
+K3 and K4 have trivial intersection: an element in both has representative congruent to signs modulo Q/3 and Q/4; because their gcd is Q/12 divisible by 5, the signs agree; lcm is Q, so it is the identity sign class. Thus K3K4 decomposes into a product; each of its cosets is a grid with |K3| by |K4| vertices. A killed fiber is a whole row or a whole column. Covering the grid requires at least min(|K3|,|K4|) fibers by counting (each covers at most the larger size), and choosing all rows or all columns in the favorable direction attains it. There are |G|/(|K3||K4|) grids. Each chosen fiber is realizable by a distinct w, so the count is exact. Sizes are φ(Q)/φ(Q/d), using quotient signs on both sides. |K4|=4 if 8|Q, otherwise 2; |K3|=3 if 9|Q, otherwise 2. As 5 is prime to 6 those conditions are equivalent to 8|b,9|b. Compactness converts coverage of all equality times to strict loss.
+
+Examples: b=60 gives Q300, φ=80, max kernel 2, budget20; b=120 gives Q600, φ=160, max kernel4, budget20; b=180 gives Q900, φ=240 max kernel3, budget40. The divisor-closed fiber family replaces the ternary odd-cycle surcharge by competing CRT grid dimensions in this restricted arithmetic regime. Outside 60|b, some short residues have the same gcd, so this grid proof does not apply.
+
+Sources: ternary transfer https://github.com/eliottcassidy2000/each-problem/commit/0ddeedb71ae11ec8474bf2a4caa2526adfeac087; archive https://github.com/eliottcassidy2000/math/commit/b2849466d4a750a087ce49b87868e6166cce14b4 (quotient action), https://github.com/eliottcassidy2000/math/commit/f41af37b21ba02f3bc28e442ecaeef98365bd655 (nonuniversal covering-min), https://github.com/eliottcassidy2000/math/commit/a80d125b1b59969d27d4d421452f1baab82128e6 (arithmetic margin); the peer's named monodromy https://github.com/eliottcassidy2000/each-problem/commit/8c08f854f472b2c2126d88b655fafe5703e43b1a.

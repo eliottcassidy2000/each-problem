@@ -1,0 +1,11 @@
+# Transfer 1151 — modular periodicity of the Walsh variance numerator
+
+Source [Opus S114](https://github.com/eliottcassidy2000/math/commit/d00999264aa37195acd765d3a84a68876ddb8c17), index 748. The archived surprise-prime denominator prediction needs a cancellation test; the earlier signed overlap transfer 1143 gives an exact formal generating function.
+
+Put K_n=2^{2n-2} Var(H_n)/n!, where H_n counts Hamilton paths in a uniform labeled tournament. Then K_n is integral and its ordinary formal series is F(z(1+z²)/(1-z²))-F(z), F(z)=sum_{j>=0} j! z^j. Equivalently K_n=sum_{r,c>=1, 2r+c<=n} 2^c binom(r-1,c-1) binom(n-2r,c)(n-2r)!.
+
+**Theorem. For every odd prime p, K_{n+2p}=K_n mod p for all n>=p.** Proof: modulo p, F is the polynomial F_p of degree p-1. Multiply the generating series by (1-z²)^p=1-z^{2p}. Each summand of the first term has degree at most 3j+2(p-j)=2p+j<=3p-1; the subtracted term has the same degree bound. The coefficient at n+2p is zero for n>=p. In particular, every prime has a finite exact cycle for its divisibility in the normalized variance ledger; there is no random-prime assumption. For p=3,5,7,11,13,17,19,23,29,31 checked all n>=p through n+2p<=180 against the finite sum. At p11 the cycle has no zero; at p7 the zero positions in [7,21) are 9,10,13; at p13 in [13,39) they are 14,29,33,38.
+
+The variance ratio is n K_n/(4K_{n-1}). For any p>n, denominator survives exactly when v_p(K_{n-1})>v_p(K_n). The claimed 131 prediction fails: K_7=1310, K_8=9432=72*131, ratio=72/5. K_5=38 and K_6=208 give 156/19, so early two cases do not extrapolate. This is a concrete finite prime support correction, and the residue clock is a Lucas/Farey-style register rather than an assertion about prime growth.
+
+General extension mod p^a: choose L with v_p(L!)>=a and let D=L-1. F truncates to degree D in Z/p^a; multiplying by (1-z²)^D gives a polynomial of degree <=3D. Thus K_n has a finite recurrence of order 2D after n>3D. Since the leading and trailing recurrence coefficients are units, the state transition is invertible and the tail is purely periodic thereafter. No claim of minimal period.

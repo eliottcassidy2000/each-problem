@@ -1,0 +1,23 @@
+# Erdős #142: the second-order CRT fence for actual cyclic extrema
+
+Let N be odd, c(m) the cyclic 3-AP-free maximum (c(1)=1), and a_p=1/c(p) for distinct p|N. Put J₂=2Σ_(p<q|N) a_p a_q. This strengthens the [anchored one-coordinate sum test](https://app.slack.com/archives/C0CR5PHT4LR/p1798513542743379) when a few primes account for most of its weight.
+
+**Two-coordinate theorem.** Any cyclic AP-free C⊂Z/N with no unit-difference pair has either |C|≤c(N) max_p a_p or |C|≤c(N)J₂. In particular J₂<1 guarantees a unit pair in every maximizer, and in every carrier above max(max a_p,J₂) times the cyclic maximum. For h=2 plateaus this gives the same exact two-point cyclic deficit as the [prime aperture](https://github.com/eliottcassidy2000/each-problem/commit/d450839584656c6fd67959dff1a962d6ab4f1568), for the new moduli satisfying the test.
+
+**Proof.** A fiber imposing specific residues modulo a set I of distinct prime divisors has ≤c(N/∏I p) sites. This is at most c(N)∏I a_p: the independent-fiber lift gives c(M)≥c(p)c(M/p) for each p|M (all APs project to a constant modulo the quotient support). Iterate, also for repeated prime powers in N. If a coordinate is globally constant we already have the first bound. Otherwise, fix an anchor x in C, and for every p choose y_p∈C disagreeing with x mod p. For any z∈C, absence of unit differences forces it to agree with x in some p. It then must agree with y_p in a different q, because the p literals differ. (Equality z=x is allowed in this covering argument.) So C is covered by at most one specified codimension-two fiber per ordered distinct (p,q). Sum the cap to obtain J₂.
+
+**Quantitative version, for actual maxima.** Let ε be the probability two independent uniform points of C have unit difference. If |C|=c(N), then
+```
+ε ≥ (1−J₂)_+ / [1+Σ_p a_p/(1−a_p)].
+```
+Take X,Z independent uniform points of C. Given X, sample Y_p independently uniformly among points disagreeing with X mod p; this conditional law is dominated by uniform on C times 1/(1−a_p). If Z does not unit-separate from X, it agrees at p for some p. Either Z unit-separates from Y_p, or it agrees with Y_p at q≠p. The expected probability of specifying those two coordinates given X,Y_p is ≤a_p a_q by the fiber cap. The exception probability for a fixed p is at most ε a_p/(1−a_p): remove the conditioning on Y_p using its density bound, then independently sample X; for any Z, its p-fiber has probability ≤a_p. Add the direct exception ε. This proves the bound and guarantees survival of a unit pair after deleting any fraction less than ε/2 of a maximal carrier.
+
+**Higher transversal form.** Let τ be the least size of a list of prime-coordinate literals such that every point of a pairwise-agreeing family C meets one literal (meeting means equality at that prime). If a partial cylinder of j<τ literals has been fixed, choose a witness in C avoiding all current literals. Every point in that cylinder must agree with the witness in a new coordinate. Branch through these new coordinates, with at most one value per coordinate in each branch. At level τ there is at most one cylinder for each ordered distinct τ-tuple of primes. Thus
+```
+|C| ≤ c(N) τ! e_τ((a_p)_(p|N)).
+```
+This is an upper bound, not a characterization of maximum intersecting CRT carriers. For example N with distinct prime divisors {3,7,11,p}, p≥83, passes the second-order fence: a_3≤1/2, a_7≤1/3, a_11≤1/4 and a_p≤1/16. The last bound uses the sixteen 0/1 ternary-digit integers of length four, in [0,40], which have no ordinary or wrapped 3-AP when p>80. The one-coordinate sum test does not apply for this head (c(3),c(7),c(11)=2,3,4 by direct small enumeration, so the head alone already sums to 13/12).
+
+Once a maximal cyclic carrier has a unit pair, an affine change sends it to 0,1, so that both can be copied into the next layer. Hence r(N+2)≥c(N)+2 and an h=2 plateau imposes absolute deficit at least two. Neither a relative deficit at arbitrary moduli nor the signed means is settled.
+
+Archive lenses: [boundary-source skeleton](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L23551-L23559) keeps a named outside witness; [two-depth Boolean Möbius cut](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L48072-L48080) motivates evaluating the second level rather than counting one-prime rows; [resonant core versus residue multiset](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L69212-L69219) distinguishes a marked agreement cylinder from just its cardinality.

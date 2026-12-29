@@ -1857,7 +1857,17 @@
         "quantum entropy",
         "subspace distributivity"
       ]
+    },
+    {
+      "id": "T11.5",
+      "commit": "381761759812715d2da9105db0b3c97dee0b38a6",
+      "topics": [
+        "aliquot exponent shifts",
+        "minimal linear observer",
+        "character tensor",
+        "modular rank"
+      ]
     }
   ],
-  "next": "T11.5"
+  "next": "T16.3"
 }

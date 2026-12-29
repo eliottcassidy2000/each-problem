@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 336,
+  "next_index": 337,
   "completed": [
     {
       "index": 5227,
@@ -3141,6 +3141,12 @@
       "id": "opus:2026-03-14:S71n",
       "commit": "c87b856540bd1721f163b234c64dbafdefc4d20c",
       "path": "research/hardy-s71n-boolean-coefficient-odd-part-and-gradient.md"
+    },
+    {
+      "index": 336,
+      "id": "opus:2026-03-14:S71o",
+      "commit": "8239b7a8cf1abd2aa01d57148a4ea038c29bf4b7",
+      "path": "research/hardy-s71o-antipodal-skeleton-weighted-balance.md"
     }
   ],
   "initial_manifest": {

@@ -1527,9 +1527,20 @@
       "path": "research/shannon/C055-marked-converse-hamilton-spine-spectrum-20261229.md",
       "finding": "Marked converse Hamilton count minimum, exact one-cross 1+2^a3^b construction, 7 and 21 marked not ordinary.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 48,
+      "range": [
+        19846,
+        20334
+      ],
+      "commit": "48f092bc89c4b339def6fbc4adbf982d817b1f0a",
+      "path": "research/shannon/C048-prime-power-tape-five-anchor-reconstruction-20261229.md",
+      "finding": "t five-spaced anchors exactly reconstruct even tournament first-bit tape from tth XOR difference; lag collision distinction.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 48
+  "next_chunk": 7
 }

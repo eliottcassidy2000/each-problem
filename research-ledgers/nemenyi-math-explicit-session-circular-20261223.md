@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **836 = kind-pasteur:2026-03-22:S20bs**, completed **1238/5432**.
+The audit recovery is complete. Current next index **839 = kind-pasteur:2026-03-22:S20bv**, completed **1241/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1668,3 +1668,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1236 | 833 | kind-pasteur:2026-03-22:S20bp | [Exact signed Burnside law for arbitrary reversal palettes](../tournament-structure/nemenyi-transfer-1236-s20bp.md) — 845372b2a766bda6fb4111c49aaae523dea29790 |
 | 1237 | 834 | kind-pasteur:2026-03-22:S20bq | [Self-converse tournament classes have an exact signed cycle expansion](../tournament-structure/nemenyi-transfer-1237-s20bq.md) — 5bfbce67a0b970f1525ad7113ce79e61d355a07f |
 | 1238 | 835 | kind-pasteur:2026-03-22:S20br | [Three distinct next terms in the ordinary tournament Burnside asymptotic](../tournament-structure/nemenyi-transfer-1238-s20br.md) — 3f59ebe5ac05aa5c0cd1201290429f61397d203f |
+| 1239 | 836 | kind-pasteur:2026-03-22:S20bs | [The one-return Hamilton tilings carry a Gaussian-binomial inversion law](../tournament-structure/nemenyi-transfer-1239-s20bs.md) — b338e04636c1e3f89ee44413bebae475bc4c8dc8 |
+| 1240 | 837 | kind-pasteur:2026-03-22:S20bt | [A marked partial path has an exact signed fixed-tiling count](../tournament-structure/nemenyi-transfer-1240-s20bt.md) — 7da02eecccb167be9f33994d62cadd73d4fad72b |
+| 1241 | 838 | kind-pasteur:2026-03-22:S20bu | [Exact flip-edge orbit count and sharp asymptotic for simple metagraph edges](../tournament-structure/nemenyi-transfer-1241-s20bu.md) — 47838063496e2d4df644c93e44cbe537b15f64f8 |

@@ -3856,10 +3856,18 @@
       "output": "research/shannon/S481-TT-killer-classification-exact-census-20261229.md",
       "commit": "2598275a5ee3bab8a1cc42d4eb2140c4d7d4e978",
       "proof": "Marker-only source; predecessor and peer cyclic join classification extended to exact labeled killer census."
+    },
+    {
+      "index": 174,
+      "raw_index": 175,
+      "id": "opus:2026-03-09:S52",
+      "output": "research/shannon/S482-odd-relative-Betti-Paley-tensor-counterexample-20261229.md",
+      "commit": "6c6619fa41e3ab94629525edee06a0ba4d584c2a",
+      "proof": "Distinct-vertex ordinal Paley tensor: H9 rank36 and relative rank42; integral unit-pivot block audit."
     }
   ],
-  "next_index": 174,
-  "next_id": "opus:2026-03-09:S52",
+  "next_index": 175,
+  "next_id": "opus:2026-03-09:S53",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3888,6 +3896,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 175,
+  "raw_next_index": 176,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,48 @@
+# Almost all local metagraph triangles are named twin-defect diamonds
+
+Transfer 1223, [Opus S205](https://github.com/eliottcassidy2000/math/commit/6cd1da2032bbfcca130f8b567b6e5c742df8c0e3), is the historical six-view synthesis. Its unresolved degeneracy combines loop and multiple-edge effects, and its proposed triangle geometry conflates the weighted complement-line graph with the ordinary arc-flip graph. We derive a new exact leading term for the simple **local single-arc-flip** triangle count, in both unmerged and converse-merged conventions.
+
+Let N=binom(n,2), C_n=binom(n,2)(n-2) 2^(N-n). Then as n→∞:
+```
+#triangles of unmerged local metagraph ~ 4 C_n / n!,
+#triangles of converse-merged local metagraph ~ 2 C_n / n!.
+```
+Almost every triangle, in the sense of a proportion 1-o(1) of triangles, lies in the corresponding induced diamond obtained by quotienting a physical 3-cube by a single transposition. This is a counting asymptotic for triangles, not count of true GS/black complement-line triangles or a general exact degeneracy formula.
+
+## An exponentially small exceptional set
+
+For any ordinary g, under a uniformly random n-site orientation a specified equation gT=T^D (edge defect set |D|<=12) determines the orientation along each unordered-edge orbit from one bit, if consistent. Thus its probability is at most 2^{-(N-o(g))}, where o(g) is the number of unordered-edge orbits. Write k for its support and L=k(2n-k-1)/2 for edges touching that support. At most k/2 of these are fixed setwise; the rest are in cyclic orbits of length >=2. Therefore the orbit loss is at least (L-k/2)/2. For k=3 the permutation is a 3-cycle and the loss is exactly 2n-4; for k=4 the general bound gives loss >=2n-6. For fixed k=5,6,7 the loss is at least 5n/2-O(1); for 8<=k<=n/2 it is at least 3kn/8-k/2; for k>n/2 uniformly quadratic. There are <=n^k permutations and O(N^12) permitted defect sets. The probability of any g of support >=3 within displacement 12 is O(poly(n) 2^(-2n)). As in [the quadratic convex-cube proof](https://github.com/eliottcassidy2000/each-problem/commit/5a6acf712e1b667e366a6fd1d2b8e484da8b3b84), the probability that any converse alignment is within distance 12 is exp(-Omega(n²)): either many edges are fixed pointwise and obligatorily disagree with the converse, or there are Omega(n²) independent fair edge-orbit comparisons.
+
+Call a board good if both exceptional conditions are absent. The count of bad *classes* is O(poly(n)2^(N-2n)/n!), not merely the number of bad labelings. Indeed every isomorphism class contributes n! to the count of pairs (labeled T, ordinary automorphism of T). The identity contribution is the bad-board count. All other contributions, even without restricting to bad boards, are bounded by the same orbit count for nonidentity odd-order g (every tournament automorphism is odd order and therefore support>=3). Thus the asserted class bound follows. Every class has local degree <=N, so triangles with any bad class are negligible on the claimed scale. The same bound applies after merging.
+
+## The physical charts
+
+Choose a pair {a,b}, a distinct third x, and an orientation outside the three internal edges ab,ax,bx with a,b twins relative to every other site y≠a,b,x. This last condition means that a→y iff b→y. There are N-3 free exterior bits before the n-3 independent twin constraints, hence precisely 2^(N-n) choices and C_n named three-dimensional charts.
+
+On the internal 3-cube use bits z,x_a,x_b, where z orients a to b, and the last two orient a,b to the third vertex. The transposition (ab) sends (z,x_a,x_b) to (1-z,x_b,x_a). At each corner its displacement is one if x_a=x_b and three otherwise, and it fixes all exterior arcs. The quotient by this involution has four vertices indexed by (x_a,x_b) in the z=0 sheet; two coordinates give the usual square edges, and the first coordinate adds the edge 01—10 (and loops at 00,11, discarded). Thus the simple quotient is a diamond, with two triangles sharing the added diagonal.
+
+Suppose all eight corners of a chart are good. No other ordinary alignment identifies any two corners or supplies an additional local edge between their classes. In fact, if h maps a corner A to within one of a corner B, then d(A,hA)<=d(A,hB)+d(hB,hA)<=4. If h has support>=3 this contradicts goodness. If h is a transposition different from (ab), combine the two transpositions to obtain support >=3 and displacement <=4+3=7, again impossible. Only identity or the chart transposition remains. Converse alignments are ruled out by the corresponding goodness condition. This certifies the induced diamond both before and after merging, not just its four chosen edges.
+
+A bad chart contains at least one bad corner. Each board lies in at most binom(n,2)(n-2) named charts. Therefore bad named charts are O(poly(n)2^(N-2n)), negligible relative to C_n. Moreover their unlabelled chart orbits are bounded by the number of bad classes times binom(n,2)(n-2), by choosing one fixed representative of a bad corner and pulling any such chart back to it. This is useful when counting triangles that might have a good root but use a bad chart.
+
+## Every good triangle has one of these charts
+
+Lift a triangle of distinct quotient classes starting at a good representative T. Each edge lifts to a single physical flip. Its ending representative is some gT, or gT^op in the merged case. The latter is excluded. The identity endpoint is impossible after three flips (odd parity of the number of flipped bits). The only allowed ordinary g is a transposition (ab), with displacement either one or three (it flips ab and flips exactly two external bits for each site at which a,b differ). When the displacement is three, the three flipped edges must be exactly ab,ax,bx for the unique defective third site x. This is one of the charts above.
+
+When the displacement is one, the XOR of the three flipped edges is ab. They are either all ab (cannot form three distinct classes), or are the multiset {ab,e,e}. If e is disjoint from the pair a,b then the ab toggle is a self-loop at whichever corner it is made, impossible in a triangle. Thus e meets the pair, identifying a third vertex x. Again all flips lie in the corresponding chart. This argument also handles triangles rooted on a twin-equal corner and prevents missing them by counting only three-defect endpoints.
+
+For good charts there is no double identification of a triangle with a different chart orbit. Each diamond triangle includes two unequal-port classes, those represented by x_a!=x_b; at each such board the unique near transposition has displacement three, and its defective third site is determined by the board. (If another transposition had displacement <=3, their product would have support>=3 and displacement <=6.) An isomorphism between triangle vertices transports this unique transposition and its distance, hence a three-defect corner to a three-defect corner and its uniquely specified chart to the other chart. A converse identification has the same displacement invariant. The unique near-transposition statement also shows the stabilizer of a good PHYSICAL chart under S_n is exactly {id,(ab)}; a stabilizing permutation maps a corner to another, so has displacement<=3 there, and must be one of these. In S_n×C2 (allowing converse) the stabilizer is still order two by goodness.
+
+Consequently there are (1-o(1)) 2C_n/n! distinct good chart orbits unmerged and (1-o(1)) C_n/n! merged. Each contributes two distinct triangles. Triangles touching bad classes or lying in bad chart orbits total only O(poly(n)2^(N-2n)/n!), using the degree bound and at most binom(8,3) triangles in a chart. This establishes both asymptotics.
+
+## Geometry
+
+Since the number of local vertices is asymptotic to 2^N/n! (half that after converse merging), the triangles-per-class ratio has leading order 4 binom(n,2)(n-2)2^{-n}, in either quotient. In particular a uniformly chosen class is overwhelmingly triangle-free in its immediate neighborhood even though the absolute number of triangles grows fast. The leading mechanism is a near-twin transposition, not an equilateral triangular lattice or completeness. The large convex cubes of the preceding transfer are fully compatible with this result.
+
+## Three archive lenses
+- [KPS S128c32, odd-cycle drift coordinates](https://github.com/eliottcassidy2000/math/commit/2d2595e055edc79ffa3f01e976d72f986ece19dd) finds missing named invariants beyond an aggregate; the proof here locates a triangle by its support and specific transposition instead of a triangle count alone.
+- [KPS S23, left-right Cayley complex reconstruction](https://github.com/eliottcassidy2000/math/commit/cff7daa5fff813c76d3312aed0a9b69055bc41c9) proposes local-to-global reconstruction using marked squares. The specific square-plus-diagonal quotient here exhibits the local defect that prevents confusing the whole graph with a square complex.
+- [Death-star S7, coherent-branch window lemma](https://github.com/eliottcassidy2000/math/commit/fc5e928aeb760dffeca6c0c0765fca5e5576f312) separates one interval family from other cases; our orbit loss similarly dispatches the support>=3 tail before extracting a small literal chart.
+- [Hardy's universal ninth-length exception](https://github.com/eliottcassidy2000/each-problem/commit/88290f26bc54dbc6ef55ff4b2c762421b7f1ae26) decomposes a walk correction by named support types. Here the quotient-triangle calculation similarly identifies the actual smallest defect, and bounds higher supports instead of relying on a generic density analogy.
+
+No Hamilton or original conjecture proof follows.

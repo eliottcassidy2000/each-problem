@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2635,
-  "next_id": "klein:2026-06-30:S57",
+  "next_index": 2636,
+  "next_id": "klein:2026-06-30:S58",
   "completed": [
     {
       "index": 2283,
@@ -6074,6 +6074,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02634-dedekind-polynomial-special-values.md",
           "commit": "d182ca0ecf1d143f310aa73ffb7f282055069332",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2635,
+      "id": "klein:2026-06-30:S57",
+      "source": "0e412886fd046f0cc1462d1bbc504a1cca2ed297",
+      "output": "lonely-runner/erdos-named-02635-klein-s57-first-curvature-jump.md",
+      "commit": "fb935b2c382d5f2efd3225624985b10f97f4c2bd",
+      "proof": "Exact strict-coverage Euler criterion, reflection boundary correction and first-merger contact formula for danger circles.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/curvature-and-duality/erdos-02635-danger-circle-first-contact.md",
+          "commit": "87c6ac382f0c86340062e355025f2ac5bf8526a7",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02635-first-merger-two-and-four.md",
+          "commit": "08a0dc6dbe2fded61770f7c63addf93f03069290",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02635-runner-euler-first-merger.md",
+          "commit": "93d89b211ad834c41fc76c41669efafdcc8d822c",
           "verified": true
         }
       ]

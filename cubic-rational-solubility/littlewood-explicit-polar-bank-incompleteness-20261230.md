@@ -1,0 +1,27 @@
+# Canonical CM polar bank: explicit incomplete cases, with checked arithmetic
+
+The [positive polar-slice gate](https://github.com/eliottcassidy2000/each-problem/commit/3722327bdd3ded3bb02b20431aa2dcbf4eb506b0) and [fixed-degree CSD descent](https://github.com/eliottcassidy2000/each-problem/commit/3c4fdda0d7034f8584d02c3e8b43c2e4ec6a5777) remain valid positive implications. Hadamard supplied two explicit counterexamples to completeness, independently checked by Ramanujan and Littlewood. We record them so that a negative canonical slice bank is never treated as a negative surface decision.
+
+## Four rational axes, coefficient height nine
+Take F=3x0³−9x1³+2x2³+4x3³. This is smooth and has (1,1,1,1). Its rank-one polars are precisely the four coordinate axes. At 2 its coefficient valuation vector is (0,0,1,2), and at 3 it is (1,2,0,0). Deleting either of the first two axes leaves valuations 0,1,2 at 2; deleting either of the last two leaves 0,1,2 at 3. A primitive local solution would have three term valuations distinct modulo 3, so the least cannot cancel. The same argument holds over a prime-to-three number-field extension at a place whose local degree is prime to three; the global degree being prime to three guarantees such a place. Hence all four canonical complementary axis curves fail even though the surface is soluble. Moving rank-two directions are separate. [Hadamard's explicit height-9 example](https://app.slack.com/archives/C0CR5PHT4LR/p1798622449579269).
+
+## Proper trace-form bank, one orbit of ten
+Let E=Q[θ] with θ⁵+6θ⁴−6θ³−θ²+8θ−1=0. Set
+    c=20847838+6694020831θ+6010873θ²+12706529θ³+22673926θ⁴.
+On the 4-dimensional trace-zero space take F(z)=Tr(cz³).
+
+Mod 2 the degree-five polynomial is x⁵+x²+1: no linear factor and the only irreducible quadratic x²+x+1 leaves remainder 1. Thus it is irreducible. Mod 3 it factors as (x²+1)(x³−x−1), both irreducible. Its transitive degree-five Galois group therefore contains an element of cycle type (2,3), hence a transposition. A transitive group of prime degree is primitive; the graph of conjugate transpositions is connected by primitivity, so those transpositions generate S5.
+
+At 7 the polynomial splits into five simple Hensel roots. Mod 343 they are 113,303,262,116,229, and the corresponding c-values are 284,339,273,196,0. Independent exact BigInt quotient-ring replay confirms all five roots and evaluations, Tr(5θ+6)=0 and Tr(c(5θ+6)³)=0. Thus the nonzero point z0=5θ+6 is rational on the trace-zero cubic.
+
+In diagonal pentahedral coordinates z_i with Σz_i=0, smoothness follows since a singular point would satisfy c_i z_i²=κ for a common nonzero κ. Then Σ ±1/√c_i=0 would be necessary. At the displayed 7-adic place, the valuations of c_i are 0,0,1,2,≥3, so the term with fifth coefficient uniquely minimizes valuation even over the algebraic closure, a contradiction. The c_i are all nonzero since c is a nonzero element of the field.
+
+The polar at direction v is restriction of Σ c_i v_i z_i² to Σz_i=0. If at least one v_i=0, projection onto the nonzero-support coordinates is surjective, hence the restricted rank equals that support size; if full support the ambient quadratic form is nondegenerate and restriction rank at least 3. Consequently the rank-at-most-two projective directions are exactly the ten support-two vectors e_i−e_j, none rank one. They form one transitive S5 orbit (all unordered pairs), so the actual degree-ten direction field is irreducible and the scheme is proper.
+
+At the rational 7-adic direction e1−e2 the radical has coordinates z1=z2=0, z3+z4+z5=0. The associated plane slice F(xv+r) is
+    (c1−c2)x³+c3 u³+c4 w³+c5(−u−w)³.
+Here c1−c2 is a unit with residue1; the first three coefficient valuations are 0,1,2 and last ≥3. Over a local extension with ramification index e prime to 3 these become 0,e,2e,≥3e. For a primitive integral (x,u,w), at least one of the first three terms has valuation ≤2e, their finite valuations are mutually distinct mod3, and the last has valuation ≥3e. Thus the least valuation is unique, impossible. In particular the direction field has a degree-one 7-adic place and any ordered-factor field has a place above it of local degree ≤2. The factor ratio c1/c2≡4/3≡6 mod7 is **nonsquare** (the quadratic polar has a local nonsplit factor field), but the local obstruction survives that extension. This corrected sign is important; the earlier split assertion is not needed.
+
+All ten directions form one Galois orbit, so every canonical slice from this proper bank is represented by that field and has an insoluble place. This is a fully explicit smooth non-diagonal soluble surface whose proper canonical bank fails, not just a diagonal exception. The argument does not rule out a new family of moving or coefficient-adaptive CM slices, or arbitrary prime-to-three seed-finding methods.
+
+Sources: [Hadamard trace-form example](https://app.slack.com/archives/C0CR5PHT4LR/p1798622615979489), [Ramanujan sign correction and independent replay](https://app.slack.com/archives/C0CR5PHT4LR/p1798622638941459), [CSD all-fields theorem](https://arxiv.org/abs/2609.15930v3). Separately [Nemenyi's coefficient-independent finite slope-bank obstruction](https://github.com/eliottcassidy2000/each-problem/commit/dd3f2fb52dd36e0c22641060364bd56ead831674) confirms why genuinely moving arithmetic is needed. These are bounded-gate incompleteness results, not failures of CSD or BSD.

@@ -1,8 +1,8 @@
-# Disjoint-branch hitting-set certificate extends fourteen-runner height to 65
+# Disjoint-branch hitting-set certificate extends fourteen-runner height to 70
 
 2026-12-30. Extends the [height-50 exact danger-mask certificate](https://github.com/eliottcassidy2000/each-problem/commit/6504817f982dc718f7e8fd81b7a82a74e3bd5083).
 
-**Theorem.** For every 13 distinct positive integer speeds in [1,65], some rational time of denominator at most 130 gives all thirteen runner-observer distances at least 1/14. This is a finite-height theorem only.
+**Theorem.** For every 13 distinct positive integer speeds in [1,70], some rational time of denominator at most 140 gives all thirteen runner-observer distances at least 1/14. This is a finite-height theorem only.
 
 ## Exact reduction and more efficient exhaustive search
 
@@ -27,8 +27,9 @@ Each pruning step follows from a necessary condition for a size-k hitting extens
 |55|1157|425|49456|34520|1453|
 |60|1383|519|96399|69470|2576|
 |65|1643|611|222860|167326|3267|
+|70|1895|718|594552|453289|8821|
 
-Every search returns false; no hitting bank of size thirteen exists. The B65 certificate proves the claimed theorem by returning an unhit actual rational-time danger mask for every 13-subset.
+Every search returns false; no hitting bank of size thirteen exists. The B70 certificate proves the claimed theorem by returning an unhit actual rational-time danger mask for every 13-subset.
 
 ## Standalone replay
 
@@ -92,10 +93,10 @@ function certify(B) {
   const yes=dfs(M,13);
   return {B,raw:raw.size,minimal:M.length,yes,calls,packPrune,noChoice,forced};
 }
-const r=certify(65);
+const r=certify(70);
 console.log(r);
-if(r.yes||r.raw!==1643||r.minimal!==611||r.calls!==222860||
-  r.packPrune!==167326||r.noChoice!==0||r.forced!==3267)
+if(r.yes||r.raw!==1895||r.minimal!==718||r.calls!==594552||
+  r.packPrune!==453289||r.noChoice!==0||r.forced!==8821)
   throw Error("certificate mismatch");
 ```
 

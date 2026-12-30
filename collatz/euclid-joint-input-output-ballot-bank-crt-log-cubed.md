@@ -42,11 +42,11 @@ Fix b as above, L=floor(b log₂X), m=floor((1−b)log₃X). Say a root y∈[X,2
 
 For a prescribed decomposition, each block has the same constant forward guard a j−t≥−1 relative to its block start, because the product of additive correction terms is at most exp(L/(3X)). Its length-l_i word admits O(2^(σl_i)l_i^(−3/2)) possibilities by part 2. The complete parity word is the ordered concatenation, so the entire prescribed-reset bank has at most
 C^r 2^(σL)(2r/L)^(3r/2)
-words (the C is uniform in all block lengths; small lengths are handled by enlarging it). If the cuts are NOT specified, the number of decompositions is at most binom(L−1,r−1)≤(2eL/r)^r for 1<=r<=L. Thus all r-reset marked parity prefixes are bounded by
-2^(σL) (C_1 sqrt(r/L))^r.
+words (the C is uniform in all block lengths; small lengths are handled by enlarging it). If the cuts are NOT specified, the number of decompositions is at most binom(L−1,r−1)≤(2eL/r)^(r−1) for 1<=r<=L. Thus all r-reset marked parity prefixes are bounded by
+2^(σL) (r/L) (C_1 sqrt(r/L))^r.
 The CRT pairing with the incoming residue bank R_m is still literal and its product modulus still fits the shell, so
-#(B**∩[X,2X) with an r-reset mark) ≤ C_b X^σ m^(−3/2) (C_1 sqrt(r/L))^r.
+#(B**∩[X,2X) with an r-reset mark) ≤ C_b X^σ m^(−3/2) (r/L) (C_1 sqrt(r/L))^r.
 
-For each fixed r≥2 this is O_{b,r}(X^σ/(log X)^((3+r)/2)), despite allowing the cuts to vary. If the cut locations are specified in advance, replace the factor by C^r(2r/L)^(3r/2), giving the stronger fixed-r exponent (3+3r)/2. In particular taking r=floor(log log X) in the unknown comparable-cut version gives an additional exp(−(1/2+o(1))(log log X)^2) penalty beyond X^σ/(log X)^(3/2). This is a rigorous stronger tariff for a genuinely marked subclass, even with no independent-trajectory assumption: all counts concern possible parity words and use CRT only where the product fits physical height.
+For each fixed r≥2 this is O_{b,r}(X^σ/(log X)^((5+r)/2)), despite allowing the cuts to vary. If the cut locations are specified in advance, replace the factor by C^r(2r/L)^(3r/2), giving the stronger fixed-r exponent (3+3r)/2. In particular taking r=floor(log log X) in the unknown comparable-cut version gives an additional exp(−(1/2+o(1))(log log X)^2) penalty beyond X^σ/(log X)^(3/2). This is a rigorous stronger tariff for a genuinely marked subclass, even with no independent-trajectory assumption: all counts concern possible parity words and use CRT only where the product fits physical height.
 
 The price for not naming reset locations is roughly one log factor per cut, leaving half of the extra ballot exponent. No guarantee is made that an arbitrary A member has these comparable local minima. A long strictly rising segment followed by a drop, or a singleton deep minimum, may have no such cuts. A proof forcing suitable physical reset positions on all actual birth-selected residual arms would be new; this result supplies the count once the marks exist.

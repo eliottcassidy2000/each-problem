@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 476,
+  "next_index": 477,
   "completed": [
     {
       "index": 5227,
@@ -4058,6 +4058,13 @@
       "source_commit": "749cd5c37f270774106a7b4f87b3e4fd235fbf66",
       "commit": "78061910ce9413227679b06e2f471541fc55a4eb",
       "path": "cubic-rational-solubility/hardy-math-lap-662-s116n12-norm-secant-inverse-sextic.md"
+    },
+    {
+      "index": 476,
+      "id": "kind-pasteur:2026-03-16:S116n13",
+      "source_commit": "ea471e2cf72f8fe804f2815dbdc8c2556d4ac42c",
+      "commit": "878e158e1e729ccc40d9b6d1045ee260b7200469",
+      "path": "tournaments/hardy-math-lap-663-s116n13-crystallizer-consensus-audit.md"
     }
   ],
   "initial_manifest": {

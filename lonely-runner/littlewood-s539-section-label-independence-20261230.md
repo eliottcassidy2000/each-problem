@@ -1,0 +1,31 @@
+# S539: exact section-label independence, occupancy law and clock price
+
+Transfer 1776 from [S539](https://github.com/eliottcassidy2000/math/commit/53a5268c6589f105c523e8479e3aad4d4f0014b6), which treats n equal physical sections as chips. Its reported sorted occupancy counts are bounded scans, not restrictions on the all-speed family. A tournament defined by comparing occupancy and breaking ties by section index is always transitive, so has just one unpointed tournament class. The occupancy multiset itself is a different object.
+
+Let N≥2 be the number of circle sections, t uniform on [0,1), and X_v(t)=floor(N v t) mod N for a positive integer speed v. The following theorem holds for arbitrary numbers of distinct speeds, even composite N.
+
+## Exact pairwise law
+
+For speeds a,b, write A=a/g,B=b/g with g=gcd(a,b). Set α=A mod N and β=B mod N. On the cyclic group Z/N define I_i as the consecutive arc of β residues beginning iB, and J_j as the consecutive arc of α residues beginning jA. Then
+Pr(X_a=i,X_b=j) = 1/N² + (|I_i∩J_j|−αβ/N)/(NAB).
+In particular the full section labels are independent iff N divides A or B.
+
+Proof: replace t by gt mod 1, preserving uniformity. The joint cell grid has NAB equal intervals. For grid index k, the two section labels are floor(k/B) mod N and floor(k/A) mod N. Thus the permitted k residues modulo NB and NA are blocks of respective lengths B and A beginning iB,jA. Their compatibility modulo gcd(NA,NB)=N is precisely equality of residue (CRT gives one grid index per compatible pair). Each residue count in those blocks is its constant quotient floor(B/N) or floor(A/N) plus the indicated residual arc. Multiplying and summing gives AB/N + |I_i∩J_j|−αβ/N grid indices. If either remainder is zero all cells have equal mass. If both positive, at i=j=0 intersection is min(α,β)>αβ/N, so they are not independent. No asymptotic assumption.
+
+## Pairwise full labels imply mutual independence
+
+For m distinct speeds the whole vector is uniform on N^m words iff every pair satisfies the above divisibility. Indeed for any p^e||N, the pair law says that, in one of the two directions, all prime valuations of the normalized larger-in-valuation speed exceed the other's by at least their e. This defines a consistent total order: order the speeds by valuation at any one prime of N, then every other prime follows the same strict order. Thus for i<j and every p^e||N we have v_p(v_j)≥v_p(v_i)+e.
+
+For a section indicator f_i(s)=1[s mod1∈[i/N,(i+1)/N)), every nonzero Fourier coefficient on a multiple of N vanishes. Approximate every indicator by its Fejér sums; these are bounded by 1 and converge almost everywhere, hence one can pass to joint integrals. A nonconstant surviving resonance would be Σ r_i v_i=0 with each nonzero r_i not divisible by N. Take the first nonzero frequency r_i in the common valuation order; pick p^e||N with v_p(r_i)<e. The i-th term has strictly smaller p-adic valuation than every later nonzero term, impossible for a zero sum. Thus all joint terms except the all-zero frequency disappear; joint probabilities are N^{-m}. The converse is immediate. This is stronger than pairwise independence of the coarser danger bits: [the prior exchangeable-bit obstruction](https://github.com/eliottcassidy2000/each-problem/commit/4e680cb19f49bf46945d0888101dfe6384af6c34) does not contradict full-label independence.
+
+**Sharp cost.** In valuation order v_j is divisible by N^(j−1), regardless of other prime factors. Hence max v≥N^(m−1) and sum v≥(N^m−1)/(N−1), both attained by (1,N,...,N^(m−1)); equality in sum forces exactly this set. For those powers the labels are consecutive base-N digits of t and each word occupies exactly one interval of length N^{-m}.
+
+For m=N−1 this gives an exact infinite LRC subfamily: safe mass ((N−2)/N)^(N−1), with every ordered occupancy composition accessible in one primitive instance. The occupancy distribution for independent labels is multinomial: probability of counts c_0,...,c_(N−1) is m!/(∏ c_i! N^m). Every weak composition of m into N sections occurs. Hence all sorted types occur, p(N−1) (ordinary partition function); all safe sorted types occur except the partition into N−1 ones, so p(N−1)−1. Number of named occupancy vectors is binom(2N−2,N−1), and strict safe compositions binom(2N−4,N−3) for N≥3. At a wall the rightmost section count includes the safe boundary (N−1)/N, so its emptiness test is exact for open cells / strict upper-bound safety, but must be repaired by a boundary flag for weak LRC.
+
+## The chip clock is not ordinary sandpile firing
+
+Each runner has exactly N v hops per full period, before identification t=1 with t=0; the archived Σv count confuses full turns with individual section hops. For t in [0,1), the cumulative hop count is Σ floor(Nv_i t); weighted site sum Σ j c_j(t) agrees with it modulo N. Every one-chip clockwise hop changes that residue by +1, whereas the usual undirected cycle Laplacian firing preserves it. Thus the ordinary sandpile divisor class cannot certify physical reachability. Full independent labels above are a genuine arithmetic clock certificate, not a generic chip-firing argument.
+
+Exact replay: 1,224 coprime-normalized pair tests (N=2..9, speeds≤18), 1,760 three-speed tests (N=2..9, speeds≤12, 96 fully independent), and 24 power-digit banks (N=2..9, m=2..4). On grid length N*lcm(speeds), literal section count matches the divisibility criterion in every case. Each digit bank visits every labelled word exactly once.
+
+Archive links: [CRT B2 covariance](https://github.com/eliottcassidy2000/abstract-structures/commit/ba3c56565a940aecadddde64195f3c64b38e847f), [Fermat twisted binary clock](https://github.com/eliottcassidy2000/math/commit/50e2aed3b5a1dbf9cac2132b5ee43e5cfc5f4b25), [actual interval cascade](https://github.com/eliottcassidy2000/abstract-structures/commit/b2e0a495ccdeb6275ae617aed53574cbda479c7b). This contrasts [Gauss's whole-movie loss](https://github.com/eliottcassidy2000/each-problem/commit/f96f170d299b74979e74f2606c260df3ce2d69fc): this full section vector retains the danger bins in open cells, while runner-relative arcs forget them. No claim of independence or uniform descent for general speeds.

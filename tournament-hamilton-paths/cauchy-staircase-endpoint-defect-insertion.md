@@ -18,7 +18,7 @@ There is an equally exact weighted version with z marking actual used reverse co
 a_k(z)=z H'_(k−1)(z)+E_(k−1)(z)+J_(k−1)(z),
 H_k(z)=a_k(z)+z[k H_(k−1)(z)+J_(k−1)(z)+K_(k−1)(z)].
 ```
-Each newly inserted contiguous reverse block contributes exactly one z. In particular no fixed finite scalar recurrence for H follows merely by forgetting the defect type. The previously proved logarithmic saddle [asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/fca183da4e905ab4f7c272af374c6e14d1180cc3) contradicts the archived extrapolation from small ratios to a bounded exponential rate.
+Each newly inserted contiguous reverse block contributes exactly one z. In particular no fixed finite scalar recurrence for H follows merely by forgetting the defect type. The previously proved logarithmic saddle [asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/fca183da4e905ab4f7c272af374c6e14d1180cc3) contradicts the archived extrapolation H(k)/H(k−1)∼3k: that would give log H(k)~k log k, whereas the proved saddle gives log H(k)~2k log k. This alone does not establish a smooth consecutive-ratio asymptotic.
 
 **Other endpoint correction:** Hamilton paths starting at A_k must end at B_k, because B_k's sole successor A_k has already been used; removing those endpoints gives an old path starting on B shore. Starting B_k immediately forces A_k next, then the same old B-start path. Reflection exchanges B-start with A-end. Hence both counts are exactly H_(k−1)−E_(k−1), not a_(k−1) as the source claimed. First failure is k=5: H_4−E_4=233−151=82, whereas a_4=80. Anti-palindrome transfers this equality to both endpoints A₁,B₁ in T_k. The positive archived count of paths ending A_k=H_(k−1) survives: B_k,A_k must be the terminal block.
 

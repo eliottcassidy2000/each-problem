@@ -91,11 +91,13 @@
     "GaussianModel/Foundations/PlanarCrossing/Trees/CrossingHypothesis.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Basic.lean",
     "GaussianModel/Foundations/PlanarCrossing/Trees/NetworksOnWirings.lean",
-    "GaussianModel/Foundations/Graphs/Heights/KernelHeight.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/Graphs/Heights/KernelHeight.lean",
     "GaussianModel/Foundations/Graphs/Heights/SpanSheaves.lean",
     "GaussianModel/Foundations/Graphs/Heights/Defs.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/Graphs/Heights/Sections.lean",
+    "GaussianModel/Foundations/Graphs/Heights/Pruning.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -302,8 +304,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/d864757256f2b4f155429e587b3313fc1fa8b690",
       "finding": "Exact exponential four-junction joint-cut rank loss on a tree; six-leaf trivalent and odd/six-port star witnesses. Source assumes reversed kernel and joint rank, no Lean build."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/Graphs/Heights/SpanSheaves.lean",
+        "GaussianModel/Foundations/Graphs/Heights/Defs.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/3e5e09b639dc0c68fe6cd20c5f530ff66de74f4d",
+      "finding": "Four-leaf full robust-mark ceiling via quartet medians; independent multi-frontier cherry grafts; alternating rule fails first at 8. Complete source modules, no Lean build."
     }
   ],
-  "scope": "64/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 64
+  "scope": "66/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 66
 }

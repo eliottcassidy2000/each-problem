@@ -19,9 +19,9 @@ At the first DRT order N=7, six omissions really can fail. An explicit skew conn
     1: 3,5,6
     2: 1,4,6
     3: 2,4,5
-    4: 0,1,5
-    5: 0,2,6
-    6: 0,3,4
-(Each row has exactly three arcs.) Direct multiplication gives S_B² e_0=1−7e_0, so its marked spectral measure is exactly the DRT measure: e_0−1/7·1 lies in the squared-frequency-seven eigenspace. Yet S_B² is not J−7I (for example its (1,2) entry differs). A normalized exhaustive row-budget enumeration of 132 regular seven-site boards with vertex 0's outneighbors fixed to {1,2,3} gave 24 boards with this DRT marked column, exactly 12 of them non-DRT. This is a finite example, not needed for the all-order rigidity proof.
+    4: 0,1,6
+    5: 0,2,4
+    6: 0,3,5
+(Each row has exactly three arcs.) Direct multiplication gives S_B² e_0=1−7e_0, so its marked spectral measure is exactly the DRT measure: e_0−1/7·1 lies in the squared-frequency-seven eigenspace. Yet S_B² is not J−7I (for example its (1,5) entry is 5 rather than 1). A normalized exhaustive row-budget enumeration of 132 regular seven-site boards with vertex 0's outneighbors fixed to {1,2,3} gave 24 boards with this DRT marked column, exactly 12 of them non-DRT. This is a finite example, not needed for the all-order rigidity proof.
 
 The open five-omitted singleton problem must therefore avoid the single-frequency parent sector as well as the simple-spectrum and full-invisible sectors. No uniform bound on the two-slot squared-frequency sum is asserted in the remaining competing multi-frequency case.

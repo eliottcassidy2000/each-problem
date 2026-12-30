@@ -1,0 +1,9 @@
+# S27: named free-prime alignment is compatible with arbitrarily separated speed scales
+
+Source https://github.com/eliottcassidy2000/math/commit/2dce9d454c14d8191f92d600569147bbe01fbfd4 (mac-mini S27, MISTAKE-098 retraction of uniform small chain census). Strengthen the preceding first-free construction to arbitrary finite further primes and geometric separation.
+
+Choose primes P_1<...<P_k all >14, L=lcm(1,...,P_1-1), Q=prod_j P_j. Choose v1 multiple L with v1=1 mod Q, v1<=LQ. For a desired integer scale ratio R>=2 choose the least t>=R with t=1 mod Q and v2=1+t*v1. Then v2=2 mod Q, gcd(v1,v2)=1, and v2>R v1 with v2<=1+(R+Q)v1. For i=3,...,13 choose v_i to be the least integer >=R v_(i-1) congruent to i mod Q. Its excess above R v_(i-1) is <Q. All successive ratios are >=R and full gcd is 1.
+
+Every q<P1 is killed by v1, every P_j is free (all residues 1,...,13 nonzero), and every numerator at P_j fails because the consecutive core [1,...,13] has equality only at primitive denominator14. More explicit height: v13 <= R^11 (1+(R+Q)LQ) + Q*(R^11-1)/(R-1). This prices simultaneous blocking by actual CRT modulus and gap ratio, not by one runner per divisor. A compressed variant uses consecutive M,...,M+12 with the same M CRT. Neither variant disproves a uniform O(log M) bound, but the claimed single-free-modulus implication and scale-only separation cannot be repaired without further hypotheses.
+
+Connection to the source's double-alignment question: the first free prime can be an engineered false door even in widely spaced families. The Sierpinski finite-clock antichain gives a direct dictionary for the divisibility half.

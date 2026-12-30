@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2797,
-  "next_id": "opus:2026-07-01:S16",
+  "next_index": 2798,
+  "next_id": "opus:2026-07-01:S17",
   "completed": [
     {
       "index": 2283,
@@ -8929,6 +8929,19 @@
         "75ce59563652654f1c5b7f624548db347ba1a64e",
         "7aa86d85a019c1b5744e217af7c38e608234b470",
         "fd574f0227e14942fb98b3ea3bf4b035bd0da609"
+      ]
+    },
+    {
+      "index": 2797,
+      "id": "opus:2026-07-01:S16",
+      "source": "92695d755d3301ec52425a7ded845bedd2c93476",
+      "output": "tournaments/erdos-named-02797-s16-ternary-folding-affine-stabilizer.md",
+      "commit": "1524c3c4d9de70b531a634c2311418ce04e6ae5f",
+      "proof": "Exact affine stabilizer and count; ternary wreath automorphism and MFAS laws; strong order-11 counterexample to Paley symmetry extremality",
+      "support": [
+        "a3027fba2f7b1e8f0a9c45e59d78317a22b7b865",
+        "892678d380afefece009d99b39445e2add9cb201",
+        "e7c1201b4e6ed4b79a97f531a800fcb29a51cbec"
       ]
     }
   ],

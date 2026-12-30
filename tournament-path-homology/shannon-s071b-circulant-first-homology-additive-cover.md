@@ -1,0 +1,35 @@
+# S71b: integral first path homology of a circulant via an additive presentation
+
+Source [S71b](https://github.com/eliottcassidy2000/math/commit/9e5fa8778d7f8ad44c83033756be37007c607cf4) found the three regular seven-site classes' different homology and cycle overlaps. We transfer the carousel versus Paley H1 distinction to an all-order integral presentation rather than extrapolating the seven-site disjointness scalar.
+
+Let G=Z/n, n odd, and S be a skew half of its nonzero elements, defining arcs x→x+s. Let U be the finitely generated abelian group on formal generators e_s, s∈S, subject to
+- e_s+e_t=e_(s+t) whenever s+t∈S;
+- e_s+e_t=e_u+e_v whenever s+t=u+v in G.
+The natural homomorphism π:U→G, e_s↦s, is surjective. Then the actual integral H1 of the tournament, in either the distinct or ordinary regular path convention, is canonically isomorphic to ker π. In particular all vertex translations act trivially on H1, including in bad characteristic over Z (field H1 follows by universal coefficients for the actual path complex in these degrees).
+
+## Proof
+
+For Ω2, a two-step path whose endpoint shortcut exists is an independent allowed generator. For each forbidden endpoint shortcut (x,z), all allowed two-path columns in that fiber have the same single forbidden face with sign −1. Their invariant combinations are generated integrally by pair differences. Thus im d2 is exactly the set of triangle and diamond boundaries. No repeated-vertex two-path is possible in a tournament. Regard the geometric undirected edge graph (oriented by its tournament arcs) as a CW 1-skeleton; append a 2-cell at every triangle relation and every diamond relation, including the degenerate zero case. Its cellular H1 is by construction the path H1.
+
+Equivalently start with the presentation complex on one oriented loop for each s∈S, relators st(s+t)^-1 or stv^-1u^-1. The latter includes all commutation relations st=ts because these have the same endpoint. Therefore its fundamental group is exactly U. The regular cover corresponding to ker π has vertices G and exactly the translated triangle and diamond cells, hence is the same 2-complex. Its fundamental group is ker π already abelian. Deck action is conjugation from U and is trivial. This proves the asserted canonical H1, including torsion. This is a two-dimensional presentation proof, not an identification of higher GLMY homology with the presentation complex.
+
+Carousel S={1,...,m}, n=2m+1: triangle relations give e_s=s e_1; every diamond relation then holds because a sum of two positive steps is at most n−1 and congruence implies literal equality. Hence U=Z and H1=nZ≈Z. For Paley7 S={1,2,4}, doubled-step triangle relations e2=2e1,e4=2e2,e1=2e4 imply U=Z/7 and π is iso; H1=0. The noncirculant third seven-site regular class is not covered by this presentation.
+
+## All carousel-quotient inflations, exact count
+
+Take d>1 dividing n, H=ker(G→Z/d), and suppose all exterior arcs project to a carousel on Z/d, with any skew half S_H inside H. Then U≈Z⊕H and H1≈Z.
+
+Indeed choose an exterior s, h∈S_H. The triangle relator e_(s+h)=e_s+e_h allows an entire H-translation of s by every h (also inverse translates). S_H generates H. For any signed word in its symbols with endpoint zero the same translated e_s is recovered, so its formal sum vanishes in U. This embeds H in U, split-injective on its image under π. Outside e_s lifts of a given quotient step differ by precisely these H-values. Mod H the generators reduce to the d-carousel additive presentation, giving Z; conversely assigning each exterior generator its actual positive quotient step integer and each internal generator zero respects every relator (outside positive sums cannot wrap; including an internal step adds zero), so the quotient has no extra relations. The short exact sequence splits because Z is free. Since π restricts to an injection on the torsion subgroup H, its kernel is rank-one torsion-free.
+
+The number of such connection sets is exactly sum_{d|n,d>1} φ(d) 2^((n/d−1)/2). For each divisor choose a scaled oriented carousel step interval in the quotient and any internal skew set. Distinct scales yield different step sets: the carousel's step 1 is characterized among outgoing steps by largest common-outneighbor count m−1, so a multiplier preserving the step set fixes 1. Different divisors cannot duplicate: the rank-one U has a canonical torsion kernel, and in these constructions precisely the internal direction generators have zero image in U/torsion. Together with their negatives these determine H, hence d.
+
+## Exhaustive small-order comparison of the additive compiler
+
+For every skew connection set at odd n≤23, assemble its presentation with O(n²) pair sums, remove integer unit pivots, and take gcds of remaining entries and maximal minors. There were never more than two residual generator columns. Every resulting ker π was either trivial or Z, with the following counts of Z:
+```
+n       3  5  7  9 11 13 15 17 19 21 23
+rank 1  2  4  6 10 10 12 24 16 18 40 22
+```
+These match exactly the proved carousel-quotient family counts in every tested order, so no other set appears through 23. Not an all-order necessity theorem. The finite eliminations use only integer small matrices. Replay outline: choose one s from each ±pair, for each unordered pair add a relation when its sum belongs to S; otherwise store the first pair for that sum and compare every later one to it. Eliminate any unit pivot (row/column permutation); keep remaining generator labels s_j, since solving a unit relation expresses the removed symbol in these. For two residual columns, rank2 index is gcd of all 2-minors; in all such cases it is n. For rank1, torsion order g is gcd of all entries and primitive row (a,b)/gcd(a,b) generates torsion. Its order after π is n/gcd(n,(a s_1+b s_2)/gcd(a,b)); in every rank1 case that equals g, so no torsion lies in H1. One-column residual is either unrestricted (kernel Z) or gcd n (kernel zero).
+
+Three archive lenses: [winding-cocycle code](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/04-computation/beta1_cocycle_proof.py) keeps physical winding before summing overlaps; [Mersenne midpoint extender](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/tournament-mersenne-one-short-all-odd-extender-count-and-stuck-family.md) shows why residue labels must be preserved; [periodic clock off-grid phases](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/tournament-clock-periodic-dark-poles-repeated-off-grid-phase.md) separates exact cyclic lifts from bulk phase counts. Peer [cyclic critical group](https://github.com/eliottcassidy2000/each-problem/commit/9a2b3e868a5b270b1465a6e2ab8ebdc0441d05df) retains a named rotation that acts faithfully there; this H1 rotation instead acts trivially by the abelian-cover argument. The next challenge is all-order necessity, or a genuine non-carousel-quotient circulant with a nonzero H1.

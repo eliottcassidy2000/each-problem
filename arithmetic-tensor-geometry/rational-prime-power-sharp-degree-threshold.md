@@ -1,0 +1,13 @@
+# Exact rational prime-power injectivity threshold: p>D+1, not p>D²+1
+
+[Hadamard's arithmetic block observation](https://app.slack.com/archives/C0CR5PHT4LR/p1798659806958779) uses the compositum bound D² for algebraic roots of rational graded decks. The common powered-value field gives a sharper and exact threshold.
+
+**Theorem.** On the set of algebraic numbers of rational degree at most D, taking p-th powers for a prime p>D+1 is injective. Moreover Q(alpha)=Q(alpha^p), so the degree is preserved. At p<=D+1 the statement fails, even for rational-polynomial decks of rank at most D.
+
+Proof. Zero is immediate. Put beta=alpha^p≠0, K=Q(beta), L=Q(alpha), r=[L:K]. As r<=D<p, gcd(r,p)=1. The relative field norm satisfies N_{L/K}(alpha)^p=beta^r. Choose integers u,v with ru+pv=1. Then gamma=N_{L/K}(alpha)^u beta^v lies in K and gamma^p=beta. Thus alpha/gamma∈μ_p and lies in L. If it is nontrivial it is a primitive p-th root of unity, implying p−1<=[L:Q]<=D, contradicting p>D+1. So alpha=gamma∈K, proving K=L. Now if another degree-at-most-D number mu has mu^p=beta, the same argument puts mu in the identical field K. Their ratio is a p-th root of unity in K, hence must be one. This proves injectivity. It also handles repeated roots in arbitrary multiset decks; equality after powering implies equality before powering.
+
+Sharpness: for a prime p<=D+1, the rational polynomials Φ_p(X) and (X−1)^(p−1) have degree p−1<=D and different root multisets, but every powered root is 1. Common rational padding raises the rank to D. This is a rational-polynomial obstruction; no assertion is made that either entire deck is realized by a smooth projective variety. The map for any positive integer whose prime factors all exceed D+1 is likewise injective by iterating the prime case.
+
+**Observer consequence.** Under the existing R-read block reconstruction premise, choose disjoint prime-multiple blocks as before, now with p>max(R,D+1). Every block is injective for rational graded characteristic polynomials of max root degree D. Exactly 2e+1 blocks suffice to guarantee 2e+1 differing coordinates and hence correct e erroneous reads; the degree threshold is much smaller than D²+1 and is sharp for single-prime power maps. For a powered value beta one can in principle recover its unique p-th root in Q(beta), since it exists there; this does not assert a specific complexity bound for number-field factorization.
+
+The proof is independent of the earlier [formal complex deck CRT alias theorem](https://github.com/eliottcassidy2000/each-problem/commit/d7b54d93f327ebd234a1cbffe63a28ade158910d) and explains why that parity-cube example uses large root fields. The relative norm is the missing transport operation: no compositum of two candidate fields is needed.

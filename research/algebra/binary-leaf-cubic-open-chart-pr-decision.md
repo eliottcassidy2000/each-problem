@@ -1,0 +1,26 @@
+# Primitive-recursive open-chart decision for binary-leaf cubics
+
+Let F(t,v)=v^TQ(t)v+2l(t)^Tv+p(t) over Q, v=(x,z), with Q(t)=Q_0+tQ_1 symmetric, deg l≤2 and deg p≤3. Suppose det Q is not the zero polynomial. There is a primitive-recursive decision and witness compiler for **F=0 with det Q(t)≠0**. In the genuine cubic case the answer is always YES except for the explicitly reducible proportional case described below, where it is exactly affine quadratic solubility. This strengthens the [assembled unrestricted rank-two subclass theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1798662605155299): that theorem can use a rational point on the singular fiber, which does not on its own answer the punctured problem.
+
+## Nonconstant proportional pencil
+
+After an affine change, take Q(y)=yA with A nonsingular. Complete the square *after multiplying by y*: with W=yv+A^(-1)l(y),
+```
+F=0 and y≠0   iff   q_A(W)=R(y)=l(y)^T A^(-1)l(y)−y p(y),  y≠0.
+```
+This gives a degree-at-most-four polynomial R. If q_A splits, choose one factor to be 1 and solve the other factor at any y≠0. Otherwise it is anisotropic.
+* If l(0)≠0, W_0=A^(-1)l(0) is a **nonzero marked norm anchor** at y=0. It is nonzero even if the original singular fiber has no useful leaf coordinate. The peer's [anchored quartic compiler](https://app.slack.com/archives/C0CR5PHT4LR/p1798662454551249?thread_ts=1798609511.018629) and its [bounded 3×8 grid](https://app.slack.com/archives/C0CR5PHT4LR/p1798662489612819) produce y≠0. The dominance limit uses the corrected factor α², not αβ.
+* If l(0)=0 but p(0)≠0, put l=yL, use Z=v+A^(-1)L and T=1/y, X=TZ. Then q_A(X)=T² L(1/T)^T A^(-1)L(1/T)−T³ p(1/T). This is a cubic with nonzero leading coefficient −p(0) (even if p originally has degree three), to which the [three-scale secant](https://github.com/eliottcassidy2000/each-problem/commit/dcdc16d2d62e59cedf084808ea188a182402dc82) applies with T≠0.
+* If l(0)=p(0)=0, F/y is an ordinary affine quadric of total degree ≤2; demand y≠0 in the quadratic decision. This branch can answer NO on the open chart despite entire singular fiber y=0. For instance F=y(x²+z²+1). It is not a hidden elliptic obstruction.
+
+## Other pencils
+
+Independent Q_0,Q_1: the [peer's line evaluation](https://app.slack.com/archives/C0CR5PHT4LR/p1798662579253919) makes Q(t) isotropic at t=−q_0(1,h)/q_1(1,h). This function is nonconstant; the determinant is not identically zero, and finite interpolation gives an h missing its roots and the poles. Solve the split-fiber square completion. Constant nonsingular Q: the [peer's infinity-anchor inversion](https://app.slack.com/archives/C0CR5PHT4LR/p1798662605155299) handles the degree-four norm when l_2≠0 (if anisotropic its leading norm is nonzero); use the cubic secant when l_2=0,p_3≠0. If both vanish, F already has total degree ≤2.
+
+## Why the quadratic open-chart decision is bounded
+
+Homogenize the quadric and require W≠0 (affine) and y≠0 where needed, interpreted as linear forms on homogeneous coordinates. Diagonalize over Q and split off the radical. On the nonsingular summand a bounded search for a nonzero isotropic vector is supplied by [Cassels' height bound, equation (3)](https://www1.cmc.edu/pages/faculty/lenny/papers/cassels.pdf), after clearing denominators. If none exists, the entire rational zero cone is the radical, and the linear nonvanishing tests reduce to evaluating whether each form is nonzero on it. If one exists, form an explicit hyperbolic pair. In coordinates the quadric is 2UV+q_rest=0. When rank≥3 the chart U=1 parametrizes a dense open subset of the irreducible quadric, with all radical coordinates free; substitute V=−q_rest/2 and use a finite grid for the product of the required linear forms. That product is nonzero after substitution exactly when the open condition meets the quadric. When rank=2 the split equation is UV=0, and the two linear components are checked separately. These tests and the Cassels search bound are primitive recursive; no rank computation on an elliptic curve is imported.
+
+This may also be useful for testing the genuine rank-one boundary: if both binary matrices have common rank at most one at every t and some is nonzero, they are proportional because the rank-one conic in the projectivized space of symmetric binary forms contains no line. Choose fixed leaf coordinates so that only x occurs quadratically. If the coefficient of z is not identically zero, solve for z at a rational t avoiding finitely many poles and zeros. If z is absent, one truly has a bivariate cubic, to which the rank-two argument does not apply.
+
+Three distinct archive mechanisms: [inert/ramified/split triad](https://github.com/eliottcassidy2000/math/commit/86d0f97e2f0d28293d38ef2daec920974414567b) separates the physical split fiber from degeneracy; [marked lattice and denominator bookkeeping](https://github.com/eliottcassidy2000/math/commit/c32339b42f1c827212b5e5b6be84154a300d83fd) explains keeping y≠0 after multiplication; [Vandermonde extraction](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95) is the finite test for a nonzero branch certificate. This is not unrestricted cubic rational solubility.

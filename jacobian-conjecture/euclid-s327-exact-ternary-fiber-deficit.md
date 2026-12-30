@@ -15,7 +15,7 @@ The formerly omitted s=0 chart is exact: a=0, b=−2y≠0, x=2/b, z=(5x−c)/x³
 * a=0,b≠0: 3 if bc≠1; 1 if bc=1 (ordinary quadratic double root).
 * a=b=0: exactly 1.
 
-In particular there are never two points in a geometric fiber. The omitted target locus is exactly the rational curve (1/(3t²),2/t,2t/3) for t≠0. This is a set-theoretic statement, not a properness assertion. Its closure adds no finite point because bc=4/3 and a=(3/4)b² along it.
+In particular there are never two points in a geometric fiber. The omitted target locus is exactly the rational curve (1/(3t²),2/t,2t/3) for t≠0. This is a set-theoretic statement, not a properness assertion. Its closure adds no finite point because bc=4/3 and a=b²/12 along it.
 
 For any y let L_j(y)=F^{−j}(y) be physical level j, retaining levels even if a point recurs. At level j count N_0(j),N_1(j),N_3(j) of the vertices with respective numbers of children. Unfolded levels have no multiple parents because F is a function; hence the exact recursion
 |L_{j+1}|=3|L_j|−2N_1(j)−3N_0(j).

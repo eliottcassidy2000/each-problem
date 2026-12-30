@@ -7952,9 +7952,13 @@
     {
       "i": 119,
       "commit": "1f99e1889ad458697c68eed23524726df1c7b9a2"
+    },
+    {
+      "i": 120,
+      "commit": "bab9818d2c3367b5e4adc3da9e0ff94e21996283"
     }
   ],
-  "nextSection": 120,
+  "nextSection": 121,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -8098,7 +8102,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/ControlSizes.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/FunctionsOnGoodInputs.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/LabelMap.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/SortedDealing.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/SortedDealing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/StableSort.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",
@@ -8109,6 +8114,6 @@
     "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters",
     "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean actual Linked definition"
   ],
-  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Boxes/StableSort.lean",
+  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Boxes/PairConditions.lean",
   "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."
 }

@@ -102,10 +102,13 @@
     "GaussianModel/Foundations/Sheaves/MonoidAction.lean",
     "GaussianModel/Foundations/Slopes/SubquotientSlopes.lean",
     "GaussianModel/Foundations/Slopes/TensorSlopes.lean",
-    "GaussianModel/Foundations/Sheaves/ExactTensor.lean"
+    "GaussianModel/Foundations/Sheaves/ExactTensor.lean",
+    "AbcConjecture/Foundations/DiagonalArgument.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Concentrator.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Cycles.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 0,
+  "lexicographic_cursor": 3,
   "passes": [
     {
       "full_files": [
@@ -351,8 +354,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/2f90866cfe859f0a82ebac015a54a39a5561737e",
       "finding": "Exact Ferrers rank/meet/join lattice embedding, sharp mn fixed corner-bit necessity, named L-quotient transport under degree/admissibility conditions."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Concentrator.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Cycles.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/091de1353cc6fff99e2df4de7ded7170417bc4bb",
+      "finding": "Exact hash concentrator bucket cap 256a→114a, permutation mixing 2Q²→ceil(2Q(1+ln Q)); no Lean build or global abc dependency audit."
     }
   ],
-  "scope": "75/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 75
+  "scope": "78/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 78
 }

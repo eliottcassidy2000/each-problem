@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2741,
-  "next_id": "klein:2026-07-01:S74",
+  "next_index": 2742,
+  "next_id": "klein:2026-07-01:S75",
   "completed": [
     {
       "index": 2283,
@@ -8390,6 +8390,14 @@
       "output": "lonely-runner/erdos-02740-klein-s73-farey-alternation-upper-tail.md",
       "commit": "b66305d8c3016485f11592ed8ae243346de8c0c4",
       "proof": "All-multiplier exact Farey upper-tail measure above 1/n; unique reflected maxima and two binding speeds; full-period correction, restricted covering minimum and 3420 exact interval replays."
+    },
+    {
+      "index": 2741,
+      "id": "klein:2026-07-01:S74",
+      "source": "9b24bd0945b2bfc2bf22c4856f18e13b731aaf15",
+      "output": "tournament-metagraph/erdos-02741-klein-s74-even-graph-covering-rank-all-orders.md",
+      "commit": "466e924aa2a66c23cdf64f590833c54f3dd19c01",
+      "proof": "Exact all-order rho_E for arbitrary spanning tree: full for odd n and one less for even n; corrected path-normalized tournament cube and exact n<=7 covering/rainbow witnesses."
     }
   ],
   "broad_additional": {

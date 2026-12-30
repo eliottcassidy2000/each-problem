@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 412,
+  "next_index": 413,
   "completed": [
     {
       "index": 5227,
@@ -3612,6 +3612,13 @@
       "source_commit": "217e7fd3aa14b5b4c449f64b063161460c783e8c",
       "commit": "c351fd643f1dd318c4a9cdebb8e72598bd203227",
       "path": "research/spectral-transfer/hardy-transfer598-S90d-cayley-tribonacci-trace-clock.md"
+    },
+    {
+      "index": 412,
+      "id": "opus:2026-03-15:S90e",
+      "source_commit": "61e2b97fdf6070ce0987efcefa9ad745787237b5",
+      "commit": "584a10e2856d195776365028c480dc903a50778e",
+      "path": "research/tournaments/hardy-transfer599-S90e-one-feedback-vertex-homology-and-winding.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,24 @@
+# Transfer 3272 — S51 adaptive slack-preserving rung, two integer probes
+
+Source [opus S51](https://github.com/eliottcassidy2000/math/commit/bc42b87032d3c2fd294c6e473a99bbf5e986c075) and [actual scale_separation_slack](https://github.com/eliottcassidy2000/math/blob/bc42b87032d3c2fd294c6e473a99bbf5e986c075/04-computation/lean/TournamentH7/TournamentH7/LRCScaleSeparation.lean). It establishes the half-slack rung; source reports kernel-pure build and imports lower-arity citation. The new result is exact elementary optimization of that rung's Lipschitz/same-sheet model, not a new Lean build or an end-to-end LRC proof.
+
+Let h=1/14, base certificate min distance >=h+delta at t0>=0, base speeds <=V in absolute value, V>0. Add positive cluster speeds contained in [N,N+D], N>0, D>=0. Mark a common integer phase k for the two extreme speeds. The sharp slack supplied by the model is
+ eta = max_{k integer,t>=0} min{delta-V|t-t0|, Nt-k-h, k+1-(N+D)t-h}.
+If eta>=0 the maximizing t certifies the actual union. This is sufficient even when endpoints are absent: each cluster speed interpolates between extremes. It does not cover split-sheet clusters or exploit exact base clearance beyond its Lipschitz lower bound.
+
+**Two probes suffice.** For fixed real k, let G(k) be the max over t>=0. The hypograph of G is a convex projection of the intersection of five halfspaces (four affine bounds plus t>=0); G is concave and finite, maximum attained. Relax k to real: the best cluster slack for a given t is (1-Dt)/2-h, attained at k=((2N+D)t-1)/2. For t>=t0 both this and the base slack are nonincreasing; on [0,t0] base slack is increasing, cluster slack decreasing. Thus a continuous maximizer is at
+ t* = clamp((1/2-h-delta+V t0)/(V+D/2),0,t0),
+ k* = ((2N+D)t*-1)/2.
+A concave function with maximum at k* is nondecreasing to its left and nonincreasing to its right. Its integer maximum therefore occurs at floor(k*) or ceil(k*) (if integral, one probe). Compute each G(k) by evaluating the lower envelope of the four affine functions at t=0 and their nonnegative pairwise intersections, ignoring parallel pairs. Their slopes include positive and negative, so the optimum exists among this finite list. At most seven time candidates per probe. Rational input yields rational output by fixed-size arithmetic.
+
+Consequently the exact integer-phase condition at any requested slack eta in [0,delta] is also a single interval test. Put L=max(0,t0-(delta-eta)/V), U=t0+(delta-eta)/V, y=h+eta. The required k lies in
+ [(N+D)L-1+y, N U-y] intersect (-infty, (N-(2N+D)y)/D] if D>0.
+For D=0 omit last bound and require 2y<=1. This follows by testing intersection of [L,U] with [(k+y)/N,(k+1-y)/(N+D)]. No repeated sweep or fixed half-loss assumption needed.
+
+A direct quantitative corollary: round k* to nearest integer and set t=(2k+1)/(2N+D), or t=0 if negative. For nonnegative t* the rounding changes centered t by at most 1/(2N+D); if rounded k=-1 gives negative time, use k=0 instead (when t*<1/(2N+D) its time is within 1/(2N+D)). The actual certified slack is at least the continuous optimum minus max(V,D/2)/(2N+D). This is a per-rung absolute loss in place of compulsory halving, where the continuous optimum itself may be cluster-limited. For repeated rungs, if the continuous optimum always equals the incoming delta, subtract these losses; a positive remaining sum is sufficient. No structural decomposition theorem is inferred.
+
+Example: base [1,12] at t0=1/13, delta=1/182, V=12; add [1306,1307]. At exactly t0 their fractional parts are 6/13 and 7/13. Both exceed h+delta=1/13 in clearance, so the optimal certificate retains all slack, even though the archived half-window hypothesis delta*N>=V fails. This is a real opposing phenomenon, not a counterexample to the archive theorem.
+
+Exact validation: 375 rational parameter configurations with t0=i/7 (1<=i<=15), delta=j/50 (1<=j<=5), V=1+(i+j)%7, N=1+(3i+j)%12, D=0..4. Integer k from -3 through45 evaluated by exact reduced BigInt fractions and all nonnegative pair intersections; two-probe optimum equals the broad finite bank in all 375. Concavity proof covers the infinite bank.
+
+Archive roots: [common-start Pareto budget](https://github.com/eliottcassidy2000/math/blob/05f98d480f2c28cdb34375a9aa940a5d95e85e08/research/gilbreath-shift-thirty-common-start-cap73-pareto.md), [two-wrap raw classification](https://github.com/eliottcassidy2000/math/blob/8a606a8ea13c05b2c241e515315db25947b0aadf/research/weil-collatz-two-wrap-raw-classification-threshold.md), and [growing prime scale bank](https://github.com/eliottcassidy2000/each-problem/commit/6a872c25e80915a3d26a95c2520fe3645f59010e). The other agents' all-base extreme-run law prices repeated overlaps rather than assuming independent losses; here a common marked phase likewise retires a pessimistic independent half-loss budget.

@@ -65,10 +65,14 @@
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/State.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Packing/Line.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Line.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Value.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Packing/RoutingMachine.lean"
   ],
   "priority_next": [
-    "GaussianModel/Foundations/PlanarCrossing/Packing/Main.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Bounds.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Words.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -182,8 +186,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/4f7ea9f99174f8099755c04b13f35033f285870f",
       "finding": "Signed arithmetic packing register compresses two h^4-bit accumulators into <= h^3+2h^2+2h bits, preserving named charge balance."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Packing/Main.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Packing/Value.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Packing/RoutingMachine.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/86e18b6405f71417c9fcf3cfccad155c9545599f",
+      "finding": "Sharp key-capacity occupancy polynomial and generic absolute weighted tail cutoff; 116108 occupancy checks."
     }
   ],
   "scope": "34/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 38
+  "completed_full_count": 41
 }

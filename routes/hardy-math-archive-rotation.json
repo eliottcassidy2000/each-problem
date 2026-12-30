@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 471,
+  "next_index": 472,
   "completed": [
     {
       "index": 5227,
@@ -4023,6 +4023,13 @@
       "source_commit": "1b1f6e0f671139e00f813c8c470bf18cbc84d0e2",
       "commit": "3abfde60f551a9ee3116a3f98bc3a2a3afe314fc",
       "path": "tournaments/hardy-math-lap-657-s116n7-fano-cuboid-four-sheet-obstruction.md"
+    },
+    {
+      "index": 471,
+      "id": "kind-pasteur:2026-03-16:S116n8",
+      "source_commit": "e9a82f3546f790f3326aca4565f1d841b69c17a9",
+      "commit": "a57ff0542725665e63d88056232f6da98eb1a69a",
+      "path": "tournaments/hardy-math-lap-658-s116n8-hamilton-simplex-marked-link.md"
     }
   ],
   "initial_manifest": {

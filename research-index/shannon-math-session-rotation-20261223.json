@@ -4304,10 +4304,18 @@
       "output": "chan-pak/shannon-s071c-sharp-two-evaluation-collision-nine.md",
       "commit": "205c3397fa70fe14a4308cd612a470faef25688f",
       "proof": "first order-nine score-preserving strong pair with primitive difference z(z−2)(z−3); exact independent path/pack replay."
+    },
+    {
+      "index": 230,
+      "raw_index": 231,
+      "id": "kind-pasteur:2026-03-14:S63",
+      "output": "chan-pak/shannon-s063-universal-modular-one-apex-reset.md",
+      "commit": "3e283caa935691041963fdb0dd7c982cf7561c2f",
+      "proof": "Strong one-apex all-modulus and every sufficiently large order residue surjectivity; 60099 exact modular resets."
     }
   ],
-  "next_index": 230,
-  "next_id": "kind-pasteur:2026-03-14:S63",
+  "next_index": 231,
+  "next_id": "kind-pasteur:2026-03-14:S64",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4336,6 +4344,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 231,
+  "raw_next_index": 232,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

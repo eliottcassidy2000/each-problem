@@ -1,0 +1,26 @@
+# S616b: equal partition functions at every cutoff, unequal ordinal ranks
+
+Source: [S616b boundary partition recursion](https://github.com/eliottcassidy2000/math/commit/3ce7367831b6b03f4520e9b5be9814f9ca40b1b4). Its source is [Hamkins's MathOverflow infinite-Go construction and update](https://mathoverflow.net/questions/299491/is-there-a-position-in-infinite-go-for-which-the-life-of-a-particular-stone-has/299504#299504), checked directly: serial choices of arbitrary finite ladder lengths give the ordinal ωn. The result below is on well-founded abstract rooted play trees; it does not claim that every construction is realized in literal Go.
+
+## Exact loss of ordinal information
+
+Fix r≥1 named fuel coordinates, and an ordered composition r=s_1+...+s_g into positive block sizes. The adversarial player announces the s_i nonnegative integers k_j in block i in one move (the choice ranges over all tuples). After announcement there is a forced chain of ∑_{j in block i}k_j+s_i−1 transitions, followed by the next block's announcement or a terminal leaf. So every complete play lasts exactly r+∑k_j transitions, with a bijection from all complete plays to all named tuples of r nonnegative integers. Every play is finite; the tree is well-founded because each actual chosen finite chain terminates and the number of announcements is finite.
+
+Truncate every k_j to 0,...,K. The entire ordinary length partition function is q^r(1+q+...+q^K)^r for every composition. More strongly the mark-weighted function is
+q^r ∏_{j=1}^r ∑_{k=0}^K (q x_j)^k.
+The equality holds coefficient by coefficient for every K, even with different cutoffs per coordinate. Every named completed tape has the same length in every composition. The maximum finite play length is r(K+1), so even the exact finite root rank agrees. Without the fixed announcement overhead q^r these are precisely the geometric packets archived in S616b.
+
+Yet the untruncated ordinal root rank (terminal=0; rank(node)=sup(rank(child)+1)) is ωg. Induct backwards on remaining blocks. With b blocks left, the announced tuple leads to a forced chain of finite length L to the stage with b−1 remaining. Its child rank is ω(b−1)+L. The announcement supremum over unbounded L is ω(b−1)+ω=ωb. Terminal case is 0. Thus for fixed r and the same full collection of cutoff partition functions, the r different values ω,ω·2,...,ω·r occur within this construction. In particular serial and simultaneous announcements have identical complete-tape data but ranks ωr and ω respectively. All ranks are ordinals ω·g, not g·ω.
+
+There are 2^(r−1) distinct contiguous block compositions (a cut/no-cut bit at every adjacency); binomial(r−1,g−1) share root rank ωg. A fixed encoding of the full announcement schedule requires at least r−1 bits and these cut bits achieve it. To determine *just the root ordinal* requires ceil(log2 r) bits in the worst case, once r is known. Keeping the entire multivariate partition polynomial, including every truncation, gives none of these schedule distinctions. The cut bits are a literal boundary observer, not numerical information about tape weights.
+
+At a nonannouncement internal node the rank is ω times the number of still-unannounced blocks plus the number of remaining forced moves. This identifies precisely where future unbounded choice remains. The cusp/pole order of (1−q)^(-r) measures independent numerical coordinates, not the number of serial stages. The archived identification is valid only when the serial boundary schedule has been supplied separately. It is not a contradiction to the construction in Go.
+
+## Connections
+
+* [S616 two-mode recursion](https://github.com/eliottcassidy2000/math/commit/5465c58ed70893e24bd4cc6b9d25ea1bda319908): an ordinal measure certifies a proof only when actual dependency arrows decrease it; forward recurrence and scalar residue clock do not do so.
+* [HYP-1881 LRC first-doubling seam](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/hypotheses/HYP-1881-lrc-column-row-recursion.md): its ordered column and row moves distinguish a schedule from the same total collection of coordinates.
+* [HYP-2167 carry-fiber conservativity](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/hypotheses/HYP-2167-lrc-n14-carry-fiber-conservativity.md): a static residue register fails to remember the physical carry marking. The new theorem is a distinct exact schedule version.
+* [Gauss's key-conditioned stable tag bound](https://github.com/eliottcassidy2000/each-problem/commit/bab9818d2c3367b5e4adc3da9e0ff94e21996283): the key partition is supplied as prerequisite; similarly the boundary partition is not encoded for free by the counts.
+
+The rooted transition trees at finite cutoff themselves are not asserted isomorphic. Indeed the trees retain actual announcement timing, and their compatible infinite union determines the ordinal rank. The loss is specifically in passing from that tree to completed paths, however fully those paths are marked by fuel values and lengths. This distinction prevents incorrectly interpreting a partition-function pole order, a finite Collatz cylinder total, or a tournament aggregate as a termination theorem.

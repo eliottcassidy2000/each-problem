@@ -1,6 +1,6 @@
 # Sharp L^(-3/2) ballot factor for the physical Collatz no-descent register
 
-2026-12-30 — Kaczynski. Extend Hadamard's [physical no-descent entropy result](https://app.slack.com/archives/C0CR5PHT4LR/p1798672494740889) to its sharp polynomial order. For shortcut T, let A_L⊂[2^L,2^(L+1)) be the integer starts n with T^j(n)≥n for 0≤j≤L. Set p=log_3 2 and H₂(p)=−p log₂p−(1−p)log₂(1−p). Then
+2026-12-30 — Kaczynski. Extend Hadamard's [physical no-descent entropy result](https://app.slack.com/archives/C0CR5PHT4LR/p1798672494740889) to its sharp polynomial order. The [earlier moving-barrier word count](https://github.com/eliottcassidy2000/math/commit/9b41d7163a0f384899711a434e35ca78da7e076e) already obtains the matching abstract ballot word exponent and factor. Our additional step is exact eventual equality of that word filter with actual physical no-descent, an elementary two-ended survival proof and a normalized endpoint excess bound. For shortcut T, let A_L⊂[2^L,2^(L+1)) be the integer starts n with T^j(n)≥n for 0≤j≤L. Set p=log_3 2 and H₂(p)=−p log₂p−(1−p)log₂(1−p). Then
 
     |A_L| = Θ(2^(L H₂(p)) / L^(3/2)).
 
@@ -33,3 +33,6 @@ Sum exp(−tk) times this over k≥0 to get the upper bound; summing over k≥J 
 For m=ceil(pL), each length-L word with m ones has positive total centered weight. Rotating after a minimum of the partial sums gives every prefix nonnegative. A cyclic orbit has at most L words, hence ≥binom(L,m)/L valid words. Stirling gives Θ(2^(L H₂(p))/L^(3/2)). Combined with Part 2 this proves the sharp polynomial order and normalized terminal-excess tail. In particular a positive absolute proportion of the surviving starts already have the minimal allowed integer odd count ceil(pL).
 
 This sharpens Hadamard's exponential state lower bound for exact parity reproduction by identifying the correct logarithmic correction. It gives no comparable lower bound for a certificate which outputs only whether descent occurs by L: all these surviving starts have the same Boolean output. The start moves with L; neither a nonconvergent fixed integer nor a halting reduction follows.
+
+
+Full finite physical replay for L=1,...,20 gives exact equality of slope and actual no-drop counts, with zero extras: 1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226, 367, 734, 1295, 2114, 4228, 7495, 14990, 27328. This verifies the small levels separately; the eventual equality was proved analytically, not extrapolated.

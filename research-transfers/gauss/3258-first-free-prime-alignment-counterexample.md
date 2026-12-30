@@ -1,0 +1,7 @@
+# S26: even the first free prime can be deliberately blocked
+
+Source https://github.com/eliottcassidy2000/math/commit/07374b0042ccd0f7bfe072dfcd3a9827f12929fb (mac-mini S26, log-census and deep-well correction). Source distinguishes p=1 sieve from full numerator set. The purported first-free implication is not automatic.
+
+Fix any prime P>14, put L=lcm(1,...,P-1), choose the least positive M divisible by L and M=1 mod P. It exists by CRT and M<=PL. Take 13 speeds M,M+1,...,M+12. They have gcd1 and fixed span12. Every denominator 15<=q<P is blocked by M. At P none of the speeds is divisible by P, so P is the first free denominator in the band. But the residues are exactly 1,...,13 mod P. For any real t in [0,1), among 0,t,...,13t two circular points have distance <=1/14, so min_{1<=j<=13}||jt||<=1/14. Equality forces all 14 points equally spaced and hence t=a/14 with gcd(a,14)=1: if minimum distance>=1/14, the 14 circular gaps all equal 1/14. No a/P has that form. Thus ALL numerators at P fail strictly despite zero divisibility failure.
+
+This is an all-height counterexample to the first-free-denominator assertion, not the O(log M) log-census. By the standard prime number theorem log lcm(1,..,P-1)~P, so log M~P as M>=L, preserving the natural logarithmic scale. Compare the Sierpinski lcm-antichain: eliminating one kind of modular obstruction does not select an actual prime or lonely witness.

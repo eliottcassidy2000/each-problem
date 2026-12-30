@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2760,
-  "next_id": "klein:2026-07-01:S93",
+  "next_index": 2761,
+  "next_id": "mac-mini:2026-07-01:S46",
   "completed": [
     {
       "index": 2283,
@@ -8542,6 +8542,14 @@
       "output": "lonely-runner-conjecture/erdos-archive-0477-klein-s92-phased-defect-budget.md",
       "commit": "3ba07b3ba63a45355dcedef7f1ef43b4dbdffee0",
       "proof": "Exact arbitrary-phase arithmetic crossing periods g/(u+v) and g/(v-u), deterministic total derivative variation bound, exact exposed-boundary expected absolute and signed variation under independent phases."
+    },
+    {
+      "index": 2760,
+      "id": "klein:2026-07-01:S93",
+      "source": "8a44006688413529746398fb75ff9608c7e51fc2",
+      "output": "lonely-runner-conjecture/erdos-archive-0478-klein-s93-helly-determinant-lattice.md",
+      "commit": "a7cd650773b87aa2a2482c9c705c5c4b1f77f7b0",
+      "proof": "Helly centers biject to primitive rank-two determinant lattice; exact weighted triple measure and first shortest nonzero norm; one-congruence AP summation; 5700 exact tests."
     }
   ],
   "broad_additional": {

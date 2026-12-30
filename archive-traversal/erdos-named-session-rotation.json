@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2814,
-  "next_id": "opus:2026-07-01:S32",
+  "next_index": 2815,
+  "next_id": "opus:2026-07-01:S33",
   "completed": [
     {
       "index": 2283,
@@ -9141,6 +9141,19 @@
         "3c00699dbc04b972ad53675e7012f2eebee42b3e",
         "266c6424f3aa3af9517806ad173c270f656f5a80",
         "825005e9e907422650762790803719fbdae2e63e"
+      ]
+    },
+    {
+      "index": 2814,
+      "id": "opus:2026-07-01:S32",
+      "source": "03bf98b9394e728ac73f07132e1b0b99375956c8",
+      "commit": "11a852737c7d8a55f786580486ac30270a9ddcb1",
+      "output": "lonely-runner/erdos-named-02814-s32-cluster-freeze-linear-rate.md",
+      "proof": "linear 1/N freeze, exact seven-cluster zero set, 15730 compact marked integrals and N>=1826 finite tail",
+      "support": [
+        "3d2aba0e686e21f6432383a55c7b82fe30151773",
+        "eccd4d8585ed9f42123d3b2426af1a4fbc0f14d4",
+        "a3b889ad242578e51870dc6ba757477d54ee5ce6"
       ]
     }
   ],

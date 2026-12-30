@@ -55,7 +55,21 @@ for(let n=3;n<=30;n++){
     if(b[v]!==a[v])throw Error("inverse");
   }
 }
-console.log({checks})
+let primeChecks=0;
+for(let n=3;n<=30;n++){
+  let psi=Array(501).fill(0);psi[1]=1;
+  for(let k=2;k<=500;k++)for(let d=2;d<=k;d++)if(k%d===0)psi[k]-=chi(n,d)*psi[k/d];
+  for(let p=2;p<=500;p++){
+    let prime=true;for(let j=2;j*j<=p;j++)if(p%j===0){prime=false;break}
+    if(!prime)continue;let seen=false;
+    for(let x=p;x<=500;x*=p){let v=chi(n,x),want=!seen&&v?-v:0;
+      if(psi[x]!==want)throw Error("prime power");if(v)seen=true;primeChecks++}
+  }
+  if(n===14&&psi[15]!==-1)throw Error("mixed")
+}
+console.log({checks,primeChecks})
 ```
+
+179,200 literal endpoint comparisons and 3,192 prime-power inverse checks passed.
 
 Scope: the integral aggregate coverage matrix is full rank at all n, distinct from the physical-interval protection rank and its peel core. The recovery argument does not rely on a finite grid approximation or a root-of-unity Fourier inference.

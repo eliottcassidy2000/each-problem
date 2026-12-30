@@ -70,3 +70,5 @@ for(let mask=0;mask<512;mask++){
 console.log({counts,maxB,maxAt,fast,zero});
 
 ```
+
+Independent Erdős review: two separate exact two-pointer replays of all 655,392 nodes confirmed all depth counts, maxB=[55,108,146,105], maxAt=(19,[]),(409,[12]),(409,[6,36]),(409,[6,18,24]), fast489081 (483917 B≤last plus5164 all candidates already fixed), four tight leaves and absence of empty or isolated internal states. The exact arithmetic comparison bounds used literal denominator ≤2044, fourth power below 2^53; floor inequalities checked at every node. Canonical tight time deck {1,3,5,9,11,13}/14; doubles have twelve points {1,3,5,9,11,13,15,17,19,23,25,27}/28. All strictness/analytic tail arguments independently checked. This is a fully reviewed unbounded four-arbitrary-extra sector.

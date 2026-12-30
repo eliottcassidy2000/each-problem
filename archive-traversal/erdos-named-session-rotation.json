@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2773,
-  "next_id": "mac-mini:2026-07-01:S87",
+  "next_index": 2774,
+  "next_id": "mac-mini:2026-07-01:S88",
   "completed": [
     {
       "index": 2283,
@@ -8686,6 +8686,14 @@
       "output": "tournament-structure/erdos-named-02772-s86-first-cospectral-grid-H-score-collision-order-nine.md",
       "commit": "1b904331e0a0cf762fd54998b16be224f05421a0",
       "proof": "First full self-converse cospectral grid-H-score collision at order 9; vertex deletion Hamilton deck separates; complete replay."
+    },
+    {
+      "index": 2773,
+      "id": "mac-mini:2026-07-01:S87",
+      "source": "084f5dd7edc3453040a332605d671e92c52c63b6",
+      "output": "lonely-runner/erdos-named-02773-s87-exact-covering-histogram-gram-spectral-separator.md",
+      "commit": "621d600f5fd557ae087a8a4480371b096092bdc9",
+      "proof": "Exact four-speed covering-divisor profile, clearance and danger-count histogram twins with Gram square-trace gap 2/225; infinite primitive lift at fixed threshold."
     }
   ],
   "broad_additional": {

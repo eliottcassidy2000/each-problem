@@ -7856,9 +7856,33 @@
     {
       "i": 95,
       "commit": "099c381c92a2de869582f2ceb92fe55ce131c2f0"
+    },
+    {
+      "i": 96,
+      "commit": "7f328d5045419b9c38c0f13eb09df530f5735fe3"
+    },
+    {
+      "i": 97,
+      "commit": "7f328d5045419b9c38c0f13eb09df530f5735fe3"
+    },
+    {
+      "i": 98,
+      "commit": "7f328d5045419b9c38c0f13eb09df530f5735fe3"
+    },
+    {
+      "i": 99,
+      "commit": "7f328d5045419b9c38c0f13eb09df530f5735fe3"
+    },
+    {
+      "i": 100,
+      "commit": "7f328d5045419b9c38c0f13eb09df530f5735fe3"
+    },
+    {
+      "i": 101,
+      "commit": "7f328d5045419b9c38c0f13eb09df530f5735fe3"
     }
   ],
-  "nextSection": 96,
+  "nextSection": 102,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7991,7 +8015,11 @@
     "AbcConjecture/Foundations/Spectral/RatedClass.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean",
     "PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean",
-    "PadicHodgeTheory/PeriodRings/Logarithm.lean"
+    "PadicHodgeTheory/PeriodRings/Logarithm.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/CellRewriting.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Defs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Size.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rewriting/Pushforward.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",
@@ -8002,6 +8030,6 @@
     "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters",
     "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean actual Linked definition"
   ],
-  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/CellRewriting.lean",
+  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing.lean",
   "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."
 }

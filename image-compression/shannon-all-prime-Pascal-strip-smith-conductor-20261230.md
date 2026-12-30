@@ -1,0 +1,29 @@
+# All-prime Pascal strip period and Smith law
+
+This generalizes the proved [dyadic conductor recursion](https://github.com/eliottcassidy2000/each-problem/commit/bde6bd906120fcc6753e635ef0e5d1a36aca64) and the peer [small-width all-prime law](https://github.com/eliottcassidy2000/each-problem/commit/fe2316cd5c07b3a58646c3b72d8c12132fbce464).
+
+For any prime p, n≥2, T=I−S on n sites over Z/p^b, write m=n−1, g_k=((1−X)^(p^k)−1)/X. If E_k(m) denotes the m Smith valuations of g_k multiplication on the m-truncation, then Fix(T^(p^k))=p^{b+Σ min(b,e)}. The exact period distribution follows by subtracting consecutive fixed counts (the order is a p-power by triangularity). At k=0, the fixed count is p^b.
+
+**All-prime closed recursion.** Put c=p^{k−1}−1 and d=(p−1)p^{k−1}.
+- k=1: the p−1 nearly equal integers summing m, drop zeros and pad to m.
+- k≥2, m<c: add one to all m entries of E_(k−1)(m).
+- k≥2, m≥c: take the previous positive list padded with zeros to c entries, add one to those entries, and append the d nearly equal integers summing m−c. Drop zeros, pad to length m.
+
+Proof. Work over R=Z_p, passage to the companion quotient L_k=R[X]/g_k gives the same positive Smith list for X^m. At k=1 the quotient is an Eisenstein DVR with uniformizer X, degree p−1; multiplication by X^m has balanced valuations because p is a unit times X^(p−1). For k>1 put A=L_(k−1), B=R[X]/Φ_(p^k)(1−X), C=F_p[X]/X^c. The two factors are coprime over Q_p and monic up to sign, and their common quotient is A/pA since Φ_(p^k)(1−X)≡p modulo g_(k−1). On B the valuation of g_(k−1) is p^(k−1)−1=c, since ζ_(p^k) raised to p^(k−1) is a primitive pth root. Thus B is an Eisenstein DVR with uniformizer X, p=unit·X^d, and L_k=A×_C B. Also U=X^d/p is integral in A and its mod-p image lies in the ideal (X) of C: the Eisenstein polynomial has all lower coefficients divisible by p, constant p and leading unit, and is equal to p in A. This is the only local property of U needed. For m<c the new factor divided by p is a unit on the m-truncation, proving the small branch.
+
+For m≥c count the kernel of X^m modulo p^r L_k, r≥1, by Haar probability of X^m(a,b)∈p^r L_k in the fiber product, times p^{r(c+d)}. Let e_i be the c valuations on A, including zero ones. There are three cases (the uniform input common residue in C has c base-p digits).
+1. dr≤m: both output coordinates divided by p^r are integral. Their difference in C is X^{m−dr} times a unit on the common input because U^r is divisible by X and X^d/p in B is a unit. The loss in digits is max(0,c−(m−dr)), exactly that of the proposed new d-list; all inherited e_i+1≥r.
+2. dr−m≥c: b∈X^{dr−m}B and a∈pA. Writing a=pa' leaves X^m a'∈p^{r−1} A. The divided B output has uniform C residue and must match the divided A output. Accounting for the input zero common residue and output equality, the conditional probability in L_k is p^{−c−(dr−m)} times the probability of that A constraint. The log kernel count is m+Σmin(r−1,e_i), exactly the stated list's sum of truncated valuations.
+3. 0<dr−m<c: put m=qd+s,r=q+1, with 0<s<d; then d−s<c. Write b=X^{d−s}v, a=X^{d−s}v+pa' using a polynomial lift of v. Divided A output is U^{q+1}v+U^q X^s a', while B output is (X^d/p)^{q+1}v. Reducing equality mod X^{c−(d−s)} in C kills the second A term and leaves a unit times v. Hence v≡0 mod that power, and both input images in C are zero. For a∈pA the A output now lies in X^{c−(d−s)}C, because X^m/p^q=U^q X^s and s≥c−(d−s). B output ranges uniformly over the same ideal, of dimension d−s. Hence loss is c+d−s. The log kernel count is r(c+d)−(c+d−s), exactly the proposed list, since all e_i+1≥q+1 and the appended exponents are ≤q.
+
+These formulas for all r determine the Smith valuations and prove the all-prime result. In particular it works across the ramified p-primary cyclotomic conductor, not merely over Q_p or within a small-width window. The same argument works at p=2, recovering the previous theorem. This is a finite linear-strip clock, not a theorem about actual prime-adjacency absolute differences or deterministic Collatz.
+
+## Exact replay
+
+480 controls p∈{2,3,5,7}, k=1..4, m=1..30 by independent modular p-adic elimination and the formula. No truncation ambiguity in this bank.
+```js
+function recp(p,k,m){if(!m)return [];let d=(p-1)*p**(k-1),c=p**(k-1)-1;if(k===1){let a=Math.floor(m/d),r=m%d,v=[...Array(d-r).fill(a),...Array(r).fill(a+1)].filter(x=>x);while(v.length<m)v.unshift(0);return v}if(m<c)return recp(p,k-1,m).map(x=>x+1);let a=recp(p,k-1,m).filter(x=>x);while(a.length<c)a.unshift(0);a=a.map(x=>x+1);let q=Math.floor((m-c)/d),r=(m-c)%d;let arr=[...a,...Array(d-r).fill(q),...Array(r).fill(q+1)].filter(x=>x);while(arr.length<m)arr.unshift(0);return arr.sort((a,b)=>a-b)}
+function smithp(p,k,m){let P=BigInt(p),Q=P**100n,mod=x=>(x%Q+Q)%Q,r=p**k,t=1n,c=[];for(let j=1;j<=Math.min(r,m);j++){t=t*BigInt(r-j+1)/BigInt(j);c.push(j%2?-t:t)}let A=Array.from({length:m},(_,i)=>Array.from({length:m},(_,j)=>i>=j&&i-j<c.length?mod(c[i-j]):0n));function v(x){if(!x)return 100;let a=0;while(x%P===0n){a++;x/=P}return a}function inv(x){let y=1n;for(let i=1n;i<P;i++)if(x*i%P===1n){y=i;break}for(let i=1;i<128;i*=2)y=mod(y*(2n-x*y));return y}let vs=[];for(let i=0;i<m;i++){let a=i,b=i;for(let j=i;j<m;j++)for(let l=i;l<m;l++)if(v(A[j][l])<v(A[a][b]))[a,b]=[j,l];let u=v(A[a][b]);vs.push(u);if(u===100)continue;[A[i],A[a]]=[A[a],A[i]];for(let j=0;j<m;j++)[A[j][i],A[j][b]]=[A[j][b],A[j][i]];let q=inv(A[i][i]/P**BigInt(u));for(let j=i+1;j<m;j++){let mult=mod((A[j][i]/P**BigInt(u))*q);for(let l=i;l<m;l++)A[j][l]=mod(A[j][l]-mult*A[i][l]);if(A[j][i])throw Error(JSON.stringify({p,k,m,i,u}));}for(let j=i+1;j<m;j++)A[i][j]=0n;}return vs.sort((a,b)=>a-b)}
+for(let p of [2,3,5,7])for(let k=1;k<=4;k++)for(let m=1;m<=30;m++)
+ if(smithp(p,k,m).join()!=recp(p,k,m).join())throw Error("mismatch");
+```

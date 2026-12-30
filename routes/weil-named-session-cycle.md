@@ -2094,3 +2094,5 @@ The subsequent contiguous transfers were individually recorded in their checked 
 **649/5415 contiguous** · index5296 Nov10 S245 · [complete primitive cube gap law and Cantor limit](https://github.com/eliottcassidy2000/each-problem/commit/719de6d68daf22c281f42e7842facbfea6487a8f). Exact micro gap histogram and macro dimension log2/log(704/37). Next index5297 S246, frozen tail line653. Peer second-order anchor expansion is supplemental, not a separate archive count.
 
 **650/5415 contiguous** · index5297 Nov10 S246 · [rank-one ideal exterior test and shortest exceptional resets](https://github.com/eliottcassidy2000/each-problem/commit/560f8145753c40577471fae5e91b6c2f6887bd9a). Exact normal-form rank criterion; first exceptional length14, J^13 return; prime avoidance in physical grammar only. Next index5298 S247, frozen tail line654.
+
+**651/5415 contiguous** · index5298 Nov10 S247 · [robust correlated seam-error budgets](https://github.com/eliottcassidy2000/each-problem/commit/75997637e873abb72d550b1dee30e9a62087449e). Exact independent budget 46/common154 with fixed first seed237; physical window continuation open. Next index5299 S248, frozen tail line655.

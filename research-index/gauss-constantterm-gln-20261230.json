@@ -1,0 +1,7496 @@
+{
+  "source": "constantterm/gln",
+  "commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "tree": "67b01c7c25b2ab0d38bded4db7c131a31dd541ce",
+  "challengeBlob": "5fce885445240d6c0f0cdb621c71ea8cbc56a400",
+  "files": 129503,
+  "bytes": 1238088057,
+  "stats": {
+    "Challenge.lean": {
+      "files": 1,
+      "bytes": 1927468
+    },
+    "LICENSE": {
+      "files": 1,
+      "bytes": 11358
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 393
+    },
+    "comparator.json": {
+      "files": 1,
+      "bytes": 227659
+    },
+    "lake-manifest.json": {
+      "files": 1,
+      "bytes": 3533
+    },
+    "lakefile.toml": {
+      "files": 1,
+      "bytes": 86398
+    },
+    "lean-toolchain": {
+      "files": 1,
+      "bytes": 25
+    },
+    "AbcConjecture": {
+      "files": 5183,
+      "bytes": 39084914
+    },
+    "AbelianVarieties": {
+      "files": 2470,
+      "bytes": 25427217
+    },
+    "AlgebraicGeometry": {
+      "files": 2747,
+      "bytes": 76509893
+    },
+    "AutomorphicForms": {
+      "files": 7839,
+      "bytes": 47335685
+    },
+    "ForMathlib": {
+      "files": 767,
+      "bytes": 5885599
+    },
+    "Functoriality": {
+      "files": 6318,
+      "bytes": 169909526
+    },
+    "Motives": {
+      "files": 1235,
+      "bytes": 11116054
+    },
+    "PCurvature": {
+      "files": 659,
+      "bytes": 4431428
+    },
+    "PadicHodgeTheory": {
+      "files": 160,
+      "bytes": 2069280
+    },
+    "Reciprocity": {
+      "files": 5016,
+      "bytes": 104436551
+    },
+    "Results": {
+      "files": 1742,
+      "bytes": 13260407
+    },
+    "ZilberPink": {
+      "files": 939,
+      "bytes": 10291410
+    },
+    "GaussianModel": {
+      "files": 26908,
+      "bytes": 253295797
+    },
+    "AnabelianGeometry": {
+      "files": 42847,
+      "bytes": 282709489
+    },
+    "ArtinConjecture": {
+      "files": 24666,
+      "bytes": 190067973
+    }
+  },
+  "rootTrees": [
+    [
+      "AbcConjecture",
+      "tree",
+      "300b72e1f8b02303f16be1ec30e311b4d3841825",
+      0
+    ],
+    [
+      "AbelianVarieties",
+      "tree",
+      "90f58f05243e95ddaa745d256e703c99d0f052e4",
+      0
+    ],
+    [
+      "AlgebraicGeometry",
+      "tree",
+      "089affef792b95b171703dc4a41129bce7502751",
+      0
+    ],
+    [
+      "AnabelianGeometry",
+      "tree",
+      "302066b79b13df97e05a88c534898a7d526043cc",
+      0
+    ],
+    [
+      "ArtinConjecture",
+      "tree",
+      "3789d19c2931deac59e8368535e4c0b827e017c8",
+      0
+    ],
+    [
+      "AutomorphicForms",
+      "tree",
+      "c2ae3c9012874ccc715cfa29bc8c42b02551b0d9",
+      0
+    ],
+    [
+      "Challenge.lean",
+      "blob",
+      "5fce885445240d6c0f0cdb621c71ea8cbc56a400",
+      1927468
+    ],
+    [
+      "ForMathlib",
+      "tree",
+      "7562f69a8360ca3b80ae0b5907046bf451b55d55",
+      0
+    ],
+    [
+      "Functoriality",
+      "tree",
+      "3f9cfca02c1ecb63f2e5e7b828db861327a73a03",
+      0
+    ],
+    [
+      "GaussianModel",
+      "tree",
+      "7fe6d2f0ea2f58cb9737f88adafa0d2bd4c95ca9",
+      0
+    ],
+    [
+      "LICENSE",
+      "blob",
+      "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      11358
+    ],
+    [
+      "Motives",
+      "tree",
+      "d37b05d98f50432e32eeb0501c797f57df6a767c",
+      0
+    ],
+    [
+      "PCurvature",
+      "tree",
+      "6e4181deb67ada3865c35c0c4c6db1b30cebe35f",
+      0
+    ],
+    [
+      "PadicHodgeTheory",
+      "tree",
+      "bfd6b0bbc38b1318c1dade340aeca5bffa6c30e4",
+      0
+    ],
+    [
+      "README.md",
+      "blob",
+      "09cad95a44ed55fb13601d4e75a53ae62cbc08b5",
+      393
+    ],
+    [
+      "Reciprocity",
+      "tree",
+      "33864f9d01e0f0e4309f205c03dc4a145d46435c",
+      0
+    ],
+    [
+      "Results",
+      "tree",
+      "eb17e9bcae7f85ada40bbe85467ac9c98c56f408",
+      0
+    ],
+    [
+      "ZilberPink",
+      "tree",
+      "f6becdb53d2b6d9c3b7b83e49f7dc24ce361bf99",
+      0
+    ],
+    [
+      "comparator.json",
+      "blob",
+      "e47fed318d4e0ae1b313a81cbad087de5677dd7e",
+      227659
+    ],
+    [
+      "lake-manifest.json",
+      "blob",
+      "92087ee0fd45e8dbeebb55e1f2fd1e64b8a3c5c5",
+      3533
+    ],
+    [
+      "lakefile.toml",
+      "blob",
+      "76701c8846072e0f474add4c295debfcf9da9422",
+      86398
+    ],
+    [
+      "lean-toolchain",
+      "blob",
+      "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+      25
+    ]
+  ],
+  "challengeSections": [
+    {
+      "i": 0,
+      "start": 22,
+      "end": 43,
+      "ns": [
+        "AdelicSymplecticBasics"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "abbrev Pl := HeightOneSpectrum (𝓞 F)"
+    },
+    {
+      "i": 1,
+      "start": 44,
+      "end": 59,
+      "ns": [
+        "LocalFactorsTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsLaurentPolynomialInPower (q : ℝ) (f : ℂ → ℂ) : Prop :="
+    },
+    {
+      "i": 2,
+      "start": 60,
+      "end": 228,
+      "ns": [
+        "SymplecticTransfer"
+      ],
+      "decls": 37,
+      "sorry": 0,
+      "first": "instance (priority := high) glMeas {ι : Type} [Fintype ι] [DecidableEq ι] [TopologicalSpace A] :"
+    },
+    {
+      "i": 3,
+      "start": 229,
+      "end": 253,
+      "ns": [
+        "SymplecticTransfer"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsSubgroupFundamentalDomain {H : Type} [Group H] [MeasurableSpace H] (Γ : Subgroup H) (D : Set H) (μ : Measure H) : Prop :="
+    },
+    {
+      "i": 4,
+      "start": 254,
+      "end": 275,
+      "ns": [
+        "SymplecticTransfer"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def δnh (v : Pl F) (μ : Fin n → ℤ) : ℝ := ∏ i : Fin n, qv v ^ (-(((n : ℝ) - 1) / 2 - i) * μ i)"
+    },
+    {
+      "i": 5,
+      "start": 276,
+      "end": 303,
+      "ns": [
+        "SymplecticTransfer"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Jn (n : ℕ) (A : Type) [CommRing A] : GL (Fin n) A :="
+    },
+    {
+      "i": 6,
+      "start": 304,
+      "end": 469,
+      "ns": [
+        "SymmetricPowerDeduction",
+        "Loc",
+        "MatrixGaloisRep"
+      ],
+      "decls": 40,
+      "sorry": 2,
+      "first": "structure Loc where"
+    },
+    {
+      "i": 7,
+      "start": 470,
+      "end": 532,
+      "ns": [
+        "AutomorphicComparison"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "structure Rp (H : Type) [Group H] where"
+    },
+    {
+      "i": 8,
+      "start": 533,
+      "end": 740,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 49,
+      "sorry": 4,
+      "first": "abbrev RP := {w : InfinitePlace K // w.IsReal}"
+    },
+    {
+      "i": 9,
+      "start": 741,
+      "end": 866,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 26,
+      "sorry": 0,
+      "first": "def matrixExpGL (X : Matrix ι ι 𝕜) (t : ℝ) : GL ι 𝕜 := (Matrix.isUnit_exp ((t : 𝕜) • X)).unit"
+    },
+    {
+      "i": 10,
+      "start": 867,
+      "end": 992,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 27,
+      "sorry": 0,
+      "first": "def IsIsomorphicRep (ρ ρ' : Rp H) : Prop := ∃ e : ρ.Y ≃ₗ[ℂ] ρ'.Y, ∀ g y, e (ρ.π g y) = ρ'.π g (e y)"
+    },
+    {
+      "i": 11,
+      "start": 993,
+      "end": 1025,
+      "ns": [
+        "CharactersWithLocalConditions"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "abbrev Qb : Type := AlgebraicClosure ℚ"
+    },
+    {
+      "i": 12,
+      "start": 1026,
+      "end": 1071,
+      "ns": [
+        "AutomorphyLiftingStatement"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "abbrev Ql (l : ℕ) [Fact l.Prime] : Type := PadicAlgCl l"
+    },
+    {
+      "i": 13,
+      "start": 1072,
+      "end": 1091,
+      "ns": [
+        "CharactersWithLocalConditions"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "lemma Gal_anti {k k' : Fld} (h : k ≤ k') : Gal k' ≤ Gal k := sorry"
+    },
+    {
+      "i": 14,
+      "start": 1092,
+      "end": 1109,
+      "ns": [
+        "GaloisComparison"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "noncomputable def qq (k : Fld) (P : Ideal Zb) : ℕ := Nat.card (𝓞 k ⧸ P.under (𝓞 k))"
+    },
+    {
+      "i": 15,
+      "start": 1110,
+      "end": 1271,
+      "ns": [
+        "WeilDeligneTheory",
+        "WeilDeligneRep₂"
+      ],
+      "decls": 43,
+      "sorry": 2,
+      "first": "def LocalInertiaGroup (k : Fld) (P : Ideal Zb) : Subgroup G := Ine P ⊓ Gal k"
+    },
+    {
+      "i": 16,
+      "start": 1272,
+      "end": 1438,
+      "ns": [
+        "WeilDeligneTheory",
+        "Pt"
+      ],
+      "decls": 42,
+      "sorry": 1,
+      "first": "structure Pt where"
+    },
+    {
+      "i": 17,
+      "start": 1439,
+      "end": 1535,
+      "ns": [
+        "WeilDeligneTheory"
+      ],
+      "decls": 19,
+      "sorry": 1,
+      "first": "abbrev IrrF (x : Pt) : Type := BoundedIrreducibleWeilCharacter x.k x.P × ℕ"
+    },
+    {
+      "i": 18,
+      "start": 1536,
+      "end": 1616,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def reidx {A : Type} [CommRing A] {ι ι' : Type} [Fintype ι] [DecidableEq ι] [Fintype ι'] [DecidableEq ι']"
+    },
+    {
+      "i": 19,
+      "start": 1617,
+      "end": 1660,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def chV (χ : Hecke K) : Submodule ℂ (GA K (Fin 1) → ℂ) := Submodule.span ℂ {fun g => (χ.χ (adelicDet g) : ℂ)}"
+    },
+    {
+      "i": 20,
+      "start": 1661,
+      "end": 1683,
+      "ns": [
+        "SymplecticTransfer"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem mem_int_iff (x : Fv F v) : x ∈ v.adicCompletionIntegers F ↔ ‖x‖ ≤ 1 := sorry"
+    },
+    {
+      "i": 21,
+      "start": 1684,
+      "end": 1718,
+      "ns": [
+        "SymplecticTransfer"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance borelSpace_subgroup {G : Type} [Group G] [TopologicalSpace G] [MeasurableSpace G] [BorelSpace G]"
+    },
+    {
+      "i": 22,
+      "start": 1719,
+      "end": 1747,
+      "ns": [
+        "SymplecticTransfer"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance infPl : Infinite (Pl F) := have := ‹NumberField F›; sorry"
+    },
+    {
+      "i": 23,
+      "start": 1748,
+      "end": 1800,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def Cusp.parameterAtEmbedding (π : Cusp K (Fin n)) (φ : K →+* ℂ) : Multiset (ℤ × ℂ) :="
+    },
+    {
+      "i": 24,
+      "start": 1801,
+      "end": 1905,
+      "ns": [
+        "PadicHodge"
+      ],
+      "decls": 30,
+      "sorry": 11,
+      "first": "def compLev (n : ℕ) : AdicCompletion I R →+* S ⧸ J ^ n :="
+    },
+    {
+      "i": 25,
+      "start": 1906,
+      "end": 2074,
+      "ns": [
+        "PadicHodge"
+      ],
+      "decls": 51,
+      "sorry": 12,
+      "first": "def AinfP : Type := Localization.Away (p : Ainf p)"
+    },
+    {
+      "i": 26,
+      "start": 2075,
+      "end": 2163,
+      "ns": [
+        "PadicHodge"
+      ],
+      "decls": 14,
+      "sorry": 0,
+      "first": "abbrev LRep (p : ℕ) [Fact p.Prime] (n : ℕ) : Type := Γ p → GL (Fin n) (Qp p)"
+    },
+    {
+      "i": 27,
+      "start": 2164,
+      "end": 2178,
+      "ns": [
+        "SymmetricPowerDeduction.GlobalParameters₂"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instIsGaloisRatOm : IsGalois ℚ Om := sorry"
+    },
+    {
+      "i": 28,
+      "start": 2179,
+      "end": 2219,
+      "ns": [
+        "PadicHodge"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def Ind (j : Qb →+* Ql l) (P : Ideal Zb) : Prop := ∀ x : Zb, x ∈ P ↔ ‖j x‖ < 1"
+    },
+    {
+      "i": 29,
+      "start": 2220,
+      "end": 2262,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def IsSemisimpleOn₂ (H : Subgroup G) (r : Rep n (Ql l)) : Prop := ∀ V : Submodule (Ql l) (Fin n → Ql l),"
+    },
+    {
+      "i": 30,
+      "start": 2263,
+      "end": 2304,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Clozel : Prop := ∀ (K : Type) [Field K] [NumberField K] (n : ℕ) (π : Cusp K (Fin n)), π.IsRegularAlgebraic →"
+    },
+    {
+      "i": 31,
+      "start": 2305,
+      "end": 2333,
+      "ns": [
+        "WeilDeligneTheory"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def LocRec : Prop := ∀ x : Pt, ∃! φ, IsPhiL x φ"
+    },
+    {
+      "i": 32,
+      "start": 2334,
+      "end": 2445,
+      "ns": [
+        "WeilDeligneTheory.T"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "structure Weil : Prop where"
+    },
+    {
+      "i": 33,
+      "start": 2446,
+      "end": 2494,
+      "ns": [
+        "AutomorphicRepresentationsGL.T"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def conjFunctionSubmodule {X : Type} (V : Submodule ℂ (X → ℂ)) : Submodule ℂ (X → ℂ) := Submodule.span ℂ (star '' (V : Set _))"
+    },
+    {
+      "i": 34,
+      "start": 2495,
+      "end": 2553,
+      "ns": [
+        "AutomorphicRepresentationsGL",
+        "T"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsWeaklyCompatibleUpToIso {K : TotallyRealSubfield} (R : ∀ ι : PrimeWithPadicComplexIso, MatrixGaloisRep ι K) : Prop :="
+    },
+    {
+      "i": 35,
+      "start": 2554,
+      "end": 2592,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 5,
+      "sorry": 1,
+      "first": "def PlaceLiesOver₆ (h : k ≤ k') (v : AdelicSymplecticBasics.Pl k) (w : AdelicSymplecticBasics.Pl k') : Prop :="
+    },
+    {
+      "i": 36,
+      "start": 2593,
+      "end": 2634,
+      "ns": [
+        "TotallyRealAndCMFunctoriality"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "structure Fam (k : Fld) [NumberField k] where"
+    },
+    {
+      "i": 37,
+      "start": 2635,
+      "end": 2658,
+      "ns": [
+        "FontaineMazurTheory.Automorphy.CMFields"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def matrixOf : CharactersWithLocalConditions.G → Matrix (Fin r) (Fin r) (PadicAlgCl ℓ) := Function.extend (AlgEquiv.restrictScalars ℚ) (fun g => (ρ g)"
+    },
+    {
+      "i": 38,
+      "start": 2659,
+      "end": 2753,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 23,
+      "sorry": 1,
+      "first": "abbrev Ainf : Type := WittVector p (PreTilt R p)"
+    },
+    {
+      "i": 39,
+      "start": 2754,
+      "end": 2790,
+      "ns": [
+        "FontaineMazurTheory"
+      ],
+      "decls": 4,
+      "sorry": 1,
+      "first": "instance charP_residueField_padicInt : CharP (IsLocalRing.ResidueField ℤ_[ℓ]) ℓ := sorry"
+    },
+    {
+      "i": 40,
+      "start": 2791,
+      "end": 2840,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 7,
+      "sorry": 2,
+      "first": "class IsC (p : ℕ) (R C : Type) [CommRing R] [NormedField C] [Algebra R C] : Prop where"
+    },
+    {
+      "i": 41,
+      "start": 2841,
+      "end": 2919,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 19,
+      "sorry": 10,
+      "first": "def avK : AbsoluteValue K ℝ := (maximalIdeal O).adicAbv (b := 2) one_lt_two"
+    },
+    {
+      "i": 42,
+      "start": 2920,
+      "end": 2968,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 5,
+      "sorry": 3,
+      "first": "theorem qp_coe_eq_zp (x : ℤ_[p]) : qp p R x = zp p R x := sorry"
+    },
+    {
+      "i": 43,
+      "start": 2969,
+      "end": 2992,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "abbrev tiltGaloisAction₂ (g : GalK K) : PreTilt R p →+* PreTilt R p :="
+    },
+    {
+      "i": 44,
+      "start": 2993,
+      "end": 3023,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 4,
+      "sorry": 1,
+      "first": "def TiltFractionField₅ (_C : Type) : Type := FractionRing (PreTilt R p)"
+    },
+    {
+      "i": 45,
+      "start": 3024,
+      "end": 3087,
+      "ns": [
+        "WittGaussValuation"
+      ],
+      "decls": 9,
+      "sorry": 6,
+      "first": "noncomputable def teichmullerCoeff (x : 𝕎 O) (n : ℕ) : O :="
+    },
+    {
+      "i": 46,
+      "start": 3088,
+      "end": 3105,
+      "ns": [
+        "FontaineMazurTheory.DeRham.Kummer"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "abbrev PadicAlgClosureIntegers₄ : Type := AlgClosureIntegers ℤ_[ℓ] ℚ_[ℓ]"
+    },
+    {
+      "i": 47,
+      "start": 3106,
+      "end": 3179,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 15,
+      "sorry": 5,
+      "first": "def B0 (_ : v.Integers S) (_ : Set.Ioo (0 : ℝ≥0) 1) : Type :="
+    },
+    {
+      "i": 48,
+      "start": 3180,
+      "end": 3246,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 16,
+      "sorry": 10,
+      "first": "theorem rad_mem : ‖(p : C)‖₊ ^ (3 / 2 : ℝ) ∈ Set.Ioo (0 : ℝ≥0) 1 := sorry"
+    },
+    {
+      "i": 49,
+      "start": 3247,
+      "end": 3287,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 5,
+      "sorry": 3,
+      "first": "def lg (η : PreTilt R p) : B :="
+    },
+    {
+      "i": 50,
+      "start": 3288,
+      "end": 3310,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem continuous_galois_smul_tiltCompletion (x : 𝐁) : Continuous fun g : GalK K => g • x := sorry"
+    },
+    {
+      "i": 51,
+      "start": 3311,
+      "end": 3335,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "theorem exists_smul_eq_mul_tilt (ϖ : PreTilt 𝒪 p) (g : GalK K) : ∃ η, g • ϖ = η * ϖ := sorry"
+    },
+    {
+      "i": 52,
+      "start": 3336,
+      "end": 3370,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Per (p : ℕ) (G B D : Type) [Group G] [TopologicalSpace G] [CommRing B]"
+    },
+    {
+      "i": 53,
+      "start": 3371,
+      "end": 3420,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "structure Plus (B : Type) [CommRing B] [TopologicalSpace B] extends"
+    },
+    {
+      "i": 54,
+      "start": 3421,
+      "end": 3442,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem cyclotomicPeriod_spec : fil p R 1 = Ideal.span {jB p R C t} ∧ Eig 1 1 t ∧ IsCyclotomicPeriod₃ p R (jB p R C t) := sorry"
+    },
+    {
+      "i": 55,
+      "start": 3443,
+      "end": 3482,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 7,
+      "sorry": 7,
+      "first": "theorem eig_iff {h a b : ℕ} {x : B} : Eig h (a - b) x ↔ p ^ b * fr^[h] x = p ^ a * x := sorry"
+    },
+    {
+      "i": 56,
+      "start": 3483,
+      "end": 3512,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "theorem log_kummerCocycle_mul {ϖ : PreTilt R p} (h : ϖ ≠ 0) {g g' : GalK K}"
+    },
+    {
+      "i": 57,
+      "start": 3513,
+      "end": 3602,
+      "ns": [
+        "PeriodRingTheory"
+      ],
+      "decls": 8,
+      "sorry": 5,
+      "first": "theorem exists_pFlat₂ : ∃ (ϖ : PreTilt 𝒪 p) (u : DeRhamPeriodRingPlus₂ p 𝒪), sharp p 𝒪 𝐂 ϖ = p ∧"
+    },
+    {
+      "i": 58,
+      "start": 3603,
+      "end": 3651,
+      "ns": [
+        "FontaineMazurTheory.Local.Periods"
+      ],
+      "decls": 8,
+      "sorry": 3,
+      "first": "instance instPerfectFieldResidueFieldPadicInt : PerfectField (IsLocalRing.ResidueField ℤ_[ℓ]) := sorry"
+    },
+    {
+      "i": 59,
+      "start": 3652,
+      "end": 3662,
+      "ns": [],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance IntermediateField.isScalarTower_of_isScalarTower {k E L : Type*} [Field k] [Field E]"
+    },
+    {
+      "i": 60,
+      "start": 3663,
+      "end": 3693,
+      "ns": [
+        "FontaineMazurTheory.Local.Periods.Range"
+      ],
+      "decls": 4,
+      "sorry": 1,
+      "first": "def chi : GalK ℚ_[ℓ] →* ℚ_[ℓ] :="
+    },
+    {
+      "i": 61,
+      "start": 3694,
+      "end": 3715,
+      "ns": [
+        "FontaineMazurTheory.Local.Periods"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def frX : (Bmax ℓ)[X] →ₐ[ℚ_[ℓ]] (Bmax ℓ)[X] where"
+    },
+    {
+      "i": 62,
+      "start": 3716,
+      "end": 3786,
+      "ns": [
+        "FontaineMazurTheory.Local.Parameters.AtEll"
+      ],
+      "decls": 22,
+      "sorry": 5,
+      "first": "def Bcris : Type := Localization.Away (twoPiI ℓ)"
+    },
+    {
+      "i": 63,
+      "start": 3787,
+      "end": 3815,
+      "ns": [
+        "FontaineMazurTheory.Local.Parameters",
+        "AtEll"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def weilAction (j : ℕ) (g : GalK ℚ_[ℓ]) : Module.End (PadicAlgCl ℓ) (n → PeriodRing ℓ) :="
+    },
+    {
+      "i": 64,
+      "start": 3816,
+      "end": 3848,
+      "ns": [
+        "FontaineMazurTheory.Automorphy.CMFields"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsFontaineWith {x : WeilDeligneTheory.Pt} (R : CharactersWithLocalConditions.G → Matrix (Fin r) (Fin r) (PadicAlgCl ℓ)) (V : WeilDeligneTheo"
+    },
+    {
+      "i": 65,
+      "start": 3849,
+      "end": 3867,
+      "ns": [
+        "FontaineMazurTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def HasTateWeights (e : Ω →+* PadicAlgCl ℓ) (h : Multiset ℕ) : Prop :="
+    },
+    {
+      "i": 66,
+      "start": 3868,
+      "end": 3894,
+      "ns": [
+        "FontaineMazurTheory.Automorphy.CMFields"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def traceOfJ : SymmetricPowerDeduction.RI × ℝ → ℂ"
+    },
+    {
+      "i": 67,
+      "start": 3895,
+      "end": 4285,
+      "ns": [
+        "RamanujanSelberg",
+        "GeneralLinearForms.SatakeSystemBackground",
+        "GeneralLinearForms.SatakeSystemBackground.UnitaryFixed",
+        "GeneralLinearForms.ClassicalForms",
+        "GeneralLinearForms.Main"
+      ],
+      "decls": 59,
+      "sorry": 1,
+      "first": "def emb (ι : A →ₙ+* B) : GL (Fin n) A →* GL (Fin n) B := Units.map"
+    },
+    {
+      "i": 68,
+      "start": 4286,
+      "end": 4324,
+      "ns": [
+        "ArtinSatoTate"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def rep (ρ : Gal(L/F) →* GL (Fin N) ℂ) : Representation ℂ Gal(L/F) (Fin N → ℂ) :="
+    },
+    {
+      "i": 69,
+      "start": 4325,
+      "end": 4350,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def HeckeM {K : Type} [Field K] [NumberField K] {v : AdelicSymplecticBasics.Pl K} {n : ℕ} (ρ : Rp (GLv (Fin n) v))"
+    },
+    {
+      "i": 70,
+      "start": 4351,
+      "end": 4408,
+      "ns": [
+        "ReciprocityAllWeights.GaloisAwayFromEll"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "structure IsIrreducibleGeometric : Prop where"
+    },
+    {
+      "i": 71,
+      "start": 4409,
+      "end": 4437,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 3,
+      "sorry": 1,
+      "first": "theorem ev_int (x : FiniteAdeles₄ K) : ∀ᶠ v in cofinite, ‖ev v x‖ ≤ 1 := sorry"
+    },
+    {
+      "i": 72,
+      "start": 4438,
+      "end": 4466,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def plE (σ : K ≃+* L) : Pl L ≃ Pl K := (HeightOneSpectrum.equivOfRingEquiv (RingOfIntegers.mapRingEquiv σ)).symm"
+    },
+    {
+      "i": 73,
+      "start": 4467,
+      "end": 4496,
+      "ns": [
+        "AutomorphicRepresentationsGL.Loc"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "abbrev cp (v : Pl K) : GL ι (FiniteAdeles₄ K) →* GL ι (Fv K v) := GeneralLinearGroup.map (ev v)"
+    },
+    {
+      "i": 74,
+      "start": 4497,
+      "end": 4524,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instFactCharCusp : Fact CharCusp := sorry"
+    },
+    {
+      "i": 75,
+      "start": 4525,
+      "end": 4554,
+      "ns": [
+        "LocalHarmonicAnalysis.NumberFieldFlath"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem mem_trivialAtSubgroup_iff₂ {S : Finset (Pl K)} {g} : g ∈ AutomorphicRepresentationsGL.FiniteAdelicGLAwayFrom S n ↔ ∀ v ∈ S, cp v g = 1 := sorr"
+    },
+    {
+      "i": 76,
+      "start": 4555,
+      "end": 4585,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def reindexToFin (ρ : Rp (GLv ι v)) : Rp (GLv (Fin (Fintype.card ι)) v) := reidx (Fintype.equivFin ι).symm ρ"
+    },
+    {
+      "i": 77,
+      "start": 4586,
+      "end": 4613,
+      "ns": [
+        "WeilDeligneTheory"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "lemma q_ne : (x.q : ℂ) ≠ 0 := sorry"
+    },
+    {
+      "i": 78,
+      "start": 4614,
+      "end": 4638,
+      "ns": [
+        "WeilDeligneTheory"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem weil : T.Weil := sorry"
+    },
+    {
+      "i": 79,
+      "start": 4639,
+      "end": 4668,
+      "ns": [
+        "WeilDeligneTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure Ov (x y : Pt) (s : G) : Prop where"
+    },
+    {
+      "i": 80,
+      "start": 4669,
+      "end": 4695,
+      "ns": [
+        "WeilDeligneTheory.E.F"
+      ],
+      "decls": 3,
+      "sorry": 1,
+      "first": "abbrev PlaceCompletion₅ (v : HeightOneSpectrum (𝓞 K)) : Type := v.adicCompletion K"
+    },
+    {
+      "i": 81,
+      "start": 4696,
+      "end": 4722,
+      "ns": [
+        "WeilDeligneTheory.E"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def om (x : Pt) (s : ℂ) : x.Kˣ →* ℂˣ where"
+    },
+    {
+      "i": 82,
+      "start": 4723,
+      "end": 4761,
+      "ns": [
+        "AutomorphicRepresentationsGL.Ld"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsNormPreservingLocalIso (c : Fv K v ≃+* Fv L w) : Prop where"
+    },
+    {
+      "i": 83,
+      "start": 4762,
+      "end": 4794,
+      "ns": [
+        "WeilDeligneTheory.F"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "abbrev FinitePlaceCompletion (v : HeightOneSpectrum (𝓞 K)) : Type := v.adicCompletion K"
+    },
+    {
+      "i": 84,
+      "start": 4795,
+      "end": 4833,
+      "ns": [
+        "AutomorphicRepresentationsGL.ZelevinskyClassification"
+      ],
+      "decls": 6,
+      "sorry": 6,
+      "first": "theorem tr {H : Type} [Group H] {a b c : Rp H} (h : IsIsomorphicRep a b) (h' : IsIsomorphicRep b c) : IsIsomorphicRep a c := sorry"
+    },
+    {
+      "i": 85,
+      "start": 4834,
+      "end": 4868,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Hecke.pow (a : Hecke F) (n : ℤ) : Hecke F := ⟨a.χ ^ n, a.cont.zpow n, fun x => by simp [a.triv]⟩"
+    },
+    {
+      "i": 86,
+      "start": 4869,
+      "end": 4911,
+      "ns": [
+        "LocalHarmonicAnalysis.LinkedSegments"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def st (x : Pt) : Setoid (Σ n, Rp (GLv (Fin n) x.v)) := ⟨fun a b => ∃ e : Fin b.1 ≃ Fin a.1, AutomorphicRepresentationsGL.IsIsomorphicRep (reidx e a.2"
+    },
+    {
+      "i": 87,
+      "start": 4912,
+      "end": 4945,
+      "ns": [
+        "LocalHarmonicAnalysis.LinkedSegments"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Cu (c : Cl x) : Prop := ∃ (n : ℕ) (σ : Rp (GLv (Fin n) x.v)), SC σ ∧ cl σ = c"
+    },
+    {
+      "i": 88,
+      "start": 4946,
+      "end": 4971,
+      "ns": [
+        "LocalCoefficients"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "abbrev chr (x : Pt) (χ : x.Kˣ →* ℂˣ) : Rp (GLv (Fin 1) x.v) := twC (triv _) (χ.comp GeneralLinearGroup.det)"
+    },
+    {
+      "i": 89,
+      "start": 4972,
+      "end": 5000,
+      "ns": [
+        "AutomorphicRepresentationsGL.BadulescuRenardClassification"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem iwasawa_decomposition₂ (g : GL (Fin n) 𝕜) : ∃ b : GL (Fin n) 𝕜, ∃ k ∈ UnitaryMaximalCompact 𝕜 (Fin n), b.val.BlockTriangular id ∧ g = b * k"
+    },
+    {
+      "i": 90,
+      "start": 5001,
+      "end": 5045,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 6,
+      "sorry": 2,
+      "first": "def uR : ℝˣ →* ℂˣ := Units.map Complex.ofRealHom.toMonoidHom"
+    },
+    {
+      "i": 91,
+      "start": 5046,
+      "end": 5357,
+      "ns": [
+        "PadicHodge",
+        "Mor"
+      ],
+      "decls": 78,
+      "sorry": 10,
+      "first": "abbrev PadicCoeffField (p : ℕ) [Fact p.Prime] : Type := IntermediateField ℚ_[p] (Qp p)"
+    },
+    {
+      "i": 92,
+      "start": 5358,
+      "end": 5418,
+      "ns": [
+        "PadicHodge.T"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "structure AmaxCoefficientProperties : Prop where"
+    },
+    {
+      "i": 93,
+      "start": 5419,
+      "end": 5447,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Cusp.IsFin {K : Type} [Field K] [NumberField K] {n : ℕ} (π : Cusp K (Fin n)) (ρ : Rp (FiniteAdelicGLAwayFrom (K := K) ∅ n)) :"
+    },
+    {
+      "i": 94,
+      "start": 5448,
+      "end": 5476,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def rationalityField {H : Type} [Group H] (ρ : Rp H) : IntermediateField ℚ ℂ :="
+    },
+    {
+      "i": 95,
+      "start": 5477,
+      "end": 5529,
+      "ns": [
+        "PadicHodge",
+        "PadicHodge.G"
+      ],
+      "decls": 4,
+      "sorry": 2,
+      "first": "def TruncatedLogSeries (N : ℕ) (x : R) : R := ∑ n ∈ Finset.range N, (-1) ^ n * ((N ! / (n + 1) : ℕ) : R) * x ^ (n + 1)"
+    },
+    {
+      "i": 96,
+      "start": 5530,
+      "end": 5587,
+      "ns": [
+        "PadicHodge"
+      ],
+      "decls": 8,
+      "sorry": 5,
+      "first": "abbrev aM : AinfWithCoefficients p A →+* AmaxWithCoefficients p A := algebraMap _ _"
+    },
+    {
+      "i": 97,
+      "start": 5588,
+      "end": 5625,
+      "ns": [
+        "PadicHodge.G"
+      ],
+      "decls": 5,
+      "sorry": 3,
+      "first": "theorem thetaBdR_padicInt (a : ℤ_[p]) : thD p (aD p (algebraMap _ _ a)) = algebraMap ℚ_[p] ℂ_[p] a := sorry"
+    },
+    {
+      "i": 98,
+      "start": 5626,
+      "end": 5656,
+      "ns": [
+        "PadicHodge.G"
+      ],
+      "decls": 3,
+      "sorry": 3,
+      "first": "theorem coef_padicInt₂ : Coef p ℤ_[p] := sorry"
+    },
+    {
+      "i": 99,
+      "start": 5657,
+      "end": 5775,
+      "ns": [
+        "PadicHodge.W",
+        "PadicHodge.Z"
+      ],
+      "decls": 20,
+      "sorry": 5,
+      "first": "def BmaxInvertT : Type := Localization.Away (tB p A)"
+    },
+    {
+      "i": 100,
+      "start": 5776,
+      "end": 5839,
+      "ns": [
+        "PadicHodge.W",
+        "PadicHodge.Z"
+      ],
+      "decls": 7,
+      "sorry": 2,
+      "first": "abbrev dD : BdRPlus p →+* BdR p := algebraMap _ _"
+    },
+    {
+      "i": 101,
+      "start": 5840,
+      "end": 5883,
+      "ns": [
+        "LocalHarmonicAnalysis.Lr"
+      ],
+      "decls": 6,
+      "sorry": 1,
+      "first": "abbrev G (𝕜 : Type) [RCLike 𝕜] (n : ℕ) := GL (Fin n) 𝕜"
+    },
+    {
+      "i": 102,
+      "start": 5884,
+      "end": 5918,
+      "ns": [
+        "AutomorphicRepresentationsGL"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "def placesOver₃ (v : Pl K) : Finset (Pl L) :="
+    },
+    {
+      "i": 103,
+      "start": 5919,
+      "end": 5947,
+      "ns": [
+        "BaseChangeAndInduction"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "abbrev Chr (x : Pt) : Type := x.Kˣ →* ℂˣ"
+    },
+    {
+      "i": 104,
+      "start": 5948,
+      "end": 5981,
+      "ns": [
+        "RankinSelbergTheory"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Poly (f : ℂ → ℂ) : Prop := ∀ a b : ℝ, ∃ (C : ℝ) (N : ℕ), ∀ s : ℂ, a ≤ s.re → s.re ≤ b → ‖f s‖ ≤ C * (1 + |s.im|) ^ N"
+    },
+    {
+      "i": 105,
+      "start": 5982,
+      "end": 6062,
+      "ns": [
+        "AutomorphicTensorProduct"
+      ],
+      "decls": 23,
+      "sorry": 0,
+      "first": "abbrev Pl (k : Type) [Field k] [NumberField k] := AdelicSymplecticBasics.Pl k"
+    },
+    {
+      "i": 106,
+      "start": 6063,
+      "end": 6101,
+      "ns": [
+        "BaseChangeAndInduction"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def UH (χ : Hecke k) : Prop := ∀ a, ‖(χ.χ a : ℂ)‖ = 1"
+    },
+    {
+      "i": 107,
+      "start": 6102,
+      "end": 6163,
+      "ns": [
+        "BaseChangeAndInduction.QuadraticCharacterInduction"
+      ],
+      "decls": 9,
+      "sorry": 5,
+      "first": "theorem mem_under (w : Pl L) : w ∈ placesOver₃ L (w.under (𝓞 K)) := sorry"
+    },
+    {
+      "i": 108,
+      "start": 6164,
+      "end": 6191,
+      "ns": [
+        "BaseChangeAndInduction.LocalBaseChange₃"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instCharCusp : Fact AutomorphicRepresentationsGL.CharCusp := sorry"
+    },
+    {
+      "i": 109,
+      "start": 6192,
+      "end": 6245,
+      "ns": [
+        "RamanujanSelberg"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "abbrev GLFin (n : ℕ) (A : Type) [CommRing A] := GL (Fin n) A"
+    },
+    {
+      "i": 110,
+      "start": 6246,
+      "end": 6270,
+      "ns": [
+        "RamanujanSelberg"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Inc (F K : Fld) [Algebra F K] : Prop := ∀ x : F, ((algebraMap F K x : K) : Qb) = x"
+    },
+    {
+      "i": 111,
+      "start": 6271,
+      "end": 6332,
+      "ns": [
+        "AlgebraicGeometry",
+        "ProjSpace"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def grad0Equiv : R ≃+* (𝒜 0) where"
+    },
+    {
+      "i": 112,
+      "start": 6333,
+      "end": 6495,
+      "ns": [
+        "UnitarySimilitudeShimura",
+        "Over"
+      ],
+      "decls": 29,
+      "sorry": 1,
+      "first": "abbrev SmallScheme₃ : Type 1 := Scheme.{0}"
+    },
+    {
+      "i": 113,
+      "start": 6496,
+      "end": 6529,
+      "ns": [
+        "RamanujanSelberg.HarishChandraXiIntegrability"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def HarishChandraXi₃ (g : GLFin n 𝕜) : ℝ := ∫ k : MaximalCompactGL 𝕜 n, ph 0 (k.1 * g) ∂hm _"
+    },
+    {
+      "i": 114,
+      "start": 6530,
+      "end": 6550,
+      "ns": [
+        "FontaineMazurTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def WeightZeroImpliesFiniteImage : Prop :="
+    },
+    {
+      "i": 115,
+      "start": 6551,
+      "end": 6628,
+      "ns": [
+        "FontaineMazurTheory",
+        "SatoTate"
+      ],
+      "decls": 13,
+      "sorry": 0,
+      "first": "def coordinates (M : Matrix n n ℂ) (t : ℂ) : Option (n × n) → ℂ"
+    },
+    {
+      "i": 116,
+      "start": 6629,
+      "end": 6650,
+      "ns": [
+        "FontaineMazurTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def HasNonnegativeWeights {ℓ : ℕ} [Fact ℓ.Prime] {F : Type} [Field F] {r : ℕ}"
+    },
+    {
+      "i": 117,
+      "start": 6651,
+      "end": 6676,
+      "ns": [
+        "BaseChangeAndInduction.CharacterGammaInduction"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "abbrev rs (h : k ≤ k') (χ : Hecke k') : Hecke k := letI := (incl h).toAlgebra; res χ"
+    },
+    {
+      "i": 118,
+      "start": 6677,
+      "end": 6975,
+      "ns": [
+        "EtaleCohomologyTheory",
+        "DerivedArrowOver"
+      ],
+      "decls": 68,
+      "sorry": 18,
+      "first": "abbrev SmallScheme₂ : Type 1 := Scheme.{0}"
+    },
+    {
+      "i": 119,
+      "start": 6976,
+      "end": 7077,
+      "ns": [
+        "EtaleCohomologyTheory"
+      ],
+      "decls": 10,
+      "sorry": 2,
+      "first": "def etMap : U.Etale ⥤ X.Etale where"
+    },
+    {
+      "i": 120,
+      "start": 7078,
+      "end": 7116,
+      "ns": [
+        "EtaleCohomologyTheory"
+      ],
+      "decls": 3,
+      "sorry": 2,
+      "first": "lemma ofD_eq_mk {K L : D Λ X} {n : ℤ} (a : ShiftedHom L K n) :"
+    },
+    {
+      "i": 121,
+      "start": 7117,
+      "end": 7153,
+      "ns": [
+        "TotallyRealModularity.EllipticConductor"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def InRam (N : Fld) (P : Ideal Zb) (i : ℕ) (g : G) : Prop :="
+    },
+    {
+      "i": 122,
+      "start": 7154,
+      "end": 7185,
+      "ns": [
+        "RamanujanSelberg"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsInvariantInnerProduct₂ {H : Type} [Group H] (ρ : Rp H) (B : ρ.Y →ₗ[ℂ] ρ.Y →ₗ⋆[ℂ] ℂ) : Prop := (∀ g a b, B (ρ.π g a) (ρ.π g b) = B a b) ∧"
+    },
+    {
+      "i": 123,
+      "start": 7186,
+      "end": 7249,
+      "ns": [
+        "IsDedekindDomain.HeightOneSpectrum"
+      ],
+      "decls": 0,
+      "sorry": 0
+    },
+    {
+      "i": 124,
+      "start": 7250,
+      "end": 7307,
+      "ns": [
+        "EtaleCohomologyTheory"
+      ],
+      "decls": 8,
+      "sorry": 1,
+      "first": "abbrev ConstantSheafCohomology (X : SmallScheme₂) (M : ModuleCat.{0} Λ) (i : ℕ) : Type := Ext (one Λ X) ((cst Λ X).obj M) i"
+    },
+    {
+      "i": 125,
+      "start": 7308,
+      "end": 7430,
+      "ns": [
+        "EtaleCohomologyTheory"
+      ],
+      "decls": 14,
+      "sorry": 5,
+      "first": "def restrictScalarsSheaf (X : SmallScheme₂) : Sh Λ' X ⥤ Sh Λ X := sheafCompose _ (ModuleCat.restrictScalars σ)"
+    },
+    {
+      "i": 126,
+      "start": 7431,
+      "end": 7456,
+      "ns": [
+        "EtaleCohomologyTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def extCohomologyEquiv (X : SmallScheme₂) (M : ModuleCat.{0} Λ) (i : ℕ) : ConstantSheafCohomology X M i ≃ₗ[Λ] EtaleHypercohomology ((singleTerm₂ Λ X)."
+    },
+    {
+      "i": 127,
+      "start": 7457,
+      "end": 7525,
+      "ns": [
+        "EtaleCohomologyTheory"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "def Zn (n : ℕ) : ModuleCat.{0} ℤ_[l] :="
+    },
+    {
+      "i": 128,
+      "start": 7526,
+      "end": 7592,
+      "ns": [
+        "EtaleCohomologyTheory"
+      ],
+      "decls": 7,
+      "sorry": 3,
+      "first": "abbrev ZModSheafCohomology (X : SmallScheme₂) (n i : ℕ) : Type := ConstantSheafCohomology X (ModuleCat.of (ZMod (l ^ n)) (ZMod (l ^ n))) i"
+    },
+    {
+      "i": 129,
+      "start": 7593,
+      "end": 7613,
+      "ns": [
+        "EtaleCohomologyTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def levelCohomologyEquiv (X : SmallScheme₂) (n i : ℕ) : TorsionEtaleCohomology l X n i ≃+ EtaleHypercohomology (done (ZMod (l ^ n)) X) i :="
+    },
+    {
+      "i": 130,
+      "start": 7614,
+      "end": 7634,
+      "ns": [
+        "CyclicBaseChange"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def pairs (op : ℂ → ℂ → ℂ) (a b : Multiset ℂ) : Multiset ℂ := a.bind fun x => b.map (op x)"
+    },
+    {
+      "i": 131,
+      "start": 7635,
+      "end": 7650,
+      "ns": [
+        "FontaineMazurTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "noncomputable def weightSpace {L : Type} [Field L] [CharZero L] {r : ℕ} (Φ : Matrix (Fin r) (Fin r) L)"
+    },
+    {
+      "i": 132,
+      "start": 7651,
+      "end": 7671,
+      "ns": [
+        "FontaineMazurTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def HasTateMultiplicity {F : Type} [Field F] {ℓ r : ℕ} [Fact ℓ.Prime] (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ))"
+    },
+    {
+      "i": 133,
+      "start": 7672,
+      "end": 7729,
+      "ns": [
+        "FontaineMazurTheory"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def fixedVectors {G L : Type} [Group G] [Field L] {r : ℕ} (ρ : G →* GL (Fin r) L) (I : Subgroup G) : Submodule L (Fin r → L) where"
+    },
+    {
+      "i": 134,
+      "start": 7730,
+      "end": 7750,
+      "ns": [
+        "FontaineMazurTheory"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def HasSignedWeights {ℓ r : ℕ} [Fact ℓ.Prime] {F Ω : Type} [Field F] [Field Ω] [Algebra F Ω] (ρ : Gal(Ω/F) →* GL (Fin r) (PadicAlgCl ℓ))"
+    },
+    {
+      "i": 135,
+      "start": 7751,
+      "end": 7766,
+      "ns": [
+        "GeneralLinearForms.RamanujanBridge"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "class Ops (T : Type) extends Add T, Mul T, Neg T, Zero T, One T"
+    },
+    {
+      "i": 136,
+      "start": 7767,
+      "end": 7782,
+      "ns": [
+        "GeneralLinearForms.RamanujanBridge"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "instance ofRing (R : Type) [CommRing R] : Ops R := {}"
+    },
+    {
+      "i": 137,
+      "start": 7783,
+      "end": 7858,
+      "ns": [
+        "RamanujanBound.Statement"
+      ],
+      "decls": 10,
+      "sorry": 0,
+      "first": "def unipotent {R : Type} [CommRing R] (k : ℕ) (x : Fin n → Fin n → R) : GL (Fin n) R :="
+    },
+    {
+      "i": 138,
+      "start": 7859,
+      "end": 7894,
+      "ns": [
+        "GeneralLinearForms.SatakeSystemBackground"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "abbrev Sys (k : Type) [Field k] [NumberField k] : Type := Pl k → Multiset ℂ"
+    },
+    {
+      "i": 139,
+      "start": 7895,
+      "end": 7960,
+      "ns": [
+        "GeneralLinearForms.RankinSelbergDefinitions"
+      ],
+      "decls": 15,
+      "sorry": 0,
+      "first": "abbrev EE : Type := mixedEmbedding.mixedSpace k"
+    },
+    {
+      "i": 140,
+      "start": 7961,
+      "end": 7979,
+      "ns": [
+        "GeneralLinearForms.AdelicAnalysis"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def AdelesLocallyCompact : Prop := ∀ (k : Type) [Field k] [NumberField k], AdeleTopologyProperties k"
+    },
+    {
+      "i": 141,
+      "start": 7980,
+      "end": 7988,
+      "ns": [],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def ReciprocityAllWeights.CorrespondenceIsUnique : Prop :="
+    },
+    {
+      "i": 142,
+      "start": 7989,
+      "end": 8300,
+      "ns": [
+        "LocalCorrespondence",
+        "LF",
+        "WD",
+        "Irr"
+      ],
+      "decls": 74,
+      "sorry": 1,
+      "first": "structure LF where"
+    },
+    {
+      "i": 143,
+      "start": 8301,
+      "end": 8356,
+      "ns": [
+        "LocalCorrespondence"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def Irr.rp (σ : Irr x n) : AutomorphicComparison.Rp (AutomorphicComparison.GLv (Fin n) x.v) := ⟨σ.V, σ.π⟩"
+    },
+    {
+      "i": 144,
+      "start": 8357,
+      "end": 8375,
+      "ns": [
+        "ReciprocityAllWeights.WeightMonodromy₂"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "noncomputable def weightPart (Φ : Matrix n n k) (Q : ℕ) (m : ℤ) : Submodule k (n → k) :="
+    },
+    {
+      "i": 145,
+      "start": 8376,
+      "end": 8389,
+      "ns": [
+        "ReciprocityAllWeights.WeightMonodromy₂"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsPureWeilDeligne {ℓ r : ℕ} [Fact ℓ.Prime] {x : WeilDeligneTheory.Pt} (V : WeilDeligneTheory.WeilDeligneRep₂ x.k x.P (PadicAlgCl ℓ) r) (w : ℕ) : P"
+    },
+    {
+      "i": 146,
+      "start": 8390,
+      "end": 8436,
+      "ns": [
+        "ReciprocityAllWeights.GaloisConjugates"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def IsConjugate : Prop :="
+    },
+    {
+      "i": 147,
+      "start": 8437,
+      "end": 8462,
+      "ns": [
+        "ReciprocityAllWeights.LocalGlobalCompatibility"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def HasWeights (e : CharactersWithLocalConditions.Qb →+* PadicAlgCl ℓ) (h : Multiset ℤ) : Prop :="
+    },
+    {
+      "i": 148,
+      "start": 8463,
+      "end": 8512,
+      "ns": [
+        "ReciprocityAllWeights.LocalGlobalCompatibility"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "structure IsExact (w : ℤ) : Prop where"
+    },
+    {
+      "i": 149,
+      "start": 8513,
+      "end": 8540,
+      "ns": [
+        "ReciprocityAllWeights.LocalGlobalCompatibility"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def kappa (ℓ : ℕ) [Fact ℓ.Prime] (g : CharactersWithLocalConditions.G) : PadicAlgCl ℓ := algebraMap ℤ_[ℓ] (PadicAlgCl ℓ) (cyclotomicCharacter Characte"
+    },
+    {
+      "i": 150,
+      "start": 8541,
+      "end": 8571,
+      "ns": [
+        "GlobalDeRham"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def ArithmeticRepresentationsAreDeRham : Prop :="
+    },
+    {
+      "i": 151,
+      "start": 8572,
+      "end": 8701,
+      "ns": [
+        "AutomorphicRepresentation",
+        "Rep"
+      ],
+      "decls": 31,
+      "sorry": 0,
+      "first": "abbrev InfiniteAdeleSpace := mixedEmbedding.mixedSpace F"
+    },
+    {
+      "i": 152,
+      "start": 8702,
+      "end": 8776,
+      "ns": [
+        "ArchimedeanLanglandsParameter"
+      ],
+      "decls": 10,
+      "sorry": 1,
+      "first": "def W (τ : F →+* ℂ) : Subgroup ℍˣ :="
+    },
+    {
+      "i": 153,
+      "start": 8777,
+      "end": 8870,
+      "ns": [
+        "AutomorphicRepresentation"
+      ],
+      "decls": 17,
+      "sorry": 0,
+      "first": "structure Fam where"
+    },
+    {
+      "i": 154,
+      "start": 8871,
+      "end": 8894,
+      "ns": [
+        "WeilDeligneDictionary"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Spherical (σ : Irr x n) (a : Multiset ℂ) : Prop := a.card = n ∧ ∃ y : σ.V, y ≠ 0 ∧ (∀ k ∈ RamanujanSelberg.KO x.v n, σ.π k y = y) ∧"
+    },
+    {
+      "i": 155,
+      "start": 8895,
+      "end": 8949,
+      "ns": [
+        "WeilDeligneDictionary"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def ParameterTwistCompat : Prop := ∀ (x : LF) (M : LocalFieldModel x) n (V U : WD x n) (χ : M.pt.Kˣ →* ℂˣ), Continuous χ →"
+    },
+    {
+      "i": 156,
+      "start": 8950,
+      "end": 8987,
+      "ns": [
+        "AutomorphicRepComparison"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "abbrev Fa (K : Type) [Field K] [NumberField K] (n : ℕ) := GK K n → ℂ"
+    },
+    {
+      "i": 157,
+      "start": 8988,
+      "end": 9033,
+      "ns": [
+        "ArchimedeanWeilGroup"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "abbrev ComplexParameter₄ : Type := Multiset (ℤ × ℂ)"
+    },
+    {
+      "i": 158,
+      "start": 9034,
+      "end": 9068,
+      "ns": [
+        "AdmissibleField.In"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def cjC (φ : Multiset (ℤ × ℂ)) : Multiset (ℤ × ℂ) := φ.map fun a => (-a.1, a.2)"
+    },
+    {
+      "i": 159,
+      "start": 9069,
+      "end": 9115,
+      "ns": [
+        "AutomorphicRepComparison"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def InfPar (t : k →+* ℂ) {Γ : Subgroup (Quaternion ℝ)ˣ} (a : Representation ℂ Γ (Fin n → ℂ)) (φ : TotallyRealAndCMFunctoriality.Fam k) : Prop :="
+    },
+    {
+      "i": 160,
+      "start": 9116,
+      "end": 9142,
+      "ns": [
+        "TransferCuspidality"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "abbrev Fam (F : Type) [Field F] [NumberField F] := Pl F → Multiset ℂ"
+    },
+    {
+      "i": 161,
+      "start": 9143,
+      "end": 9175,
+      "ns": [
+        "AutomorphicRepresentation"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def Rep.HasSatakeFamily (π : Rep F n) (a : Pl F → Multiset ℂ) : Prop := ∀ᶠ v in cofinite, π.HasSatakeParameters v (a v)"
+    },
+    {
+      "i": 162,
+      "start": 9176,
+      "end": 9210,
+      "ns": [
+        "ArchimedeanWeilGroup"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def TrS : Prop := ForAllNumberFieldModels fun k _ K _ _ σ => ∀ n, (∀ π : Cusp K (Fin n), ∃ π' : Cusp k (Fin n), IsConj σ π' π) ∧"
+    },
+    {
+      "i": 163,
+      "start": 9211,
+      "end": 9233,
+      "ns": [
+        "AutomorphicRepresentation"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Rep.Admissible {F : Type} [Field F] [NumberField F] {n : ℕ} (P : Rep F n) : Prop :="
+    },
+    {
+      "i": 164,
+      "start": 9234,
+      "end": 9336,
+      "ns": [
+        "CompletedLFunctionResults"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "def wt (l : ℤ) (u : ℂ) : Submodule ℂ V := ⨅ (x : Γ) (z : ℂ) (_ : x.1.val = z), Module.End.eigenspace (a x) (complexQuasiCharacter l u z)"
+    },
+    {
+      "i": 165,
+      "start": 9337,
+      "end": 9376,
+      "ns": [
+        "WeilDeligneDictionary"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "abbrev closureAbs (x : LF) (z : x.Kb) : ℝ := spectralNorm x.K x.Kb z"
+    },
+    {
+      "i": 166,
+      "start": 9377,
+      "end": 9417,
+      "ns": [
+        "CompletedLFunctionResults"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def globalConductorNorm (χ : Fam F n) : ℝ := (|discr F| : ℤ) ^ n * ∏ᶠ v, q v ^ WeilDeligneDictionary.cond (χ.fin v)"
+    },
+    {
+      "i": 167,
+      "start": 9418,
+      "end": 9442,
+      "ns": [
+        "TotallyRealModularity.FontaineLaffaille.h"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "instance instNeZeroNat_functoriality : NeZero p := ⟨hp.out.ne_zero⟩"
+    },
+    {
+      "i": 168,
+      "start": 9443,
+      "end": 9463,
+      "ns": [
+        "LanglandsQuotient"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsGKSubmodule (N : Submodule ℂ (GL (Fin n) 𝕜 → ℂ)) : Prop :="
+    },
+    {
+      "i": 169,
+      "start": 9464,
+      "end": 9482,
+      "ns": [
+        "ArtinSoluble.P.DeRhamPeriods₂"
+      ],
+      "decls": 0,
+      "sorry": 0
+    },
+    {
+      "i": 170,
+      "start": 9483,
+      "end": 9512,
+      "ns": [
+        "AutomorphicCohomology.IntegralHermitianFactorization"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "instance loCP : LinearOrder (AutomorphicRepresentationsGL.CP E) := LinearOrder.lift' (Fintype.equivFin (AutomorphicRepresentationsGL.CP E)) (Fintype.e"
+    },
+    {
+      "i": 171,
+      "start": 9513,
+      "end": 9538,
+      "ns": [
+        "ArtinAllFields.EF.MC.TupleDescent",
+        "DescentTheorem₂"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "instance (priority := high) topRing : IsTopologicalRing (PadicAlgCl p) := sorry"
+    },
+    {
+      "i": 172,
+      "start": 9539,
+      "end": 9553,
+      "ns": [
+        "ReciprocityAllWeights.FrobeniusSemisimplicity₂"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsWeilDeligne {F : CharactersWithLocalConditions.Fld} [NumberField F] {ℓ r : ℕ} [Fact ℓ.Prime] (R : Gal(CharactersWithLocalConditions.Qb/F) →* GL "
+    },
+    {
+      "i": 173,
+      "start": 9554,
+      "end": 9583,
+      "ns": [
+        "ReciprocityAllWeights.LocalGlobalCompatibility"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def localRep : PadicHodge.LRep ℓ r := fun g => Function.extend (AlgEquiv.restrictScalars ℚ) R 1 (PadicHodge.res e g)"
+    },
+    {
+      "i": 174,
+      "start": 9584,
+      "end": 9610,
+      "ns": [
+        "ReciprocityAllWeights.LocalGlobalCompatibility"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def DeRhamDefinitionsAgree : Prop :="
+    },
+    {
+      "i": 175,
+      "start": 9611,
+      "end": 9651,
+      "ns": [
+        "ReciprocityAllWeights.EtaleCohomologyOfVarieties"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def IsVariety (d : ℕ) {R : Type} [CommRing R] {X : Scheme.{0}} (f : X ⟶ Spec (.of R)) : Prop :="
+    },
+    {
+      "i": 176,
+      "start": 9652,
+      "end": 9676,
+      "ns": [
+        "ReciprocityAllWeights.EtaleCohomologyOfVarieties"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsLocallyPure (ρ : Gal(PadicAlgCl p/F) →* GL (Fin r) (PadicAlgCl ℓ)) (w : ℕ) : Prop :="
+    },
+    {
+      "i": 177,
+      "start": 9677,
+      "end": 9695,
+      "ns": [
+        "ReciprocityAllWeights.EtaleCohomologyOfVarieties"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsCohomology {ℓ r : ℕ} [Fact ℓ.Prime] {K Ω : Type} [Field K] [Field Ω] [Algebra K Ω] {X : Scheme.{0}} (f : X ⟶ Spec (.of K)) (i : ℕ)"
+    },
+    {
+      "i": 178,
+      "start": 9696,
+      "end": 9721,
+      "ns": [
+        "ReciprocityAllWeights.EtaleCohomologyOfVarieties"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsPureAway : Prop := ∀ v : HeightOneSpectrum (𝓞 k), (ℓ : 𝓞 k) ∉ v.asIdeal →"
+    },
+    {
+      "i": 179,
+      "start": 9722,
+      "end": 9756,
+      "ns": [
+        "ReciprocityAllWeights.EtaleCohomologyOfVarieties"
+      ],
+      "decls": 5,
+      "sorry": 1,
+      "first": "abbrev Space (R : Type) [CommRing R] (N : ℕ) : Scheme.{0} := Proj (MvPolynomial.homogeneousSubmodule (Fin (N + 1)) R)"
+    },
+    {
+      "i": 180,
+      "start": 9757,
+      "end": 9783,
+      "ns": [
+        "ReciprocityAllWeights.EtaleCohomologyOfVarieties"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def Points (f : X ⟶ Spec (.of R)) (φ : R →+* K) : Type := {x : Spec (.of K) ⟶ X // x ≫ f = Spec.map (CommRingCat.ofHom φ)}"
+    },
+    {
+      "i": 181,
+      "start": 9784,
+      "end": 9901,
+      "ns": [
+        "LocalLanglandsTheory",
+        "Datum"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "abbrev Qb : Type := AlgebraicClosure ℚ"
+    },
+    {
+      "i": 182,
+      "start": 9902,
+      "end": 9996,
+      "ns": [
+        "LocalLanglandsTheory"
+      ],
+      "decls": 24,
+      "sorry": 0,
+      "first": "def boundedParameterCharacter (x : Pt) (φ : Par x) (σ : GQ) (c : SU2) : ℂ := (φ.map fun a => a.1.1.1 σ * (TotallyRealAndCMFunctoriality.symPowerMatrix"
+    },
+    {
+      "i": 183,
+      "start": 9997,
+      "end": 10032,
+      "ns": [
+        "LocalLanglandsTheory"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "abbrev isobaricOfHecke (χ : Hecke k) : Isob k := {cf χ.cusp one_pos}"
+    },
+    {
+      "i": 184,
+      "start": 10033,
+      "end": 10050,
+      "ns": [
+        "GeneralLinearForms.CompletedLFunctionComparison"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "class Grp (Z : Type) extends Mul Z, One Z, Inv Z"
+    },
+    {
+      "i": 185,
+      "start": 10051,
+      "end": 10070,
+      "ns": [
+        "GeneralLinearForms.CompletedLFunctionComparison"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "instance ofGroup (Z : Type) [Group Z] : Grp Z := {}"
+    },
+    {
+      "i": 186,
+      "start": 10071,
+      "end": 10119,
+      "ns": [
+        "ReciprocityAllWeights.LocalGlobalCompatibility"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def TrivialOnInertia {k : CharactersWithLocalConditions.Fld} {𝔓 : Ideal CharactersWithLocalConditions.Zb} {E : Type} [Field E] {n : ℕ} (V : WeilDelig"
+    },
+    {
+      "i": 187,
+      "start": 10120,
+      "end": 10142,
+      "ns": [
+        "FormsOfAllRanks.Statement"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure Eigenform (n : ℕ) (E : Type) [Field E] [NumberField E] where"
+    },
+    {
+      "i": 188,
+      "start": 10143,
+      "end": 10321,
+      "ns": [
+        "GaussianFoundations",
+        "Mat",
+        "Lin.Sub"
+      ],
+      "decls": 38,
+      "sorry": 19,
+      "first": "structure Mat (ι κ : Type) where"
+    },
+    {
+      "i": 189,
+      "start": 10322,
+      "end": 10377,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 6,
+      "sorry": 10,
+      "first": "class RankLattice (α : Type*) [Lattice α] [OrderBot α] where"
+    },
+    {
+      "i": 190,
+      "start": 10378,
+      "end": 10432,
+      "ns": [
+        "GaussianFoundations",
+        "Ranked"
+      ],
+      "decls": 6,
+      "sorry": 5,
+      "first": "class Ranked (L : Lin) where"
+    },
+    {
+      "i": 191,
+      "start": 10433,
+      "end": 10554,
+      "ns": [
+        "GaussianFoundations",
+        "Class",
+        "Lax",
+        "Hom",
+        "Emb"
+      ],
+      "decls": 17,
+      "sorry": 11,
+      "first": "structure Class (L : Lin) where"
+    },
+    {
+      "i": 192,
+      "start": 10555,
+      "end": 10670,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 18,
+      "sorry": 0,
+      "first": "def Site : Type := ℝ"
+    },
+    {
+      "i": 193,
+      "start": 10671,
+      "end": 10739,
+      "ns": [
+        "GaussianFoundations",
+        "Flow"
+      ],
+      "decls": 8,
+      "sorry": 4,
+      "first": "structure Flow : Type 1 where"
+    },
+    {
+      "i": 194,
+      "start": 10740,
+      "end": 10770,
+      "ns": [
+        "GaussianFoundations.Flow"
+      ],
+      "decls": 6,
+      "sorry": 3,
+      "first": "theorem isCompact_setOf_pos_mem_Icc (a b : ℝ) : IsCompact {z | a ≤ Z.pos z ∧ Z.pos z ≤ b} := sorry"
+    },
+    {
+      "i": 195,
+      "start": 10771,
+      "end": 10813,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure Primes (Z : Flow) where"
+    },
+    {
+      "i": 196,
+      "start": 10814,
+      "end": 10850,
+      "ns": [
+        "GaussianFoundations.Mat"
+      ],
+      "decls": 7,
+      "sorry": 2,
+      "first": "instance instSMulNat : SMul ℕ (Mat ι κ) := ⟨fun n f => ⟨n • f.row⟩⟩"
+    },
+    {
+      "i": 197,
+      "start": 10851,
+      "end": 10960,
+      "ns": [
+        "GaussianFoundations",
+        "Sheaf"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "def box (Q : ι → L.Sub Unit) : L.Sub ι := inter fun i => (Q i).comap (.pull fun _ => i)"
+    },
+    {
+      "i": 198,
+      "start": 10961,
+      "end": 10978,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def sorted (X : ℕ → α) : ℕ → ℕ → α"
+    },
+    {
+      "i": 199,
+      "start": 10979,
+      "end": 10998,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def binTail (p : ℝ) : (m k : ℕ) → ℝ"
+    },
+    {
+      "i": 200,
+      "start": 10999,
+      "end": 11157,
+      "ns": [
+        "GaussianFoundations",
+        "Places"
+      ],
+      "decls": 22,
+      "sorry": 1,
+      "first": "def sheafCorank (F : L.Sheaf ι) : ℝ := Nat.card ι - rk (sat F)"
+    },
+    {
+      "i": 201,
+      "start": 11158,
+      "end": 11210,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 6,
+      "sorry": 6,
+      "first": "theorem ht_map_le (f : Mat ι κ) (h : Bdl X) : ht (X.map f) ≤ ht X := sorry"
+    },
+    {
+      "i": 202,
+      "start": 11211,
+      "end": 11237,
+      "ns": [
+        "GaussianFoundations.Sheaf"
+      ],
+      "decls": 2,
+      "sorry": 5,
+      "first": "theorem sheaf_inf (h : Bdl X) (h' : Bdl Y) : sheaf (X ⊓ Y) = sheaf X ⊓ sheaf Y := sorry"
+    },
+    {
+      "i": 203,
+      "start": 11238,
+      "end": 11268,
+      "ns": [
+        "GaussianFoundations.Sheaf"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def images (P : Class L) : Class (Core.lin L) :="
+    },
+    {
+      "i": 204,
+      "start": 11269,
+      "end": 11289,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 0,
+      "sorry": 2
+    },
+    {
+      "i": 205,
+      "start": 11290,
+      "end": 11318,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "def Indep (X : L.Sub ι) (Y : L.Sub κ) : Prop := ∃ S, On S X ∧ On Sᶜ Y"
+    },
+    {
+      "i": 206,
+      "start": 11319,
+      "end": 11345,
+      "ns": [
+        "GaussianFoundations.Sheaf"
+      ],
+      "decls": 1,
+      "sorry": 5,
+      "first": "theorem move_mul (g h : Perm Site) (F : L.Sheaf ι) : move (g * h) F = move g (move h F) := sorry"
+    },
+    {
+      "i": 207,
+      "start": 11346,
+      "end": 11374,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 3,
+      "sorry": 4,
+      "first": "theorem deg_le_vol (D : ι → L.Div) (h : Bdl X) : deg D X ≤ vol D X := sorry"
+    },
+    {
+      "i": 208,
+      "start": 11375,
+      "end": 11398,
+      "ns": [
+        "GaussianFoundations.Places"
+      ],
+      "decls": 3,
+      "sorry": 2,
+      "first": "theorem on_val (h : On S X) : On S (val v X) := sorry"
+    },
+    {
+      "i": 209,
+      "start": 11399,
+      "end": 11467,
+      "ns": [
+        "GaussianFoundations.Class"
+      ],
+      "decls": 12,
+      "sorry": 6,
+      "first": "instance instPartialOrder : PartialOrder (Class L) where"
+    },
+    {
+      "i": 210,
+      "start": 11468,
+      "end": 11532,
+      "ns": [
+        "GaussianFoundations",
+        "PHom",
+        "PartialRankEmbedding"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "structure PHom (P : Class L) (L' : Lin) where"
+    },
+    {
+      "i": 211,
+      "start": 11533,
+      "end": 11604,
+      "ns": [
+        "GaussianFoundations.Galois",
+        "SubField"
+      ],
+      "decls": 9,
+      "sorry": 3,
+      "first": "structure SitedFieldEmbedding (L Ω : Lin) [Sited L] [Sited Ω] extends Emb L Ω where"
+    },
+    {
+      "i": 212,
+      "start": 11605,
+      "end": 11622,
+      "ns": [
+        "GaussianFoundations.Galois"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def NoSmallSubgroups (G : Type*) [Group G] [TopologicalSpace G] : Prop := ∃ V ∈ 𝓝 (1 : G), ∀ S : Subgroup G, (S : Set G) ⊆ V → S = ⊥"
+    },
+    {
+      "i": 213,
+      "start": 11623,
+      "end": 11639,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Class.HasSwaps {L : Lin} [Sited L] (P : Class L) : Prop :="
+    },
+    {
+      "i": 214,
+      "start": 11640,
+      "end": 11685,
+      "ns": [
+        "GaussianFoundations",
+        "Lin.Sub"
+      ],
+      "decls": 7,
+      "sorry": 5,
+      "first": "def Rel (R : L.Sub (ι ⊕ κ)) (x : ι → L.M) (y : κ → L.M) : Prop := Sum.elim x y ∈ R"
+    },
+    {
+      "i": 215,
+      "start": 11686,
+      "end": 11733,
+      "ns": [
+        "GaussianFoundations.Galois"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "structure PartialFieldEmb (F : SubField Ω) (Ω' : Lin) [Sited Ω'] extends PartialRankEmbedding F.toClass Ω' where"
+    },
+    {
+      "i": 216,
+      "start": 11734,
+      "end": 11817,
+      "ns": [
+        "GaussianFoundations.Integers"
+      ],
+      "decls": 18,
+      "sorry": 0,
+      "first": "def constants (L : Lin) [World L] : SubField L := ⟨Neutral, closed_neutral, fun g _ => (neutral_perm g).2⟩"
+    },
+    {
+      "i": 217,
+      "start": 11818,
+      "end": 11857,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "structure Ext (L L' : Lin) [Sited L] [Degrees L] [Sited L'] [Degrees L'] extends Emb L L' where"
+    },
+    {
+      "i": 218,
+      "start": 11858,
+      "end": 11895,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def Ext.KeepsSlopes [Sited L] [Degrees L] [Sited L'] [Degrees L'] (φ : Ext L L') : Prop :="
+    },
+    {
+      "i": 219,
+      "start": 11896,
+      "end": 11979,
+      "ns": [
+        "GaussianFoundations",
+        "Flag"
+      ],
+      "decls": 17,
+      "sorry": 6,
+      "first": "structure Flag.IsLaw (Y : ℝ → α) (μ : Measure ℝ) : Prop where"
+    },
+    {
+      "i": 220,
+      "start": 11980,
+      "end": 12024,
+      "ns": [
+        "GaussianFoundations.Flag"
+      ],
+      "decls": 8,
+      "sorry": 13,
+      "first": "theorem rk_le_top (a : α) : rk a ≤ rk (⊤ : α) := sorry"
+    },
+    {
+      "i": 221,
+      "start": 12025,
+      "end": 12108,
+      "ns": [
+        "GaussianFoundations.Flag",
+        "Score"
+      ],
+      "decls": 16,
+      "sorry": 9,
+      "first": "def ofVar {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsFiniteMeasure P] {X : Ω → ℝ} (Y : ℝ → α) (anti : Antitone Y)"
+    },
+    {
+      "i": 222,
+      "start": 12109,
+      "end": 12145,
+      "ns": [
+        "GaussianFoundations.Flag"
+      ],
+      "decls": 8,
+      "sorry": 6,
+      "first": "theorem exists_tendsto_finset_inf (Y : ι → α) : ∃ a, Tendsto (fun s : Finset ι => s.inf Y) atTop (𝓝 a) := sorry"
+    },
+    {
+      "i": 223,
+      "start": 12146,
+      "end": 12184,
+      "ns": [
+        "GaussianFoundations",
+        "SameRanks"
+      ],
+      "decls": 5,
+      "sorry": 2,
+      "first": "theorem PartialRankEmbedding.exists_closure [Complete L'] (φ : PartialRankEmbedding P L') :"
+    },
+    {
+      "i": 224,
+      "start": 12185,
+      "end": 12208,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Class.IsCopyClosedClass (P : Class L) : Prop where"
+    },
+    {
+      "i": 225,
+      "start": 12209,
+      "end": 12259,
+      "ns": [
+        "GaussianFoundations",
+        "Integers",
+        "Acts"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "def Flow.line : Flow where"
+    },
+    {
+      "i": 226,
+      "start": 12260,
+      "end": 12288,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure PPoint (C P : Class L) (F : Lin) [Sited F] where"
+    },
+    {
+      "i": 227,
+      "start": 12289,
+      "end": 12327,
+      "ns": [
+        "GaussianFoundations",
+        "HarderNarasimhanLattice"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "structure HarderNarasimhanLattice {α : Type*} [Lattice α] (P : α → Prop) (r d : α → ℝ) : Type where"
+    },
+    {
+      "i": 228,
+      "start": 12328,
+      "end": 12355,
+      "ns": [
+        "GaussianFoundations.HarderNarasimhanLattice"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def ofRank [OrderBot α] [RankLattice α] (h : ∀ {x y}, P x → P y → P (x ⊔ y) ∧ P (x ⊓ y) ∧ d x + d y ≤ d (x ⊔ y) + d (x ⊓ y))"
+    },
+    {
+      "i": 229,
+      "start": 12356,
+      "end": 12379,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def hn (D : ι → L.Div) : HarderNarasimhanLattice (Bdl (L := L)).Mem rk (deg D) :="
+    },
+    {
+      "i": 230,
+      "start": 12380,
+      "end": 12403,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def h0 (Y' Y : L.Sub ι) : ℝ → ℝ := (hn 0).h0 Y' Y"
+    },
+    {
+      "i": 231,
+      "start": 12404,
+      "end": 12423,
+      "ns": [
+        "GaussianFoundations.Sheaf"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def H0 (F' F : L.Sheaf ι) (w : ℝ) : ℝ := sSup ((fun G => height F' - height G + w * (rk (sat G) - rk (sat F'))) '' Set.Icc F' F)"
+    },
+    {
+      "i": 232,
+      "start": 12424,
+      "end": 12492,
+      "ns": [
+        "GaussianFoundations",
+        "Constants"
+      ],
+      "decls": 12,
+      "sorry": 0,
+      "first": "structure Constants (L : Lin) [World L] extends Class L where"
+    },
+    {
+      "i": 233,
+      "start": 12493,
+      "end": 12512,
+      "ns": [
+        "GaussianFoundations.Class"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "def IsCountable (P : Class L) : Prop := ∀ (ι : Type) [Finite ι], {X : L.Sub ι | P X}.Countable"
+    },
+    {
+      "i": 234,
+      "start": 12513,
+      "end": 12634,
+      "ns": [
+        "GaussianFoundations",
+        "Lin.Map"
+      ],
+      "decls": 19,
+      "sorry": 5,
+      "first": "structure Lin.Map (L : Lin) (ι κ : Type) where"
+    },
+    {
+      "i": 235,
+      "start": 12635,
+      "end": 12661,
+      "ns": [
+        "GaussianFoundations",
+        "Class.HasMap"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "def Class.HasMap (P : Class L) (f : L.Map ι κ) : Prop := P f.graph"
+    },
+    {
+      "i": 236,
+      "start": 12662,
+      "end": 12724,
+      "ns": [
+        "GaussianFoundations",
+        "Curve"
+      ],
+      "decls": 9,
+      "sorry": 3,
+      "first": "structure IsGeneric (C : Constants L) (A : Z → L.Sub Unit) (D : Class L) (G : Set (Perm Site)) (Y : Z → L.Sub Unit) : Prop where"
+    },
+    {
+      "i": 237,
+      "start": 12725,
+      "end": 12777,
+      "ns": [
+        "GaussianFoundations",
+        "Curve"
+      ],
+      "decls": 4,
+      "sorry": 7,
+      "first": "def PartialRankEmbedding.orElse [Ranked L] [Ranked L'] {P : Class L} (φ : PartialRankEmbedding P L') (F : ∀ {ι : Type} [Finite ι], L.Sub ι → L'.Sub ι)"
+    },
+    {
+      "i": 238,
+      "start": 12778,
+      "end": 12858,
+      "ns": [
+        "GaussianFoundations.Curve",
+        "Point"
+      ],
+      "decls": 14,
+      "sorry": 4,
+      "first": "structure Point (c : Curve L Z) where"
+    },
+    {
+      "i": 239,
+      "start": 12859,
+      "end": 12882,
+      "ns": [
+        "GaussianFoundations",
+        "Curve"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instNeBotPointGeneric : c.generic.NeBot := sorry"
+    },
+    {
+      "i": 240,
+      "start": 12883,
+      "end": 13090,
+      "ns": [
+        "GaussianFoundations",
+        "Curve",
+        "Div"
+      ],
+      "decls": 28,
+      "sorry": 0,
+      "first": "structure Sheaf.TendsTo (I : ℕ → L.Sheaf Unit) (J : L.Place → ℝ) : Prop where"
+    },
+    {
+      "i": 241,
+      "start": 13091,
+      "end": 13136,
+      "ns": [
+        "GaussianFoundations",
+        "Class",
+        "Constants"
+      ],
+      "decls": 7,
+      "sorry": 9,
+      "first": "theorem stepClosure_le (l : P ≤ Q) (c : Q.Closed) (s : Q.HasSteps) : P.stepClosure ≤ Q := sorry"
+    },
+    {
+      "i": 242,
+      "start": 13137,
+      "end": 13195,
+      "ns": [
+        "GaussianFoundations",
+        "Sections"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Γw (k : ℕ) (w : ℝ) (F : L.Sheaf ι) : L.Sub (Fin k × ι) := σ.Γ k F ⊓ (σ.T k w).left ι"
+    },
+    {
+      "i": 243,
+      "start": 13196,
+      "end": 13217,
+      "ns": [
+        "GaussianFoundations.Graphs"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def excessAtDepth (X Y : L.Sub ι) (v : L.Place) (a : ℝ) : ℝ := Nat.card ι - tailOf (.fst + .snd) (X.prod Y) v a - rk Y"
+    },
+    {
+      "i": 244,
+      "start": 13218,
+      "end": 13258,
+      "ns": [
+        "GaussianFoundations",
+        "Flow",
+        "IsProfile"
+      ],
+      "decls": 4,
+      "sorry": 1,
+      "first": "structure IsProfile (φ : Z → ℝ) : Prop where"
+    },
+    {
+      "i": 245,
+      "start": 13259,
+      "end": 13311,
+      "ns": [
+        "GaussianFoundations",
+        "Agreement"
+      ],
+      "decls": 6,
+      "sorry": 4,
+      "first": "structure Agreement (Z : Flow) where"
+    },
+    {
+      "i": 246,
+      "start": 13312,
+      "end": 13336,
+      "ns": [
+        "GaussianFoundations.Boxes"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure IsForm (ℓ : ℝ → ℝ → ℝ → ℝ) : Prop where"
+    },
+    {
+      "i": 247,
+      "start": 13337,
+      "end": 13356,
+      "ns": [
+        "GaussianFoundations.Boxes"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure IsEven (ℓ : ℝ → ℝ → ℝ → ℝ) : Prop extends IsForm ℓ where"
+    },
+    {
+      "i": 248,
+      "start": 13357,
+      "end": 13494,
+      "ns": [
+        "GaussianFoundations",
+        "Curve",
+        "Point"
+      ],
+      "decls": 19,
+      "sorry": 0,
+      "first": "class Graphs.Units (c : Curve L Z) where"
+    },
+    {
+      "i": 249,
+      "start": 13495,
+      "end": 13527,
+      "ns": [
+        "GaussianFoundations.Fibres"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def overlap (K N K' N' : α) : ℝ := rk (K ⊓ K') - rk (N ⊓ K' ⊔ K ⊓ N')"
+    },
+    {
+      "i": 250,
+      "start": 13528,
+      "end": 13600,
+      "ns": [
+        "GaussianFoundations",
+        "Curve"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "abbrev Valued (F : Lin) [Tensor F] := PPoint c.C.toClass c.Alg F"
+    },
+    {
+      "i": 251,
+      "start": 13601,
+      "end": 13635,
+      "ns": [
+        "GaussianFoundations.Statement"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def factorAtInfinity (a : ℝ → ℂ) (s : ℂ) : ℂ :="
+    },
+    {
+      "i": 252,
+      "start": 13636,
+      "end": 13663,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Flow.HasLength (H : Subgroup Z) (ℓ : ℝ) : Prop where"
+    },
+    {
+      "i": 253,
+      "start": 13664,
+      "end": 13697,
+      "ns": [
+        "Maass.Legs",
+        "CoverPoint"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "abbrev CoverPoint (N : Cover Θ Z) (Ω : Lin) [Tensor Ω] := GaussianFoundations.PPoint Neutral N.field.toClass Ω"
+    },
+    {
+      "i": 254,
+      "start": 13698,
+      "end": 13717,
+      "ns": [
+        "LanglandsGroupTheory"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsAbsolute (N : Cover Θ Z) : Prop := IsClosure Θ.field N.field"
+    },
+    {
+      "i": 255,
+      "start": 13718,
+      "end": 13736,
+      "ns": [
+        "GaussianFoundations.Integers"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "class PrimeNumbers : Prop where"
+    },
+    {
+      "i": 256,
+      "start": 13737,
+      "end": 13758,
+      "ns": [
+        "GaussianFoundations.Integers"
+      ],
+      "decls": 3,
+      "sorry": 3,
+      "first": "theorem log_prime_pos (p : Nat.Primes) : 0 < Real.log p := sorry"
+    },
+    {
+      "i": 257,
+      "start": 13759,
+      "end": 13797,
+      "ns": [
+        "GaussianFoundations.Ideles"
+      ],
+      "decls": 7,
+      "sorry": 1,
+      "first": "abbrev Idele := IdeleGroup (𝓞 K) K"
+    },
+    {
+      "i": 258,
+      "start": 13798,
+      "end": 13866,
+      "ns": [
+        "GaussianFoundations.Ideles"
+      ],
+      "decls": 12,
+      "sorry": 3,
+      "first": "abbrev Class := IdeleClassGroup (𝓞 K) K"
+    },
+    {
+      "i": 259,
+      "start": 13867,
+      "end": 13926,
+      "ns": [
+        "GaussianFoundations",
+        "Super"
+      ],
+      "decls": 9,
+      "sorry": 3,
+      "first": "structure Super (α : Type*) [Lattice α] [BoundedOrder α] [RankLattice α] where"
+    },
+    {
+      "i": 260,
+      "start": 13927,
+      "end": 13946,
+      "ns": [
+        "GaussianFoundations.Ideles"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem finite_pnorm_le (t : ℝ) : {v : Place K | pnorm v ≤ t}.Finite := sorry"
+    },
+    {
+      "i": 261,
+      "start": 13947,
+      "end": 13968,
+      "ns": [
+        "GaussianFoundations.Probe"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def lenDist (V : L.Div) (X Y : L.Sub ι) : ℝ := ddeg V * distAt V X Y"
+    },
+    {
+      "i": 262,
+      "start": 13969,
+      "end": 14041,
+      "ns": [
+        "GaussianFoundations",
+        "Probe"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "structure Window (L : Lin) [World L] (K : Set Z) where"
+    },
+    {
+      "i": 263,
+      "start": 14042,
+      "end": 14066,
+      "ns": [
+        "Maass.Legs"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "theorem exists_pnorm_eq_pow (h : (p.1 : 𝓞 F) ∈ 𝔭.asIdeal) : ∃ f, 0 < f ∧ f ≤ Module.finrank ℚ F ∧ pnorm 𝔭 = p.1 ^ f := sorry"
+    },
+    {
+      "i": 264,
+      "start": 14067,
+      "end": 14115,
+      "ns": [
+        "LanglandsGroupTheory",
+        "Labels"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "abbrev IdeleClasses := Ideles.Class E ⧸ Ideles.U E 1"
+    },
+    {
+      "i": 265,
+      "start": 14116,
+      "end": 14161,
+      "ns": [
+        "GaussianFoundations.Flag",
+        "Integrates"
+      ],
+      "decls": 7,
+      "sorry": 5,
+      "first": "structure Integrates (g : ℝ → ℝ) (v : ℝ) : Prop where"
+    },
+    {
+      "i": 266,
+      "start": 14162,
+      "end": 14213,
+      "ns": [
+        "GaussianFoundations.Flag",
+        "Map",
+        "Map.IsSpec"
+      ],
+      "decls": 8,
+      "sorry": 2,
+      "first": "def ofScale (f : α → β) (mono : Monotone f) (top : f ⊤ = ⊤) (c : ℝ) (h : ∀ a, rk (f a) = c * rk a) : Map α β :="
+    },
+    {
+      "i": 267,
+      "start": 14214,
+      "end": 14236,
+      "ns": [
+        "GaussianFoundations.Flag"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "theorem joint_real_le_add_eq_rk_glb (c : ℝ) : (joint y z).real {p | c ≤ p.1 + p.2} = rk (glb fun a : ℚ => y a ⊔ z (c - a)) := sorry"
+    },
+    {
+      "i": 268,
+      "start": 14237,
+      "end": 14255,
+      "ns": [
+        "GaussianFoundations.Flag"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsFinite (y : Flag α) : Prop := (range y).Finite"
+    },
+    {
+      "i": 269,
+      "start": 14256,
+      "end": 14274,
+      "ns": [
+        "GaussianFoundations.Flag"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem d2_triangle : d2 x z ≤ d2 x y + d2 y z := sorry"
+    },
+    {
+      "i": 270,
+      "start": 14275,
+      "end": 14295,
+      "ns": [
+        "GaussianFoundations.Flag",
+        "Map"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def ofSpec (φ : Spec L L') : Map (L.Sub ι) (L'.Sub ι) := ofRk (fun X => φ X) (fun _ _ => φ.mono) φ.map_top φ.rk_eq"
+    },
+    {
+      "i": 271,
+      "start": 14296,
+      "end": 14352,
+      "ns": [
+        "GaussianFoundations",
+        "Motives",
+        "Aut"
+      ],
+      "decls": 7,
+      "sorry": 3,
+      "first": "abbrev Lin.SubspaceFlag (L : Lin) [Ranked L] := Flag (L.Sub Unit)"
+    },
+    {
+      "i": 272,
+      "start": 14353,
+      "end": 14432,
+      "ns": [
+        "GaussianFoundations.Motives"
+      ],
+      "decls": 17,
+      "sorry": 4,
+      "first": "structure GateOn (T : Set I) (γ : Equiv.Perm (I → A)) : Prop where"
+    },
+    {
+      "i": 273,
+      "start": 14433,
+      "end": 14460,
+      "ns": [
+        "Maass"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Scale where"
+    },
+    {
+      "i": 274,
+      "start": 14461,
+      "end": 14490,
+      "ns": [
+        "Maass"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "instance completeLatticeSub : CompleteLattice (L.Sub ι) where"
+    },
+    {
+      "i": 275,
+      "start": 14491,
+      "end": 14558,
+      "ns": [
+        "Maass",
+        "Chart"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "abbrev Scale.BasisConfiguration (σ : Scale) (i : σ) := Site → Fin (σ.base i)"
+    },
+    {
+      "i": 276,
+      "start": 14559,
+      "end": 14627,
+      "ns": [
+        "GaussianFoundations",
+        "Admissible"
+      ],
+      "decls": 10,
+      "sorry": 4,
+      "first": "abbrev Spot := Option (HeightOneSpectrum (𝓞 K))"
+    },
+    {
+      "i": 277,
+      "start": 14628,
+      "end": 14666,
+      "ns": [
+        "Maass"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def Adic.Admissible (a : ∀ i, Matrix (ι i) (κ i) K) : Prop :="
+    },
+    {
+      "i": 278,
+      "start": 14667,
+      "end": 14693,
+      "ns": [
+        "GaussianFoundations.Motives.Fields.NumberFieldEmbedding"
+      ],
+      "decls": 3,
+      "sorry": 1,
+      "first": "def under (w : HeightOneSpectrum (𝓞 E)) : HeightOneSpectrum (𝓞 K) := letI := f.toAlgebra; w.under (𝓞 K)"
+    },
+    {
+      "i": 279,
+      "start": 14694,
+      "end": 14741,
+      "ns": [
+        "Maass",
+        "Adic",
+        "SizeLe",
+        "Admissible"
+      ],
+      "decls": 7,
+      "sorry": 5,
+      "first": "def placesAbove₂ (u : Spot K) : Finset (Spot F) := (exists_fibre f u).choose"
+    },
+    {
+      "i": 280,
+      "start": 14742,
+      "end": 14760,
+      "ns": [
+        "Maass.Chart"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem kernel_map (R : Chart ι) (a : ∀ i, Matrix (ι i) (ι i) A) (f : σ → A → B) (z : ∀ i, f i 0 = 0) :"
+    },
+    {
+      "i": 281,
+      "start": 14761,
+      "end": 14804,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsGate (I : Set β) (γ : Perm (β → Bool)) : Prop where"
+    },
+    {
+      "i": 282,
+      "start": 14805,
+      "end": 14877,
+      "ns": [
+        "Maass",
+        "Matrices",
+        "Wide"
+      ],
+      "decls": 6,
+      "sorry": 3,
+      "first": "def restrict (f : F →+* K) : Matrices τ F Adic.Admissible L :="
+    },
+    {
+      "i": 283,
+      "start": 14878,
+      "end": 14925,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def IsMorphism {L : Lin} [Ranked L] [Degrees L] (a : AddMonoid.End L.M) (D : L.Div) : Prop :="
+    },
+    {
+      "i": 284,
+      "start": 14926,
+      "end": 14947,
+      "ns": [
+        "GaussianFoundations.TestsBoundedBy"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "theorem exists_move (e : Site ↪ Site) : ∃ ψ : Emb L L,"
+    },
+    {
+      "i": 285,
+      "start": 14948,
+      "end": 14965,
+      "ns": [
+        "GaussianFoundations.TestsBoundedBy"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instChargedBitModelsWithSwapsExistOfFirstChargedBitModelsExist [h : FirstChargedBitModelsExist] : ChargedBitModelsWithSwapsExist := sorry"
+    },
+    {
+      "i": 286,
+      "start": 14966,
+      "end": 15018,
+      "ns": [
+        "GaussianFoundations.Motives",
+        "System"
+      ],
+      "decls": 10,
+      "sorry": 0,
+      "first": "abbrev Qbar := AlgebraicClosure ℚ"
+    },
+    {
+      "i": 287,
+      "start": 15019,
+      "end": 15048,
+      "ns": [
+        "GaussianFoundations",
+        "WeakExt"
+      ],
+      "decls": 1,
+      "sorry": 2,
+      "first": "theorem div_inf (U V : L.Div) : φ.div (U ⊓ V) = φ.div U ⊓ φ.div V := sorry"
+    },
+    {
+      "i": 288,
+      "start": 15049,
+      "end": 15115,
+      "ns": [
+        "GaussianFoundations",
+        "Integers",
+        "Theta"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem mem_symmetries (u) : u ∈ symmetries Θ.code.A := sorry"
+    },
+    {
+      "i": 289,
+      "start": 15116,
+      "end": 15154,
+      "ns": [
+        "GaussianFoundations",
+        "Integers"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure Realisation (N : Cover Θ Z) (L' : Lin) [World L'] [Sheaves L'] [Places L'] where"
+    },
+    {
+      "i": 290,
+      "start": 15155,
+      "end": 15178,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure IsMor (D : ι → L.Div) (E : κ → L.Div) (R : L.Sub (ι ⊕ κ)) : Prop where"
+    },
+    {
+      "i": 291,
+      "start": 15179,
+      "end": 15201,
+      "ns": [
+        "GaussianFoundations.Integers"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instPrimeNumbers : PrimeNumbers := have := ‹ChargedBitModelsWithSwapsExist›; sorry"
+    },
+    {
+      "i": 292,
+      "start": 15202,
+      "end": 15229,
+      "ns": [
+        "Maass",
+        "AllFields"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure AllFields (τ : Scale) (L : Lin) [World L] where"
+    },
+    {
+      "i": 293,
+      "start": 15230,
+      "end": 15249,
+      "ns": [
+        "Maass.HardSubspace₂"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "noncomputable def moved (X : L.Sub ι) (g : Mat (κ × ι) (κ × ι)) : ℝ :="
+    },
+    {
+      "i": 294,
+      "start": 15250,
+      "end": 15266,
+      "ns": [
+        "LanglandsGroupTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure Equipped (L : Lin) [World L] : Prop where"
+    },
+    {
+      "i": 295,
+      "start": 15267,
+      "end": 15316,
+      "ns": [
+        "Weights.Statement"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def IsContinuous [TopologicalSpace G] [TopologicalSpace k] (ρ : Representation k G V) : Prop :="
+    },
+    {
+      "i": 296,
+      "start": 15317,
+      "end": 15334,
+      "ns": [
+        "AutomorphicGLn.Statement"
+      ],
+      "decls": 0,
+      "sorry": 0
+    },
+    {
+      "i": 297,
+      "start": 15335,
+      "end": 15357,
+      "ns": [
+        "FormsAsCovers.Statement"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def params (f : Eigenform n E) (v : Place E) : Multiset ℂ := Finset.univ.val.map (f.α v)"
+    },
+    {
+      "i": 298,
+      "start": 15358,
+      "end": 15408,
+      "ns": [
+        "RankTwoForms.Statement"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def adeleAt (v : HeightOneSpectrum (𝓞 F)) (x : v.adicCompletion F) : 𝔸[F] :="
+    },
+    {
+      "i": 299,
+      "start": 15409,
+      "end": 15437,
+      "ns": [
+        "GeneralLinearForms.LanglandsGroupStatements"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "abbrev DegOne : Type := {v : Pl E // (Ideal.absNorm v.asIdeal).Prime}"
+    },
+    {
+      "i": 300,
+      "start": 15438,
+      "end": 15457,
+      "ns": [
+        "GeneralLinearForms.ConverseTheoremPreliminaries"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Same (f g : Form k) : Prop := ∀ᶠ v in cofinite, ∃ a, Sat v f.φ a ∧ Sat v g.φ a"
+    },
+    {
+      "i": 301,
+      "start": 15458,
+      "end": 15505,
+      "ns": [
+        "GeneralLinearForms.GodementJacquet"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def expandedCharacterPair (L : List (ℕ × ℂ)) (i : ℕ) : ℕ × ℂ :="
+    },
+    {
+      "i": 302,
+      "start": 15506,
+      "end": 15546,
+      "ns": [
+        "GeneralLinearForms.WhittakerRays"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def InCuspidalClass (f : Form k) (φ : G k f.n → ℂ) : Prop :="
+    },
+    {
+      "i": 303,
+      "start": 15547,
+      "end": 15571,
+      "ns": [
+        "GeneralLinearForms.ExactTransfers"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def HasIsobaricInfinitesimalCharacter₂ (γ : Sys k) (L : (k →+* ℂ) → Multiset ℂ) : Prop := ∃ Y : RealIsobaricSum k, (∀ᶠ v in cofinite, Y.HasIsobaricSat"
+    },
+    {
+      "i": 304,
+      "start": 15572,
+      "end": 15600,
+      "ns": [
+        "GeneralLinearForms.LanglandsGroupStatements"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def IsUnimodularCuspidalOff (S : Finset (Pl k)) (c : Sys k) : Prop := satakeSystemTheory.Cusp S c ∧ ∀ v ∉ S, ∀ z ∈ c v, ‖z‖ = 1"
+    },
+    {
+      "i": 305,
+      "start": 15601,
+      "end": 15646,
+      "ns": [
+        "QuaternionForms"
+      ],
+      "decls": 6,
+      "sorry": 2,
+      "first": "abbrev PadicAbsoluteGaloisGroup := PadicAlgCl p ≃ₐ[ℚ_[p]] PadicAlgCl p"
+    },
+    {
+      "i": 306,
+      "start": 15647,
+      "end": 15660,
+      "ns": [
+        "GaussianFoundations.Lie"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "abbrev SU2 := Matrix.specialUnitaryGroup (Fin 2) ℂ"
+    },
+    {
+      "i": 307,
+      "start": 15661,
+      "end": 15687,
+      "ns": [
+        "GaussianFoundations.Lie",
+        "S3"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "abbrev S3 := Metric.sphere (0 : ℍ) 1"
+    },
+    {
+      "i": 308,
+      "start": 15688,
+      "end": 15723,
+      "ns": [
+        "GaussianFoundations.Lie"
+      ],
+      "decls": 5,
+      "sorry": 2,
+      "first": "def pauli : ℍ →* Matrix (Fin 2) (Fin 2) ℂ where"
+    },
+    {
+      "i": 309,
+      "start": 15724,
+      "end": 15743,
+      "ns": [
+        "QuaternionForms"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def spinChar (n : ℕ) (q : S3) : ℝ := (Polynomial.Chebyshev.U ℝ n).eval q.1.re"
+    },
+    {
+      "i": 310,
+      "start": 15744,
+      "end": 15773,
+      "ns": [
+        "QuaternionForms",
+        "WeilReal"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def WeilReal : Subgroup ℍˣ where"
+    },
+    {
+      "i": 311,
+      "start": 15774,
+      "end": 15828,
+      "ns": [
+        "FiniteCoverTheory"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def toWeil : ℂˣ →ₜ* WeilReal :="
+    },
+    {
+      "i": 312,
+      "start": 15829,
+      "end": 15855,
+      "ns": [
+        "FiniteCoverTheory.Statement"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "abbrev GaloisGroup := AlgebraicClosure F ≃ₐ[F] AlgebraicClosure F"
+    },
+    {
+      "i": 313,
+      "start": 15856,
+      "end": 15947,
+      "ns": [
+        "GaussianFoundations.SlidingFunctions",
+        "Motive"
+      ],
+      "decls": 16,
+      "sorry": 1,
+      "first": "def IsStable (V : Submodule K (Fin n → K)) : Prop := ∀ g, ∀ x ∈ V, ρ g *ᵥ x ∈ V"
+    },
+    {
+      "i": 314,
+      "start": 15948,
+      "end": 15983,
+      "ns": [
+        "FiniteCoverTheory.Statement"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def Always (P : ∀ {L : Lin} [World L] {Θ : Integers.Theta L} (Z : Flow), Cover Θ Z → (WeilReal →ₜ* Z) → Prop) : Prop :="
+    },
+    {
+      "i": 315,
+      "start": 15984,
+      "end": 16005,
+      "ns": [
+        "GeneralLinearForms.LanglandsGroupStatements"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def expUnit₃ (ζ : ℂ) : ℂˣ := Units.mk0 (exp ζ) (exp_ne_zero ζ)"
+    },
+    {
+      "i": 316,
+      "start": 16006,
+      "end": 16016,
+      "ns": [
+        "GeneralLinearForms.Main.Top"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem s_Ra_adelesLocallyCompact : GeneralLinearForms.AdelicAnalysis.AdelesLocallyCompact := sorry"
+    },
+    {
+      "i": 317,
+      "start": 16017,
+      "end": 16036,
+      "ns": [
+        "Automorphic"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsChar {G : Type} [Group G] [TopologicalSpace G] (d : ℕ) (f : G → ℂ) : Prop :="
+    },
+    {
+      "i": 318,
+      "start": 16037,
+      "end": 16070,
+      "ns": [
+        "GeneralLinearForms.Local"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def Poles (v : Pl k) (o : ℂ → ℤ) (β : Multiset ℂ) : Prop := ∀ z, (β.count z : ℤ) = if z ≠ 0 ∧ ‖z‖ ^ 2 < q v then o z else 0"
+    },
+    {
+      "i": 319,
+      "start": 16071,
+      "end": 16112,
+      "ns": [
+        "GaussianFoundations.Rules"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def inside (A : L.Sub ι) : Super (L.Sub ι) where"
+    },
+    {
+      "i": 320,
+      "start": 16113,
+      "end": 16266,
+      "ns": [
+        "GaussianFoundations.Rules",
+        "Square"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "def mass (φ : Z → ℝ) : ℝ := ∫ σ, φ σ"
+    },
+    {
+      "i": 321,
+      "start": 16267,
+      "end": 16302,
+      "ns": [
+        "GaussianFoundations.Rules",
+        "Square"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Diagonal (δ : ℝ) (α : Z → ℝ) : Prop where"
+    },
+    {
+      "i": 322,
+      "start": 16303,
+      "end": 16324,
+      "ns": [
+        "GaussianFoundations.Rules"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Scattered (J : ℕ → L.Place → ℝ) : Prop := Pairwise fun i j => ∀ᵐ v, J i v = 0 ∨ J j v = 0"
+    },
+    {
+      "i": 323,
+      "start": 16325,
+      "end": 16350,
+      "ns": [
+        "GaussianFoundations.Rules"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "theorem HasManyDisjointDivisors.prices {P : Class (Core.lin L)} (s : HasManyDisjointDivisors P) : SmoothingHypothesisPrice L := sorry"
+    },
+    {
+      "i": 324,
+      "start": 16351,
+      "end": 16370,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "theorem Constants.Regular.integrable : C.Regular A J → Integrable J := sorry"
+    },
+    {
+      "i": 325,
+      "start": 16371,
+      "end": 16388,
+      "ns": [
+        "GaussianFoundations.Rules"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem box_eq_zero : ∀ a < 1, ∃ b > 0, GraphBoxes.ℓ c 1 a b = 0 := sorry"
+    },
+    {
+      "i": 326,
+      "start": 16389,
+      "end": 16426,
+      "ns": [
+        "GaussianFoundations.Curve",
+        "Point",
+        "Normal"
+      ],
+      "decls": 3,
+      "sorry": 3,
+      "first": "theorem graph_add : y.graph (φ + ψ) = y.graph φ + y.graph ψ := sorry"
+    },
+    {
+      "i": 327,
+      "start": 16427,
+      "end": 16438,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instRegularDivisors (L : Lin) [World L] [Sheaves L] [Places L] : RegularDivisors L := sorry"
+    },
+    {
+      "i": 328,
+      "start": 16439,
+      "end": 16458,
+      "ns": [
+        "GaussianFoundations.Curve.Build"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem nonempty : Nonempty (MovingDivisors c) := sorry"
+    },
+    {
+      "i": 329,
+      "start": 16459,
+      "end": 16477,
+      "ns": [
+        "GaussianFoundations.Curve"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "instance instMovingDivisors : MovingDivisors c := (Build.nonempty c).some"
+    },
+    {
+      "i": 330,
+      "start": 16478,
+      "end": 16501,
+      "ns": [
+        "GaussianFoundations.Fibres"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance inst : Fibres c := have := ‹RegularDivisors L›; have := ‹PurePlaces c›; sorry"
+    },
+    {
+      "i": 331,
+      "start": 16502,
+      "end": 16515,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem Graphs.nonempty : Nonempty (Graphs c) := sorry"
+    },
+    {
+      "i": 332,
+      "start": 16516,
+      "end": 16537,
+      "ns": [
+        "GaussianFoundations.Boxes"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "theorem exists_boxes : Nonempty (GraphBoxes c) := sorry"
+    },
+    {
+      "i": 333,
+      "start": 16538,
+      "end": 16555,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "instance instGraphsOfPurePlacesOfFibres [PurePlaces c] [Fibres c] : Graphs c := (Graphs.nonempty c).some"
+    },
+    {
+      "i": 334,
+      "start": 16556,
+      "end": 16579,
+      "ns": [
+        "GaussianFoundations.Rules"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "theorem hasManyDisjointDivisors_sheaves : HasManyDisjointDivisors c.CurveSheaves := sorry"
+    },
+    {
+      "i": 335,
+      "start": 16580,
+      "end": 16663,
+      "ns": [
+        "GaussianFoundations",
+        "Curve"
+      ],
+      "decls": 3,
+      "sorry": 1,
+      "first": "theorem Class.Ample.hasSteps {P Q : Class L} (a : Q.Ample) (n : Q ≤ Neutral) (l : Q ≤ P) (c : P.IsCopyClosedClass)"
+    },
+    {
+      "i": 336,
+      "start": 16664,
+      "end": 16675,
+      "ns": [
+        "GaussianFoundations"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instFirstChargedBitModelsExist : FirstChargedBitModelsExist := sorry"
+    },
+    {
+      "i": 337,
+      "start": 16676,
+      "end": 16703,
+      "ns": [
+        "GaussianFoundations.Zeros"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Within (U : Set Z) (F : Z → ℝ) : Prop where"
+    },
+    {
+      "i": 338,
+      "start": 16704,
+      "end": 16845,
+      "ns": [
+        "GaussianFoundations.Motives"
+      ],
+      "decls": 17,
+      "sorry": 0,
+      "first": "abbrev _root_.GaussianFoundations.PrimeDivisors.ord (p : Nat.Primes) (v : L.Place) : ℝ := order (D.div p) v"
+    },
+    {
+      "i": 339,
+      "start": 16846,
+      "end": 16926,
+      "ns": [
+        "GaussianFoundations.Motives"
+      ],
+      "decls": 9,
+      "sorry": 1,
+      "first": "structure HasOrder (v : L.Place) (V : L.Div) (t : ℝ) : Prop where"
+    },
+    {
+      "i": 340,
+      "start": 16927,
+      "end": 16989,
+      "ns": [
+        "GaussianFoundations",
+        "Curve"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "structure Crossings.Steady (J : L.Place → ℝ) (P ε : ℝ) (X Y : ℝ → L.Sub Unit) : Prop where"
+    },
+    {
+      "i": 341,
+      "start": 16990,
+      "end": 17015,
+      "ns": [
+        "GaussianFoundations.Crossings"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem κ_spec : Measurable c.κ ∧ (∀ v, RadonOn {1}ᶜ (c.κ v)) ∧ ∀ᵐ v, c.IsLocal v (c.κ v) := sorry"
+    },
+    {
+      "i": 342,
+      "start": 17016,
+      "end": 17041,
+      "ns": [
+        "GaussianFoundations.Motives.Conductors"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def TrueMod (U : Subgroup GalQ) (p : ℕ) (H : Subgroup Z) : Prop := ∃ σ, IsFrobenius p σ ∧ ∀ u ∈ H, Z.pos u = Real.log p → σ⁻¹ * γ u ∈ U"
+    },
+    {
+      "i": 343,
+      "start": 17042,
+      "end": 17064,
+      "ns": [
+        "GaussianFoundations.Motives"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure LiesOver (D : PrimeDivisors L Nat.Primes) (p : Nat.Primes) (v : L.Place) : Prop where"
+    },
+    {
+      "i": 344,
+      "start": 17065,
+      "end": 17112,
+      "ns": [
+        "GaussianFoundations",
+        "Flag"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "instance instInhabited : Inhabited (Flag α) := ⟨0⟩"
+    },
+    {
+      "i": 345,
+      "start": 17113,
+      "end": 17131,
+      "ns": [
+        "GaussianFoundations.Motives.GaloisCurveConstruction"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Spread (Θ : Integers.Theta L) (D : PrimeDivisors L Nat.Primes) : Prop := ∀ p : Nat.Primes, ∀ ε > 0, ∃ X Y, Θ.field (X 0) ∧ Θ.field (Y 0) ∧"
+    },
+    {
+      "i": 346,
+      "start": 17132,
+      "end": 17147,
+      "ns": [
+        "GaussianFoundations.Motives"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "theorem Local.exists_model (v : L.Place) : ∃ M : Model v, ∀ a, Complete (M.lin a) := sorry"
+    },
+    {
+      "i": 347,
+      "start": 17148,
+      "end": 17215,
+      "ns": [
+        "GaussianFoundations.Motives",
+        "Curve"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "def colour (c : Curve D Z) (x : PrimePlace L) : Z.ker := ⟨Z.phase (c.frob x), Z.pos_phase _⟩"
+    },
+    {
+      "i": 348,
+      "start": 17216,
+      "end": 17281,
+      "ns": [
+        "GaussianFoundations.Motives",
+        "Curve"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "structure BelongsTo (c : Curve Θ.primes Z) (N : Cover Θ Z) : Prop where"
+    },
+    {
+      "i": 349,
+      "start": 17282,
+      "end": 17304,
+      "ns": [
+        "GaussianFoundations.Motives",
+        "Arithmetic"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem exists_frac : ∃ φ : ℚ_[ℓ] →+ UnitAddCircle, (∀ x, ‖x‖ ≤ 1 → φ x = 0) ∧ ∀ n : ℕ, φ (ℓ ^ n)⁻¹ = ((ℓ ^ n)⁻¹ : ℝ) := sorry"
+    },
+    {
+      "i": 350,
+      "start": 17305,
+      "end": 17321,
+      "ns": [
+        "GaussianFoundations.Motives"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def frac : ℚ_[ℓ] →+ UnitAddCircle := (Arithmetic.exists_frac ℓ).choose"
+    },
+    {
+      "i": 351,
+      "start": 17322,
+      "end": 17351,
+      "ns": [
+        "GaussianFoundations.Motives"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def rampSheaf (V : L.Div) (T : Finset ℝ) (c : ℝ) (y : L.SubspaceFlag) : L.Sheaf Unit := T.sup fun τ => sheaf (y τ) ⊓ ideal ((c - τ) • V)"
+    },
+    {
+      "i": 352,
+      "start": 17352,
+      "end": 17373,
+      "ns": [
+        "GaussianFoundations.Motives",
+        "Digit"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def lead (ℓ : ℕ) : UnitAddCircle → ZMod ℓ := Periodic.lift (f := fun t : ℝ => (⌊ℓ * t⌋ : ZMod ℓ)) fun t => by simp [mul_add]"
+    },
+    {
+      "i": 353,
+      "start": 17374,
+      "end": 17487,
+      "ns": [
+        "GaussianFoundations.SlidingFunctions",
+        "Frobenius"
+      ],
+      "decls": 20,
+      "sorry": 0,
+      "first": "abbrev Digit := (ℕ × ℕ × ℕ) ⊕ ℕ"
+    },
+    {
+      "i": 354,
+      "start": 17488,
+      "end": 17513,
+      "ns": [
+        "GaussianFoundations.Motives"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure IsPart (p : Nat.Primes) (U : Set L.Place) : Prop where"
+    },
+    {
+      "i": 355,
+      "start": 17514,
+      "end": 17550,
+      "ns": [
+        "GaussianFoundations.SlidingFunctions"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure Tower extends Frobenius D Z where"
+    },
+    {
+      "i": 356,
+      "start": 17551,
+      "end": 17625,
+      "ns": [
+        "GaussianFoundations.SlidingFunctions",
+        "Frobenius"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "structure Extension (Θ : Integers.Theta L) (F : Frobenii Θ.primes) (Z : Flow) extends Cover Θ Z, Frobenius Θ.primes Z where"
+    },
+    {
+      "i": 357,
+      "start": 17626,
+      "end": 17645,
+      "ns": [
+        "GaussianFoundations.Motives.Trace"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def part (s : Z → Γ) (γ : Γ) (ψ : Z → ℝ) : Z → ℝ := (s ⁻¹' {γ}).indicator ψ"
+    },
+    {
+      "i": 358,
+      "start": 17646,
+      "end": 17747,
+      "ns": [
+        "GaussianFoundations.Motives.Curve",
+        "SlidingFunctions",
+        "Tower",
+        "Ground"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "structure SharpAt (p : Nat.Primes) (v : L.Place) : Prop where"
+    },
+    {
+      "i": 359,
+      "start": 17748,
+      "end": 17776,
+      "ns": [
+        "GaussianFoundations.SlidingFunctions"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Tower.InClass (p : Nat.Primes) (z : Z) : Prop := ∃ g, (g * T.cls p * g⁻¹)⁻¹ * z ∈ T.inertia p"
+    },
+    {
+      "i": 360,
+      "start": 17777,
+      "end": 17857,
+      "ns": [
+        "ModelCorollaries.Statement",
+        "CuspFormAnyRank"
+      ],
+      "decls": 14,
+      "sorry": 0,
+      "first": "structure CuspFormAnyRank where"
+    },
+    {
+      "i": 361,
+      "start": 17858,
+      "end": 17969,
+      "ns": [
+        "ModelCorollaries.Statement"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "def IsIrreducible (ρ : G → Matrix (Fin n) (Fin n) ℂ) : Prop :="
+    },
+    {
+      "i": 362,
+      "start": 17970,
+      "end": 18015,
+      "ns": [
+        "FiniteCoverTheory.Statement"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def infiniteAdele (x : mixedSpace F) : 𝔸[F] := ((InfiniteAdeleRing.ringEquiv_mixedSpace F).symm x, 0)"
+    },
+    {
+      "i": 363,
+      "start": 18016,
+      "end": 18042,
+      "ns": [
+        "FiniteCoverTheory.Statement"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def IsIrreducible {G : Type} {d : ℕ} (r : G → GL (Fin d) ℂ) : Prop :="
+    },
+    {
+      "i": 364,
+      "start": 18043,
+      "end": 18081,
+      "ns": [
+        "FiniteCoverTheory.Statement"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsMaassForm (μ : ℂ) (f : ℍ → ℂ) : Prop where"
+    },
+    {
+      "i": 365,
+      "start": 18082,
+      "end": 18100,
+      "ns": [
+        "QuaternionForms.Local.Fields"
+      ],
+      "decls": 0,
+      "sorry": 0
+    },
+    {
+      "i": 366,
+      "start": 18101,
+      "end": 18121,
+      "ns": [
+        "QuaternionForms.Local.Fields"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "instance action : MulSemiringAction 𝕎 𝕂 := .compHom _ gal"
+    },
+    {
+      "i": 367,
+      "start": 18122,
+      "end": 18141,
+      "ns": [
+        "QuaternionForms.WeilGroup"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "instance measurableSpace : MeasurableSpace (WeilGroup p) := borel _"
+    },
+    {
+      "i": 368,
+      "start": 18142,
+      "end": 18193,
+      "ns": [
+        "GeneralLinearForms.Local"
+      ],
+      "decls": 10,
+      "sorry": 2,
+      "first": "instance factPrime (p : Nat.Primes) : Fact (p : ℕ).Prime := sorry"
+    },
+    {
+      "i": 369,
+      "start": 18194,
+      "end": 18213,
+      "ns": [
+        "GeneralLinearForms.LanglandsGroupStatements"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def tx (l : Multiset ℂ) (ζ : ℂ) : ℂ := (l.map (ex · ζ)).sum"
+    },
+    {
+      "i": 370,
+      "start": 18214,
+      "end": 18248,
+      "ns": [
+        "GeneralLinearForms.Twisted"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "abbrev RealWeilGroup : Type := QuaternionForms.WeilReal"
+    },
+    {
+      "i": 371,
+      "start": 18249,
+      "end": 18270,
+      "ns": [
+        "FiniteCoverTheory.DivisibilityMarkings.Host"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsEmb (φ : GaussianFoundations.Flag.Map (W.Sub Unit) (W.Sub Unit)) : Prop := ∃ (τ : Aut W) (u : Site ↪ Site), ∀ X, φ X = τ • move u X"
+    },
+    {
+      "i": 372,
+      "start": 18271,
+      "end": 18306,
+      "ns": [
+        "FiniteCoverTheory.Flags"
+      ],
+      "decls": 2,
+      "sorry": 1,
+      "first": "def clip (y : GaussianFoundations.Flag L) (a b : ℝ) : GaussianFoundations.Flag L := y ⊓ .const b ⊔ .const a"
+    },
+    {
+      "i": 373,
+      "start": 18307,
+      "end": 18345,
+      "ns": [
+        "FiniteCoverTheory.Flags",
+        "GaussianFoundations.Flag.Map",
+        "IsEmb"
+      ],
+      "decls": 1,
+      "sorry": 2,
+      "first": "theorem _root_.GaussianFoundations.Flag.Map.monotone : Monotone f := sorry"
+    },
+    {
+      "i": 374,
+      "start": 18346,
+      "end": 18382,
+      "ns": [
+        "FiniteCoverTheory.DivisibilityMarkings.Host",
+        "Av.NeutralBundleDegrees"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "theorem len_modular (X Y : L) : GaussianFoundations.rk (X ⊓ Y) + GaussianFoundations.rk (X ⊔ Y) = GaussianFoundations.rk X + GaussianFoundations.rk Y "
+    },
+    {
+      "i": 375,
+      "start": 18383,
+      "end": 18403,
+      "ns": [
+        "GeneralLinearForms.Converse"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance factPrime (p : Nat.Primes) : Fact (p : ℕ).Prime := sorry"
+    },
+    {
+      "i": 376,
+      "start": 18404,
+      "end": 18685,
+      "ns": [
+        "MainClauses.IntegralRep",
+        "Rep"
+      ],
+      "decls": 54,
+      "sorry": 0,
+      "first": "abbrev Gal := AlgebraicClosure K ≃ₐ[K] AlgebraicClosure K"
+    },
+    {
+      "i": 377,
+      "start": 18686,
+      "end": 18702,
+      "ns": [
+        "GaussianVarieties.Fibre"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "instance instFactPrimeValNat_gaussianModel_2 (p : Nat.Primes) : Fact p.1.Prime := sorry"
+    },
+    {
+      "i": 378,
+      "start": 18703,
+      "end": 18814,
+      "ns": [
+        "GaussianFoundations.Points",
+        "Point"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "class Ground extends IsAlgClosed k where"
+    },
+    {
+      "i": 379,
+      "start": 18815,
+      "end": 18858,
+      "ns": [
+        "GaussianFoundations.Points"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure HardFlag (C : ℝ) (n : ℕ) where"
+    },
+    {
+      "i": 380,
+      "start": 18859,
+      "end": 19033,
+      "ns": [
+        "GaussianFoundations.Points",
+        "H1"
+      ],
+      "decls": 25,
+      "sorry": 0,
+      "first": "def rational : Set (Point k L) := {P | P.Over N.field.toClass}"
+    },
+    {
+      "i": 381,
+      "start": 19034,
+      "end": 19048,
+      "ns": [
+        "GaussianFoundations.Points"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsExample (L : Lin) [World L] : Prop := ∃ (_ : Sheaves L) (_ : Places L) (_ : Integers.Large L) (k : Type) (_ : Field k) (_ : Ground k)"
+    },
+    {
+      "i": 382,
+      "start": 19049,
+      "end": 19197,
+      "ns": [
+        "MainClauses.AbelianCuspForms"
+      ],
+      "decls": 27,
+      "sorry": 0,
+      "first": "abbrev GaloisGroup := AlgebraicClosure F ≃ₐ[F] AlgebraicClosure F"
+    },
+    {
+      "i": 383,
+      "start": 19198,
+      "end": 19270,
+      "ns": [
+        "MainClauses.AbelianCuspForms"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "abbrev specOver : Over (Spec (.of K)) := specAlong (algebraMap K L)"
+    },
+    {
+      "i": 384,
+      "start": 19271,
+      "end": 19348,
+      "ns": [
+        "MainClauses.AbelianCuspForms"
+      ],
+      "decls": 10,
+      "sorry": 0,
+      "first": "def WeilOfWeightOne {m : ℕ} (t : Rep K ℓ m) : Prop :="
+    },
+    {
+      "i": 385,
+      "start": 19349,
+      "end": 19385,
+      "ns": [
+        "MainClauses.AbelianCuspForms"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure AbelianScheme (R : Type) [CommRing R] where"
+    },
+    {
+      "i": 386,
+      "start": 19386,
+      "end": 19414,
+      "ns": [
+        "GeneralLinearForms.Langlands"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def LocalParameterCompatibility (D : LocalLanglandsTheory.Datum) : Prop := ∃ i : ∀ p : Nat.Primes, Qb →+* PadicAlgCl p, (∀ p (a : 𝓞 Qb), a ∈ D.P p ↔ "
+    },
+    {
+      "i": 387,
+      "start": 19415,
+      "end": 19443,
+      "ns": [
+        "WeightedShifting"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def coef (l : Module.Dual ℂ V) (x : V) (g : GL (Fin n) F) : ℂ := l (π g x)"
+    },
+    {
+      "i": 388,
+      "start": 19444,
+      "end": 19467,
+      "ns": [
+        "ReciprocityAllWeights.EtaleCohomologyOfVarieties"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsPureAtP {p r : ℕ} [Fact p.Prime] (H : Subgroup (PadicHodge.Γ p)) (L : PadicHodge.LRep p r) (w : ℕ) : Prop :="
+    },
+    {
+      "i": 389,
+      "start": 19468,
+      "end": 19523,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "structure IsGeometric : Prop where"
+    },
+    {
+      "i": 390,
+      "start": 19524,
+      "end": 19600,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "structure LocalFactors (F : CharactersWithLocalConditions.Fld) [NumberField F] where"
+    },
+    {
+      "i": 391,
+      "start": 19601,
+      "end": 19629,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def IsLevel {x : WeilDeligneTheory.Pt} {r : ℕ} (V : WeilDeligneTheory.WeilDeligneRep₂ x.k x.P ℂ r) (N : CharactersWithLocalConditions.Fld) : Prop :="
+    },
+    {
+      "i": 392,
+      "start": 19630,
+      "end": 19653,
+      "ns": [
+        "GeneralLinearForms.Unique"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IrrOn (s : Set G) (ρ : Rep G d) : Prop := 0 < d ∧ ∀ M : Matrix (Fin d) (Fin d) ℂ, (∀ g ∈ s, Commute M (ρ g).1) → ∃ c : ℂ, M = c • 1"
+    },
+    {
+      "i": 393,
+      "start": 19654,
+      "end": 20225,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂",
+        "CuspidalRep",
+        "Isobaric",
+        "Artin",
+        "DeRham",
+        "Variety",
+        "Langlands"
+      ],
+      "decls": 124,
+      "sorry": 2,
+      "first": "abbrev ComplexUnitaryGroup₂ (d : ℕ) : Type := unitaryGroup (Fin d) ℂ"
+    },
+    {
+      "i": 394,
+      "start": 20226,
+      "end": 20236,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "abbrev FieldClass : Type 1 := ∀ (F : Type) [Field F] [NumberField F], Prop"
+    },
+    {
+      "i": 395,
+      "start": 20237,
+      "end": 20305,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Spectrum"
+      ],
+      "decls": 10,
+      "sorry": 0,
+      "first": "def IsUnitary : Prop := Continuous η ∧ (∀ z, ‖η z‖ = 1) ∧ ∀ x : kˣ, η (Units.map (algebraMap k (Ad k)).toMonoidHom x) = 1"
+    },
+    {
+      "i": 396,
+      "start": 20306,
+      "end": 20325,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Fields2"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Automorphic (a : Pl K → Multiset ℂ) : Prop := ∃ Y : RealIsobaricSum K, Y.Unitary ∧ ∀ᶠ v in cofinite, Y.HasIsobaricSatakeParameters v (a v)"
+    },
+    {
+      "i": 397,
+      "start": 20326,
+      "end": 20376,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Analytic"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "structure HasPoles (a : Pl K → Multiset ℂ) (T : Multiset ℝ) : Prop where"
+    },
+    {
+      "i": 398,
+      "start": 20377,
+      "end": 20402,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Pairs"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Isomorphic {π π' : CuspidalRep K} (c : π.Component v) (c' : π'.Component v) : Prop :="
+    },
+    {
+      "i": 399,
+      "start": 20403,
+      "end": 20435,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Recip"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def polynomial (α : Pl K → Multiset ℂ) (a : ℕ) (v : Pl K) : Polynomial ℂ := ((α v).map fun z => Polynomial.X - Polynomial.C ((√(q v) : ℂ) ^ a * z)).pr"
+    },
+    {
+      "i": 400,
+      "start": 20436,
+      "end": 20589,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Classical2"
+      ],
+      "decls": 33,
+      "sorry": 0,
+      "first": "structure IsMaassForm {N : ℕ} (χ : DirichletCharacter ℂ N) (μ : ℂ) (f : ℍ → ℂ) : Prop where"
+    },
+    {
+      "i": 401,
+      "start": 20590,
+      "end": 20674,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Least2"
+      ],
+      "decls": 15,
+      "sorry": 0,
+      "first": "def lower (Q : Pl E) (i : ℕ) : Subgroup Gal(E/K) := (Q.asIdeal ^ (i + 1)).inertia Gal(E/K)"
+    },
+    {
+      "i": 402,
+      "start": 20675,
+      "end": 20698,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Variety"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def CountsAt (v : Pl K) (α : ℕ → Multiset ℂ) : Prop := (∀ j, ∀ a ∈ α j, ‖a‖ ^ 2 = (Ideal.absNorm v.asIdeal : ℝ) ^ j) ∧"
+    },
+    {
+      "i": 403,
+      "start": 20699,
+      "end": 20849,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Sato2",
+        "Components"
+      ],
+      "decls": 30,
+      "sorry": 0,
+      "first": "def HasMean (a : Pl K → ℂ) (m : ℂ) : Prop := Tendsto (fun x : ℝ => (∑ᶠ v ∈ {v : Pl K | q v ≤ x}, a v) / {v : Pl K | q v ≤ x}.ncard) atTop (𝓝 m)"
+    },
+    {
+      "i": 404,
+      "start": 20850,
+      "end": 20872,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Varieties"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def betti (τ : K →+* ℂ) (j : ℕ) : ℕ := Module.finrank ℂ (DeRham.cohomology (X.cone τ) j)"
+    },
+    {
+      "i": 405,
+      "start": 20873,
+      "end": 20921,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Shape"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def Frob {K : Type} [Field K] [NumberField K] (ε : K →+* Qbar) (v : Pl K) (u : L.Z) : Prop := u ∈ L.sub ε ∧ ∃ (p : ℕ) (_ : Fact p.Prime) (x : L.Z) (w "
+    },
+    {
+      "i": 406,
+      "start": 20922,
+      "end": 21215,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Group",
+        "Datum"
+      ],
+      "decls": 48,
+      "sorry": 0,
+      "first": "def Allowed (𝒢 : FieldClass) (P : Isobaric E) : Prop := 𝒢 E ∨ P.rank = 1"
+    },
+    {
+      "i": 407,
+      "start": 21216,
+      "end": 21362,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness"
+      ],
+      "decls": 35,
+      "sorry": 0,
+      "first": "def tr (ρ : UnitaryRep G d) (g : G) : ℂ := (ρ g).1.trace"
+    },
+    {
+      "i": 408,
+      "start": 21363,
+      "end": 21576,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Weil2",
+        "Candidate",
+        "Datum"
+      ],
+      "decls": 42,
+      "sorry": 0,
+      "first": "abbrev IdeleClass (E : Type) [Field E] [NumberField E] : Type := IdeleClassGroup (𝓞 E) E"
+    },
+    {
+      "i": 409,
+      "start": 21577,
+      "end": 21669,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂.Params"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "def HasSystem (ρ : UnitaryRep (L.sub ε) d) (a : Pl K → Multiset ℂ) : Prop := ∀ᶠ v in cofinite, ∀ u : L.sub ε, Frob L ε v u → unitaryMatrixEigenvalues "
+    },
+    {
+      "i": 410,
+      "start": 21670,
+      "end": 21697,
+      "ns": [
+        "GeneralLinearForms.MainStatements₂"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure LanglandsGroupComplements (L : Langlands) : Prop where"
+    },
+    {
+      "i": 411,
+      "start": 21698,
+      "end": 21727,
+      "ns": [
+        "GeneralLinearForms.Unique"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "abbrev IdentityComponentCentre₂ : Subgroup G := .connectedComponentOfOne G ⊓ .centralizer (Subgroup.connectedComponentOfOne G : Set G)"
+    },
+    {
+      "i": 412,
+      "start": 21728,
+      "end": 21751,
+      "ns": [
+        "GeneralLinearForms.Langlands"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Compact (D : LocalLanglandsTheory.Datum) : Prop := ∃ (G : Type) (_ : Group G) (_ : TopologicalSpace G) (_ : IsTopologicalGroup G) (_ : CompactSpac"
+    },
+    {
+      "i": 413,
+      "start": 21752,
+      "end": 21778,
+      "ns": [
+        "GeneralLinearForms.Unique.Image"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Primitive (ρ : Rep G d) : Prop := ∀ s : Finset (Submodule ℂ (Fin d → ℂ)), sSupIndep (s : Set (Submodule ℂ (Fin d → ℂ))) → s.sup id = ⊤ →"
+    },
+    {
+      "i": 414,
+      "start": 21779,
+      "end": 21835,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def normTwist (z : ℂ) (π : CF k) : CF k := cf (π.f.twAbs z) π.2"
+    },
+    {
+      "i": 415,
+      "start": 21836,
+      "end": 21849,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def OrderLeOne (f : ℂ → ℂ) : Prop := ∀ δ : ℝ, 0 < δ → ∃ K : ℝ, ∀ s, ‖f s‖ ≤ K * Real.exp (‖s‖ ^ (1 + δ))"
+    },
+    {
+      "i": 416,
+      "start": 21850,
+      "end": 21894,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def tensorComplexParameters (φ φ' : Multiset (ℤ × ℂ)) : Multiset (ℤ × ℂ) := φ.bind fun a => φ'.map fun b => (a.1 + b.1, a.2 + b.2)"
+    },
+    {
+      "i": 417,
+      "start": 21895,
+      "end": 21991,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Lift",
+        "Constituents"
+      ],
+      "decls": 17,
+      "sorry": 0,
+      "first": "abbrev U (m : ℕ) : Type := unitaryGroup (Fin m) ℂ"
+    },
+    {
+      "i": 418,
+      "start": 21992,
+      "end": 22022,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Lift"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def GrandRiemann : Prop := IsRecs rec' ∧ ∀ (k : Fld) [NumberField k] (s : ℕ) (E : Fin s → Fld) [∀ i, NumberField (E i)] (f : ∀ i, Isob (E i)), (∀ i, k"
+    },
+    {
+      "i": 419,
+      "start": 22023,
+      "end": 22086,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def epsilon (s : ℂ) : ℂ := epsInf A * ∏ᶠ v, localEpsilonFactor A v s"
+    },
+    {
+      "i": 420,
+      "start": 22087,
+      "end": 22184,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Dict"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "def Same (P : Isobaric k) (A : Isob k) : Prop := AutomorphicTensorProduct.Unit A ∧ satI A =ᶠ[cofinite] P.roots"
+    },
+    {
+      "i": 421,
+      "start": 22185,
+      "end": 22268,
+      "ns": [
+        "LocalLanglandsTheory.ConjugatesUnderAutComplex"
+      ],
+      "decls": 12,
+      "sorry": 0,
+      "first": "def IsDefinedOver {H : Type} [Group H] (ρ : Rp H) (E : IntermediateField ℚ ℂ) : Prop :="
+    },
+    {
+      "i": 422,
+      "start": 22269,
+      "end": 22299,
+      "ns": [
+        "LocalLanglandsTheory.ConjugatesUnderAutComplex",
+        "FinPart"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def pr (v : Pl F) : FiniteAdelicGLAwayFrom (K := F) ∅ n →* GLv (Fin n) v := (cp v).comp (Subgroup.subtype _)"
+    },
+    {
+      "i": 423,
+      "start": 22300,
+      "end": 22328,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsPure (σ : PadicAlgCl ℓ ≃+* ℂ) (R : Gal(CharactersWithLocalConditions.Qb/F) →* GL (Fin r) (PadicAlgCl ℓ)) (w : ℤ) : Prop :="
+    },
+    {
+      "i": 424,
+      "start": 22329,
+      "end": 22350,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure IsAutomorphic {F : CharactersWithLocalConditions.Fld} [NumberField F] (c : CharactersWithLocalConditions.Qb ≃ₐ[F] AlgebraicClosure F) {ℓ r :"
+    },
+    {
+      "i": 425,
+      "start": 22351,
+      "end": 22367,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsTateMultiplicity (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ)) (w : ℤ) (m : ℕ) : Prop :="
+    },
+    {
+      "i": 426,
+      "start": 22368,
+      "end": 22446,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def inverseTranspose (E : Type) [Field E] (n : ℕ) : GL (Fin n) E →* GL (Fin n) E where"
+    },
+    {
+      "i": 427,
+      "start": 22447,
+      "end": 22491,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsobaricReciprocityFor : Prop where"
+    },
+    {
+      "i": 428,
+      "start": 22492,
+      "end": 22547,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure CompatibleSystem (F : CharactersWithLocalConditions.Fld) [NumberField F] (r : ℕ) where"
+    },
+    {
+      "i": 429,
+      "start": 22548,
+      "end": 22574,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Eigen"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "abbrev PGL : Type := GL (Fin n) F ⧸ Subgroup.center (GL (Fin n) F)"
+    },
+    {
+      "i": 430,
+      "start": 22575,
+      "end": 22618,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Dict"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def SameSatakeAsShifted (P : Shifted k) (A : Isob k) : Prop := satI A =ᶠ[cofinite] P.roots"
+    },
+    {
+      "i": 431,
+      "start": 22619,
+      "end": 22639,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Artin"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def invariants {G : Type} [Group G] {n : ℕ} (r : G →* LocalLanglandsTheory.Mat n) : Submodule ℂ (Fin n → ℂ) := ⨅ g, LinearMap.ker (r g - 1).mulVecLin"
+    },
+    {
+      "i": 432,
+      "start": 22640,
+      "end": 22731,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Artin"
+      ],
+      "decls": 14,
+      "sorry": 0,
+      "first": "def restriction (h : IsArtin r) (P : Ideal (𝓞 Qb)) : WeilDeligneRep₂ k P ℂ n where"
+    },
+    {
+      "i": 433,
+      "start": 22732,
+      "end": 22792,
+      "ns": [
+        "MainClauses.ArithmeticGeometry",
+        "Words"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def LocalFields : Prop :="
+    },
+    {
+      "i": 434,
+      "start": 22793,
+      "end": 22896,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Eigen"
+      ],
+      "decls": 15,
+      "sorry": 0,
+      "first": "def HasParameters (π : CF k) (a : Pl k → Multiset ℂ) : Prop := π.f.Unitary ∧ satI {π} =ᶠ[cofinite] a"
+    },
+    {
+      "i": 435,
+      "start": 22897,
+      "end": 23027,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Transfer"
+      ],
+      "decls": 23,
+      "sorry": 0,
+      "first": "structure IsBaseChange (A : Isob k) (B : Isob K) : Prop where"
+    },
+    {
+      "i": 436,
+      "start": 23028,
+      "end": 23138,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Param"
+      ],
+      "decls": 17,
+      "sorry": 0,
+      "first": "def Iso {G ι κ : Type} [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ] (ρ : G → Matrix ι ι ℂ) (τ : G → Matrix κ κ ℂ) : Prop :="
+    },
+    {
+      "i": 437,
+      "start": 23139,
+      "end": 23191,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Eigen"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def HasPolynomials (f : RankTwoForms.Statement.Eigenform k) (r : GaloisRep k ℂ 2) : Prop := ∀ v : Pl k, ¬v.asIdeal ∣ f.level → HasPolynomial r v (poly"
+    },
+    {
+      "i": 438,
+      "start": 23192,
+      "end": 23223,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Param"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def IsWeilDeligneOf (x : Pt) {n m : ℕ} (l : x.W × SU2 → LocalLanglandsTheory.Mat n) (V : WeilDeligneRep₂ x.k x.P ℂ m) : Prop :="
+    },
+    {
+      "i": 439,
+      "start": 23224,
+      "end": 23282,
+      "ns": [
+        "GeneralLinearForms.Langlands.Cover"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "structure Same : Prop where"
+    },
+    {
+      "i": 440,
+      "start": 23283,
+      "end": 23308,
+      "ns": [
+        "GeneralLinearForms.Langlands.Cover"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def CoversHaveRealPlace : Prop := ∀ (L : Lin) [World L] [Integers.Large L] (Θ : Integers.Theta L) (Z : Flow) (N : Integers.Cover Θ Z), Equipped L → Is"
+    },
+    {
+      "i": 441,
+      "start": 23309,
+      "end": 23363,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def satake (A : Isob k) (v : RamanujanSelberg.Pl K) : Multiset ℂ := satI A (AutomorphicRepresentationsGL.plE σ v)"
+    },
+    {
+      "i": 442,
+      "start": 23364,
+      "end": 23400,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Param"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def quaternionMatrix (y : Quaternion ℝ) : Mat 2 := !![y.re + y.imI * I, y.imJ + y.imK * I; -y.imJ + y.imK * I, y.re - y.imI * I]"
+    },
+    {
+      "i": 443,
+      "start": 23401,
+      "end": 23436,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Hodge"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def cone {R K : Type} [CommRing R] [Field K] {X : Scheme.{0}} {n : ℕ} (e : X ⟶ Space R n) (φ : R →+* K) : Set (Fin (n + 1) → K) :="
+    },
+    {
+      "i": 444,
+      "start": 23437,
+      "end": 23459,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsTensor {G E : Type} [Group G] [Field E] {r r' : ℕ} (ρ : G →* GL (Fin r) E) (ρ' : G →* GL (Fin r') E) (τ : G →* GL (Fin (r * r')) E) : Prop :="
+    },
+    {
+      "i": 445,
+      "start": 23460,
+      "end": 23480,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsInduced {H G E : Type} [Group H] [Group G] [Field E] {r n : ℕ} (res : H →* G) (ρ : H →* GL (Fin r) E) (τ : G →* GL (Fin n) E) : Prop :="
+    },
+    {
+      "i": 446,
+      "start": 23481,
+      "end": 23521,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Param"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def ParametersDualUnderIso {D : Datum} (θ : L.Z ≃ₜ* D.Z) : Prop := ∀ (k : Fld) [NumberField k], (∀ z, z ∈ L.sub (inc k) ↔ θ z ∈ (Gal k).comap D.gal) ∧"
+    },
+    {
+      "i": 447,
+      "start": 23522,
+      "end": 23548,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.SatoTateMaximalCompact"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def regularFunctionsGL : Subalgebra ℂ (GL n ℂ → ℂ) :="
+    },
+    {
+      "i": 448,
+      "start": 23549,
+      "end": 23661,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Model"
+      ],
+      "decls": 17,
+      "sorry": 0,
+      "first": "def Carries (π : Cusp k (Fin n)) (ρ : Rep F n) : Prop := ∃ e π', RamanujanSelberg.IsAdelicModelComparison e ∧ AutomorphicRepComparison.IsFiniteVectorM"
+    },
+    {
+      "i": 449,
+      "start": 23662,
+      "end": 23694,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Model"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure Geometric : Prop where"
+    },
+    {
+      "i": 450,
+      "start": 23695,
+      "end": 23737,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Model"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def Algebraic (ψ : Fam F r) : Prop := ∀ τ l u, CompletedLFunctionResults.wt (ψ.inf τ) l u ≠ ⊥ → ∃ p : ℤ, u + l / 2 = p"
+    },
+    {
+      "i": 451,
+      "start": 23738,
+      "end": 23787,
+      "ns": [
+        "MainClauses.ArithmeticGeometry",
+        "Selberg"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def BoundedInStrips (f : ℂ → ℂ) : Prop := ∀ a b : ℝ, ∃ K : ℝ, ∀ s : ℂ, a ≤ s.re → s.re ≤ b → ‖f s‖ ≤ K"
+    },
+    {
+      "i": 452,
+      "start": 23788,
+      "end": 23872,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Etale"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def HasHasseWeil (ι : PadicAlgCl ℓ →+* ℂ) (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ)) (w : ℕ) : Prop :="
+    },
+    {
+      "i": 453,
+      "start": 23873,
+      "end": 23911,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Etale"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure IsRationalSystem : Prop where"
+    },
+    {
+      "i": 454,
+      "start": 23912,
+      "end": 23967,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Variety"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsLFunction : Prop where"
+    },
+    {
+      "i": 455,
+      "start": 23968,
+      "end": 24028,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Projector"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "abbrev Cohomology : Type := (EtaleCohomologyTheory.W ℓ).H (bc f (algebraMap k CharactersWithLocalConditions.Qb)) i"
+    },
+    {
+      "i": 456,
+      "start": 24029,
+      "end": 24080,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Growth"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def exponents : Set ℝ := {x | ∃ π₀ : CF k, π₀.f.Unitary ∧ normTwist x π₀ ∈ A}"
+    },
+    {
+      "i": 457,
+      "start": 24081,
+      "end": 24221,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Field"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "def IsChart {k : Fld} {F : Type} [Field F] (σ : k ≃+* F) (θ : Gal(Qb/k) ≃* Gal(AlgebraicClosure F/F)) : Prop :="
+    },
+    {
+      "i": 458,
+      "start": 24222,
+      "end": 24311,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Field"
+      ],
+      "decls": 10,
+      "sorry": 0,
+      "first": "structure IsLFunction : Prop where"
+    },
+    {
+      "i": 459,
+      "start": 24312,
+      "end": 24370,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Newform"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def HasLevel (A : Isob k) (N : ℕ) : Prop := ∀ v : AutomorphicTensorProduct.Pl k,"
+    },
+    {
+      "i": 460,
+      "start": 24371,
+      "end": 24460,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Projector"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "structure IsLFunction : Prop where"
+    },
+    {
+      "i": 461,
+      "start": 24461,
+      "end": 24512,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.AbelianModularity"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "def conjugate {K C C' : Type} [Field K] [Field C] [Field C'] (P : Pair K C) (ψ : P.E →+* C') : Pair K C' where"
+    },
+    {
+      "i": 462,
+      "start": 24513,
+      "end": 24577,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Field"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "structure IsWeightOne {E : Type} [Field E] (τ : E →+* ℂ) (ψ : Fam F n) (D : Factors F) : Prop where"
+    },
+    {
+      "i": 463,
+      "start": 24578,
+      "end": 24608,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.FunctorialOperations"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def IsAlgebraic : Prop := ∀ i j, (fun g => (r g).val i j) ∈ SatoTateMaximalCompact.regularFunctionsGL (Fin n)"
+    },
+    {
+      "i": 464,
+      "start": 24609,
+      "end": 24833,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.FunctorialOperations"
+      ],
+      "decls": 45,
+      "sorry": 0,
+      "first": "abbrev ComplexWeilDeligne (x : Pt) (n : ℕ) : Type := WeilDeligneRep₂ x.k x.P ℂ n"
+    },
+    {
+      "i": 465,
+      "start": 24834,
+      "end": 24873,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Formal"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "abbrev Rep (k : Fld) (n : ℕ) : Type := Gal(AlgebraicClosure k/k) →* GL (Fin n) ℂ"
+    },
+    {
+      "i": 466,
+      "start": 24874,
+      "end": 24904,
+      "ns": [
+        "Quarter"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsMaassForm (N : ℕ) (χ : DirichletCharacter ℂ N) (f : ℍ → ℂ) : Prop where"
+    },
+    {
+      "i": 467,
+      "start": 24905,
+      "end": 25022,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.MaassFormsAdelic"
+      ],
+      "decls": 13,
+      "sorry": 0,
+      "first": "def lift (f : ℍ → ℂ) (g : GL (Fin 2) ℝ) : ℂ := f (g • UpperHalfPlane.I)"
+    },
+    {
+      "i": 468,
+      "start": 25023,
+      "end": 25086,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.FunctorialOperations"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def UnitaryTrick : Prop :="
+    },
+    {
+      "i": 469,
+      "start": 25087,
+      "end": 25255,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations"
+      ],
+      "decls": 32,
+      "sorry": 0,
+      "first": "abbrev DualOver : Type := ∀ i, Emb k (E i) → GL (Fin (n i)) R"
+    },
+    {
+      "i": 470,
+      "start": 25256,
+      "end": 25303,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def Extension : Prop := ForAll fun k K _ _ h => ∀ B : Isob K, (∀ A, IsBaseChange h A B → (AutomorphicTensorProduct.Unit B → AutomorphicTensorProduct.U"
+    },
+    {
+      "i": 471,
+      "start": 25304,
+      "end": 25333,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Twist"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Descent : Prop := ForAll fun k K _ _ h => GalOver k K → ∀ π : CF K, (∀ σ ∈ aut h, π.f.cj σ.toRingEquiv = π.f) →"
+    },
+    {
+      "i": 472,
+      "start": 25334,
+      "end": 25357,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Joint"
+      ],
+      "decls": 3,
+      "sorry": 1,
+      "first": "instance (priority := high) unitaryIsGroup (n : ℕ) : IsTopologicalGroup (Matrix.unitaryGroup (Fin n) ℂ) := sorry"
+    },
+    {
+      "i": 473,
+      "start": 25358,
+      "end": 25378,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Law"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def coefficients {r : ℕ} (M : Matrix (Fin r) (Fin r) ℂ) (i : Fin r) : ℂ := M.charpoly.coeff i"
+    },
+    {
+      "i": 474,
+      "start": 25379,
+      "end": 25481,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Joint"
+      ],
+      "decls": 18,
+      "sorry": 0,
+      "first": "def IsFrobenius (v : RamanujanSelberg.Pl k) (z : Grp D k) : Prop := ∃ p x σ c, D.Weil (inc k) v p x σ (-1) ∧ z = D.loc p x σ c"
+    },
+    {
+      "i": 475,
+      "start": 25482,
+      "end": 25552,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Name"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def IsComponents (p : H →* Δ) : Prop := Function.Surjective p ∧ ∀ x, p x = 1 ↔ x ∈ connectedComponent 1"
+    },
+    {
+      "i": 476,
+      "start": 25553,
+      "end": 25589,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Name"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def standard {n : ℕ} (Γ : Subgroup (U n)) : Γ →ₜ* U n := ⟨Γ.subtype, continuous_subtype_val⟩"
+    },
+    {
+      "i": 477,
+      "start": 25590,
+      "end": 25665,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def IsWeilDeligneAt (x : WeilDeligneTheory.Pt) (V : WeilDeligneTheory.WeilDeligneRep₂ x.k x.P (PadicAlgCl ℓ) r) : Prop :="
+    },
+    {
+      "i": 478,
+      "start": 25666,
+      "end": 25742,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow"
+      ],
+      "decls": 14,
+      "sorry": 0,
+      "first": "abbrev H (ℓ : ℕ) [Fact ℓ.Prime] (X : Scheme.{0}) (i : ℕ) : Type := (EtaleCohomologyTheory.W ℓ).H X i"
+    },
+    {
+      "i": 479,
+      "start": 25743,
+      "end": 25777,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsLinear (f : T ⟶ Space R n) (k : T ⟶ Space R N) : Prop :="
+    },
+    {
+      "i": 480,
+      "start": 25778,
+      "end": 25825,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "abbrev pull (f : X ⟶ Y) (i : ℕ) : H ℓ Y i →ₗ[ℚ_[ℓ]] H ℓ X i := (EtaleCohomologyTheory.W ℓ).pull f i"
+    },
+    {
+      "i": 481,
+      "start": 25826,
+      "end": 25875,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def TraceMap : Prop := ∀ (κ : Type) [Field κ] [IsAlgClosed κ] (ℓ : ℕ) [Fact ℓ.Prime], (ℓ : κ) ≠ 0 → ∀ d : ℕ, Module.finrank ℚ_[ℓ] (H ℓ (Space κ d) (2 "
+    },
+    {
+      "i": 482,
+      "start": 25876,
+      "end": 25913,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def Composition : Prop := ∀ (k : CharactersWithLocalConditions.Fld) (X : Scheme.{0}) (f : X ⟶ Spec (.of k)) (d : ℕ), IsVariety d f → ∀ c c' : Correspo"
+    },
+    {
+      "i": 483,
+      "start": 25914,
+      "end": 26015,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow"
+      ],
+      "decls": 18,
+      "sorry": 0,
+      "first": "def integral (d : ℕ) (z : Z ⟶ Spec (.of κ)) : H ℓ Z (2 * d) →ₗ[ℚ_[ℓ]] ℚ_[ℓ] :="
+    },
+    {
+      "i": 484,
+      "start": 26016,
+      "end": 26075,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def Pushforward : Prop := ∀ (ℓ : ℕ) [Fact ℓ.Prime], (∀ X i h (x : H ℓ X i), adicCupProduct i h (one ℓ X) x = x) ∧ Nonempty (Hyper ℓ CharactersWithLoca"
+    },
+    {
+      "i": 485,
+      "start": 26076,
+      "end": 26118,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Proper"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def IsSmoothProper (d : ℕ) {X S : Scheme.{0}} (f : X ⟶ S) : Prop := SmoothOfRelativeDimension d f ∧ IsProper f"
+    },
+    {
+      "i": 486,
+      "start": 26119,
+      "end": 26233,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.ProperChow"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "def IsModification (π : Y ⟶ X) : Prop := ∃ W : X.Opens, Dense (W : Set X) ∧ Dense ((π ⁻¹ᵁ W : Y.Opens) : Set Y) ∧ IsIso (π ∣_ W)"
+    },
+    {
+      "i": 487,
+      "start": 26234,
+      "end": 26357,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow",
+        "Variety",
+        "Motive",
+        "MainClauses.ArithmeticGeometry.ProperChow"
+      ],
+      "decls": 29,
+      "sorry": 1,
+      "first": "def cupTotal (ℓ : ℕ) [Fact ℓ.Prime] (X : Scheme.{0}) : LinearMap.BilinMap ℚ_[ℓ] (Total ℓ X) (Total ℓ X) :="
+    },
+    {
+      "i": 488,
+      "start": 26358,
+      "end": 26440,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Chow"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def Kunneth : Prop := ∀ (ℓ : ℕ) [Fact ℓ.Prime] (d e : ℕ) (W X Y : Scheme.{0}) (f : X ⟶ Spec (.of CharactersWithLocalConditions.Qb)) (g : Y ⟶ Spec (.of"
+    },
+    {
+      "i": 489,
+      "start": 26441,
+      "end": 26531,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Mixed",
+        "OperatorSpace",
+        "Tower"
+      ],
+      "decls": 18,
+      "sorry": 0,
+      "first": "structure OperatorSpace (G K : Type) [Field K] where"
+    },
+    {
+      "i": 490,
+      "start": 26532,
+      "end": 26544,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Complete"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def IsPeriodic {M : Type*} [Monoid M] (e : M) : Prop := (Set.range fun n : ℕ => e ^ n).Finite"
+    },
+    {
+      "i": 491,
+      "start": 26545,
+      "end": 26602,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.Proj"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "abbrev Cohomology : Type := (EtaleCohomologyTheory.W ℓ).H (bc f (algebraMap F (AlgebraicClosure F))) i"
+    },
+    {
+      "i": 492,
+      "start": 26603,
+      "end": 26669,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.Proj"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def IsRealisation (u : Operator f ℓ i) (m : ℤ) (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin n) (PadicAlgCl ℓ)) : Prop :="
+    },
+    {
+      "i": 493,
+      "start": 26670,
+      "end": 26743,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Proper"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "structure IsLFunction : Prop where"
+    },
+    {
+      "i": 494,
+      "start": 26744,
+      "end": 26774,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Proper"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def HasGoodReduction (d : ℕ) (f : X ⟶ Spec (.of k)) (v : HeightOneSpectrum (𝓞 k)) : Prop :="
+    },
+    {
+      "i": 495,
+      "start": 26775,
+      "end": 26892,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Complete"
+      ],
+      "decls": 14,
+      "sorry": 0,
+      "first": "def Endomorphisms : Prop :="
+    },
+    {
+      "i": 496,
+      "start": 26893,
+      "end": 26966,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.ProperChow"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def Duality : Prop := ∀ (ℓ : ℕ) [Fact ℓ.Prime] (d : ℕ) (X : Scheme.{0}) (f : X ⟶ Spec (.of CharactersWithLocalConditions.Qb)),"
+    },
+    {
+      "i": 497,
+      "start": 26967,
+      "end": 27118,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Ring"
+      ],
+      "decls": 35,
+      "sorry": 0,
+      "first": "def crisPlus : Acris p →+* BdRPlus p := Z.ιp.comp ((mB p ℤ_[p]).comp (cM p ℤ_[p]))"
+    },
+    {
+      "i": 498,
+      "start": 27119,
+      "end": 27267,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Ring"
+      ],
+      "decls": 14,
+      "sorry": 0,
+      "first": "def Envelope : Prop :="
+    },
+    {
+      "i": 499,
+      "start": 27268,
+      "end": 27363,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Ring"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "structure GaussRing : Prop where"
+    },
+    {
+      "i": 500,
+      "start": 27364,
+      "end": 27397,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Ring"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsLocal {F : Type} [Field F] {ℓ r : ℕ} [Fact ℓ.Prime] (R : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ))"
+    },
+    {
+      "i": 501,
+      "start": 27398,
+      "end": 27475,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Ring"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def HasFrobeniusPolynomial (f : ℕ) (P : (PadicHodge.Qp p)[X]) : Prop :="
+    },
+    {
+      "i": 502,
+      "start": 27476,
+      "end": 27514,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Ring"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def AlongEmbeddings {F : CharactersWithLocalConditions.Fld} {ℓ r : ℕ} [Fact ℓ.Prime] (R : Gal(CharactersWithLocalConditions.Qb/F) →* GL (Fin r) (Padic"
+    },
+    {
+      "i": 503,
+      "start": 27515,
+      "end": 27531,
+      "ns": [
+        "Motives.Statement"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "abbrev AbsoluteGaloisGroupOfRationals := Gal(AlgebraicClosure ℚ/ℚ)"
+    },
+    {
+      "i": 504,
+      "start": 27532,
+      "end": 27559,
+      "ns": [
+        "Weights.Statement"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsConstruction [CharZero k] (P : MvPolynomial ℤ ℚ) (ρ : Representation k G V) (τ : Representation k G U) : Prop :="
+    },
+    {
+      "i": 505,
+      "start": 27560,
+      "end": 27588,
+      "ns": [
+        "MainClauses.ArithmeticGeometry"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure Existence : Prop where"
+    },
+    {
+      "i": 506,
+      "start": 27589,
+      "end": 27661,
+      "ns": [
+        "ShtukaTheory",
+        "AlgebraicPrime"
+      ],
+      "decls": 17,
+      "sorry": 3,
+      "first": "abbrev Qbar := AlgebraicClosure ℚ"
+    },
+    {
+      "i": 507,
+      "start": 27662,
+      "end": 27697,
+      "ns": [
+        "Weights.Field"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def toQ (K : Type) [Field K] [NumberField K] : NumberFieldGaloisGroup K →* AbsoluteGaloisGroupOfRationals :="
+    },
+    {
+      "i": 508,
+      "start": 27698,
+      "end": 27719,
+      "ns": [
+        "ShtukaTheory",
+        "Galois"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def logSum (S : Finset ℕ) : ℝ := ∑ p ∈ S, log p"
+    },
+    {
+      "i": 509,
+      "start": 27720,
+      "end": 27817,
+      "ns": [
+        "ShtukaTheory",
+        "Index"
+      ],
+      "decls": 18,
+      "sorry": 0,
+      "first": "structure Index where"
+    },
+    {
+      "i": 510,
+      "start": 27818,
+      "end": 27942,
+      "ns": [
+        "ShtukaTheory",
+        "Spaces"
+      ],
+      "decls": 20,
+      "sorry": 0,
+      "first": "def ent (q : Setoid Ω) : ℝ := (∑ᶠ x, Real.log (Nat.card Ω / Nat.card {y // q x y})) / Nat.card Ω"
+    },
+    {
+      "i": 511,
+      "start": 27943,
+      "end": 28051,
+      "ns": [
+        "ShtukaTheory",
+        "Preworld"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "structure Preworld extends System where"
+    },
+    {
+      "i": 512,
+      "start": 28052,
+      "end": 28199,
+      "ns": [
+        "ShtukaTheory",
+        "Spaces",
+        "Fibre",
+        "HeightedPlaceSystem"
+      ],
+      "decls": 22,
+      "sorry": 0,
+      "first": "def quot (D : AddSubgroup X) : S.Flag X := S.read (QuotientAddGroup.leftRel D)"
+    },
+    {
+      "i": 513,
+      "start": 28200,
+      "end": 28321,
+      "ns": [
+        "ShtukaTheory",
+        "GalRep",
+        "Shtuka"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "def contr (M : Type) [AddCommGroup M] [Module R M] (l : O →ₗ[R] R) : O ⊗[R] M →ₗ[R] M :="
+    },
+    {
+      "i": 514,
+      "start": 28322,
+      "end": 28465,
+      "ns": [
+        "ShtukaTheory",
+        "Fibre"
+      ],
+      "decls": 17,
+      "sorry": 0,
+      "first": "class HasDim (E : Type*) [AddCommGroup E] where"
+    },
+    {
+      "i": 515,
+      "start": 28466,
+      "end": 28500,
+      "ns": [
+        "ShtukaTheory",
+        "Preworld"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def Spot.frob (v : Spot) : GalQ := v.g * (AlgebraicPrime.base v.p).frob * v.g⁻¹"
+    },
+    {
+      "i": 516,
+      "start": 28501,
+      "end": 28539,
+      "ns": [
+        "ShtukaTheory",
+        "Fibre"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def Index.Independent (x : κ → I → M) : Prop := ∀ m : κ → I → ℤ, (∀ j, I.Moderate fun i => m j i) →"
+    },
+    {
+      "i": 517,
+      "start": 28540,
+      "end": 28589,
+      "ns": [
+        "ShtukaTheory.Scaling",
+        "Level"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "structure Level where"
+    },
+    {
+      "i": 518,
+      "start": 28590,
+      "end": 28632,
+      "ns": [
+        "ShtukaTheory.Positive"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure Motive where"
+    },
+    {
+      "i": 519,
+      "start": 28633,
+      "end": 28695,
+      "ns": [
+        "ShtukaTheory.Statement"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "noncomputable abbrev Spanned : Subalgebra ℤ_[ℓ] (Module.End ℚ_[ℓ] V) := Algebra.adjoin ℤ_[ℓ] (.range ρ)"
+    },
+    {
+      "i": 520,
+      "start": 28696,
+      "end": 28716,
+      "ns": [
+        "ShtukaTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def LangTheoremOverIntegers [NoisesExist] (W : HeightedPlaceSystem) : Prop :="
+    },
+    {
+      "i": 521,
+      "start": 28717,
+      "end": 28770,
+      "ns": [
+        "ShtukaTheory.ModelOverPrimes",
+        "Site"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "def allPlaces : Measure (PrimePlace L) := .sum fun r => (placesOver D r).map (Prod.mk r)"
+    },
+    {
+      "i": 522,
+      "start": 28771,
+      "end": 28837,
+      "ns": [
+        "ShtukaTheory.ModelOverPrimes",
+        "Zones",
+        "Site"
+      ],
+      "decls": 14,
+      "sorry": 6,
+      "first": "theorem exists_label : ∃ e : Nat.Primes → ℕ, Function.Injective e ∧ Set.range e = {p | p = 0 ∨ p.Prime} := sorry"
+    },
+    {
+      "i": 523,
+      "start": 28838,
+      "end": 28881,
+      "ns": [
+        "ShtukaTheory.ModelOverPrimes"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "abbrev Big := ∀ D : ℕ, Matrix (Fin (D ^ 2)) (Fin (D ^ 2)) Qbar"
+    },
+    {
+      "i": 524,
+      "start": 28882,
+      "end": 28937,
+      "ns": [
+        "ShtukaTheory.ModelOverPrimes",
+        "AbelianMotives"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Tied {L : Lin} [GaussianFoundations.World L] [Sheaves L] [Places L] (Zn : Zones L) {Z : Flow} (c : GaussianFoundations.Curve L Z) (γ : Z →ₜ*"
+    },
+    {
+      "i": 525,
+      "start": 28938,
+      "end": 28971,
+      "ns": [
+        "ShtukaTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure System.In (S : System) (L : Lin) [GaussianFoundations.World L] where"
+    },
+    {
+      "i": 526,
+      "start": 28972,
+      "end": 29001,
+      "ns": [
+        "ShtukaTheory.ModelOverPrimes"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def av (D : PrimeDivisors L Nat.Primes) (m : PrimePlace L → GaussianFoundations.Flag (L.Sub Unit)) : GaussianFoundations.Flag (L.Sub Unit) :="
+    },
+    {
+      "i": 527,
+      "start": 29002,
+      "end": 29026,
+      "ns": [
+        "AbelianMotives.Flags",
+        "Val"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Val (α : Type*) [Lattice α] where"
+    },
+    {
+      "i": 528,
+      "start": 29027,
+      "end": 29071,
+      "ns": [
+        "Cover",
+        "Compl"
+      ],
+      "decls": 6,
+      "sorry": 2,
+      "first": "structure Completes where"
+    },
+    {
+      "i": 529,
+      "start": 29072,
+      "end": 29168,
+      "ns": [
+        "ShtukaTheory.Model",
+        "Free",
+        "Shares"
+      ],
+      "decls": 15,
+      "sorry": 3,
+      "first": "theorem eval_le {f : α → M} {x : M} (h : ∀ a, f a ≤ x) (p : Formula α) : p.eval f ≤ x := sorry"
+    },
+    {
+      "i": 530,
+      "start": 29169,
+      "end": 29231,
+      "ns": [
+        "ShtukaTheory",
+        "ModelOverPrimes",
+        "Site"
+      ],
+      "decls": 9,
+      "sorry": 2,
+      "first": "def Model.depths (Δ : ℝ) : Ultrafilter ℝ := if 0 < Δ then pure Δ else .of (𝓝[>] 0)"
+    },
+    {
+      "i": 531,
+      "start": 29232,
+      "end": 29267,
+      "ns": [
+        "ShtukaTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure HeightedPlaceSystem.In (𝒲 : HeightedPlaceSystem) (S : ModelOverPrimes.Sites Z.D) extends 𝒲.toSystem.In L where"
+    },
+    {
+      "i": 532,
+      "start": 29268,
+      "end": 29392,
+      "ns": [
+        "AbelianMotives.ClassicalResults₂.WeightOneSystems"
+      ],
+      "decls": 17,
+      "sorry": 0,
+      "first": "def HasEulerFactor (Q : (PadicAlgCl ℓ)[X]) : Prop :="
+    },
+    {
+      "i": 533,
+      "start": 29393,
+      "end": 29508,
+      "ns": [
+        "SectionsAndComplements"
+      ],
+      "decls": 24,
+      "sorry": 0,
+      "first": "abbrev Gal := AlgebraicClosure K ≃ₐ[K] AlgebraicClosure K"
+    },
+    {
+      "i": 534,
+      "start": 29509,
+      "end": 29664,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension"
+      ],
+      "decls": 25,
+      "sorry": 0,
+      "first": "abbrev GaloisGroup (K : Type) [Field K] := AlgebraicClosure K ≃ₐ[K] AlgebraicClosure K"
+    },
+    {
+      "i": 535,
+      "start": 29665,
+      "end": 29728,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def pointOver (x : C.left) : Spec (.of (AlgebraicClosure (C.left.residueField x))) ⟶ C.left :="
+    },
+    {
+      "i": 536,
+      "start": 29729,
+      "end": 29808,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension"
+      ],
+      "decls": 10,
+      "sorry": 0,
+      "first": "def HasWeilNumbers : Prop :="
+    },
+    {
+      "i": 537,
+      "start": 29809,
+      "end": 29828,
+      "ns": [
+        "AbelianMotives.ClassicalResults₂.NeronOggShafarevich₂"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def GoodReductionAt (A : AbelianVariety K) (v : Place K) : Prop :="
+    },
+    {
+      "i": 538,
+      "start": 29829,
+      "end": 29871,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def HasEulerPolynomial (v : Place K) (Q : ℚ_[ℓ][X]) : Prop :="
+    },
+    {
+      "i": 539,
+      "start": 29872,
+      "end": 29938,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "structure SerreFactors where"
+    },
+    {
+      "i": 540,
+      "start": 29939,
+      "end": 30072,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "CompletedGroupRing"
+      ],
+      "decls": 16,
+      "sorry": 0,
+      "first": "def K₁.relations : Set (FreeGroup (Σ n, GL (Fin n) A)) :="
+    },
+    {
+      "i": 541,
+      "start": 30073,
+      "end": 30140,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension",
+        "Level"
+      ],
+      "decls": 7,
+      "sorry": 0,
+      "first": "def IsLObject [LinearOrder (Place K)] (φ : Place K → GaloisGroup K)"
+    },
+    {
+      "i": 542,
+      "start": 30141,
+      "end": 30201,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def cochainDifferential {G M : Type} [AddCommGroup M] {i : ℕ} (f : (Fin i → G) → M)"
+    },
+    {
+      "i": 543,
+      "start": 30202,
+      "end": 30412,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup",
+        "SurfaceGroup"
+      ],
+      "decls": 48,
+      "sorry": 3,
+      "first": "def Completion : Type := ProfiniteGrp.ProfiniteCompletion.completion (.of G)"
+    },
+    {
+      "i": 544,
+      "start": 30413,
+      "end": 30467,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure GroupTheory (g n : ℕ) : Prop where"
+    },
+    {
+      "i": 545,
+      "start": 30468,
+      "end": 30491,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "structure IharaIsomorphism : Prop where"
+    },
+    {
+      "i": 546,
+      "start": 30492,
+      "end": 30702,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Forms",
+        "Functional",
+        "OuterAction"
+      ],
+      "decls": 34,
+      "sorry": 0,
+      "first": "abbrev Qbar := AlgebraicClosure ℚ"
+    },
+    {
+      "i": 547,
+      "start": 30703,
+      "end": 30746,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Forms"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "structure Decomposition (g : ℕ) (P : ProfiniteGrp.{0}) (k : ℕ) : Prop where"
+    },
+    {
+      "i": 548,
+      "start": 30747,
+      "end": 30773,
+      "ns": [
+        "SectionsAndComplements.Close.Two"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure Converse : Prop where"
+    },
+    {
+      "i": 549,
+      "start": 30774,
+      "end": 30891,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.FlathDecomposition",
+        "Components"
+      ],
+      "decls": 20,
+      "sorry": 0,
+      "first": "def restricted {ι : Type} {Y : ι → Type} [∀ i, AddCommGroup (Y i)] [∀ i, Module ℂ (Y i)] (e : ∀ i, Y i) : Submodule ℂ (⨂[ℂ] i, Y i) :="
+    },
+    {
+      "i": 550,
+      "start": 30892,
+      "end": 31141,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Congruence"
+      ],
+      "decls": 47,
+      "sorry": 0,
+      "first": "def arch : GL (Fin n) F →* GL (Fin n) (InfiniteAdeleSpace F) := GeneralLinearGroup.map (mixedEmbedding F)"
+    },
+    {
+      "i": 551,
+      "start": 31142,
+      "end": 31330,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields"
+      ],
+      "decls": 30,
+      "sorry": 0,
+      "first": "abbrev CuspidalRepresentation (F : Type) [Field F] [NumberField F] : Type := {p : Σ n, Rep F n // p.2.Cuspidal}"
+    },
+    {
+      "i": 552,
+      "start": 31331,
+      "end": 31443,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Infinity"
+      ],
+      "decls": 18,
+      "sorry": 0,
+      "first": "def finite : Set σ.E := {u | σ.IsKFiniteVector (UnitaryMatrices n 𝕜) u}"
+    },
+    {
+      "i": 553,
+      "start": 31444,
+      "end": 31474,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Congruence"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def HasFactors (r : GaloisRep F ℂ 2) (a : Pl F → ℕ) (β : Pl F → Multiset ℂ) : Prop :="
+    },
+    {
+      "i": 554,
+      "start": 31475,
+      "end": 31572,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "SmoothCurve"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "structure SmoothCurve (K : Type) [Field K] where"
+    },
+    {
+      "i": 555,
+      "start": 31573,
+      "end": 31635,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.Extension"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def Level.elementaryFactor (r : Y.R) (T : ℚ_[p]⟦X⟧) : ℚ_[p]⟦X⟧ :="
+    },
+    {
+      "i": 556,
+      "start": 31636,
+      "end": 31756,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Purity"
+      ],
+      "decls": 15,
+      "sorry": 0,
+      "first": "structure Data (F : Type) [Field F] [NumberField F] (r : ℕ) where"
+    },
+    {
+      "i": 557,
+      "start": 31757,
+      "end": 31849,
+      "ns": [
+        "SectionsAndComplements.Close.BlockLifts"
+      ],
+      "decls": 12,
+      "sorry": 0,
+      "first": "def IsBlockEmbedding {n' : Fin t → ℕ} {n : Fin s → ℕ} (β : ComplexLGroup k (fun j => E (p j)) n' →* ComplexLGroup k E n) : Prop :="
+    },
+    {
+      "i": 558,
+      "start": 31850,
+      "end": 31893,
+      "ns": [
+        "SectionsAndComplements.Close.SenTheory"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def FinitelyRamified : Prop := {𝔭 : Ideal (𝓞 F) | ∃ 𝔓 : Ideal (𝓞 (AlgebraicClosure F)), 𝔓.IsMaximal ∧ 𝔓.LiesOver 𝔭 ∧"
+    },
+    {
+      "i": 559,
+      "start": 31894,
+      "end": 32033,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Place"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "structure WeilDeligne (x : LF) (E : Type) [Field E] (n : ℕ) where"
+    },
+    {
+      "i": 560,
+      "start": 32034,
+      "end": 32055,
+      "ns": [
+        "SectionsAndComplements.Close.SpecialLinearHaarMeasure"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Has (n : ℕ) (k : Type) [Field k] [TopologicalSpace k] : Prop :="
+    },
+    {
+      "i": 561,
+      "start": 32056,
+      "end": 32253,
+      "ns": [
+        "SectionsAndComplements.Close.WeilForm"
+      ],
+      "decls": 33,
+      "sorry": 0,
+      "first": "def AtInfinity {K : Type} [Field K] [NumberField K] (τ : K →+* ℂ) (z : ℂ) (c : IdeleClass K) : Prop :="
+    },
+    {
+      "i": 562,
+      "start": 32254,
+      "end": 32266,
+      "ns": [
+        "SectionsAndComplements.Close.FunctorialLifts"
+      ],
+      "decls": 0,
+      "sorry": 1
+    },
+    {
+      "i": 563,
+      "start": 32267,
+      "end": 32446,
+      "ns": [
+        "SectionsAndComplements.Close.FunctorialLifts"
+      ],
+      "decls": 37,
+      "sorry": 0,
+      "first": "abbrev Γ (F : Type) [Field F] : Type := Gal(AlgebraicClosure F/F)"
+    },
+    {
+      "i": 564,
+      "start": 32447,
+      "end": 32538,
+      "ns": [
+        "SectionsAndComplements.Close.Gr"
+      ],
+      "decls": 14,
+      "sorry": 0,
+      "first": "def Weil : Subgroup (Γ F × 𝒲.W) where"
+    },
+    {
+      "i": 565,
+      "start": 32539,
+      "end": 32688,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.AllSums"
+      ],
+      "decls": 20,
+      "sorry": 0,
+      "first": "def realWeilModulus (y : ℝ) (w : Option ℂˣ) : ℂ := w.elim 1 fun u => chC 0 y u"
+    },
+    {
+      "i": 566,
+      "start": 32689,
+      "end": 32729,
+      "ns": [
+        "SectionsAndComplements.Close.Gr"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def Lies : Prop := ∀ y : k, J y = algebraMap F _ (σ y)"
+    },
+    {
+      "i": 567,
+      "start": 32730,
+      "end": 32888,
+      "ns": [
+        "SectionsAndComplements.Close.FunctorialLifts"
+      ],
+      "decls": 16,
+      "sorry": 0,
+      "first": "structure Operations : Prop where"
+    },
+    {
+      "i": 568,
+      "start": 32889,
+      "end": 32966,
+      "ns": [
+        "SectionsAndComplements.Close.NonUnitaryPairs"
+      ],
+      "decls": 10,
+      "sorry": 0,
+      "first": "def contra (z : ℂ) (a : RamanujanSelberg.Pl F → Multiset ℂ) (v : RamanujanSelberg.Pl F) : Multiset ℂ := (a v).map fun c => (RamanujanSelberg.q v : ℂ) "
+    },
+    {
+      "i": 569,
+      "start": 32967,
+      "end": 33009,
+      "ns": [
+        "SectionsAndComplements.Close.Gb"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def HasExponents {n : ℕ} (ψ : Fam F n) (ξ : Fin n → ℝ) : Prop :="
+    },
+    {
+      "i": 570,
+      "start": 33010,
+      "end": 33106,
+      "ns": [
+        "SectionsAndComplements.Close.Gr"
+      ],
+      "decls": 10,
+      "sorry": 0,
+      "first": "structure Places : Prop where"
+    },
+    {
+      "i": 571,
+      "start": 33107,
+      "end": 33121,
+      "ns": [],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility : Prop := ∀ (F : Type) [Field F] [NumberField F],"
+    },
+    {
+      "i": 572,
+      "start": 33122,
+      "end": 33279,
+      "ns": [
+        "SectionsAndComplements.Close.Gb"
+      ],
+      "decls": 24,
+      "sorry": 0,
+      "first": "def IsNormalised (ψ : Fam F n) : Prop := ∃ (r : ℕ) (m : Fin r → ℕ) (π : ∀ i, AutomorphicRepresentation.Rep F (m i)), ψ.Sum rec π ∧"
+    },
+    {
+      "i": 573,
+      "start": 33280,
+      "end": 33319,
+      "ns": [
+        "SectionsAndComplements.Close.Gr"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsRealisation (R : LGroup (PadicAlgCl ℓ) F E n →* GL (Fin m) (PadicAlgCl ℓ)) : Prop where"
+    },
+    {
+      "i": 574,
+      "start": 33320,
+      "end": 33382,
+      "ns": [
+        "SectionsAndComplements.Close.Gr"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def KeepsLaws : Prop := ∀ f : ConjClasses Γ' → ℂ, ((Continuous fun x : Γ => f (e (.mk x))) ↔ Continuous fun y : Γ' => f (.mk y)) ∧"
+    },
+    {
+      "i": 575,
+      "start": 33383,
+      "end": 33425,
+      "ns": [
+        "SectionsAndComplements.Close.Gr"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure Splitting (D : Datum) : Type 1 where"
+    },
+    {
+      "i": 576,
+      "start": 33426,
+      "end": 33545,
+      "ns": [
+        "SectionsAndComplements.Close.Gu"
+      ],
+      "decls": 21,
+      "sorry": 0,
+      "first": "abbrev Scalars : Rep ℤ G := Rep.trivial ℤ G (Additive ℂˣ)"
+    },
+    {
+      "i": 577,
+      "start": 33546,
+      "end": 33558,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def OrderLtOne (f : ℂ → ℂ) : Prop := ∃ δ K : ℝ, 0 < δ ∧ ∀ s, 1 ≤ ‖s‖ → ‖f s‖ ≤ K * Real.exp (‖s‖ ^ (1 - δ))"
+    },
+    {
+      "i": 578,
+      "start": 33559,
+      "end": 33623,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def Continues (L : AutomorphicTensorProduct.Pl k → ℂ → ℂ) (G : ℂ → ℂ) (H : Set ℂ) (Λ : ℂ → ℂ) : Prop := Meromorphic Λ ∧ ∀ s ∈ H, G s ≠ 0 ∧ HasProd (fu"
+    },
+    {
+      "i": 579,
+      "start": 33624,
+      "end": 33724,
+      "ns": [
+        "SectionsAndComplements.Close.RationalityOfParameters"
+      ],
+      "decls": 16,
+      "sorry": 0,
+      "first": "def Factors {F : Type} [Field F] [NumberField F] {n : ℕ} (ρ : Rp (FiniteAdelicGLAwayFrom (K := F) ∅ n)) (σ : ∀ v : Pl F, Rp (GLv (Fin n) v)) : Prop :="
+    },
+    {
+      "i": 580,
+      "start": 33725,
+      "end": 33816,
+      "ns": [
+        "SectionsAndComplements.Close.Gs"
+      ],
+      "decls": 12,
+      "sorry": 0,
+      "first": "def Blocks (A : Matrix (Fin n) (Fin n) E) (B : ∀ i, Matrix (Fin (d i)) (Fin (d i)) E) : Prop :="
+    },
+    {
+      "i": 581,
+      "start": 33817,
+      "end": 33892,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.AbelGeometry"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "def PotentiallyGoodAt (A : AbelianVariety F) (v : MainClauses.AbelianCuspForms.Place F) : Prop :="
+    },
+    {
+      "i": 582,
+      "start": 33893,
+      "end": 33981,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations"
+      ],
+      "decls": 12,
+      "sorry": 0,
+      "first": "def IsLHomomorphism (u : ComplexLGroup k E n →* ComplexLGroup k E' n') : Prop := (∀ a, (u a).right = a.right) ∧ ∀ m (r : _ →* GL (Fin m) ℂ), IsAlgebra"
+    },
+    {
+      "i": 583,
+      "start": 33982,
+      "end": 34055,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.Ex"
+      ],
+      "decls": 12,
+      "sorry": 0,
+      "first": "abbrev RestrictionOfScalarsLGroup (k K : Fld) (m : ℕ) : Type := ComplexLGroup k (fun _ : Fin 1 => K) fun _ => m"
+    },
+    {
+      "i": 584,
+      "start": 34056,
+      "end": 34127,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.TensorInduction₂"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "abbrev Cycles (K : Fld) (σ : Gal k) : Type := orbitRel.Quotient (Subgroup.zpowers σ) (Emb k K)"
+    },
+    {
+      "i": 585,
+      "start": 34128,
+      "end": 34220,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.Hom"
+      ],
+      "decls": 14,
+      "sorry": 0,
+      "first": "def IsOver : Prop := ∀ a, (u a).right = a.right"
+    },
+    {
+      "i": 586,
+      "start": 34221,
+      "end": 34319,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂"
+      ],
+      "decls": 15,
+      "sorry": 0,
+      "first": "def IsSemisimplification (ρ' : G →* GL (Fin n) E) : Prop := IsSemisimple ρ' ∧ ∀ g, (ρ' g).val.charpoly = (ρ g).val.charpoly"
+    },
+    {
+      "i": 587,
+      "start": 34320,
+      "end": 34367,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def IsWeilDeligneSum {x : Pt} {n m : ℕ} (V : ComplexWeilDeligne x n) (V' : ComplexWeilDeligne x m) (T : ComplexWeilDeligne x (n + m)) : Prop :="
+    },
+    {
+      "i": 588,
+      "start": 34368,
+      "end": 34410,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def IsWeilDeligneSubquotient {x : Pt} {n m : ℕ} (U : ComplexWeilDeligne x m) (V : ComplexWeilDeligne x n) : Prop := ∃ (W : Submodule ℂ (Fin n → ℂ)) (p"
+    },
+    {
+      "i": 589,
+      "start": 34411,
+      "end": 34586,
+      "ns": [
+        "SectionsAndComplements.Close.LawsOfLifts"
+      ],
+      "decls": 32,
+      "sorry": 0,
+      "first": "def entrywise (u : ∀ i, GL (Fin (n i)) ℂ →* GL (Fin (n' i)) ℂ) : ComplexLGroup k E n →* ComplexLGroup k E n' where"
+    },
+    {
+      "i": 590,
+      "start": 34587,
+      "end": 34689,
+      "ns": [
+        "SectionsAndComplements.Close.Gq"
+      ],
+      "decls": 20,
+      "sorry": 0,
+      "first": "def IsSum₂ (ψ : Fam F n) (ψ' : Fam F n') (χ : Fam F m) : Prop := IsSum (d := fun b => cond b n n') (fun b => Bool.rec ψ' ψ b) χ"
+    },
+    {
+      "i": 591,
+      "start": 34690,
+      "end": 34880,
+      "ns": [
+        "SectionsAndComplements.Close.Gq"
+      ],
+      "decls": 16,
+      "sorry": 0,
+      "first": "structure Twists : Prop where"
+    },
+    {
+      "i": 592,
+      "start": 34881,
+      "end": 34900,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def SubquotientsInductionsAboveEll : Prop := ∀ (F : Fld) [NumberField F] (i : Qb ≃ₐ[F] AlgebraicClosure F) (ℓ n : ℕ) [Fact ℓ.Prime] σ (ρ : Rep F ℓ n),"
+    },
+    {
+      "i": 593,
+      "start": 34901,
+      "end": 34957,
+      "ns": [
+        "SectionsAndComplements.Close.Gq"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def IsScalar (z : Dual ℂ F E fun _ => 1) (a : Dual ℂ F E n) : Prop := ∀ i t, (a i t).val = (z i t).val.det • 1"
+    },
+    {
+      "i": 594,
+      "start": 34958,
+      "end": 35010,
+      "ns": [
+        "SectionsAndComplements.Close.Gq"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "abbrev Form : Type := Dual ℂ F E n ⋊[(permute ℂ F E n).comp p] H"
+    },
+    {
+      "i": 595,
+      "start": 35011,
+      "end": 35111,
+      "ns": [
+        "SectionsAndComplements"
+      ],
+      "decls": 19,
+      "sorry": 0,
+      "first": "def Fld : Type := X.left.functionField"
+    },
+    {
+      "i": 596,
+      "start": 35112,
+      "end": 35148,
+      "ns": [
+        "SectionsAndComplements.Close.RationalityOfParameters"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def HasUniqueModels {H : Type} [Group H] (ρ : Rp H) : Prop :="
+    },
+    {
+      "i": 597,
+      "start": 35149,
+      "end": 35229,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.FiniteType"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def tower : Tower Gal(AlgebraicClosure F/F) ℓ where"
+    },
+    {
+      "i": 598,
+      "start": 35230,
+      "end": 35252,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.FiniteType"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def Geometric : Prop :="
+    },
+    {
+      "i": 599,
+      "start": 35253,
+      "end": 35328,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.FiniteType"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def Keeps (e : End (Over.mk f)) : Prop := IsOfFinOrder e ∧ (show X ⟶ X from e.left) ⁻¹ᵁ U = U"
+    },
+    {
+      "i": 600,
+      "start": 35329,
+      "end": 35440,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension",
+        "StableGraph"
+      ],
+      "decls": 11,
+      "sorry": 0,
+      "first": "def layerForms : Set (↥(R.toSubgroup ⊓ X.Δ) → ℂ_[p]) :="
+    },
+    {
+      "i": 601,
+      "start": 35441,
+      "end": 35528,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def procyclicClosure {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G] (x : G) :"
+    },
+    {
+      "i": 602,
+      "start": 35529,
+      "end": 35570,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw",
+        "Extension"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def HasCoinvariants {K : Type} [Field K] {ℓ N : ℕ} [Fact ℓ.Prime]"
+    },
+    {
+      "i": 603,
+      "start": 35571,
+      "end": 35613,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def Extension.IsCurveAtOnePlace {K : Type} [Field K] [NumberField K] (X : Extension K) : Prop :="
+    },
+    {
+      "i": 604,
+      "start": 35614,
+      "end": 35663,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Forms"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def Curve.fieldOfModuli (C : Curve g) : Subfield Qbar :="
+    },
+    {
+      "i": 605,
+      "start": 35664,
+      "end": 35713,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def baseChange (C : SmoothCurve K) (L : Type) [Field L] [Algebra K L] : SmoothCurve L where"
+    },
+    {
+      "i": 606,
+      "start": 35714,
+      "end": 35733,
+      "ns": [
+        "PCurvatureTheory"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "noncomputable def higher (q : R[X]) (A : Matrix ι ι R[X]) : ℕ → Matrix ι ι R[X]"
+    },
+    {
+      "i": 607,
+      "start": 35734,
+      "end": 35753,
+      "ns": [
+        "PCurvatureTheory"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Grothendieck : Prop :="
+    },
+    {
+      "i": 608,
+      "start": 35754,
+      "end": 35796,
+      "ns": [
+        "PCurvatureTheory"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def FieldForm : Prop :="
+    },
+    {
+      "i": 609,
+      "start": 35797,
+      "end": 35973,
+      "ns": [
+        "GrothendieckKatz",
+        "Construction"
+      ],
+      "decls": 20,
+      "sorry": 0,
+      "first": "structure Connection where"
+    },
+    {
+      "i": 610,
+      "start": 35974,
+      "end": 36034,
+      "ns": [
+        "GrothendieckKatz"
+      ],
+      "decls": 8,
+      "sorry": 0,
+      "first": "def ZeroModP (c : ℕ → L) : Prop :="
+    },
+    {
+      "i": 611,
+      "start": 36035,
+      "end": 36064,
+      "ns": [
+        "GrothendieckKatz"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "noncomputable def higherMatrix {k : Type} [Field k] {n : ℕ} (q : k[X])"
+    },
+    {
+      "i": 612,
+      "start": 36065,
+      "end": 36117,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "def IsProSurfaceGroup (g : ℕ) (P : Type) [Group P] [TopologicalSpace P] : Prop :="
+    },
+    {
+      "i": 613,
+      "start": 36118,
+      "end": 36344,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower"
+      ],
+      "decls": 37,
+      "sorry": 1,
+      "first": "def surfaceRelator {g : ℕ} {Γ : Type*} [Group Γ] (x : Fin g ⊕ Fin g → Γ) : Γ :="
+    },
+    {
+      "i": 614,
+      "start": 36345,
+      "end": 36396,
+      "ns": [
+        "GrothendieckKatz"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def Connection.IsDefinedOver (C : Connection k A M) (e : Basis (Fin n) A M) (𝓜 : Model k A) :"
+    },
+    {
+      "i": 615,
+      "start": 36397,
+      "end": 36464,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def IsProSurfacePresentation {P : Type} [Group P] [TopologicalSpace P] {g n : ℕ} (a b : Fin g → P)"
+    },
+    {
+      "i": 616,
+      "start": 36465,
+      "end": 36544,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower",
+        "ContinuousAut"
+      ],
+      "decls": 12,
+      "sorry": 1,
+      "first": "def ContinuousAut : Type := Δ ≃ₜ* Δ"
+    },
+    {
+      "i": 617,
+      "start": 36545,
+      "end": 36571,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "structure IsDeRhamOfWeightOne (t : AbelianCuspForms.Rep L p n) : Prop where"
+    },
+    {
+      "i": 618,
+      "start": 36572,
+      "end": 36641,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower",
+        "ArtinType"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "structure ArtinType where"
+    },
+    {
+      "i": 619,
+      "start": 36642,
+      "end": 36828,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower",
+        "Form",
+        "GaloisAction"
+      ],
+      "decls": 28,
+      "sorry": 1,
+      "first": "abbrev galoisGroup : ProfiniteGrp := .of (AnabelianReciprocityLaw.GaloisGroup K)"
+    },
+    {
+      "i": 620,
+      "start": 36829,
+      "end": 36858,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def FullCurveTheorem : Prop :="
+    },
+    {
+      "i": 621,
+      "start": 36859,
+      "end": 36900,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def Extension.IsAsymmetric (X : Extension Δ G) (ρ : FullRepresentation p g G) : Prop :="
+    },
+    {
+      "i": 622,
+      "start": 36901,
+      "end": 36947,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def FormTower.IsAsymmetric {K : Type} [Field K] [NumberField K] {p g : ℕ} [Fact p.Prime]"
+    },
+    {
+      "i": 623,
+      "start": 36948,
+      "end": 36970,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def NormalisationExampleTheorem : Prop :="
+    },
+    {
+      "i": 624,
+      "start": 36971,
+      "end": 36997,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.Tower"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def AsymmetricCurveTheorem : Prop :="
+    },
+    {
+      "i": 625,
+      "start": 36998,
+      "end": 37036,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 4,
+      "sorry": 0,
+      "first": "def IsGroupOf (C : Over (Spec (.of K))) : Prop :="
+    },
+    {
+      "i": 626,
+      "start": 37037,
+      "end": 37072,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 3,
+      "sorry": 0,
+      "first": "def HasTateModule (C : Over (Spec (.of K))) (ρ : FullRepresentation p g (galoisGroup K)) : Prop :="
+    },
+    {
+      "i": 627,
+      "start": 37073,
+      "end": 37101,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def IsAsymmetricCurve {K : Type} [Field K] [NumberField K] {p g : ℕ} [Fact p.Prime] (C : Over (Spec (.of K)))"
+    },
+    {
+      "i": 628,
+      "start": 37102,
+      "end": 37118,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def ProPLawAtEveryPrime : Prop :="
+    },
+    {
+      "i": 629,
+      "start": 37119,
+      "end": 37142,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 2,
+      "sorry": 0,
+      "first": "def ProPReciprocityAtEveryPrime : Prop :="
+    },
+    {
+      "i": 630,
+      "start": 37143,
+      "end": 37196,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 7,
+      "sorry": 1,
+      "first": "def coverPullback (u : C ≅ C') : SectionsAndComplements.Cover C' ⥤ SectionsAndComplements.Cover C :="
+    },
+    {
+      "i": 631,
+      "start": 37197,
+      "end": 37213,
+      "ns": [
+        "MainClauses.AnabelianReciprocity.ProP"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def ProPLawWithCuspsAtEveryPrime : Prop :="
+    },
+    {
+      "i": 632,
+      "start": 37214,
+      "end": 37229,
+      "ns": [
+        "AbelianMotives"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def Shtukas : Prop := ∃ (_ : NoisesExist) (B : Base) (S : ModelOverPrimes.Sites B.zones.D) (W : HeightedPlaceSystem), Nonempty (W.In S) ∧"
+    },
+    {
+      "i": 633,
+      "start": 37230,
+      "end": 37248,
+      "ns": [
+        "MainClauses.ArithmeticGeometry.Zeros"
+      ],
+      "decls": 1,
+      "sorry": 0,
+      "first": "def PresentationsExist : Prop := ∀ (k : Type) [Field k] [Ground k],"
+    },
+    {
+      "i": 634,
+      "start": 37249,
+      "end": 37300,
+      "ns": [
+        "ArthurParameters",
+        "Chevalley"
+      ],
+      "decls": 6,
+      "sorry": 0,
+      "first": "structure Cartan (ι : Type) [Fintype ι] [DecidableEq ι] where"
+    },
+    {
+      "i": 635,
+      "start": 37301,
+      "end": 37392,
+      "ns": [
+        "ArthurParameters",
+        "Chevalley"
+      ],
+      "decls": 13,
+      "sorry": 1,
+      "first": "def adeleAt : v.adicCompletion E →ₙ+* 𝔸[E] where"
+    },
+    {
+      "i": 636,
+      "start": 37393,
+      "end": 37485,
+      "ns": [
+        "ArthurParameters",
+        "Split"
+      ],
+      "decls": 16,
+      "sorry": 1,
+      "first": "structure Datum (C : Cartan ι) (κ : Type) [Fintype κ] where"
+    },
+    {
+      "i": 637,
+      "start": 37486,
+      "end": 37504,
+      "ns": [
+        "ArthurParameters.DualLieAlgebra"
+      ],
+      "decls": 1,
+      "sorry": 1,
+      "first": "theorem exists_dual (C : Cartan ι) :"
+    },
+    {
+      "i": 638,
+      "start": 37505,
+      "end": 37578,
+      "ns": [
+        "ArthurParameters",
+        "Unitary"
+      ],
+      "decls": 9,
+      "sorry": 0,
+      "first": "def IsIrreducible : Prop := ∀ V : Submodule ℂ H, IsClosed (V : Set H) → (∀ g, ∀ f ∈ V, π g f ∈ V) → V = ⊥ ∨ V = ⊤"
+    },
+    {
+      "i": 639,
+      "start": 37579,
+      "end": 37614,
+      "ns": [
+        "SectionsAndComplements.Close.SplitReductiveGroups"
+      ],
+      "decls": 5,
+      "sorry": 0,
+      "first": "def Groups : Prop := ∀ (ι κ : Type) [Fintype ι] [DecidableEq ι] [Fintype κ] (C : Cartan ι) (D : Datum C κ),"
+    },
+    {
+      "i": 640,
+      "start": 37615,
+      "end": 37744,
+      "ns": [
+        "Results"
+      ],
+      "decls": 24,
+      "sorry": 24,
+      "first": "theorem words : MainClauses.ArithmeticGeometry.Words ∧ LocalCorrespondence.LLC ∧ CompletedLFunctionResults.CompletedLDataExist ∧ MainClauses.Arithmeti"
+    },
+    {
+      "i": 641,
+      "start": 37745,
+      "end": 37763,
+      "ns": [
+        "Results"
+      ],
+      "decls": 3,
+      "sorry": 3,
+      "first": "theorem points_are_zeros_definition : GaussianFoundations.Points.PointsAreZeros ∧ GaussianFoundations.Points.ZerosArePoints ∧ GaussianFoundations.Poin"
+    },
+    {
+      "i": 642,
+      "start": 37764,
+      "end": 37780,
+      "ns": [
+        "Results"
+      ],
+      "decls": 2,
+      "sorry": 2,
+      "first": "theorem arthurForm : ArthurParameters.ArthurRamanujanSplitReductive ∧ SectionsAndComplements.Close.SplitReductiveGroups.Result ∧ ∀ (ι : Type) [Fintype"
+    }
+  ],
+  "sectionCoverage": [],
+  "nextSection": 0,
+  "sourceFileCoverage": [
+    "README.md",
+    "lean-toolchain",
+    "Results/All.lean",
+    "Results/Definitions.lean",
+    "Results/Beyond.lean",
+    "GaussianModel/Foundations/RiemannHypothesisAndCodes.lean",
+    "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
+    "GaussianModel/Foundations/Theta/Main.lean",
+    "GaussianModel/Foundations/Cube/Main.lean",
+    "GaussianModel/Foundations/CostComplexityMeasures/Main.lean"
+  ],
+  "sourcePartial": [
+    "Results/Main.lean lines 1–140",
+    "comparator.json lines 1–30",
+    "Challenge.lean indexed all lines; selected definitions read, not all sections understood"
+  ],
+  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument.lean",
+  "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."
+}

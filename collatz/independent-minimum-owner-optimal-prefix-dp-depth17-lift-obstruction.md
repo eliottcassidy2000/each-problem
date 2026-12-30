@@ -86,7 +86,17 @@ If K>K', put Δ=K−K'. For Δ odd, the linear coefficient is a 3-adic unit, so 
 
 This is the arithmetic reason a standalone minimum-owner forbidden prefix is not immediately a subshift forbidden block. A new proof would have to show that sufficiently many *actual preceding ternary residues* permit some competing replacement; iterating a fixed local count or assuming residue independence does not supply that.
 
-## 5. Independent exact DP replay
+## 5. A finite competitor bank has an unconditional delayed-occurrence tail bound
+
+For a fixed strict-saving pair with Δ=K−K'>0, let v=v_3(2^Δ−1), where v=0 for odd Δ. The delayed lift condition admits at most 3^v preceding residues mod3^l, regardless of l. Each of those residues has at most one lex-optimal length-l receipt (the reconstruction in §1), and any length-l receipt has K_prefix≥l. Its normalized odd-Haar cylinder mass is therefore ≤2^(-l).
+
+For any L≥0, the union of events that an already-optimal prefix of some length l≥L permits this particular delayed replacement has absolute normalized odd-Haar mass at most
+
+    Σ_(l≥L) 3^v 2^(-l) = 2·3^v·2^(-L).
+
+Requiring the specified subsequent block can only reduce the event; no independence is required. For a finite bank of such competitor pairs, sum this bound over pairs. Every strict equal-K pair has a finite delayed-position cutoff l≤v_3(C−C')−m from §4; thus the entire finite equal-K bank contributes nothing above its maximum cutoff. The exponential tail is an absolute bound on already-optimal prefix events in the underlying 2-adic word distribution, **not** a conditional bound after conditioning on long ascending or actual nonconvergent words. It shows why a fixed finite bank of delayed competitors cannot automatically yield repeated independent exclusions at large positions; an unbounded bank may behave differently.
+
+## 6. Independent exact DP replay
 
 All carry arithmetic below is exact Number integer arithmetic through depth17 (the source's formula bounds all carries by <2^37 at the chosen horizon). Modular division by two uses parity addition then division, avoiding the potentially large residue product at depth17. The output is reproducible in plain Node.
 
@@ -131,7 +141,7 @@ for(let j=1;j<=m;j++){
 }
 ```
 
-## 6. Independent physical counting check (not a new exponent claim)
+## 7. Independent physical counting check (not a new exponent claim)
 
 As in the earlier peer owner-count work, actual component minima obey a stronger total-clock guard than general 7/4 no-return seeds. Here is an independent replay of its exponent without requiring a pure-slope guarantee. In dyadic shell X=2^ℓ, all forward states of any owner n≥X are ≥n. Hence K_m≤a_X m, a_X=log₂(3+1/X). Choose m=floor((ℓ−1)/a_X). Every passing word's dyadic period divides X, so the shell count is exactly bounded by X/2 times odd-Haar passing mass. Compare geometric P(k)=2^(−k) with geometric of mean a_X: the likelihood ratio on K≤a_X m is ≤g(a_X)^m, g(a)=(a−1)[a/(2(a−1))]^a, for 1<a<2. Thus #owners in shell=O(X^H₂(1/a_X)); because a_X=log₂3+O(1/X), this gives O(X^σ), σ=H₂(1/log₂3)≈.9499555272. Summing dyadic shells gives finite owner τ-zeta for any τ>σ. This is a physical component-minimum count, not a theorem for the entire canonical S seed bank, and is an independent check of a previously obtained exponent rather than a new exponential improvement from lex pruning.
 

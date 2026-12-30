@@ -161,3 +161,8 @@ Hence if $\chi(H)\ge4$, this construction contains whole packs of mutually antic
 - [Giuga arithmetic block-lattice](https://github.com/eliottcassidy2000/math/blob/34fd58028e7c907ebe1fc9dd787577b288a86572/05-knowledge/results/giuga_block_lattice_20261014f.md) preserves squarefree marked prime labels. Using only that divisor support in a full gcd graph cannot give high chromatic number at fixed clique number; transporting a polynomial or integer Giuga certificate into a high-chromatic construction requires a different observable from mere gcd classes.
 
 The unresolved direction is precise: can one keep the useful marked binary-depth representation while destroying the independent CRT relabelling freedom that generates anticomplete replicas, without giving away the high chromatic number or introducing triangles? This note supplies neither an unrestricted $c=4$ proof nor a counterexample.
+
+
+### Independent short-cycle barrier
+
+The source's arbitrarily large *girth* target cannot be carried over to any full abelian Cayley graph of degree at least three, even without a gcd restriction. If a symmetric connection set contains two generators $s,t$ with $s\ne\pm t$, then $0,s,s+t,t$ are four distinct vertices forming a 4-cycle. A connection set of size at least three always has such a pair. Thus girth at least five forces degree at most two and chromatic number at most three in this whole class. Our induced universality concerns triangle-free hosts (girth at least four), not high-girth full Cayley hosts. Passing to induced subgraphs can delete those parallelogram cycles, but also abandons the full group symmetry used in the arithmetic compiler.

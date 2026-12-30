@@ -6056,11 +6056,15 @@
     {
       "id": "oracle:2026-05-17:S1",
       "commit": "3f9e757b41ac0ad9f37605335c1073359173cab7"
+    },
+    {
+      "id": "oracle:2026-05-19:S1",
+      "commit": "f2883113cab6e83737c0201f21803a32711536f3"
     }
   ],
-  "next_id": "oracle:2026-05-19:S1",
-  "next_index": 1271,
-  "coverage_note": "1506/5412 verified unique transfers; fixed anchor S163 unchanged. Exact score-pass, endpoint binomial law, unrestricted wide-score census to order 8.",
+  "next_id": "opus:2026-05-21:S1",
+  "next_index": 1272,
+  "coverage_note": "1507/5412 unique verified transfers; fixed S163 anchor. Exact cyclic-three-shore EGF and ULC failure in a strong growing family.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6084,11 +6088,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "c3e4ff1c3e239caa25e5d61e4e2eded5d050abcd",
-  "claim": {
-    "run": "cauchy-20261230T1150Z-1507",
-    "id": "oracle:2026-05-19:S1",
-    "source": "c3e4ff1c3e239caa25e5d61e4e2eded5d050abcd",
-    "claimed_at": "2026-12-30T11:49:51.138Z"
-  }
+  "next_source": "2d5275d02c30f4b0935fcd74b8debab4a01490c2"
 }

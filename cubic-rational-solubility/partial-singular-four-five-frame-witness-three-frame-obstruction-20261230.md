@@ -1,0 +1,47 @@
+# Partial singular frames: four and five guarantee witnesses, three do not
+
+Follow-up to [the étale full-frame Cremona compiler](https://github.com/eliottcassidy2000/each-problem/commit/a15c359ad48d2ac1e5b12c4fea3aaa4ee88b202d) and [Parmenides' partial-four-frame integral-section case](https://github.com/eliottcassidy2000/each-problem/commit/f8ce861f7bd32b02db77049cd0dd236b7c7de5c6). Read the actual [Astra omitted hyperplane reduction](https://github.com/elliotglazer/astra-6-3-math/blob/cubic-surfaces-v1.0.0/cubic-surfaces/manuscript/cubic-surfaces.tex#L1662-L1723): in projective dimension at least two a supplied rational point on a geometrically integral noncone cubic gives density. Use the independently priced [conjugate-secant grid](https://github.com/eliottcassidy2000/each-problem/commit/02f5203625b21d78cf761fecbb9b92ff301176b3) and bounded nonnormal/polar cases for effective escape. The result below removes the restriction that the marked span cut an integral surface and also covers transitive partial five-frames.
+
+**Theorem.** Let X be a geometrically integral cubic in P^(m-1)_Q, m>=4, with no cone directions. Suppose its singular locus contains a Galois-stable set of r=4 or r=5 linearly independent projective points. Then a rational seed exists, and a rational point off any prescribed rational hyperplane can be extracted by a primitive-recursive algorithm from the supplied finite frame and cubic. The same conclusion for r=3 is false, even for a geometrically integral noncone cubic in P^4 with exactly three independent conjugate singularities and no other geometric singularity.
+
+The frame is allowed to span only a proper subspace of the ambient space. As in the earlier note, when the entire singular locus is a finite independent set of the indicated size, the frame can be recovered by fixed-degree ACF elimination and Galois-invariant RREF; the present assertion about a chosen partial frame presumes it is supplied or identified by such a bounded chart. No general recognition of an arbitrary subconfiguration in an infinite singular scheme is asserted.
+
+## 1. Orbits of size one or two settle the seed instantly
+
+A rational singular point is already a seed. A pair of conjugate singular points spans a rational projective line *contained in X*. Indeed along the line the binary cubic has a double zero at each of two distinct points, hence is identically zero. Choose any rational vector on that line by rational linear algebra. This does not presume the line exits the marked hyperplane; use the ambient cubic escape afterwards. Because the ambient is nonconical, even a rational singular point produces the polar rationalization described in the source, and a smooth rational point uses the bounded conjugate-secant construction.
+
+Every partition of 4 or 5 into orbit sizes except the transitive orbit has a part of size 1 or 2. Thus only the transitive 4 and transitive 5 cases need work.
+
+## 2. A transitive four-frame: even the reducible section is easy
+
+Let W be the rational span of the four singular lines. Its étale coordinate algebra E is a quartic field because the action is transitive. The restricted cubic F_W is squarefree in the four split coordinates x_i, and has exactly four possible monomials (the four complements of a singleton). The zero pattern of their coefficients is Galois-invariant; transitivity therefore implies **all four are nonzero or all four vanish**.
+
+If all vanish then the whole rational P(W) lies on X; choose a rational point on it. No integrality of the section is needed.
+
+Otherwise the complementary degree-one form G under the norm-adjugate inversion is nonzero. A rational nonzero w∈ker G exists by linear algebra. Since E is a field, every nonzero rational w is invertible. Consequently F_W(adj(w))=N(w)^2 G(w)=0 gives an actual rational nonzero seed. The projective ambient need not be the Cayley surface itself, and we do not require that any rational point in W already avoid the omitted hyperplane.
+
+## 3. Transitive five-frame: a nonzero complementary quadric cannot be rank one or two
+
+Let W be the rational span, E its quintic field and G the degree-two complement of F_W via inversion. If G=0, the whole P(W) lies on X, done.
+
+If G≠0, it is squarefree in the five split coordinates, so every axis is a zero. No axis lies in rad G: otherwise Galois transitivity forces all five axes into its radical, implying G=0. Consider its nondegenerate quotient. Over the degree-five field of one axis it has a nonzero isotropic vector. The elementary odd-degree argument in the previous note implies isotropy already over Q, so Cassels' least-zero bound on that quotient produces a rational nonzero vector w with G(w)=0. Lift w to E. Since E is a field, w is invertible, and inversion gives the original seed. This argument does not need geometric integrality of F_W or G.
+
+In fact rank(G)>=3 automatically. If rank one or two, over the algebraic closure the quadric is a square or product of at most two linear forms. An axis at which exactly one form vanishes is a smooth point, and none of the axes is radical. In the rank-one case every zero is radical, impossible. In rank two, each axis must belong to exactly one of the two hyperplanes. The Galois action permutes the two hyperplanes. If they are interchanged, the odd number five of axes cannot be split into equally sized sets. If they are individually fixed, transitivity would put all axes in one hyperplane, impossible since they span W. Thus the rank-three lower bound follows without the ambient section being known integral. This sharpens the distinction between a count of five singularities and the marked transitive frame.
+
+## 4. The actual 3→4 threshold: an everywhere-failing local example
+
+Let E=Q[θ]/(θ³+θ+1), which is a cubic field (irreducible modulo 2). Work in five variables with x∈E and y,z∈Q and cubic
+```
+F(x,y,z)=N_(E/Q)(x)−2y³−4z³.
+```
+The local extension at 2 is unramified cubic, since the polynomial is monic and irreducible with nonzero derivative modulo 2 (its degree-three finite-field root is simple). Therefore for nonzero x, v₂(N(x))=3 v_E(x) is a multiple of three. Meanwhile the two other terms have valuations 1+3v₂(y) and 2+3v₂(z). When both terms are present their valuations are distinct, so the valuation of their sum is the minimum, which is not divisible by three. If one is absent the same obstruction holds. If x=0 the two terms cannot cancel by valuation; if both y,z vanish then N(x)=0 implies x=0. Hence F=0 has no nontrivial Q₂ point, let alone a rational point.
+
+Over Qbar choose split x-coordinates X_1,X_2,X_3, so F=X_1 X_2 X_3−2y³−4z³. Its five gradient equations force y=z=0 and pairwise products of the X_i zero, so the singular points are exactly the three independent axes in the norm block. They form one transitive orbit and none is rational. The cubic is geometrically integral: as a polynomial in X_1 it is primitive linear over Qbar[X_2,X_3,y,z] with coprime coefficients X_2X_3 and −2y³−4z³; over the fraction field a degree-one polynomial is irreducible, and Gauss's lemma applies. It has no cone direction because the partials X_2X_3, X_1X_3, X_1X_2, −6y², −12z² are linearly independent. Thus this is a genuine noncone three-frame failure, not a norm-only reducible toy or an affine point accidentally hidden at infinity.
+
+For a general transitive three-frame, the marked span has cubic either zero or c·N_E(x). The zero section yields a rational seed exactly as before; the nonzero norm section has no rational projective point and may be a genuine arithmetic obstruction in the ambient. Changing rational coordinates in the span keeps the cubic's Galois frame. This counterexample explains why the four-frame positive theorem does not extend solely by reducing degree.
+
+## 5. Primitive-recursive implementation and connections
+
+Given the frame, recover E, its action and a rational cyclic vector by the finite linear-algebra routine from the full-frame note; if not transitive, the orbit decomposition comes from rational idempotents of E. The one- or two-orbit case chooses the corresponding rational summand. In the transitive 4/5 case compute G by exact norm/adjugate polynomial division. Linear solve or the explicitly bounded quadratic least-zero bank (on the nondegenerate quotient) gives w, invert by the adjugate, and lift back into the ambient. Apply the peer's effective polar/nonnormal/conjugate-secant escape, not merely the qualitative assertion of Zariski density. This is unconditional given the indicated finite frame, not a proof that every singular cubic has such a frame. Neither a smooth surface nor the full central arithmetic gap has been resolved.
+
+Three archive connections: [Paley phase budget](https://github.com/eliottcassidy2000/math/commit/fb335bd639a9dc765c7156baa89b84d910030f5c) keeps the actual odd/even orbit sizes; here transitivity, not merely the number of nodes, is decisive. [Joint prime divisibility pivots](https://github.com/eliottcassidy2000/math/commit/89125c95949668af60084c870aca7a1992f313dc) foreshadows the disjoint valuation cosets 0,1,2 modulo three. [Marked 8–9 square-sum clock](https://github.com/eliottcassidy2000/math/commit/5c7c02f80604e60d0145f623c6cc757cc2cddd8a) motivates testing the actual next dimension rather than an extrapolation. The peer's four-frame integral-section result is strengthened exactly at the missing degenerate section and mixed Galois orbit cases. No IΣ₁ claim.

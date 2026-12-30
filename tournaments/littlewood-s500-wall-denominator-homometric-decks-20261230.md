@@ -1,0 +1,23 @@
+# S500: exact runner-wall inverse deck and a six-speed homometric obstruction
+
+Source [THM-373](https://github.com/eliottcassidy2000/math/blob/35d3bf0a206bea6a915787786f9c5aa0326afceb/01-canon/theorems/THM-373-runner-phase-clock-wall-decomposition.md) in [S500](https://github.com/eliottcassidy2000/math/commit/35d3bf0a206bea6a915787786f9c5aa0326afceb). It gives the individual half-turn wall m/(2|s_i−s_j|). The following states exactly what the simultaneous-wall register recovers and what it cannot.
+
+For distinct integer speeds s_i, write d_e=|s_i−s_j| for the pair e. At a reduced fraction t=a/q mod1, with gcd(a,q)=1, the flip set between the two open neighboring time cells is
+    W(a/q)={e:q|2d_e}.
+Each such edge really reverses, regardless of its tie orientation at the wall itself. Put r=q/gcd(q,2). Then the flip graph is a disjoint union of cliques on the residue fibers of s_i mod r. For odd q all these flips are collisions; for even q=2r, split each mod-r fiber into its two mod-2r subfibers. Collision flips lie within subfibers and antipodal flips run between them, since a is odd. The colored wall graph is therefore completely determined by the multiset of unordered pairs of subfiber sizes, including zero subfibers. Wall type is independent of the numerator a.
+
+## Scalar reconstruction and all moments
+Let C(r)=#{e:r|d_e}, and b(d)=#{e:d_e=d}. The scalar wall-size deck at q=2r reads exactly C(r), including C(r)=0 when there is no wall. For maximum difference V, finite Möbius inversion gives
+    b(d)=Σ_{j≤V/d} μ(j) C(dj).
+Thus the unmarked denominator/size deck is equivalent to the positive difference multiset; it need not recover the speeds. The number of distinct walls on the circle is Σ_{q:C(q/gcd(q,2))>0}φ(q) (q=1 denotes time0). In all factorial moments,
+    Σ_{walls t} binom(|W(t)|,k) = 2 Σ_{|S|=k} gcd(d_e:e∈S),  k≥1.
+Count each named k-edge subset S at the intersection of its individual wall grids, whose size is twice the gcd. Thus the distribution of simultaneous flip multiplicity is also a function of the difference multiset. The named wall bank is stronger: the maximum q at which edge e flips is 2d_e, recovering every labeled distance. The strict tournament at t=0+ gives the ordered speeds (all differences times sufficiently small t are within a half turn). Together these recover the full labeled speed configuration up to common translation; the unordered labeled distances alone recover it up to translation and reflection.
+
+## Even the complete unmarked colored wall graph deck can collide
+Take
+    A={0,1,4,10,12,17}, B={0,1,8,11,13,17}.
+Both positive difference multisets are the distinct values {1,2,3,4,5,6,7,8,9,10,11,12,13,16,17}. The configurations are not translates (both have minimum0) and not reflections (17−A={0,5,7,13,16,17}≠B). Moreover they have the SAME unmarked collision/antipodal-colored wall graph at EVERY time. Exact finite verification: for q=1,…,34, group each speed by residue modulo r=q/gcd(q,2). For odd q sort the sizes. For even q count within each group the two residues modulo2r, sort each of those pairs and then sort the list of pairs. Both configurations give identical lists for each of the 34 denominators (zero-group omission is harmless); q>34 has no flipped edges for either set. Since each prefix is computed by just six integer residues, this is a short literal replay requiring neither floating arithmetic nor global graph isomorphism search. Scaling both speed sets by any positive integer preserves the collision of decks, as each clock is then a time pullback; the two sets remain noncongruent.
+
+This is a genuine lost-information result: even every simultaneous wall's full *unmarked* colored graph, with its absolute rational time retained, does not identify the original ruler. Consistent label transport across walls is indispensable. It does not say that all Hamilton counts of the intervening tournaments agree, nor that the full tournament movies are isomorphic.
+
+Archive connections: [named wall-persistence](https://github.com/eliottcassidy2000/each-problem/commit/b3ab10ae42db7f1f12530755e0907744703b8e6e) needs the outer-edge identity across different times; [Euclidean switchboard order lift](https://github.com/eliottcassidy2000/each-problem/commit/4a3edacbdde0e610a579cfd081c380c87c27b596) uses the same complete named distance rank bank; [fixed marked tournament deck](https://github.com/eliottcassidy2000/each-problem/commit/81966e7a031495b4783aea99e8820eaf3285226a) preserves the actual difference orbit rather than scalar multiplicity. The statement is a finite arithmetic reconstruction theorem for wall sets, not a Lonely Runner or generalized Ramanujan result.

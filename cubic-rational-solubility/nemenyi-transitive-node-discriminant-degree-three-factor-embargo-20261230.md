@@ -1,0 +1,19 @@
+# Degree-three factor embargo for the transitive fifteen-node discriminant sextic
+
+30 Dec 2026. Arithmetic strengthening of [the reviewed delta budget](https://github.com/eliottcassidy2000/proven-conjectures/commit/a2d628a15eb3). Let X/Q have fifteen isolated ordinary nodes forming a single Galois orbit. Let E/Q have degree prime to 3 (e.g. quintic), K/E be the cubic field of a stable node triple, and F=N_K(x)+Tr_K(x q(z))+c(z) its actual norm-trace chart. Assume c nonzero, q_i smooth conjugate conics, and finite common base of q_i,c, as in that review. D=c²+4N_K(q) is a nonzero reduced sextic with at least three geometric components. **Every proper E-factor of D has degree three.** This is an obstruction to the auxiliary line/conic selection, not to X(E) or X(Q).
+
+Proof. Write D=A B over E with A,B nonconstant and coprime, deg A=d. Their intersection has E-degree d(6−d). We show all closed-point contributions divisible by 3.
+
+Let L=E(z) for a closed intersection point. If 3 divides [L:E], done. Otherwise K⊗_E L is still a field (a reducible cubic would have a root in L). No singular point of X is defined over L, because the original singular orbit has degree15 over Q while [L:Q] is prime to3. If q(z) is nonzero, c is nonzero by D=0 and the critical section x=−c/(2q) lifts z to an actual L-singularity: ∂_xF=0 and dD=2c d_z F on that section. This is impossible since A=B=0 yields dD=0. Thus q(z)=c(z)=0. The point (0,z) belongs to X(L), necessarily smooth, so dc(z)≠0.
+
+In an affine neighborhood of z the initial quadratic of D is c_lin²; Nq has order at least3. Both A and B have multiplicity one there, hence A is a smooth marked branch. Choose a formal parameter v on this branch over L. After scalar extension the three q_i are transitively conjugate by Gal(bar/L), which fixes this branch. Thus their vanishing orders along A are equal, say m>0. These orders are finite: if one q_i vanishes identically on the branch, its irreducible conic divides D and hence c; conjugation then forces all three to divide c, impossible unless they coincide and give a common-base curve, excluded.
+
+On A, the equation c²=−4∏q_i gives k=ord_v(c)=3m/2, so m even and k divisible by3. Along the branch,
+    dD=2c dc+4Σ_i dq_i ∏_(j≠i)q_j.
+The first term has exact vector order k because dc(z)≠0. The second has order at least 2m>k. But dD|A=B|A dA and dA has a unit component. Hence the local intersection multiplicity ord_v(B|A)=k is divisible by3. This proves the claim at every closed point, including nontransverse intersections.
+
+Therefore 3 divides d(6−d), forcing d≡0 mod3. Since 1≤d≤5, d=3.
+
+Consequences. D is either E-irreducible, geometrically three conjugate conics or six conjugate lines, or the product of two E-irreducible cubics, each geometrically integral or a conjugate triple of lines, at least one of the cubics splitting by the delta budget. The independently reviewed [six-line exclusion](https://github.com/eliottcassidy2000/proven-conjectures/commit/0dff6d7940414a2eabbd5d5d9348f20ed6299ecc) now leaves ONLY an E-irreducible norm of three conics, or an E-irreducible geometrically integral cubic times a norm of three lines. No E-line/conic factor, not even a pair of conjugate lines of total degree2, can occur. This shows where the next route must use actual cubic-field factor geometry or inter-chart compatibility. No global witness theorem follows.
+
+Three archive lenses: [Gilbreath valuation staircase](https://github.com/eliottcassidy2000/math/commit/1ef354165ddc5f8b029ef7d0a803aa044bf88892), [Eisenstein/Farey mod-six split](https://github.com/eliottcassidy2000/math/commit/65ac6bb80826b934e69862f58022a62e00af1d33), [joint norm sheet](https://github.com/eliottcassidy2000/math/commit/f4abaa48fe0288cf2929f2e0f7f5a30f4e680cb3). The degree-weighted local charge is the decisive mark.

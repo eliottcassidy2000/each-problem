@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2769,
-  "next_id": "mac-mini:2026-07-01:S83",
+  "next_index": 2770,
+  "next_id": "mac-mini:2026-07-01:S84",
   "completed": [
     {
       "index": 2283,
@@ -8654,6 +8654,14 @@
       "output": "tournament-structure/erdos-named-02768-s82-even-graph-walsh-integral-automorphism-product.md",
       "commit": "64bbdef641a35360c0fed4fb96b6af3c4e4fbed1",
       "proof": "signed Walsh integral invariant lattice; converse parity and odd stabilizer product"
+    },
+    {
+      "index": 2769,
+      "id": "mac-mini:2026-07-01:S83",
+      "source": "60e83e63e6645c2f89f2702515fd50b2063066e9",
+      "output": "tournament-structure/erdos-named-02769-s83-blue-halfpaths-black-double-edges.md",
+      "commit": "7a6931a0ced84ea621414b05d34f94b6110a180d",
+      "proof": "black parallel-edge doubling; exact fixed-converse half-Hamilton DP"
     }
   ],
   "broad_additional": {

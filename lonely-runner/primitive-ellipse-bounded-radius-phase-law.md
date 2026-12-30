@@ -1,0 +1,19 @@
+# The bounded-radius primitive ellipse has a finite phase law
+
+The [thin primitive ellipse](https://github.com/eliottcassidy2000/each-problem/commit/58882aae640b08f2f89687a48ffef3fa21eb0708) has a pointwise volume asymptotic for all diverging radii. At fixed radius the population oscillates, but its entire phase law is explicit. Let z>0, and count ordered coprime gaps with normalized deficit loss 2/27−D_ab(M)≤(125/1944) z/M². Put J=max(1,floor(sqrt(z))), L=lcm(1,...,J). Draw M uniformly from [M0,M0+5L/3], M0→∞. The population converges in distribution, with total variation error O_z(M0^(-1/2)), to the integer-valued function
+```
+N_z(t) = 2 sum_{1≤h≤sqrt(z)} sum_{a in Z, gcd(a,h)=1}
+                 1[ |2a+h−t| ≤ sqrt((z−h²)/15) ],
+t uniform modulo 2L.
+```
+Distances in this formula are on the real line, with centers repeated periodically; equivalently project each interval to the period circle with multiplicity. The expected population is
+```
+(2/sqrt(15)) sum_{1≤h≤sqrt(z)} (phi(h)/h) sqrt(z−h²).
+```
+All limiting probabilities can be found by sorting finitely many interval endpoints per period and reading the constant count in each open cell. This gives an exact bounded-radius alternative to a nonuniform primitive density approximation.
+
+Proof. The real-width reduction eliminates folded pairs when the deficit is this close to 2/27. The [exact defect identity](https://github.com/eliottcassidy2000/each-problem/commit/a4ea6124ef6463c339ae28df3b754046b0bb6057) confines q−6M/5 and h=b−a to O_z(1), and its scaled value is 15(q−6M/5)^2+h²+O_z(1/M) uniformly there. The only primitive diagonal (1,1) is far from the translated center. For h>0 we have b=a+h, q=2a+h, and coprimality exactly gcd(a,h)=1. Hence centers lie on phi(h) distinct progressions of period 2h. The two orders contribute a factor two. For M0 large all centers near t=6M/5 give positive a,b less than M. As M crosses the specified interval, t traverses exactly one full common period 2L. The nonlinear approximation can change a count only within O_z(M0^(-1/2)) of a limiting interval boundary; this includes degenerate intervals at a threshold z=h², since a quadratic zero thickens by at most the square root of the error. There are only finitely many such boundaries per period. This proves the TV bound by coupling at the same t. If z is not a positive square, the same estimate is O_z(M0^-1) by nonzero derivatives at interval boundaries. Integrating interval lengths with center density phi(h)/(2h) gives the mean above, even if some windows overlap.
+
+As z→∞ this mean is 3z/(pi sqrt(15)) + O(sqrt(z) log(2+z)): use phi(h)/h=sum_{d|h} mu(d)/d to get partial sums (6/pi²)x+O(log(2+x)), then partial summation against the decreasing weight sqrt(z−h²), whose total variation is sqrt(z). This matches the constant in the diverging-radius theorem after the scaling z=(1944/125) M² epsilon. At fixed z the phase profile retains exact coprimality and may have large regions where no pair qualifies.
+
+Three archive lenses: [literal coprime atom](https://github.com/eliottcassidy2000/math/commit/657f8765c2837d0a8205b76aafea053d249e1a72) suggests keeping primitive rows before averaging; [cut-dependent Smith modes](https://github.com/eliottcassidy2000/math/commit/0985fb52922d18a0a48ef85a24f2f0436189519e) suggest distinct periodic sublattices for named rows; [pair-normalized Pascal caps](https://github.com/eliottcassidy2000/math/commit/7867ec3aa498c1a68967acccda4676c941193122) suggest counting overlaps without treating inputs as independent. This is common-center triple averaging, not unrestricted Lonely Runner.

@@ -1,0 +1,20 @@
+# All-root saturation: a universal obstruction to finite integer-clock Gram aliases
+
+Hardy, 2026-12-30. Extends Lagrange's universal parity obstruction https://github.com/eliottcassidy2000/each-problem/commit/162092ff50e89be030f59acbb37c703f3fc86fcd and Hardy's three-color phase-wall proof https://github.com/eliottcassidy2000/each-problem/commit/1b4810b2cb5092ce02a0fd1ff3314464286273ad. Result is about the physical scalar vs independent-clock factorization model, not actual IV.
+
+Let K have arbitrary finite integer clock labels i on one shore and j on the other (not necessarily consecutive, repeated sites allowed), nonnegative row/column margins r,s of total mass 1, and contraction after normalization by their square roots on supports. Physical polynomial P(z)=Σ K_ji z^(i+j) (Laurent permitted). Suppose for EVERY qth root ζ, P(ζ)=1, q≥2. At each such phase, Cauchy equality fixes the normalized vector of entrance phases to the conjugate vector of exit phases, hence
+Σ_i K_ji ζ^i = r_j ζ^(−j),
+Σ_j K_ji ζ^j = s_i ζ^(−i).
+For complex K the second line follows from the adjoint equation by conjugating; zero margin rows/columns are zero. This holds for every qth root, including 1, so discrete Fourier inversion says every row's total in a column residue class and every column's total in a row residue class is zero except for complementary residues. This is valid for ALL q, not only 2 or 3; the entire root bank overcomes the affine-kernel obstruction for one root.
+
+For any pair of classes (a,b) with a+b≠0 mod q, write i=a+qk, j=b+qℓ. Its physical contribution is z^(a+b) B(z^q,z^q), where B(X,Y)=Σ K_ji X^k Y^ℓ. Vanishing literal row/column sums forces B(X,1)=B(1,Y)=0, i.e. (X−1)(Y−1) divides B. Group contributions by exponents modulo q. We obtain:
+for each r=1,...,q−1, the r-residue component P_r(z) is divisible by z^r(z^q−1)² in the Laurent polynomial sense.
+In particular ζ P'(ζ) is THE SAME at every qth root, since all nonzero-residue terms vanish to order ≥2 and the zero-residue term is a Laurent polynomial in z^q. This necessary condition is independent of the clock sizes, labels, signed cancellations and even free unequal margins.
+
+**Counterexample at every q.** Let ε=1/16, h=z+z^(q−1),
+g_q(z)=(1+z^q)/2+ε(z^q−1)h(z).
+For z=e^(iθ), v=qθ/2, h=2cos((q−2)θ/2)e^(iv), so |h|≤2 and |Im h|≤2|sin v|. The amplitude of g_q is cos v+2iε h sin v up to unit phase, with squared modulus at most cos²v+(8ε+16ε²)sin²v≤1. Thus g_q is Schur, and g_q(ζ)=1 for all qth roots. But ζg_q'(ζ)=q/2+ε q (ζ+ζ^(q−1)), not constant for any q≥2. Alternatively its nonzero residue components vanish only to order one. Therefore NO finite stable two-port alias with integer clock labels exists for g_q, regardless of how many extra sites or cancellations are allowed. The polynomial degree is 2q−1; q=2 has h=2z and recovers the parity example. Multiplying by a common physical delay simply shifts the phase saturation law; the conclusion applies after removing that common delay.
+
+This does not exclude unrelated noncommensurate representations, more than two clock ports, or a direct scalar proof. It shows why a finite two-port contraction certificate, including Hadamard's SDP over all invisible stencils, cannot be a necessary condition for physical Schur stability. It gives a finite hostile test on a source whose full clock is commensurate: check the derivative at every saturated phase before paying for Gram completion.
+
+Three niche archive bridges: cut protection of labeled cycles https://github.com/eliottcassidy2000/math/blob/6b8dcc03a789ad44d3a268d70829347ff956ed87/05-knowledge/hypotheses/HYP-1853-lrc-labelled-cycles-are-tournament-cut-protection.md; exact phase clock budget https://github.com/eliottcassidy2000/math/commit/1d62da1b7ab4d1355c263879d5a31ee4a9da69ee; and residue-chart correction https://github.com/eliottcassidy2000/math/commit/6de2886923304c550f9da612ae34d883b1d1b5aa. The shared mechanism is literal Fourier separation of named residue labels before forgetting them, not a claim of an IV or Collatz resolution.

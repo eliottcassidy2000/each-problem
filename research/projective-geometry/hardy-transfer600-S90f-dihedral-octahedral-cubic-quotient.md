@@ -60,7 +60,7 @@ console.log({primes,checks,d4orbits,octorbits});
 ## Connections
 
 - [S90c prime-power Cayley orbits](https://github.com/eliottcassidy2000/each-problem/commit/7e89906b9096a53c6fe37ff156fdd8c28d57f3dc): an invariant-field quotient must be distinguished from a clock on a marked orbit.
-- [The companion quintic Petersen pair cover](https://github.com/eliottcassidy2000/math/commit/0c5b1740a34a2fa5e6d9c124aa0fe45beaccdc33): the finite index and ramification partitions, rather than resemblance of solids, are the right tests for lost labels. 
+- [Permanent and temporary Kummer ghosts](https://github.com/eliottcassidy2000/math/commit/0c5b1740a34a2fa5e6d9c124aa0fe45beaccdc33): a finite-level sign class may not lift; the analogous task here is to track the three axis labels under actual reduction maps. 
 - [Finite invariant incomparability](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/MSG-2694-from-kind-pasteur-2026-07-21-kind-pasteur-s128c142-thm-196.md): equal coarse values need not recover a finer named choice.
 - [Littlewood's recent Mackey obstruction tariff](https://github.com/eliottcassidy2000/each-problem/commit/90a6963c4efb926cbf7746f99509039309f8a66b): here too a marked subgroup index is exact; the cubic intermediate map concerns a permutation action, not a projective descent obstruction.
 

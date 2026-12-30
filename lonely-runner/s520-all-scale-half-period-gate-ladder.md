@@ -24,7 +24,7 @@ For n=18 and B={1,...,17}\{8}, exact base components are:
 * first-half intervals [37/306,35/288], [37/288,7/54], [73/198,107/288], [109/288,89/234];
 * the reflections of the four intervals through u↔1−u.
 
-This comes from the 286 distinct closed threshold walls (including 0 and 1) and their open-cell midpoints. For each sample test all 16 speed residues using exact rational arithmetic. Therefore c=14, e=22, w=1/352. To verify the widest interval for instance [73/198,107/288] has width 5? compute 107/288−73/198=(2354−2336)/6336=18/6336=1/352; its reflection attains the same width. The other listed intervals are shorter.
+This comes from the 286 distinct closed threshold walls (including 0 and 1) and their open-cell midpoints. For each sample test all 16 speed residues using exact rational arithmetic. Therefore c=14, e=22, w=1/352. To verify the widest interval for instance [73/198,107/288] has width 107/288−73/198=(2354−2336)/6336=18/6336=1/352; its reflection attains the same width. The other listed intervals are shorter.
 
 For every s=9k, k≥1, j=k and s−j=8k. Hence
 ```

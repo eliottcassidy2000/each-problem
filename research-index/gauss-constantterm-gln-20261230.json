@@ -7556,9 +7556,21 @@
     {
       "i": 20,
       "commit": "abfa3cfb9047de5fbc10e242cbdea17fd82397fd"
+    },
+    {
+      "i": 21,
+      "commit": "4592f52727f6aaf36d59200597352fddfb96dd5a"
+    },
+    {
+      "i": 22,
+      "commit": "4592f52727f6aaf36d59200597352fddfb96dd5a"
+    },
+    {
+      "i": 23,
+      "commit": "4592f52727f6aaf36d59200597352fddfb96dd5a"
     }
   ],
-  "nextSection": 21,
+  "nextSection": 24,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7594,7 +7606,16 @@
     "Functoriality/Statements/Statements/LocalLanglands/FactorsOfPairs.lean",
     "Functoriality/Statements/Statements/LocalLanglands/WeilDeligneOperations.lean",
     "Functoriality/Statements/Statements/LocalLanglands/Tempered.lean",
-    "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/SatakeNormalisation.lean"
+    "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/SatakeNormalisation.lean",
+    "Functoriality/SmallRank/Statements/SymplecticTransfer/Defs.lean",
+    "Functoriality/SmallRank/Statements/SymplecticTransfer/GlobalDefs.lean",
+    "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean",
+    "AutomorphicForms/GeneralLinear/PlacesAndEmbeddings/Statement.lean",
+    "Functoriality/SmallRank/ClassFieldTheory/CyclicExtensions/Defs.lean",
+    "Functoriality/SmallRank/ClassFieldTheory/CyclicExtensions/KernelIndex.lean",
+    "Functoriality/SmallRank/ClassFieldTheory/CyclicExtensions/NormCharacters.lean",
+    "Functoriality/SmallRank/Statements/AutomorphicRepresentations/CuspForms.lean",
+    "Functoriality/SmallRank/AutomorphicForms/Definitions/CuspidalRepresentations.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

@@ -125,3 +125,10 @@ These Jensen/Cauchy refinements use the standard numerical BSD premise, not effe
     μ² ≤1764 R² C0 4^R U,
 
 since V²≤U. The factor 4^R is polynomial in D (2^R≤2^17 D). All constants are explicit integer arithmetic. The elementary torsion bound T0 is sufficient; alternatively Mazur's classical classification gives the universal T0≤16 for an elliptic curve over Q. Combine with the Voronoi coset multiplicity theorem of Addendum I to obtain the target witness bound, with an O(b^(1/r)) avoidance-radius charge and genuine separate fibers. No improvement in the unknown geometric cover-construction step is asserted.
+
+The constant can be sharpened without any extra arithmetic assumption: pack centers at distance 2t+ε and let ε decrease to zero. In the Stirling calculation keep the exact prefactor sqrt(πr)exp(1/(6r)) rather than 3√r. The resulting coefficient 14 sqrt(π/24) exp(1/6) is <7, so the final explicit bound improves to
+
+    μ ≤ 7 r sqrt(C0) (12/π)^(r/2) V,
+    μ² ≤ 49 R² C0 4^R U.
+
+The one-third telescoping is essential to the single power C0 (rather than C0³) in the squared radius. This uses the same square-denominator arithmetic, optimized ball and analytic disk as the other bounds; no result about arithmetic witness existence is hidden in a volume asymptotic.

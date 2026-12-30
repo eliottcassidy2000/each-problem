@@ -82,3 +82,14 @@ Both are nonnegative, proving L<=M_2<=U in the Loewner order on every triple. Su
     7/9 <= E_(n+1)(B_(n+1)(w) f)/E_n(f) <= 9/7
 
 for nonzero actual prior outputs. At theta=0 each diagonal envelope is singular, and the null vector has amplitude ratio 2:1. Thus the two-sided interval is optimal for the relaxation that retains the global phase energies but allows arbitrary phase alignment within a resonant triple. It need not be sharp for the actual signed recursion. The interval is reciprocal, so log-energy change lies in [-log(9/7),log(9/7)], a genuine bounded-increment heptagon tariff but not a drift estimate.
+
+## Addendum II: both endpoints asymptotically attained on actual one-step images
+
+The phase-ratio relaxation is not unnecessarily weak when only the immediately preceding resolvent image is known. Fix z=w=1 and n large. Let D0=3^(n-1), L=floor(n/2), u_i=2^i (1<=i<=L), and eta in {+1,-1}. On U_n define normalized phase vectors h_j by their values proportional to eta^i omega^(jl) on u_i+lD0, 0<=l<=2, and zero elsewhere. The u_i are distinct modulo D0 and 2^L << D0. Then R_n h_j=omega^j h_j, and
+
+    P_n h_j = eta h_(2j mod 3) + O(L^(-1/2)),
+    Q_n h_j = h_(j-1 mod 3) + O(L^(-1/2)+2^L/3^n)
+
+in norm. The first bound is the omitted endpoints of the doubling interval; for the second use P_n² h_j≈h_j and e(-(u_i+lD0)/3^n)=omega^(-l)e(-u_i/3^n). The denominator of the resolvent stays uniformly away from zero, so the energy operator on this approximate three-sheet block tends in quadratic forms to the cyclic three-sheet energy matrix (diagonal 65/189, off-diagonal +20/189).
+
+Take f=(P_n+I/2)h_2. This is **in the actual preceding B_n(1) image** because (P_n²-I/4)^(-1)H_n is onto V_2. It tends to eta h_1+h_2/2. The signed cross term is positive for eta=+1 and negative for eta=-1, giving normalized ratios (65+eta*16)/189 and physical ratios (65+eta*16)/63. These are 9/7 and 7/9. Thus no improvement of either endpoint uniform in n can follow solely from membership in one preceding resolvent image, even if the exact relative P-phase is retained. The two packets differ by the mod-two alternating character of a literal doubling interval, which disappears in the norm ratio. The actual Syracuse starting vector need not resemble either constructed packet; excluding sustained adverse packets across many depths remains open.

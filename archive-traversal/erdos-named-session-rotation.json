@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2784,
-  "next_id": "mac-mini:2026-07-01:S97",
+  "next_index": 2785,
+  "next_id": "mac-mini:2026-07-01:S98",
   "completed": [
     {
       "index": 2283,
@@ -8774,6 +8774,14 @@
       "output": "lonely-runner/erdos-named-02783-s96-exact-farey-subtree-tail.md",
       "commit": "b6809afa35264bcffd6febf3aca5de1d8193204f",
       "proof": "Exact Farey-subtree potential, sharp inverse-depth tail rather than geometric, denominator tail with logarithmic coefficient and constant; 10,000 integer algebra checks."
+    },
+    {
+      "index": 2784,
+      "id": "mac-mini:2026-07-01:S97",
+      "source": "3e5d3feed67fcc1bd927655384aac55d85d43ab6",
+      "output": "lonely-runner/erdos-named-02784-s97-free-phase-window-counterexample.md",
+      "commit": "ddeb84fd494c0fedf77135efa2abbb42376f9317",
+      "proof": "Free-phase interval anti-covering uniform floor fails at seven, explicit eight-comb covering; exact positive five-comb floor 1/55."
     }
   ],
   "broad_additional": {

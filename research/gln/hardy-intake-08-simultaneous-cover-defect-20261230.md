@@ -1,0 +1,35 @@
+# GLn intake 08 — literal simultaneous cover defect and the finite intersection tariff
+
+Pinned source: [constantterm/gln at 9924a353](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Shtukas/Noise/Construction.lean). Read the entire 24,299-character actual Noise/Construction.lean and re-read Noise/Defs.lean. This is a source-level mathematical extension, not a compiled Lean patch.
+
+## What the actual construction does
+
+The source does not take generic points as an axiom at this stage. Obj consists of an indexed additive group, flag, state and named subgroup D. δ is the rank difference from the corresponding quotient. The Frobenius inequality proves rank monotonicity of arrows, then pullback covers preserve covers. Node paths are towers of actual covers; the generic filter consists of sets eventually containing the entire cone above a further node over each starting node. Its witness recursion preserves an existing chosen section when the next condition remains true, otherwise chooses a satisfying witness by epsilon. This uses a cofinal eventual condition and upward preservation; it is not a claim of finite algorithmic search or of arbitrary countable intersection of generic events. SectionsModNull quotients by Mostly-zero defined on the generic cone, index ultrafilter and named subgroup jointly. morphismClassSubgroup retains compatible sections. Obj.pts and Obj.img then realize literal image, sum, intersection and inverse-image operations. dimension_img proves well-defined dimension by rank_mono both ways; modularity and strict monotonicity follow. The final noisesExist theorem assumes StateTheory. This closes the NoisesExist construction conditional on the source's StateTheory, not all the additional ElementFunctorNoiseTheory axioms or global arithmetic claims.
+
+## 1. Exact simultaneous pullback defect
+
+Use the actual source notation. Let K be a common source, and let f_j indexed homomorphisms from K.X to Z_j; g_j indexed homomorphisms from K_j.X to Z_j. We require f_j and g_j to be defined as in Obj.rank; they need not individually be state morphisms for the rank identity. For a finite set S form P=K.prod(prod_{j∈S} K_j), H_S(x,(y_j))=(f_j(x)−g_j(y_j))_{j∈S}, Q=P.cut H_S. Projection π:Q→K is an Arr by the product state projections and the literal cut subgroup inclusion. Define defect Δ(S)=K.size−Q.rank π. Then
+
+    Δ(S) = P.rank H_S − sum_{j∈S} K_j.rank g_j >=0.
+
+Proof: Q.size=P.size−P.rank H_S. The kernel of π in the cut has x=0 and g_j(y_j)=0 independently, so (Q.cut π).size=sum (K_j.cut g_j).size by the actual δ_prod and δ_bot identities. Subtraction gives the formula. Nonnegativity is Arr.rank_le_size. Equality is equivalent to π being a Cover.
+
+More intrinsically write D=K.pts, A_j=K_j.img g_j in the appropriate SectionsModNull targets. By actual mem_prod/mem_cut and exists_pair, the image of π is exactly E_S=D∩∩_{j∈S}(ap f_j)^(-1)(A_j). It is definable by repeated img_inf_comap; dimension_img gives Δ(S)=dim D−dim E_S. Consequently zero defect for every singleton is sufficient for the simultaneous pull to be a Cover, even without assuming independent witness choices. More generally the rank defect for the combined bank charges only what is genuinely new, not the sum of marginal defects.
+
+## 2. Submodular bound, exact finite witness condition
+
+E_{S∪T}=E_S∩E_T and E_S+E_T ⊆ E_{S∩T}. The actual HasDim modular and strict monotonicity identities imply
+
+    Δ(S)+Δ(T) >= Δ(S∪T)+Δ(S∩T).
+
+Thus defect is a normalized monotone submodular set function, with all increments nonnegative and diminishing; no probabilistic independence assumption. This is the exact opposite of assuming a scalar interaction law for every physical statistic. In particular max singleton defects ≤ Δ(S) ≤ sum singleton defects. A greedy selection of k named constraints has the usual (1−(1−1/k)^k) approximation to the best k-set (each remaining optimum constraint has total marginal at least the remaining gap by submodularity).
+
+If dimensions of these intersections are confined to δ·Z for δ>0, there is an exact finite subbank of at most floor(dim D/δ) whose solution subgroup equals the full finite bank: greedily add any missing constraint that shrinks the subgroup, each strict shrink pays at least δ. When all remaining constraints contain the current subgroup, the intersection is already exact. The same argument works for arbitrary families as an equality of subgroups, since the greedy loop terminates after finitely many strict drops; it does not require the arbitrary intersection itself to be definable in advance. The source uses REAL dimensions, so the granularity premise cannot silently be assumed. As an abstract countermodel to applying the bound to every modular dimension, take the Boolean lattice of coordinate subgroups in ⊕_{j≥1}F₂, weight coordinate j by 2^(-j), and delete one coordinate per constraint. The dimensions obey strictness and modularity on this definable lattice but all finite subbanks leave positive dimension while the full intersection is zero. This is not asserted to realize all the source morphism axioms.
+
+## 3. Exact pairwise counterexample and replay
+
+In the ordinary finite vector-space shadow D=F₂³, f_j the three forms with rows e1,e2,e1+e2 versus e1,e2,e3 and A_j=0. All singletons lose one dimension and all two-element banks lose two, but all three lose respectively two and three. Both boards have the same marginal and pair defect ledger; only the named triple sees the circular relation, exactly like the prior triangle-overlap correction. This is a local linear-bank counterexample, not a failure of the source's Cover.pull theorem.
+
+Replay: n=1,...,4, all triples of binary row forms a,b,c in F₂^n, all 8 subsets S, all 8 masks choosing each g_j:F₂→F₂ as zero or identity. Independently compute ranks of rows [f_j | g_j at their separate coordinate], subtract the sum of individual g_j ranks, and enumerate all x satisfying the literal solvability test. 299,520 checks agree with |E_S|=2^(n−Δ(S)). Binary rank uses XOR elimination by increasing column. The proof is independent of this finite replay.
+
+Three historical lenses: [varying restriction kernel](https://github.com/eliottcassidy2000/math/commit/dfdb9be32c9f40a69a22b16ca304561a69c0d261), [exact reflected-band independence](https://github.com/eliottcassidy2000/math/blob/f452e4642c0da4df7a628c20f2aa0d1cea6dbb1b/01-canon/theorems/THM-1020-exact-independence-locus.md), [full span of bad indicators](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633). Compare [Shannon's literal spread collision debt](https://github.com/eliottcassidy2000/each-problem/commit/2494f7f061408d69324f736004249a36130a89b2): a rank loss is a joint object, not the sum of independent charged slots. Next inspect the actual ball/element-functor implementation to see whether a concrete arithmetic class of intersections supplies a positive dimension granularity (or an explicit failure). No proof of global Langlands, Fontaine–Mazur or ordinary Collatz follows.

@@ -1,0 +1,19 @@
+# GLn section 122: finite marked trace bank for a common invariant form
+
+Read at constantterm/gln pinned 9924a353b78b2920c20fdf585ae0e302d6206451: Challenge.lean lines 7154–7185 defines RamanujanSelberg.IsInvariantInnerProduct₂ as invariant Hermitian positive form on Rp. Also read all of AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean, specifically add_aux, pc_total, plainNet_forced_numbers, plainNet_table_lookup and the literal dependence bound. These are source-level observations, not a kernel replay or transfer of the headline theorem.
+
+## Proposition (classical finite-dimensional common-form criterion)
+Let rho:G -> GL_n(C) be irreducible. The following are equivalent:
+1. One positive-definite Hermitian inner product is invariant under all rho(G).
+2. The image is bounded in any fixed matrix norm.
+3. The scalar character tr(rho(g)) is bounded over all g in G.
+4. Choose n² elements h_i of G whose matrices H_i=rho(h_i) form a basis of M_n(C). For every g the marked trace vector (tr(rho(g h_i)))_i is uniformly bounded.
+
+For 1=>2=>3 and 3=>4 use conjugation to a unitary basis, norm equivalence, and closure under multiplication. Existence of the H_i follows from Burnside's matrix algebra theorem: the linear span of rho(G) is an algebra containing the identity and acting irreducibly. The trace pairing on M_n is nondegenerate, so T:X -> (tr(XH_i)) is an invertible linear map. Thus 4=>2, quantitatively ||rho(g)||_F <= ||T^{-1}||_2 ||T(rho(g))||_2; if each entry is bounded by C then the bound is C n ||T^{-1}||_2. Finally 2 also bounds all rho(g)^(-1)=rho(g^-1). The closure of the image in the finite-dimensional matrix space is compact and lies in GL_n by the uniform inverse bound. Average the Euclidean Hermitian form over Haar probability on that compact group, yielding an invariant positive-definite form. The irreducibility assumption in 3=>2 is essential: g -> [[1,g],[0,1]] on Z has all eigenvalues 1 and character 2 but is unbounded. In particular individual trace/eigenvalue observations and a common form are distinct for reducible representations.
+
+The marked probe bank is a literal deterministic decoder (inverse of one nonsingular n²-by-n² matrix). It does not recover a coherent G-conjugacy code from a single local conjugacy class, nor does it replace global occurrence. The trace bound must concern the whole group, not merely generators or a finite set of Frobenius elements; an l-adic continuity hypothesis does not imply continuity after an arbitrary embedding into C.
+
+## Companion exact carry-bank law
+The source add_aux checks binary addition via a forced carry. With k>=2 width-n natural addends, the number of possible carry-out states is exactly min(k, 1+floor(k(2^n-1)/2^n))=k-ceil(k/2^n)+1. All possible lower sums fill [0,k(2^n-1)] since each summand fills [0,2^n-1]. Reading the columns low to high, recurrence C'=floor((C+s)/2) where s is the number of ones in the next column, and the output bit is (C+s) mod2. After n>=ceil(log2 k), every carry in 0,...,k-1 occurs. A deterministic verifier which must work on every future continuation and compare the exact total (including enough final output bits) needs all k distinguishable states: take all remaining input bits zero, fix the high output bits to the binary expansion of one chosen carry. Exactly that carry can satisfy the continuation. One carry register of ceil(log2 k) bits suffices; no primitive-recursive rational-solubility claim is made. This is a finite communication lower bound for the marked arithmetic network, not an identification of its Lean resource measure with bit memory.
+
+Together these show two exact situations where a finite marked bank bridges a local read to a global coherent state: invertible trace coordinates and uniquely forced carry states. Neither implies the actual classical semantics of automorphic period or reciprocity models.

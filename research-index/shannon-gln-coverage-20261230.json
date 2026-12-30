@@ -113,10 +113,14 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Bins.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Sizes.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/TwoExpansions.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/VanishingTerms.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/VanishingTerms.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/BitCounts.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/CutBound.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Defs.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 11,
+  "lexicographic_cursor": 15,
   "passes": [
     {
       "full_files": [
@@ -415,8 +419,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/9a433536fd7d212bdfbda14735ac70d198d38e13",
       "finding": "Live-signature width sum, indicator norm bound and two-direction fractional sorting + rounding guarantee. Complete pinned files, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/BitCounts.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/CutBound.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Defs.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/0daff9742acad040a387323c43b46df8d17aa275",
+      "finding": "Exact paired active-mask generating polynomial; support-only auxiliary/share count; sharp half-axis cardinality and tighter internal size bracket. Static read, no Lean build."
     }
   ],
-  "scope": "86/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 86
+  "scope": "90/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 90
 }

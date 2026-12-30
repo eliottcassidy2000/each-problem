@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2792,
-  "next_id": "opus:2026-07-01:S11",
+  "next_index": 2793,
+  "next_id": "opus:2026-07-01:S12",
   "completed": [
     {
       "index": 2283,
@@ -8866,6 +8866,19 @@
       "support": [
         "7aa86d85a019c1b5744e217af7c38e608234b470",
         "cdbb5b5f2f40de6b1ba9c375773895c8dcdf0721"
+      ],
+      "correction": "f6372ed84735a7b9599c73edfdecb311eb357d4e"
+    },
+    {
+      "index": 2792,
+      "id": "opus:2026-07-01:S11",
+      "source": "d7a05bf5fee8923bb3fe1ae87ee5bd1f79cf725c",
+      "output": "lonely-runner/erdos-named-02792-s11-primitive-wide-affine-sector-limit.md",
+      "commit": "6d3bf442630c8193fca11b87691224526a515074",
+      "proof": "Primitive all-gap-wide non-iid exact sector limit and rank-two affine O(1/A) conditional grid discrepancy",
+      "support": [
+        "7aa86d85a019c1b5744e217af7c38e608234b470",
+        "fd574f0227e14942fb98b3ea3bf4b035bd0da609"
       ]
     }
   ],

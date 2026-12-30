@@ -4296,10 +4296,18 @@
       "output": "tournament-path-homology/shannon-s071b-circulant-first-homology-additive-cover.md",
       "commit": "49dcf0d98313429b98152fabbfe8a352b3936705",
       "proof": "Integral H1 kernel of additive covering presentation, exact carousel quotient family, full odd-order<=23 census."
+    },
+    {
+      "index": 229,
+      "raw_index": 230,
+      "id": "opus:2026-03-13:S71c",
+      "output": "chan-pak/shannon-s071c-sharp-two-evaluation-collision-nine.md",
+      "commit": "205c3397fa70fe14a4308cd612a470faef25688f",
+      "proof": "first order-nine score-preserving strong pair with primitive difference z(z−2)(z−3); exact independent path/pack replay."
     }
   ],
-  "next_index": 229,
-  "next_id": "opus:2026-03-13:S71c",
+  "next_index": 230,
+  "next_id": "kind-pasteur:2026-03-14:S63",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4328,6 +4336,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 230,
+  "raw_next_index": 231,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

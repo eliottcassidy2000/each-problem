@@ -10,7 +10,7 @@ The Jacobian has a presented short model y²=x³+b over F with b≠0; clear deno
 
 In weight-two normalization, since F is totally imaginary, the completion of L has gamma part Gamma(s)^d(2pi)^(-ds), and conductor factor Q^(s/2). Constants independent of s cancel. On Re s=2, Euler factors and the Hasse bound give |L(s)|<=zeta_F(3/2)^2<=3^(2d). On Re s=0, the functional equation and exact absolute gamma quotient |Gamma(2-it)/Gamma(it)|=|t(1-it)| yield
     |L(it)| <= Q0 3^(2d) (1+|t|)^(2d).
-Consequently L(s)/(s+2)^(2d) is bounded on both boundaries by Q0 3^(2d). Phragmen–Lindelof for the finite-order Hecke L-functions (order one, hence the strip growth hypothesis) gives on 0<=Re s<=2
+More precisely |t(1-it)|=|t|sqrt(1+t²)<=t²+4=|2+it|²; on the other boundary |4+it|>=1. Consequently L(s)/(s+2)^(2d) is bounded on both boundaries by Q0 3^(2d). Phragmen–Lindelof for the finite-order Hecke L-functions (order one, hence the strip growth hypothesis) gives on 0<=Re s<=2
     |L(s)| <= Q0 3^(2d) |s+2|^(2d).
 On the closed unit disk centered at 1 this is at most B=Q0 12^(2d). By Cauchy's formula at radius one, EVERY Taylor coefficient |L^(j)(1)|/j! is <=B. The positive real Euler-product value at 7/4 is >=zeta_F(5/4)^(-2)>=5^(-2d). If the vanishing order is r, apply maximum modulus to L(s)/(s-1)^r on the same disk to get (4/3)^r<= B 5^(2d). A deliberately coarse integer upper bound R=3B 5^(2d)+3 follows from Bernoulli's inequality. This does not need a rank computation, a certified central nonzero jet or an approximate functional equation.
 

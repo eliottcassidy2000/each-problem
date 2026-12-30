@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 439,
+  "next_index": 440,
   "completed": [
     {
       "index": 5227,
@@ -3802,6 +3802,13 @@
       "source_commit": "33be08c15c095050cba1b5268bd27216b8b8928e",
       "commit": "807dea7ba722ee969563991a39b1904ec9a7c4c2",
       "path": "research/prime-gaps/hardy-transfer625-s116k3-exact-wheel-first-hit-renewal.md"
+    },
+    {
+      "index": 439,
+      "id": "kind-pasteur:2026-03-16:S116k4",
+      "source_commit": "744cd2b3cb1065ce3ce29de674b9544f4bff9c17",
+      "commit": "5eba4d7d37c23ba7110e2f96b7cc8f6391af534c",
+      "path": "research/tournament-metagraph/hardy-transfer626-s116k4-petersen-full-versus-induced-conflict.md"
     }
   ],
   "initial_manifest": {

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 491,
+  "next_index": 492,
   "completed": [
     {
       "index": 5227,
@@ -4163,6 +4163,13 @@
       "source_commit": "04cd2156fc6d9748e69c529966b1e53471b13d35",
       "commit": "3a8943bb07cf875af5fd915e4eabf688e90a3cac",
       "path": "research/riemann-hypothesis/hardy-archive-S116n27-prime-tone-moment-and-time-aperture.md"
+    },
+    {
+      "index": 491,
+      "id": "kind-pasteur:2026-03-16:S116n28",
+      "source_commit": "303f338609508d21c1f0327eb1c15b394a124306",
+      "commit": "36e1cf073d5769e804a02958f0914f64bd67a002",
+      "path": "research/cauldron/hardy-archive-S116n28-four-exact-tariff-boundary-classes.md"
     }
   ],
   "initial_manifest": {

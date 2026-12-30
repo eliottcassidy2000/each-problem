@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 411,
+  "next_index": 412,
   "completed": [
     {
       "index": 5227,
@@ -3605,6 +3605,13 @@
       "source_commit": "a9a67d0adba96d0fc41bb4311b81103e37fb8373",
       "commit": "7e89906b9096a53c6fe37ff156fdd8c28d57f3dc",
       "path": "research/projective-geometry/hardy-transfer597-S90c-cayley-quartic-prime-power-orbits.md"
+    },
+    {
+      "index": 411,
+      "id": "opus:2026-03-15:S90d",
+      "source_commit": "217e7fd3aa14b5b4c449f64b063161460c783e8c",
+      "commit": "c351fd643f1dd318c4a9cdebb8e72598bd203227",
+      "path": "research/spectral-transfer/hardy-transfer598-S90d-cayley-tribonacci-trace-clock.md"
     }
   ],
   "initial_manifest": {

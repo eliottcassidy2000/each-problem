@@ -4448,10 +4448,18 @@
       "output": "chan-pak/shannon-s079-entropy-rate-size-bias-and-joint-fiber-obstruction.md",
       "commit": "2f9f764a1e2699908f4d147c0bc50eab8179c09f",
       "proof": "All-order zero entropy rate, exact Hamilton size bias, asymptotic total variation, explicit 2^floor(n/5) common joint fiber; complete 33,864 labeled boards n3–6."
+    },
+    {
+      "index": 248,
+      "raw_index": 249,
+      "id": "kind-pasteur:2026-03-14:S80",
+      "output": "research/tournaments/shannon-s80-rooted-substitution-matching-exponent-20261230.md",
+      "commit": "52cf172b0884b74aa800e17c72ee71be9be7ff55",
+      "proof": "Rooted repeated-run capacity exactly matching number plus one; transitive fiber Stirling expansion; mod-eight real-part conjecture refuted n=6; 5,404 root profiles and 16,212 inflation DP checks."
     }
   ],
-  "next_index": 248,
-  "next_id": "kind-pasteur:2026-03-14:S80",
+  "next_index": 249,
+  "next_id": "kind-pasteur:2026-03-14:S81",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4480,6 +4488,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 249,
+  "raw_next_index": 250,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

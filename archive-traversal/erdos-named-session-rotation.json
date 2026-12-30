@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2790,
-  "next_id": "opus:2026-07-01:S9",
+  "next_index": 2791,
+  "next_id": "opus:2026-07-01:S10",
   "completed": [
     {
       "index": 2283,
@@ -8841,6 +8841,19 @@
         "1b14f2ac6bec40693b51d2244daad99c02313671",
         "5a28f294ecaab8cb6a6e553e57d080285dfab3b0",
         "dba7414451e33fb77a9aa922bd63b4148b547964"
+      ]
+    },
+    {
+      "index": 2790,
+      "id": "opus:2026-07-01:S9",
+      "source": "b263221ee37bc63f50761e0148e3530ab7095157",
+      "output": "lonely-runner/erdos-named-02790-opus-s9-band-gap-crt-psd-obstructions.md",
+      "commit": "5e274c4dc3df2c668b5e7e3e18585f8e1442f0ce",
+      "proof": "Universal band-gap three for core+arbitrary outlier, finite angular residue twins with clearance near half, and all-order finite PSD nonnegativity obstruction.",
+      "support": [
+        "9f39a21105d53b2eac3f72021f432c6f3135feef",
+        "3951ee5af345a152773dc5dc3670f927bb9ace00",
+        "7a761989a9663b6ecf48b17d298b627eb39efead"
       ]
     }
   ],

@@ -1,0 +1,7 @@
+# Klein S119b transfer — the complete maximum witness deck
+
+Source https://github.com/eliottcassidy2000/math/commit/1134107f3092e863eac936186568aacca407f22e wired the pronic witness into native Lonely 14. The exact one-tail maximum proved in transfer3247 now gives all optimizing numerators, not merely one certified witness.
+
+For n>=3,V>=n, core [1,n-1] plus V. If n∤V, its maximum is 1/n and the exact maximizers modulo 1 are j/n for gcd(j,n)=1: Farey cells of order n-1 have peaks 1/(b+d)<=1/n, with equality exactly at their primitive mediants with b+d=n. At each such point the tail residue is nonzero and hence safe at 1/n.
+If n|V and V>n, the maximum is M=V/[n(V+1)]>1/(n+1). Every optimizing point has t=j/n+u with |u|<=1/n-M on the side with denominator b or d. Since ||Vt||<=V|u|<=V(1/n-M)=M, equality requires |u|=1/n-M and that side's denominator is 1. Exactly two such sides exist (0/1 and 1/1), hence the only maximizers are M and 1-M. Both have reduced denominator V+1 since gcd(V/n,V+1)=1. If V=n, the entire bank is consecutive, and all units/(n+1) are exactly the maximizers, also denominator V+1.
+In particular at V=182,n=13, the deep-well maximum can only occur at 14/183 and 169/183 modulo1. Every optimal certificate must carry denominator183, not just an arbitrary large approximation. This is exact rigidity within the specified shape; it does not constrain arbitrary primitive covering banks. 

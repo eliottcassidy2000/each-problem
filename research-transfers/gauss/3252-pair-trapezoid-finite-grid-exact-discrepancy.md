@@ -1,0 +1,7 @@
+# mac-mini S20 transfer — exact finite-grid area correction for the actual pair trap
+
+Source https://github.com/eliottcassidy2000/math/commit/932fe8cbe5c4abac8e3ea9c260444085e301c490 reconciles the source trap integral 1/49 and the orphan-file compile alarm. We extend the area identity with a sharp discrete correction, not a corpus-wide build claim.
+
+On the unit circle let I_a,I_b be centered arcs of lengths a,b∈[0,1]. Let C(t)=meas(I_a ∩ (t+I_b)), the circular trapezoid. Mean C=ab by Fubini, so a=b=1/7 gives 1/49. For m>=1 and arbitrary shift t0, the exact average over t0+j/m is
+ab + [B2(m(t0+(a-b)/2))+B2(m(t0-(a-b)/2))-B2(m(t0+(a+b)/2))-B2(m(t0-(a+b)/2))]/(2m²),
+where B2(x)={x}²−{x}+1/6. Proof: Fourier coefficient of C at nonzero k is sin(pi k a)sin(pi k b)/(pi²k²); grid average kills k not divisible by m. Expand product to cos differences, then use the absolutely convergent Bernoulli Fourier series. Continuity handles all endpoints. Since B2∈[-1/12,1/6], the error is at most 1/(4m²), SHARP at a=b=1/(2m), t0=0 (positive error), or t0=1/(2m) (negative error). This proves an m^-2 tariff, considerably sharper than a generic bounded-variation m^-1 estimate for the actual continuous trapezoid. It applies when the relative phases REALLY are a complete equally spaced bank; it does not imply the drift phase in arbitrary finite windows has this structure. Named phase t0 matters and cannot be discarded.

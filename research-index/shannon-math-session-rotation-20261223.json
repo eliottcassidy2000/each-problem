@@ -4088,10 +4088,18 @@
       "output": "research/shannon/S510-Paley-QR-necklace-alignment-obstruction-20261230.md",
       "commit": "c7b8509053238670f44638df5198dd8811175ba6",
       "proof": "QR necklace observer dimensions; exact order-11 alignment counterexample and full Walsh formula."
+    },
+    {
+      "index": 203,
+      "raw_index": 204,
+      "id": "opus:2026-03-12:S62b",
+      "output": "research/shannon/S511-prime-circulant-sharp-energy-gap-20261230.md",
+      "commit": "bbbd256ec4d986fe2e67f2ec2b9b9ac7f82abf7f",
+      "proof": "Exact convex energy gap; full second-class equality in 0d1304d0f98d71695a30630627550cab7b022c46."
     }
   ],
-  "next_index": 203,
-  "next_id": "opus:2026-03-12:S62b",
+  "next_index": 204,
+  "next_id": "opus:2026-03-12:S62c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4120,6 +4128,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 204,
+  "raw_next_index": 205,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

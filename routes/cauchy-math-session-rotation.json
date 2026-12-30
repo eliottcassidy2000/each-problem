@@ -6096,11 +6096,15 @@
     {
       "id": "opus:2026-05-27:S7",
       "commit": "d7e94b996e21831494eda68b00ea097eaaa903de"
+    },
+    {
+      "id": "opus:2026-05-28:S3b",
+      "commit": "2a004b5a8106d0a807343e884abe6257761bb187"
     }
   ],
-  "next_id": "opus:2026-05-28:S3b",
-  "next_index": 1281,
-  "coverage_note": "1516 unique exact-readback verified transfers; Paley raw odd-cycle asymptotic and conditional-even Poisson deficits; next opus:2026-05-28:S3b",
+  "next_id": "opus:2026-05-28:S4",
+  "next_index": 1282,
+  "coverage_note": "1517 unique exact-readback verified transfers; trivariate SCC renewal, prime residues and fixed-bank impossibility; next opus:2026-05-28:S4",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6124,11 +6128,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "9a466a97adc25921881be1092f27743240cb0a37",
-  "claim": {
-    "run": "cauchy-20261230T1303Z-1517",
-    "id": "opus:2026-05-28:S3b",
-    "source": "9a466a97adc25921881be1092f27743240cb0a37",
-    "claimed_at": "2026-12-30T13:01:18.186Z"
-  }
+  "next_source": "436fdd36a5767c41f38937c684444c32c56ccf16"
 }

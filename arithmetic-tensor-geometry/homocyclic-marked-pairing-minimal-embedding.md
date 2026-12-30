@@ -1,0 +1,13 @@
+# Minimal symplectic embedding of a marked homocyclic pairing
+
+The [direct-summand repair](https://github.com/eliottcassidy2000/proven-conjectures/commit/0bedafa18ff32e52cacb8c9597ecbab84b73648d) fixes a specified finite alternating form on a literal summand. Dropping only the splitting condition changes the optimum even for a single homocyclic layer.
+
+Let A=(Z/p^e)^n, with any alternating pairing b:A×A→Q/Z, including at p=2 (alternating means b(x,x)=0). Put R=rad(b). Among perfect finite alternating groups B admitting an isometric injection A→B, the minimum index [B:A] is exactly |R|. If instead exp(B) divides p^e, the minimum is p^(e k), with k the mod-p nullity of the scaled matrix p^e b in Z/p^e.
+
+**Lower bound.** Perfectness and extension of characters to finite abelian overgroups give |A^perp|=|B|/|A|. The embedded R=A∩A^perp is contained in this orthogonal, so [B:A]≥|R|. Equality forces A^perp=R.
+
+**Construction.** Over Z/p^e, split the alternating matrix by congruence into blocks p^s J, 0≤s<e, and zero one-dimensional blocks. For the induction take an entry of least valuation s, make its unit coefficient one by rescaling, and clear pairings against its two endpoints by adding their multiples: all entries to be cleared are divisible by p^s. Remove that block and repeat. For a p^s J block, take a hyperbolic plane of exponent p^(e+s), pairing 1/p^(e+s) on its canonical generators, and send both marked generators to p^s multiples. They have order p^e, and the induced coefficient is p^(2s)/p^(e+s)=p^s/p^e. Index p^(2s) equals that block's radical order. For a zero singleton use a coordinate axis in an exponent-p^e hyperbolic plane, at index p^e. Orthogonal sum attains the lower bound. Conjugate back to the given named generators.
+
+**Exponent cap.** If exp(B) divides p^e then every injection of A into B splits as a group map. Write B=(Z/p^e)^m⊕B_low, with lower group exponent dividing p^(e−1). The matrix of the projection to the first summand must have full column rank mod p: a nonzero kernel vector would give a nonzero order-p element in the kernel of the injection after multiplication by p^(e−1). A unit minor supplies a left inverse over Z/p^e, and composition with projection gives a retraction. The direct-summand theorem therefore applies, and its construction stays within the exponent cap.
+
+Example: A=(Z/9)^2, b(x,y)=1/3 on the named ordered basis. The unrestricted minimum index is 9, attained by the 3-multiples in (Z/27)^2; with exponent cap 9 (or direct-summand condition) it is 81. This is abstract finite pairing geometry only. Neither construction prescribes or realizes a Cassels–Tate pairing of a variety. The general mixed-exponent embedding optimum is not claimed here.

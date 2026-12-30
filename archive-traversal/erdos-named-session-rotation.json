@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2776,
-  "next_id": "mac-mini:2026-07-01:S90",
+  "next_index": 2777,
+  "next_id": "mac-mini:2026-07-01:S90c",
   "completed": [
     {
       "index": 2283,
@@ -8710,6 +8710,14 @@
       "output": "tournament-structure/erdos-named-02775-s89-adjacency-spectrum-aut-first-failure-seven-strong-lift.md",
       "commit": "d01e28090715f0f484022751f1554d9bfe4ac11f",
       "proof": "First adjacency-cospectral mixed Aut-order bucket at 7; coronal identity and strong wrapping preserve mixed-order collisions at every order >=9."
+    },
+    {
+      "index": 2776,
+      "id": "mac-mini:2026-07-01:S90",
+      "source": "62505d18a16e168cfd3448fc7b176bddeeebf9e1",
+      "output": "cubic-rational-solubility/erdos-s90-fixed-degree-cassels-swinnerton-dyer-compiler.md",
+      "commit": "c0a939e48ea68eb359cbb64512550f572207303b",
+      "proof": "Fixed-degree prime-to-three algebraic point on cubic surface admits polynomial-height rational compiler by generic-point finite stratification; explicit biquadratic bound in all dimensions; source flip-rank hypothesis not claimed."
     }
   ],
   "broad_additional": {

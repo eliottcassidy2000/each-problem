@@ -50,3 +50,6 @@ for m,v in enumerate([12,-192,11520,-1382400,154828800,-39016857600],1):
 ```
 
 The multinomial proof gives all orders, not extrapolation from these checks. The sources of the 20-variable construction and the symmetric lift are cited in the preceding proofs. This does not supply a primitive-recursive decision algorithm for arbitrary cubic rational solubility or decide the plane Jacobian conjecture.
+## Positive-sign convention
+
+If one prefers positive scalar evaluations at every order, replace P20 by −P20. Hessian nilpotence is unchanged, and the factor (−1)^(m+1) cancels exactly. Thus the quartic −P20 at z* has strictly positive Δ^m(−P20)^(m+1) for every m≥1, while Δ^m(−P20)^m vanishes identically by Zhao's HN criterion.

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 49,
+  "next_chunk": 50,
   "completed": [
     {
       "chunk": 66,
@@ -719,6 +719,15 @@
       ],
       "commit": "414d5f25e79b6b42bc6d93f7bb3db16224ad9054",
       "topic": "LCM-sharp odd-floor exponent error-and-erasure code and integral joint Klein-frame Smith gluing"
+    },
+    {
+      "chunk": 49,
+      "lines": [
+        24001,
+        24500
+      ],
+      "commit": "8a85efbc03d2a26046cf042a29b8721adbdf43c1",
+      "topic": "Pell-Heron rational-area consecutive triangles exclude constructible polygons on both odd shores"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

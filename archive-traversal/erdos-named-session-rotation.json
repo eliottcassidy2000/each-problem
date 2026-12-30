@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2791,
-  "next_id": "opus:2026-07-01:S10",
+  "next_index": 2792,
+  "next_id": "opus:2026-07-01:S11",
   "completed": [
     {
       "index": 2283,
@@ -8854,6 +8854,18 @@
         "9f39a21105d53b2eac3f72021f432c6f3135feef",
         "3951ee5af345a152773dc5dc3670f927bb9ace00",
         "7a761989a9663b6ecf48b17d298b627eb39efead"
+      ]
+    },
+    {
+      "index": 2791,
+      "id": "opus:2026-07-01:S10",
+      "source": "e4744908a030425950c8ca325f45038667b4756f",
+      "output": "lonely-runner/erdos-named-02791-s10-keep-core-exact-upper-shelf.md",
+      "commit": "7342b37b9972f9a0d92a991d4e9ebbbacc45da23",
+      "proof": "Exact all-rung upper-shelf Farey phase measure, mirror geometry and far-speed discrepancy cutoff",
+      "support": [
+        "7aa86d85a019c1b5744e217af7c38e608234b470",
+        "cdbb5b5f2f40de6b1ba9c375773895c8dcdf0721"
       ]
     }
   ],

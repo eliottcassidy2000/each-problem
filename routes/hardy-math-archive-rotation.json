@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 410,
+  "next_index": 411,
   "completed": [
     {
       "index": 5227,
@@ -3598,6 +3598,13 @@
       "source_commit": "dc318274e8a5c263daf5a09b47364407144b79fa",
       "commit": "7af10172857545e20256aeb68264edfd8ba3501c",
       "path": "tournaments/hardy-s90b-near-transitive-discriminant-jordan-clocks.md"
+    },
+    {
+      "index": 410,
+      "id": "opus:2026-03-15:S90c",
+      "source_commit": "a9a67d0adba96d0fc41bb4311b81103e37fb8373",
+      "commit": "7e89906b9096a53c6fe37ff156fdd8c28d57f3dc",
+      "path": "research/projective-geometry/hardy-transfer597-S90c-cayley-quartic-prime-power-orbits.md"
     }
   ],
   "initial_manifest": {

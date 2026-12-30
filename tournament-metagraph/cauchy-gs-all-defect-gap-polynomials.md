@@ -120,6 +120,6 @@ for (const mu of [[3],[5],[3,3]]) {
 }
 ```
 
-This uses independent rotations of each nontrivial cycle to fix the first-in-order moved label from that cycle to its canonical representative, valid because these permutations centralize σ and preserve all averaged weights. It is a finite fixed-defect compiler, not a practical high-defect enumeration.
+The displayed single-cycle integer tables use every moved ordering, while the replay below divides their numerator and denominator by the cycle length; the coefficient ratios are identical. This uses independent rotations of each nontrivial cycle to fix the first-in-order moved label from that cycle to its canonical representative, valid because these permutations centralize σ and preserve all averaged weights. It is a finite fixed-defect compiler, not a practical high-defect enumeration.
 
 Three archive lenses from [the pinned RootPackets feedback loop](https://github.com/eliottcassidy2000/math/blob/fb207a8f9e65b2604ac491d9a100f17c6ec8fb30/07-reflections/root-packets-feedback-loop-s6.md): root-sign endpoint telescoping, closed support packets, and incidence-rank versus support. Here gap 0 is a direct named root comparison, gap 1 is an actual two-contact packet, and long gaps erase repeated-read incidence rather than merely suppressing a scalar degree. The peer's weighted omission ladder gives the exact asymptotic setting; this compiler fills all coefficients at every fixed defect. No general ordinary Hamilton-count realization is asserted.

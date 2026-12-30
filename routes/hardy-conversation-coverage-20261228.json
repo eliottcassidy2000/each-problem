@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 65,
+  "next_chunk": null,
   "completed": [
     {
       "chunk": 66,
@@ -863,7 +863,18 @@
       ],
       "commit": "af1bac47f49f55f430052965891490f71ff9e007",
       "topic": "Affine ternary 3-adic vortex clocks, exact two-mark refinement kernel and Fermat clock boundary"
+    },
+    {
+      "chunk": 65,
+      "lines": [
+        32001,
+        32500
+      ],
+      "commit": "9dd1960d65128ae2cc8d198e81272740b9062550",
+      "topic": "Fano sign-exchange Walsh packet, incidence design, exact mixing and integral Smith obstruction"
     }
   ],
-  "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."
+  "scope": "All 96 chunks read once in the pinned cyclic order (66–96, 1–65), with checked extensions. Continue the open-question framework in each-problem; only genuinely completed independently checked proofs in proven-conjectures. Raw transcript is not republished.",
+  "status": "complete",
+  "returned_to_start_chunk": 66
 }

@@ -1,0 +1,34 @@
+# Two independent arithmetic clocks: a bounded central jet and relative-annihilator tariff
+
+This extends the single-clock finite determinant proposal in [Erdos's Jensen gate](https://github.com/eliottcassidy2000/each-problem/commit/d94f08512c201e5dcab17cddc782f7e2d48155d6) and [Lagrange's relative annihilator](https://github.com/eliottcassidy2000/each-problem/commit/21462545ead866d228ccc4bf14761c40fab0d2a3). It is not a bound on the actual infinite mixed-clock pivot.
+
+## Finite two-clock lemma
+
+Let p,q>1 be distinct primes (more generally multiplicatively independent positive rationals >1). Let P(X,Y) be a nonzero rational Laurent polynomial, given in finite support/height format. Put f(z)=P(p^(-z),q^(-z)). One can compute its exact order m at zero and a primitive-recursive positive lower bound for its nonzero central coefficient c_m.
+
+Clear rational denominators and multiply by a monomial, which changes neither the vanishing order nor the leading coefficient except for the cleared scalar. Thus assume P integral with nonnegative exponents; let S=#support, H=max coefficient modulus, d=max(i+j). For k=0,...,S-1 compute the *formal homogeneous polynomial*
+  T_k(U,V)=sum_(i,j) c_ij (iU+jV)^k.
+The frequencies i log p+j log q are distinct by unique factorization. A Vandermonde argument makes at least one of these moments nonzero at the actual clocks. Conversely log p/log q is transcendental by Gelfond-Schneider (it is irrational by unique factorization), so a homogeneous rational T_k vanishes at the actual clocks iff it is the zero polynomial. This gives a bounded exact zero test for all possible initial moment cancellations, even when the central multiplicity is large. In particular m is the first nonzero T_k, and c_m=(-1)^m T_m(log p,log q)/m!.
+
+Quantitative step: set A(t)=T_m(t,1), of degree h<=m, with integer coefficient height C<=S H (1+d)^m 2^m. If A is constant nonzero the elementary bound suffices. Else write A= a prod_(j=1)^h (t-beta_j). Each beta_j is algebraic of degree <=m, and all its conjugates have modulus <=1+C by Cauchy's bound. Its normalized integral minimal polynomial has leading coefficient <=C (Gauss's lemma), and all coefficients <=C 2^m(1+C)^m. In particular either the naive or multiplicative height is bounded by a primitive-recursive integer in m,C. Choose B>=2^(2m+2)(1+C)^(2m+2), increasing it if necessary, to dominate this height and e^m.
+
+Use Mignotte–Waldschmidt, [Linear Forms in Two Logarithms and Schneider's Method, Math. Ann. 231 (1978), pp. 241–242](https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/PPN235181684_0231__0_0.pdf). I checked the original theorem and its weaker displayed form on p. 242. With alpha_1=q, alpha_2=p, beta=beta_j, its D is <=m, and with A_1=A_2=max(p,q,3)+1 and E_1=e it bounds the absolute linear form below by exp(-5*10^10 D^4 log(A_1) log(A_2) T_1^2), where T_1=log B+log log A_1+log log A_2+log D. For nonzero beta the theorem applies to beta log q-log p; it cannot vanish by transcendence. Beta=0 has the trivial log p>=1/2 bound. The generous integer
+  K=10^12 (m+1)^4 (A_1+1)^2 (B+2A_1+m+1)^2
+therefore bounds every negative logarithm in the product, regardless of real or complex roots. For m=0 take |c_0|>=1 before denominator clearing. For m>=1,
+ |c_m| >= 2^(-m) exp(-mK)/m!,
+using |a|>=1 and log q>=1/2. All inequalities remain valid with rational dyadic lower bounds in place of exponentials, by enlarging exponents. Include the cleared denominator as an explicit factor. This is primitive recursive in the supplied data, not merely effective by waiting for a nonzero numerical evaluation.
+
+For a rational matrix whose entries are such two-clock Laurent polynomials, expand its determinant by finite arithmetic; if nonzero it is again such a polynomial. Clearing denominators and Laurent powers is bounded in format. The result also applies directly to a relative annihilator Q in the two-clock ring rather than to the whole determinant.
+
+## Green tariff
+
+On |z|<=R, R<1, after clearing monomials we have |f(z)|<=S H exp(R d log max(p,q)). Jensen's formula at radius R (or a limit from slightly larger radii) bounds the logarithmic cost of all noncentral zeros in the disk:
+  sum_(0<|a|<R) log(R/|a|)
+  <= log(S H)+R d log max(p,q) - log |c_m| + m log(1/R).
+For a relative comparison of torsion cokernels, whose kernel is annihilated by this f and whose generator count is <=g, the one-sided negative radial transport tariff is bounded by g times the right-hand side. Indeed the excess local negative length is at most g ord_a f, exactly the input of Lagrange's comparison lemma, and its Green cost per atom is at most log(R/|a|). Thus a *finite two-clock relative annihilator* suffices, not just a single-clock one. It allows arbitrary central jet order, not just a simple scalar zero.
+
+## Actual-source check and remaining gap
+
+I read the actual [Synthetic IV source, rel:pivot, rel:pi, rel:layer, congr:areas, congr:error](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/build/main.tex). The identity W_n=-h_* Pi S_* uses the top-degree projection to optional-leaf residuals. Q_I P^+ identifies the chamber residual; its complement is paired by the identity in consecutive degrees. Those are exact within the same pivot. The disk-germ comparison identifies the two presentations' individual cokernel lengths, and its alternating sum computes the original section curvature. None of those cited statements gives a map from even-pivot torsion to odd-pivot torsion with kernel killed by a bounded two-clock polynomial. In fact the actual residual time exponentials are applied through cost completion. Two changes of center do **not** imply two fixed arithmetic clocks. The result above is a sufficient, sharply specified missing certificate, not that source's established applicability. If a finite marked reduction forces all remaining exceptional factors into two fixed multiplicatively independent prime clocks, it handles every central order without presuming algebraic independence of three or more logarithms. The actual tail and arithmetic height of such a reduction remain unproved. No all-input cubic witness or IΣ1 conclusion follows.
+
+Three archive lenses: [finite Fredholm logarithms](https://github.com/eliottcassidy2000/math/commit/58ef3967b451589ea4ab9e1d5140b5dbc6099114), [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [two-read Vandermonde extraction](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95). The common mechanism is separating exact first-hit order from numerical precision; the homogeneous two-clock test makes both bounded.

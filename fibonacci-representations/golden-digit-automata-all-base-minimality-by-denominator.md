@@ -1,0 +1,21 @@
+# Exact minimality and denominator strata for golden digit automata
+
+**Scope.** All valid Zeckendorf words, not the smaller language of powers of the base. An ordinary state is a valid-prefix state, not the rejecting sink.
+
+Start from the [all-base cut construction and checked base-four table](https://github.com/eliottcassidy2000/each-problem/commit/ee6c3105d7c9d0201395d71702a8be7d61f971c2) and the [merged base-four disproof](https://github.com/lean4human/L4H-20261211-120342-A057-GoldenRatioBaseFourAutomatonMinimality/pull/2).
+
+## Every cut cell is needed
+
+Let φ=(1+√5)/2, λ=1−φ, τ=2−φ, and x=U−φV in the notation of the source. The output on valid words is floor(−Bx) mod B, and the transition appending b is f_b(x)=λx+τb. The tagged intervals are I₀=[φ−2,2φ−3] and I₁=[2φ−3,φ−1]. Direct substitution gives f₀(I₀∪I₁)=I₀ and f₁(I₀)=I₁. Thus every point of either interval has an arbitrarily long legal backward itinerary. For each itinerary start instead from a reachable point in its initial interval (0 for the zero tag and f₁(0) for the one tag); replay the itinerary forward. The distance to the target is at most |λ|^L times the largest interval length. Reachable errors are dense in each tagged interval.
+
+Let C_b(B) be the finite backward closure of the interval endpoints and all j/B in the intervals, and c_b its size. Endpoints only pull back to endpoints: f₀ sends the outer endpoints of I₀∪I₁ to the two endpoints of I₀, and f₁ sends the endpoints of I₀ to the endpoints of I₁. The rational seed 0 only pulls back to itself (bit 0, zero tag). Every other rational seed has denominator d>1 in ℤ[φ], and multiplication by a unit and translation by a ring integer preserve this denominator. No such cut is reached by a valid word, since x is in ℤ[φ]. Hence exactly one cut singleton, namely 0, is reachable, and every open cell is reachable.
+
+Take points in different cells of the same tag. A cut between them is the pullback of an output wall under one legal suffix. Their output floors after that suffix differ and cannot differ by a nonzero multiple of B. Indeed a nonempty suffix maps the whole starting interval into an interval of length at most φ⁻², so the floor difference is bounded by ceil(Bφ⁻²)≤B−1. For the empty suffix the maximum interval width is φ⁻¹, with ceil(Bφ⁻¹)≤B−1 for B≥3. At B=2, directly the two floor values on I₀ are −1 and 0 and those on I₁ are −2 and −1. For the singleton 0 and another point of I₀, either that point is positive and distinguished at once, or it is negative and becomes positive when 0 is appended. The tags differ by whether a following 1 is accepted. This proves pairwise distinguishability. Closure already proves deterministic transitions on the cells, so the exact minimum is **c₀+c₁−1**.
+
+An independent integer cut replay gives the following triples (B,c₀,c₁) for selected bases: (2,5,4), (3,9,5), (4,14,8), (5,19,11), (7,40,19), (8,34,16), (13,71,34), (64,1536,607). Base four has 21 ordinary states.
+
+## Exact arithmetic separation
+
+Define the denominator of a point in ℚ(φ) as the least positive integer d with dx in ℤ[φ]. The unscaled affine maps, their inverses, the legal transition graph and interval endpoints are base-independent. Thus the internal cut set for B is the disjoint union, retaining both tags, of the backward orbits of the primitive rational cuts of exact denominators d dividing B, together with 0. With A(1)=1 and A(d) the size of the tagged layer for d>1, the number of ordinary states is **3+Σ_{d|B} A(d)**. In particular A(B)≥φ_E(B), where φ_E is Euler's totient: the two intervals cover an interval of exact length one with irrational endpoints, so there is one primitive B-denominator seed per reduced residue. If B properly divides C, the minimum strictly increases. A(B) is not asserted multiplicative, nor is there any claim about minimality on inputs B^i alone.
+
+Related mechanisms: [one-unit Smith carries](https://github.com/eliottcassidy2000/math/commit/e89af5ec9fe113a652735599f5f2b884fe56a005), [scalar observer banks](https://github.com/eliottcassidy2000/math/commit/bfc301cd41b0f44cb745a5c7659c7d4c796c4e6d), and [marked Pell fibers](https://github.com/eliottcassidy2000/math/commit/8cbe801a47a75d4252a65e59696523b2e9b30c7c).

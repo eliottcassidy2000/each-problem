@@ -4416,10 +4416,18 @@
       "commit": "715560d4d9892478cb08127944cfe8ccf470b253",
       "proof": "sharp fixed edge-observation explained variance, adaptive three-read optimum; 87539 exact checks",
       "raw_index": 244
+    },
+    {
+      "index": 244,
+      "id": "kind-pasteur:2026-03-14:S76",
+      "output": "chan-pak/shannon-s076-gs-triangle-parity-linear-syndrome.md",
+      "commit": "6d9831193cb52fba824b5a21f5919d724ec8f4bb",
+      "proof": "exact all-order boundary triangle parity and GS linear syndrome; 33866 exact pin-grid checks",
+      "raw_index": 245
     }
   ],
-  "next_index": 244,
-  "next_id": "kind-pasteur:2026-03-14:S76",
+  "next_index": 245,
+  "next_id": "kind-pasteur:2026-03-14:S77",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4448,6 +4456,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 245,
+  "raw_next_index": 246,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

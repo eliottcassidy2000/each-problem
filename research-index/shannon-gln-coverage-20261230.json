@@ -61,12 +61,14 @@
     "GaussianModel/Foundations/PlanarCrossing/Machines.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Words.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Packing/State.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Packing/State.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Line.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Main.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -170,7 +172,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/8fd08b6a97729455eff066c0d3f8ba26bdabf73f",
       "finding": "Exact rectangular mixed-radix port carrier and adjacent canonical-set comparison; no compiled patch."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean",
+        "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Packing/State.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Packing/Line.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/4f7ea9f99174f8099755c04b13f35033f285870f",
+      "finding": "Signed arithmetic packing register compresses two h^4-bit accumulators into <= h^3+2h^2+2h bits, preserving named charge balance."
     }
   ],
-  "scope": "34/129497 complete files read; partial scans excluded. No kernel replay."
+  "scope": "34/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 38
 }

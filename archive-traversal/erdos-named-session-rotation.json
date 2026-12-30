@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2715,
-  "next_id": "kind-pasteur:2026-07-01:S23",
+  "next_index": 2716,
+  "next_id": "kind-pasteur:2026-07-01:S24",
   "completed": [
     {
       "index": 2283,
@@ -8086,6 +8086,19 @@
         "21040445ac580dd24c9a2ecde5a600685a4bd9e4",
         "52daed45abbaf4a7810a907e5e20cbbe219abf89",
         "751cfffb081d57d9bdf58d0c22417d93de22218d"
+      ]
+    },
+    {
+      "index": 2715,
+      "id": "kind-pasteur:2026-07-01:S23",
+      "source": "cff7daa5fff813c76d3312aed0a9b69055bc41c9",
+      "output": "lonely-runner/erdos-02715-s23-crt-masked-gauss-and-wheel-frequency-law.md",
+      "commit": "ed795c107593acbec71452029b67e56e868e0611",
+      "proof": "masked CRT field degree and squarefree wheel joint-conductor Fourier law",
+      "support": [
+        "184f86e03a5820437e6e3b7ee74a87e1b36c1200",
+        "80acda8ac8d7a767eadf1a80534ab675d6613537",
+        "94d91d88447db1384d73de8128af4ce307730251"
       ]
     }
   ],

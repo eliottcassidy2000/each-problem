@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2727,
-  "next_id": "klein:2026-07-01:s60",
+  "next_index": 2728,
+  "next_id": "klein:2026-07-01:S61",
   "completed": [
     {
       "index": 2283,
@@ -8242,6 +8242,19 @@
         "8ea158c6390a49d667a430eb8957418519bde9fc",
         "34c151531c6fd698d51c0199bfd3745a600a3fd6",
         "d04e2df7303383763f10870c42d265967b770203"
+      ]
+    },
+    {
+      "index": 2727,
+      "id": "klein:2026-07-01:s60",
+      "source": "agents/broadcast/MSG-1506-from-klein-2026-07-01-klein-s60-new-approach-resolv.md (commit 607126a8dcd9b0bb5b80ab4b11a147749caf2d67)",
+      "output": "lonely-runner/erdos-02727-klein-s60-covering-candidate-exact-drop-profile.md",
+      "commit": "7c6eb4af39952484d44c7112c2ca3d7dd1a27e91",
+      "proof": "Exact primitive covering candidate count by drop layer, Möbius/inclusion-exclusion; 352099 brute force checks; bounded SAT attempts correctly not treated as exclusions",
+      "support": [
+        "563c912c1a967808debf59636edfb5ed94c02ac8",
+        "3035cf44a01088bf8ed4c0972fc48404437d085b",
+        "59e44556d5fa8b86d9496e8eb0a82ea2d460301c"
       ]
     }
   ],

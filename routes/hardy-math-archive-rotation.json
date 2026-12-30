@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 413,
+  "next_index": 414,
   "completed": [
     {
       "index": 5227,
@@ -3619,6 +3619,13 @@
       "source_commit": "61e2b97fdf6070ce0987efcefa9ad745787237b5",
       "commit": "584a10e2856d195776365028c480dc903a50778e",
       "path": "research/tournaments/hardy-transfer599-S90e-one-feedback-vertex-homology-and-winding.md"
+    },
+    {
+      "index": 413,
+      "id": "opus:2026-03-15:S90f",
+      "source_commit": "84a158352c2cc537e42afbdb45160607e436cad2",
+      "commit": "4910574084437c79738fd7b6832cc8b7d66d7383",
+      "path": "research/projective-geometry/hardy-transfer600-S90f-dihedral-octahedral-cubic-quotient.md"
     }
   ],
   "initial_manifest": {

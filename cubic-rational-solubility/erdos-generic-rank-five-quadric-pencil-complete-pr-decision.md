@@ -41,7 +41,7 @@ Generic rank determines the interval theorem; exceptional rational roots of H ma
 ## Examples and boundary
 
 * x³ + y1²+y2²+y3²+y4²: generic rank five; for x<0 the fiber is indefinite, so always a rational point.
-* x²+1 + (x² not allowed as coefficient of y²) can be replaced by the cubic 1+x²+(y1+x)²+y2²+y3²+y4²: degree two lies in the class and has no rational zero.
+* 1+x²+(y1+x)²+y2²+y3²+y4²: degree two lies in the class, has generic rank five, and has no rational zero.
 * (x+1)(y1²+y2²+y3²+y4²)+x−1: generic rank five; exceptional rational x=−1 gives a nonzero constant, and intervals correctly detect positive fibers.
 * With only three quadratic ports the homogenized rank can be at most four, where real indefiniteness no longer forces rational isotropy and the generic rank argument cannot justify NO. This is the substantive arithmetic boundary, not the raw count of variables.
 

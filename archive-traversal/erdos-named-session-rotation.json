@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2816,
-  "next_id": "kind-pasteur:2026-07-02:S1",
+  "next_index": 2817,
+  "next_id": "kind-pasteur:2026-07-02:S2",
   "completed": [
     {
       "index": 2283,
@@ -9167,6 +9167,19 @@
         "63763ac5fe8be54caa93a445ee6a6483987a5853",
         "f5c3082ca742fff4c500f6478ab8ec4b173153ea",
         "8fc03a2c2c362224728106e0f91a68acb6705b23"
+      ]
+    },
+    {
+      "index": 2816,
+      "id": "kind-pasteur:2026-07-02:S1",
+      "source": "976fd9b457fda68d5f0c02c541de5f5abcde0dec",
+      "commit": "e64ed3d92bd5531daca331e528916564d6d96adc",
+      "output": "lonely-runner/erdos-named-02816-s1-exact-optimal-ruler-arcs.md",
+      "proof": "exact fixed-ruler phase optimizer; 655 phase and 43 small-height certs close all three named admissible families",
+      "support": [
+        "0ca727dd00c8e56232ab866579401fe33798f311",
+        "ce3cb8ef59b5c7dbddf2d0aafac3e44568954319",
+        "1d94d8695d8ad904fdc423e6360674b00b71e557"
       ]
     }
   ],

@@ -12,7 +12,7 @@ This minimum is at most floor(log_2(n+1)), SHARP for every n≥1. Indeed for any
 
 One actual coherent scalar suffices at that selected tuple. In a common real plane decomposition, P(t_1,...,t_s)=Pf(Σ t_j (rho(g_j)−rho(g_j)^T)) is a product of n linear forms, none identically zero exactly when the tuple escapes all kernels. It flips sign under every orientation-reversing global conjugation. Use t_j=z^(j−1); the product is nonzero and degree≤n(s−1), so testing integers z=0,...,n(s−1) gives one nonzero value. Its *sign* is the sole missing global orientation bit after the actual O-character is known. For the Weidner three-plane (Z4)^2 example with A=[[0,1],[-1,0]], g1,g2 give P(t,u)=8tu(t+u); at (1,1) it is 16, with sign reversed in the twin. No individual g can see that bit.
 
-Exact small replay: all vector subspaces of F2^r for 1≤r≤5 (461 nonzero subspaces total) were enumerated by extending binary spans. Only the full span hits all nonzero linear functionals, confirming the sharp witness count. The proof is independent of that census.
+Exact small replay: all vector subspaces of F2^r for 1≤r≤5 (459 nonzero subspaces total) were enumerated by extending binary spans. Only the full span hits all nonzero linear functionals, confirming the sharp witness count. The proof is independent of that census.
 
 ## 2. A literal tournament tuple consequence
 

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2747,
-  "next_id": "klein:2026-07-01:S80",
+  "next_index": 2748,
+  "next_id": "klein:2026-07-01:S81",
   "completed": [
     {
       "index": 2283,
@@ -8438,6 +8438,14 @@
       "output": "lonely-runner-conjecture/erdos-02746-klein-s79-exact-eisenstein-divisor-grid-defect.md",
       "commit": "707156bc9c39fe6f7de460755952721e904de575",
       "proof": "Exact all-order proper divisor-grid gap (n mod c)/D, best proper factor, sharp 2/D cutoff and 421 checks; exact CRT orbit count and metric noninvariance."
+    },
+    {
+      "index": 2747,
+      "id": "klein:2026-07-01:S80",
+      "source": "c64caff335e3babf8f73813c8a01bb335da515a2",
+      "output": "lonely-runner-conjecture/erdos-02747-klein-s80-cloud-carousel-one-flip-law.md",
+      "commit": "0abb3581f65ce733216d31d0682a4e5a737eff69",
+      "proof": "All-order phase-cloud classification: odd n vertex-deleted carousel, even n one maximal-step flip; exact triangle and c5+2o2 loss; 161699 marked arc checks."
     }
   ],
   "broad_additional": {

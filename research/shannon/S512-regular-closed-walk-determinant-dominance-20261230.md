@@ -1,0 +1,16 @@
+# S512 / S62c: exact regular-tournament determinant dominance and weighted closed-walk gap
+
+Source [S62c](https://github.com/eliottcassidy2000/math/commit/011e523545c481360f9a882b6993086b2528d21c) asks to formalize the observed positive difference of weighted trace expansions between Interval and Paley. There is an elementary all-order, all-regular statement. It is not an H-maximization theorem (closed walks retain repeated sites).
+
+Let n=2m+1, A adjacency of a regular tournament, S=A−A^T, so A=(J−I+S)/2, S1=0. On 1⊥ the skew spectrum is ±iμ_j, j=1,...,m, allowing zero pairs. Then Σ μ_j²=nm. For real t>0 define a=(1+t/2)^2 and b=t²/4. The nonprincipal determinant factor det(I−tA)/(1−tm) equals ∏(a+b μ_j²); it extends at t=1/m by cancellation. If A_* is any doubly regular tournament, μ_j²=n identically, so its factor is (a+bn)^m. By strict concavity of log, every regular tournament has nonprincipal determinant factor <= that of A_*, with equality iff S²=J−nI, i.e. itself doubly regular.
+
+For 0<t<1/m the series converges absolutely and gives the exact positive weighted trace statement
+  Σ_{k>=1} [tr(A^k)−tr(A_*^k)] t^k/k
+   = m log(a+bn)−Σ_j log(a+b μ_j²) >=0.
+This applies to every regular board, not only cyclic interval or tested primes. In particular for p=3 mod4 Paley, the interval has strict positive gap for all p>=7. The identity gives analytic extension of the difference past the common principal pole; it does not assert convergence of the original series wherever the rational determinant is positive.
+
+Write V=Σ_j(μ_j²−n)^2, M=max(n,max μ_j²). Taylor's theorem with bounded second derivative and cancellation of the linear term gives
+  b² V/[2(a+bM)^2] <= log-det gap <= b² V/(2a²).
+This prices the exact variance charge established in [the disjoint triangle flip tariff](https://github.com/eliottcassidy2000/each-problem/commit/981970d0e507a8e2e89b7588c14027ee7fd5591e). The note's V uses a different normalization; convert its trace-defect convention to the m positive spectral pairs before applying this bound. The general determinant inequality does not require that convention. Comparing t admits another direct register: let z=b/a=(t/(2+t))², then gap G(z) = Σ log[(1+nz)/(1+x_j z)] with x_j=μ_j². Its derivative is Σ [n/(1+nz)−x_j/(1+x_jz)]>=0 by concavity of x/(1+xz), so the gap is strictly increasing with positive t unless flat. This supplies an exact power-free monotonic aggregate even though individual traces alternate and Hamilton rankings can differ.
+
+Three archive lenses: [finite Fredholm logarithms](https://github.com/eliottcassidy2000/math/commit/58ef3967b451589ea4ab9e1d5140b5dbc6099114), [named cycle-overlap correction](https://github.com/eliottcassidy2000/each-problem/commit/61e49d7b61ee41164093f687265656efde3d9117), [marked endpoint spectrum](https://github.com/eliottcassidy2000/math/commit/83d7ae5aefd72f588f851d10687ff1d2c67ab7df). The [cotangent eta limit](https://github.com/eliottcassidy2000/each-problem/commit/3cc83af143e99e76e2c643ac47b9a36f5ed29d23) is a complementary signed read of the same interval spectrum. The named odd-cycle packing polynomial and Hamilton H are not determined by the determinant (the [same-Gram DRT19 pair](https://github.com/eliottcassidy2000/each-problem/commit/6d81cebd2409cb68edd827b1b1fb189a44f73872) is a literal counterexample).

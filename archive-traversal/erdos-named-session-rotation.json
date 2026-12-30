@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2704,
-  "next_id": "kind-pasteur:2026-07-01:S12",
+  "next_index": 2705,
+  "next_id": "kind-pasteur:2026-07-01:S13",
   "completed": [
     {
       "index": 2283,
@@ -7961,6 +7961,16 @@
       "proof": "anti-automorphism cycle structure and sign, odd-part Burnside asymptotic first correction, projective prime-power determinant sign and complete CRT loss",
       "support": [],
       "support_status": "Supporting-repo writes blocked by review; proof and source lenses preserved in each-problem."
+    },
+    {
+      "index": 2704,
+      "id": "kind-pasteur:2026-07-01:S12",
+      "source": "475845195b48e0a70e8a9e0b35e82f310b1a3ee8",
+      "output": "tournament-structure/erdos-02704-blue-degree-centralizer-and-scc-recursion.md",
+      "commit": "0c6b67dc1179cf50d70d38ed7aaac4df7c0f2229",
+      "proof": "every black line multiplicity even; exact blue degree via converse centralizer; SCC recursion and all odd carousel pure-blue cutoff",
+      "support": [],
+      "support_status": "Supporting-repo writes blocked by review; proof and archive lenses preserved in each-problem."
     }
   ],
   "broad_additional": {

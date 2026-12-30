@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **980 = opus:2026-03-23:S197**, completed **1382/5432**.
+The audit recovery is complete. Current next index **981 = next canonical record after opus:2026-03-23:S197**, completed **1383/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1815,3 +1815,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1380 | 977 | opus:2026-03-23:S194 | [Second-order asymptotic average degree of the simple tournament metagraph](../tournaments/nemenyi-transfer-1380-s194.md) — 39dd4dd835198652ba7a4fa149fc75270b2571ec |
 | 1381 | 978 | opus:2026-03-23:S195 | [Both tournament flip-quotient diameters have sharp quadratic leading order](../tournaments/nemenyi-transfer-1381-s195.md) — 64b7f017f50edca1b627734e5fa7d347df5b36d5 |
 | 1382 | 979 | opus:2026-03-23:S196 | [Exact Markov spectral gap of the orbit-lumped tournament flip chain](../tournaments/nemenyi-transfer-1382-s196.md) — 27276061fd7a393cc74c5fa52cef3ab32b118b2e |
+| 1383 | 980 | opus:2026-03-23:S197 | [Sealed self-converse cubes and component growth](../tournaments/nemenyi-transfer-1383-s197.md) — 004dec9ae55a4da36b7461e0b81ffa9dfb6c2543 |

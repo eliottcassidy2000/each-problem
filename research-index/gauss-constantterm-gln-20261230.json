@@ -7484,9 +7484,21 @@
     {
       "i": 2,
       "commit": "475d8aad63b3bb77c494ac0fe16a6d636d2fd74d"
+    },
+    {
+      "i": 3,
+      "commit": "bd5f20e6078d654d454d15cdce5755826bed632b"
+    },
+    {
+      "i": 4,
+      "commit": "bd5f20e6078d654d454d15cdce5755826bed632b"
+    },
+    {
+      "i": 5,
+      "commit": "bd5f20e6078d654d454d15cdce5755826bed632b"
     }
   ],
-  "nextSection": 3,
+  "nextSection": 6,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7499,7 +7511,10 @@
     "GaussianModel/Foundations/Cube/Main.lean",
     "GaussianModel/Foundations/CostComplexityMeasures/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/Main.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean",
+    "Functoriality/SmallRank/Statements/SymplecticTransfer/Defs.lean",
+    "GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

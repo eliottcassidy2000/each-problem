@@ -7928,7 +7928,14 @@
     "Functoriality/SmallRank/ClassFieldTheory/ArtinMap/TraceNormFormulas.lean",
     "Functoriality/SmallRank/LFunctions/EpsilonFactors/UnramifiedTwist.lean",
     "Functoriality/SmallRank/LFunctions/EpsilonFactors/LocalValuations.lean",
-    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean"
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean",
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/System.lean",
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean",
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean",
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",
@@ -7936,7 +7943,8 @@
     "Challenge.lean indexed all lines; selected definitions read, not all sections understood",
     "Functoriality/SmallRank/Statements/SymplecticTransfer/Defs.lean lines 1–230",
     "Functoriality/SmallRank/LFunctions/LocalFactors/Statement.lean first 10000 characters",
-    "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters"
+    "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters",
+    "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean actual Linked definition"
   ],
   "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument.lean",
   "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."

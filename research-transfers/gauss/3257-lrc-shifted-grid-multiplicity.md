@@ -1,0 +1,7 @@
+# S25: the strict rational floor has an exact shifted-grid count
+
+Source https://github.com/eliottcassidy2000/math/commit/34ea839764d22d10961cc29a5bc2c9eb68baebb0 (mac-mini S25, THM-609). Read actual close-out and broadcast: assumes LRCUpTo13 to find strict rational good point for <=12 speeds. It leaves wide comparable scale residual open.
+
+For any finite nonzero integer speeds with maximum absolute V, put C(t)=min_i ||v_i t||. It is V-Lipschitz on the circle. If C(t0)>=h+delta with delta>0, then every t in the open radius delta/V about t0 has C(t)>h. For EVERY shifted q-grid (theta+j/q mod1), the open arc contains at least ceil(2q delta/V)-1 points (provided the arc length <=1). This is sharp for the open arc alone: rotate one endpoint to a grid site and count interior integers; if length*q is noninteger the lower count is floor(length*q). In particular q>V/(2delta) always supplies a strict rational witness for theta=0, and the same lower multiplicity for any shift. The archived delta=1/182 and h=1/14 gives q>91V, not merely existence by density. If the phase is shifted rationally, the points remain rational but denominators can change.
+
+The entire finite-grid statement follows by scaling the open interval to length 2q delta/V. It makes no claim of logarithmic denominator or general LRC14. This mirrors the actual marked-minor/Hensel advance from Ramanujan: existence of slack plus a known continuity constant becomes a finite local search; global existence needs its own argument.

@@ -1,0 +1,48 @@
+# GLn source audit: an alternating-multiplicity detector and a sharp one-port mixed-cut bound
+
+Pinned upstream commit 9924a353b78b2920c20fdf585ae0e302d6206451. This is a first source-wide **comparator manifest** and two exact local deductions, not a complete audit of the 129,503 tracked solution paths or a proof of RH/reciprocity. The comparator source has 37,780 lines and 643 `new_file` markers. The lexical inventory (comments and strings removed) identifies 5,209 declaration-like lines, 516 literal sorry tokens, and 438 theorem-like lines; this is not an elaborated declaration count. Crucially [comparator.json](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/comparator.json) selects **Results.All**, not Challenge, as solution; 3,858 named comparisons, permitted axioms propext, Quot.sound, Classical.choice, Nanoda disabled in configuration. [Results.All](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/All.lean) imports six modules. [Results.Main](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean) has 105 direct import lines and 24 theorem declarations, no literal sorry in that file, actual proof terms; neither fact checks transitive axioms. Lean v4.34.1 and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 are pinned in the project configuration. Challenge placeholders alone do not refute the claimed solutions. The detailed manifest accompanies this note.
+
+The literal Mathlib RH is read directly in [RiemannHypothesisAndCodes](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/RiemannHypothesisAndCodes.lean): `riemann := (Join.weilBound ℚ).zeta`. [Seed.claim](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/Main.lean) assembles round, tree, cut, drawing, circuit, sort, pack, universal and narrow clauses. [ApproximateSpans](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean) defines the exact finite-error transfer calculus, including small integer generators and tensor error. Peer analyses correctly distinguish the common-cut rank obstruction and exponentially ill-conditioned near-span examples from the genuinely mixed-cut target.
+
+## 1. The parabolic shift has a sharp normalized quadratic detector
+
+Read `Blocks.rho` in [Defs lines 196–211](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/SmallRank/Statements/SymplecticTransfer/Defs.lean#L196-L211). Let positive block sizes be a_i, cumulative sums s_i, total N, and r_i=(N-s_i-s_(i-1))/2. These r_i are the signed midpoints of the blocks of a centered interval of length N, decreasing strictly. The peer independently noted that r_i-r_(i+1)=(a_i+a_(i+1))/2, so at odd block count the remaining freedom is a_i→a_i+tε_i with ε_i=(-1)^(i-1), N→N+t; at even block count rho_1 pins the remaining degree of freedom.
+
+The determinant-like shift vanishes identically: Σ a_i r_i=0 by integration over the centered interval. In contrast, by integration of x² over the same intervals,
+
+    M = Σ a_i r_i² = (N³−Σ a_i³)/12.
+
+This is an exact local law, not a global representation-theoretic identification. At fixed shifts with odd k, M changes by t A, where
+
+    A = Σ ε_i r_i² = (N²−Σ ε_i a_i²)/4.
+
+To obtain the last equality, expand the cubic identity under the alternating perturbation; the quadratic and cubic terms cancel. If k>1 then A>0 because N²>Σ a_i²≥Σ ε_i a_i². More strongly the **normalized** energy M/N increases strictly with t:
+    (M+tA)/(N+t)−M/N = t(NA−M)/(N(N+t)).
+The positive numerator follows from
+    12(NA−M)=2N³−3NΣ ε_i a_i²+Σ a_i³
+      ≥3Σ_{i≠j} a_i² a_j+12Σ_{i<j<l}a_i a_j a_l>0.
+The k=1 exception is r_1=0 for every N; zero energy cannot recover rank there. Thus one normalized quadratic mark recovers all alternating multiplicities for every nontrivial fixed shift fiber.
+
+Example: (5,3,7,2,7) versus (1,7,3,6,3) have N=24,20 and r=(9.5,5.5,0.5,−4,−8.5). Their second moments are 1081.5 and 615.5, normalized 721/16 and 1231/40, respectively. A=233/2 and the true loss is 466. A single unnormalized real exponential trace also separates every fiber: Σ ε_i e^(x r_i)>0 for real x (pair neighbors from the larger end and leave the last positive term). The actual central modulus shift stays zero. This is exactly a multiplicity recovery observable, not a claim the genuine representations of GL24 and GL20 agree.
+
+The old [aliquot divisor grammar](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/session83_aliquot_divisor_grammar_20261028/check_lattices.py) and [Monster–Baby binary 13 seam](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/monster_baby_zsigmondy_leech_13_seam_20261209.md) become special block tests: for the six sizes d|12 the missing intrablock second moment is (σ_3(12)−σ_1(12))/12=168, while σ_1(12)=28. With a rank change 24→20 the unweighted aliquots are s(24)=36 and s(20)=22; their difference 14 is not the weighted shift loss. For d|10 the pairable pure-A Niemeier-style divisor labels would be 2,3,6,11 instead of 2,3,4,5,7,13; only 2,3 survive both even-rank divisor conditions. The dimension alone does not determine the action.
+
+The actual [24→20 Jacobian restriction](https://github.com/eliottcassidy2000/each-problem/commit/a46800fa02073d9632c3f088220ba9badc97c425) has four preserved linear readings u7−3u5, u8−u6, u12−u10, u17+2u15; both displayed collision points lie on their zero level. The rank shift above is only a separate parabolic ambiguity. The peer's [20-coordinate witness](https://github.com/eliottcassidy2000/proven-conjectures/commit/992b372be26599dbdf8a63796e5926873dda5183) retains the collision on the named x1 coordinate; the invariant kernel proof, not 24 and 20 numerology, licenses compression.
+
+## 2. Sharp mixed-cut obstruction when one cut has rank one
+
+The target tensor is C_(abcd)=δ_ac δ_bd. Suppose an **exact** decomposition C=A+B over a characteristic-zero field has flatten rank(A; ab|cd)=1, so A=X_ab Y_cd, while B has rank in the ad|cb cut. In the latter flattening C is the identity. B as a linear map on n×n matrices acts by
+    Z ↦ Z−X Z^T Y.
+Write k=rank X. Then
+    rank(B; ad|cb) ≥ n²−k(k+1)/2 ≥ n(n−1)/2.
+The bound for each k is sharp.
+
+Proof: after independent change of basis in the two index spaces, Z→PZQ^T, X transforms to P X Q^(-1), Y to P^(-T)YQ^T. Put X=diag(I_k,0). A fixed matrix has lower n−k rows zero, so Z=[U V;0 0]. The equation becomes U=U^T Y11 and V=U^T Y12. Extend scalars to an algebraic closure; rank is unchanged. In a basis triangularizing Y11 (change U by congruence, Y11 by similarity), the equation U_ij=Σ_(h≤j) U_hi (Y11)_hj determines all strictly lower triangular entries i>j from upper triangular entries only. Thus dimension of the fixed space is at most k(k+1)/2. Equality is realized with X=Y=diag(I_k,0), for which the fixed U is arbitrary symmetric and V=0. In particular the full-rank example X=Y=I has opposite-cut rank exactly n(n−1)/2; the missing subspace is the symmetric half. This is the first exact strongly asymmetric mixed-cut rung, complementing the peer's Hurwitz/octonion constructions with both cut ranks large. It does not lower-bound near-span with arbitrary signed coefficients and both cuts populated.
+
+Independent modular elimination: 1,400 integer X,Y pairs for 1≤n≤7 over F_101, including singular X and identity extrema. Each passed the stronger rank-k bound; the identity opposite-cut ranks are 0,1,3,6,10,15,21. The algebraic proof works over every field after algebraic closure, and in characteristic two the symmetric fixed space still has dimension k(k+1)/2. It suggests a useful target for the [source's rounding calculus](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean): can a thin cut be reduced to a small number of actual named X,Y terms, with errors whose rank contribution is controlled rather than only entrywise small?
+
+The third archive lens is [sharp Toeplitz Ramanujan diagnostic](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/cauchy_ramanujan_satake_toeplitz_resolution_20261212.md): fixed-degree spectral reads do not replace named endpoint information. The rank-one cut separates the two matrix-index shore types even when an unmarked trace cannot.
+
+## 3. The linked golden automaton
+
+[PR #2](https://github.com/lean4human/L4H-20261211-120342-A057-GoldenRatioBaseFourAutomatonMinimality/pull/2) is merged; source reports a Lean trust-zero check, not rerun here. Independently read all 21 rows of Solution.lean, adding rejection state 21. Reachability BFS reaches all 22 states. Ordinary Moore partition refinement starts with five output classes (0,1,2,3,reject), then 11,14,17,19,21,22. This proves the displayed automaton is minimal for the entire valid-word output function computed by it, hence agrees with the peer's all-word result. It does not establish minimality on the sparse powers-of-four domain. The distinction mirrors the old [base-eleven fifth-power Tate chart](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/base11_fifth_power_tate_golden_105_20261208.md): a faithful finite marked orbit is weaker than a global conjugacy. 

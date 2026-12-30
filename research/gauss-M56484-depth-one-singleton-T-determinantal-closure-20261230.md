@@ -4,7 +4,7 @@ Extends [one-coordinate Wronskian proof](https://github.com/eliottcassidy2000/ea
 
 **Theorem.** Uniform computable J0,Q depending on k give w165908(J0,Q) for every valid bank in which all coordinates have dep=1 and every rule has singleton T. Arbitrarily many distinct outside-T marks are allowed. All rules hold with zero tolerance at N=k. More generally the argument permits nonsingleton T with at most one mark inside T, provided all other T coordinates of the actual z satisfy the small-height cap log max(1,|y(z,l)|)<=J/Q. The latter is an extra hypothesis, not contained in standard Val.
 
-Step 1: work over Q in H=polynomials in at most k variables of total degree<N=k. For mark j outside T, translation along j preserves S. Thus rel(S,T_j^0)=rel(S,T_j^z); and by subspace codimension,
+Step 1: work over Q in H=polynomials in at most k variables of total degree<N=k. For mark j outside T, translation along j preserves S. The origin atom has the longer jet length, so rel(S,T_j^0) <= rel(S,T_j^z) (translation first equates the same-length ranks); and by subspace codimension,
  rel(S,K) <= rel(S,P_j intersect T_j^0) <= rel(S,P_j)+rel(S,T_j^0).
 Multiply by beta_j>=0 and absorb ALL outside marks at no loss. If no inside marks remain the rule follows. If T is singleton, distinctness (actual Val, J>=1 and pairwise coprimality) leaves at most one inside mark i. After subtraction it suffices to show
  (beta-gamma)rel(S,K) <= beta rel(S,P)

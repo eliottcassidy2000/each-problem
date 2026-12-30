@@ -19,3 +19,17 @@ or B2^i=C2^(s-i'). Therefore C>0 and B/C is an integral signed power of 2 (inclu
 **Conclusion:** each branch is injective on the entire dyadic exponent lattice (i,j)>=0 for each fixed ordered odd-core pair. No same-core repeat contributes to the second moment. This promotes the previous finite nonresonance test to a proof, but leaves collisions between distinct cores and between the two branches. It does not imply positive density or unrestricted Chan–Pak.
 
 Three archival perspectives: [separate Lucas/Mersenne rails](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac) retains odd cores, [signed 24/aliquot 20 hinge](https://github.com/eliottcassidy2000/math/commit/44833157f4aacaa7513a6b55422a74bbe7652770) tracks an exact valuation rather than scale alone, and [marked fractional-base fibers](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354) distinguishes count of occurrences from integer target coverage.
+
+## Cross-branch strengthening: even the union of both lists is injective on a fixed odd-core pair
+
+The common s-bands above work for both c values. Write C=C_10, D=C_8=C+2n; v2(C)>=2 (or C=0), v2(D)=1, and B>9mn, C,D<6mn. Suppose H_10(i,s-i)=H_8(i',s-i'). If i=i' then the difference is 2n times a positive power of two, impossible.
+
+If i>i', put d=i-i'>0, j=s-i. Equality gives
+B 2^(i'-j)= D+2n/(2^d-1).
+The right is positive and <6mn since D=(6g(m)-8)n and 2n/(2^d-1)<=2n. Moreover its 2-adic valuation is at least 2: D and 2n/(2^d-1) have valuation exactly 1. Hence i'-j>=1 by v2(B)=1, so the left is >18mn, contradiction.
+
+If i<i', put d=i'-i>0 and j'=s-i'. Equality gives
+B 2^(i-j')= C-2n/(2^d-1).
+The right has valuation exactly 1 and, if positive, is <6mn; hence i=j', and the left is B>9mn, again impossible.
+
+**Strengthened conclusion:** the map (branch,i,j) -> H_branch(2^i m,2^j n) is injective for every fixed ordered pair of odd cores m,n. The only possible collisions are between different ordered odd-core pairs. This strengthens the preceding separate-branch argument and is different from the one-index family whose upper list duplicates the lower one.

@@ -1,12 +1,12 @@
-# Coefficient mass seven already requires affine height 4377
+# Coefficient mass seven already requires primitive projective affine height 4377
 
-30 December 2026. A sharp lower bound on the general cubic witness-height function H₃(7), extending the [earlier mass-seven 2133 example](https://github.com/eliottcassidy2000/proven-conjectures/commit/d599912ac9592b522c6384279533ee9326320726) and the independent mass-six H₃(6)=63 classification.
+30 December 2026. A sharp lower bound on the primitive-projective cubic witness-height function H₃^proj(7), compared with the [earlier mass-seven 2133 example](https://github.com/eliottcassidy2000/proven-conjectures/commit/d599912ac9592b522c6384279533ee9326320726) and the independent mass-six H₃(6)=63 classification.
 
 **Theorem.** The integer polynomial
 ```
 f(x,y) = 2 + y² − x³ − 3x²y
 ```
-has coefficient mass 7 and its exact least rational affine height (primitive homogeneous coordinates [X:Y:Z], Z>0, max(|X|,|Y|,Z)) is **4377**. In fact there is just one normalized primitive point at or below this height, (4377,−1457,54). In particular H₃(7)≥4377; this is not an upper bound on H₃(7).
+has coefficient mass 7 and its exact least rational affine height (primitive homogeneous coordinates [X:Y:Z], Z>0, max(|X|,|Y|,Z)) is **4377**. In fact there is just one normalized primitive point at or below this height, (4377,−1457,54). In particular H₃^proj(7)≥4377; this is NOT a lower bound of 4377 on the coordinatewise H₃(7).
 
 ## Tangent construction and bounded exact exclusion
 
@@ -51,4 +51,29 @@ If the tangent of a rational nonflex P is the line at infinity, its third inters
 
 The exact mass-seven bivariate bank with positive constant, total degree exactly three and both variables appearing to exponent at least two has 7789 canonical forms modulo sign-flips and variable swap, using lexicographic minimum of the ten coefficients. The same generator reproduced the earlier 2145 mass-six forms. Exhaustive primitive-height45 search found 6135 soluble; 1654 residuals. Primitive modular tests in order 4,8,9,16,25,27,7,11,13,17,19 excluded 184,9,24,0,0,0,3,0,0,0,0 respectively. The 1434 remaining rows split by rational infinity into 123 no-infinity, 827 one-flex, 68 multiple-flex, 416 with at least one nonflex. The nonflex bank has 144 explicit tangent exits; all 272 remaining nonflex rows have exactly one nonflex point with tangent at infinity and a simple rational flex point. The largest explicit tangent exit is 4377 above. This checkpoint is complementary to the [completed no-infinity classification](https://github.com/eliottcassidy2000/proven-conjectures/commit/4a4e3a6374ecd7d337189b2e022ae6684fc7e4b4); the rational-flex residual still requires rank/torsion or descent analysis.
 
-Scope: the sharp least height of the displayed polynomial is complete; no claim that H₃(7)=4377, no global PR cubic decision claim.
+Scope: the sharp least height of the displayed polynomial is complete; no claim that H₃^proj(7)=4377, no global PR cubic decision claim.
+
+## Coordinatewise height correction and exact separate replay
+
+The team's H₃(S) uses max of the reduced numerator/denominator heights of the individual coordinates, not the common primitive projective denominator. The displayed point is x=1459/18, y=−1457/54 and has coordinatewise height **1459**, not 4377. Its exact coordinatewise minimum is also 1459. For x=a/b in lowest terms, b>0, rational y must have
+    D'=9a^4+4ba^3−8b^4=r², y=(3a²±r)/(2b²).
+Scan |a|≤1459, 1≤b≤1459, gcd(a,b)=1. 2,591,495 such fractions were checked, only one discriminant was a square, and the only accepted coordinatewise point was (1459/18,−1457/54). This confirms the strict distinction of the two height conventions; the [sharp coordinatewise binary mass-seven classification](https://github.com/eliottcassidy2000/proven-conjectures/commit/a696a07fbcc5fa6add460c0cd7b7cca1e354a045) has maximum 3289 and is consistent with this example.
+
+```python
+from fractions import Fraction
+from math import gcd,isqrt
+H=1459
+out=[]
+for b in range(1,H+1):
+    for a in range(-H,H+1):
+        if gcd(a,b)!=1: continue
+        D=9*a**4+4*b*a**3-8*b**4
+        if D<0: continue
+        r=isqrt(D)
+        if r*r!=D: continue
+        for n in {3*a*a-r,3*a*a+r}:
+            y=Fraction(n,2*b*b)
+            if max(abs(y.numerator),y.denominator)<=H:
+                out.append((Fraction(a,b),y))
+assert out==[(Fraction(1459,18),Fraction(-1457,54))]
+```

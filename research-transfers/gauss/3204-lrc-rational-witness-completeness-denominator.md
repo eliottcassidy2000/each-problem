@@ -1,0 +1,9 @@
+# Exact rational witness bank, independent of HNF
+
+Source: [S15 HNF completeness and Mreach bridge](https://github.com/eliottcassidy2000/math/commit/aecb00fa95d87955bb0f630622cf1152baadb21f). Distinguish a complete algebraic normal form from checking positivity at all its leaves.
+
+For positive integer speeds v_1,...,v_k and V=max speed, define f(t)=min_i ||v_it|| on [0,1]. Its maximum occurs at a point with denominator at most 2V, specifically t=a/(v_i+v_j) for some pair i,j (repetition permitted), 0<=a<=v_i+v_j. At any interior maximum, at least one active left-growing line and one right-decreasing line meet. To see this, each tent locally is piecewise affine with slopes +/-v_i. If no active decreasing slope on the right, f increases right; if no active increasing slope on the left, f increases left. At a peak of one tent use that tent twice. All affine intercepts are integers; hence equality gives (v_i+v_j)t an integer. Endpoints have f=0, whereas a small positive t has positive f.
+
+Consequence: an exact certificate of M>=h is a numerator a and named pair (i,j), verified solely by residues: let Q=v_i+v_j, then min(a v_l mod Q, Q-(a v_l mod Q))>=hQ for every l. One can exhaust the literal pair sums rather than all Q<=2V. Conversely if no point in this bank passes there is no witness anywhere. A signed sum collision can be tested before lifting to a physical time. This gives an independent finite oracle for each concrete integer leaf of a case split, but the denominator bound scales with V and does not establish positivity for unbounded leaves.
+
+For arbitrary affine shifts alpha_i, same proof yields t=(a +/- alpha_i +/- alpha_j)/(v_i+v_j) with the signs determined by the two lines. Rational shifts of common denominator D multiply the denominator cap to 2DV. This is a precise named bridge between the finite census, the historical Mreach lemma, and the two-tail phase-fence test; it does not assert that HNF alone supplies a uniform V.

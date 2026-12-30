@@ -55,10 +55,11 @@
     "GaussianModel/Foundations/PlanarCrossing/Surface/Fillings.lean",
     "GaussianModel/Foundations/PlanarCrossing/Surface/FillingIncidence.lean",
     "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Circuit/Arithmetic.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Arithmetic.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Logic.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/PropertyCircuits.lean"
   ],
   "priority_next": [
-    "GaussianModel/Foundations/PlanarCrossing/Circuit/Logic.lean",
     "GaussianModel/Foundations/PlanarCrossing/Machines.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Words.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean"
@@ -147,7 +148,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/bb9118a34187909d95bc85ab958df0ea6f1ca946",
       "finding": "Exact exponent aggregation for IsPar.call and Easy.limit, no compiled patch."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Circuit/Logic.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Circuit/PropertyCircuits.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/0af3b618e040a18b2ad4b6aab307e0cb4ade1862",
+      "finding": "Linear joint bit circuits and exact existential range exponent; no compiled patch."
     }
   ],
-  "scope": "28/129497 complete files read; partial scans excluded. No kernel replay."
+  "scope": "30/129497 complete files read; partial scans excluded. No kernel replay."
 }

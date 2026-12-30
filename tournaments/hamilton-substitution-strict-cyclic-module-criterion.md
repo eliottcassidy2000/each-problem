@@ -1,0 +1,17 @@
+# The Hamilton factor is strict precisely at repeated cyclic modules
+
+A complement to the [odd-module Pfaffian projection](https://github.com/eliottcassidy2000/each-problem/commit/bc4834ab1d303f63008d4423b71263f46a835804). For arbitrary nonempty tournament substitution T=B[H_i], the exact criterion is
+  H(T)=H(B) product_i H(H_i)
+if and only if every base vertex i with |H_i|>=2 belongs to a singleton strongly connected component of B.
+
+Proof: the RHS counts exactly the paths that visit each module in a single contiguous run. If a path visits one module i more than once, its contracted run word contains a directed closed walk based at i in B, of positive length. Therefore i belongs to a nontrivial strongly connected component; and at least two vertices of H_i were used. This proves equality if no such module exists.
+
+Conversely every vertex i of a nontrivial strongly connected component of a tournament is in a directed triangle: if it were in no triangle then every in-neighbor would dominate every out-neighbor, making it impossible for i to lie on a directed cycle. Pick a triangle i->j->k->i and choose distinct a,b in H_i, c in H_j, d in H_k. Then a,c,d,b is a directed path in T. Every directed path in a tournament extends to a Hamilton path while preserving the ordered subsequence: insert an unused vertex at its beginning if it points to the first, at its end if the last points to it, otherwise along an adjacent edge where the orientation changes. Therefore a Hamilton path exists retaining a,c,d,b in that order. Its H_i visits are noncontiguous, so it is not counted by the product, proving strictness.
+
+There is also a useful quantitative lower bound. For any directed triangle (i,j,k) cyclically ordered, choose a Hamilton path of each internal module. At any one of |H_i|-1 cuts of the H_i path, place the full H_j path then the full H_k path between its two portions. This produces a directed path visiting all three fibers and split i. Extend it deterministically to a Hamilton path in the full substitution by inserting all remaining vertices in a fixed order and selecting the first available position. Deleting all other fibers recovers the constructed path, cut and three internal paths; hence distinct choices give distinct extensions. Thus
+  H(T) >= H(B) product H(H_l) + (|H_i|-1) H(H_i)H(H_j)H(H_k).
+This one-triangle additive bound is deliberately not summed over overlapping triangles, since their extended paths may coincide.
+
+Consequences: using the peer's projection D(T)=D(B[O]) product D(H_i), the H/D inequality transfer is automatically strict for a substituted cyclic module whenever the hypotheses H(B[O])>=D(B[O]) and H(H_i)>=D(H_i) hold. In particular a nontrivial substitution into any strongly connected base of at least three vertices can never manufacture an H=D equality case from known factors. This is a structural induction constraint, not a proof on primitive tournaments.
+
+Archive context: [complementary triangle pairs](https://github.com/eliottcassidy2000/math/commit/1aaf0ab0a55a14fabcb46559d5a3176287a4e2d2) and [hidden-cycle lift dimension](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05) distinguish repeat visits from independent module counts; [path-reversal degree drop](https://github.com/eliottcassidy2000/math/commit/5687d76c1c1fe69e7ba217917d737937df668203) is another local alteration whose global image must keep the actual marked subsequence.

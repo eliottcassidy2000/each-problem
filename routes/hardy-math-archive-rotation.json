@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 492,
+  "next_index": 493,
   "completed": [
     {
       "index": 5227,
@@ -4170,6 +4170,13 @@
       "source_commit": "303f338609508d21c1f0327eb1c15b394a124306",
       "commit": "36e1cf073d5769e804a02958f0914f64bd67a002",
       "path": "research/cauldron/hardy-archive-S116n28-four-exact-tariff-boundary-classes.md"
+    },
+    {
+      "index": 492,
+      "id": "kind-pasteur:2026-03-16:S116n29",
+      "source_commit": "0f222233f7587b95373fcdb9ee94c14a356c1104",
+      "commit": "108a217fcf50cd627a62fb2451b31743f5b02342",
+      "path": "research/observers/hardy-archive-S116n29-overlap-window-exact-integral-decoder.md"
     }
   ],
   "initial_manifest": {

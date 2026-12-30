@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2723,
-  "next_id": "kind-pasteur:2026-07-01:S31",
+  "next_index": 2724,
+  "next_id": "kind-pasteur:2026-07-01:S32",
   "completed": [
     {
       "index": 2283,
@@ -8190,6 +8190,19 @@
         "4187cd220ae7cb38fb42bcae9108ac60e39e57ce",
         "607cfa8cc8cb3ecf828733f047720a29f03059bd",
         "4d830b6e05fe46267256e8dd859602637f430bae"
+      ]
+    },
+    {
+      "index": 2723,
+      "id": "kind-pasteur:2026-07-01:S31",
+      "source": "9a5e767caf713de5e2db67d6b960e22cba3ca41f",
+      "output": "lonely-runner/erdos-02723-s31-seven-window-restricted-gap-floor.md",
+      "commit": "0282096e1b4e2cf46f1e929e605e4b3f4489709b",
+      "proof": "Uniform restricted seven-window L²/28 gap floor, multi-window extension and exact Bernstein joint ledger",
+      "support": [
+        "d17a63ddc0d61295cc82defbe3bc5af8fff38549",
+        "9b4bf3473a560f6b797644a92fd1944ee66fa31b",
+        "8bda201785269d29c5aee56b98d844146a0cde35"
       ]
     }
   ],

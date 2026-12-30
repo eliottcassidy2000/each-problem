@@ -1,0 +1,21 @@
+# Sharp asymptotic ground-state correction depth for the through-11 backbone (S279 transfer 689)
+
+Source [S279 ground-state theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session279_interval_tightening_20261112/cross/PROOF.md) removes the minimum positive defect delta from every positive defect and keeps R=#{edges with original defect>delta}. Four moments are exact at R<=4, with sharp first failure n=70 for backbone {3,5,7,9,11}. The next question is whether the ground shift changes the asymptotic maximum correction degree, not just the small boundary.
+
+**Theorem.** For this backbone, write R_n for the maximum number of positive residual defects *after* ground extraction over odd partitions of n. Then
+
+    (2/1285)n²−O(n) <= R_n <= (2/1285)n².
+
+In fact no positive-order partition attains equality at nonzero n: the relaxed unique extremizer has no smaller marker defect, and its minimum-positive edges disappear. Yet a single added length25 restores the leading quadratic coefficient. This is a statement about exact termination of the ground-state polynomial, not the degree needed for a unit-width scalar-moment certificate.
+
+Proof of upper bound. The original incompatible edge count is at most f(x)=sum_{a<b} x_a x_b, x_a>=0 and sum a x_a<=n for odd a>=13. For any finite support, enlarge to include shorter lengths; compactness and replacement by cheaper unused lengths show a positive relaxed maximum has initial-segment support (otherwise replace and rescale, strictly improving). Let r be the number of positive multiplicities, a_i=13+2i (i=0..r−1), S=sum a_i=r(r+12), Q=sum a_i². Stationarity gives X−x_i=μa_i, X=sum x_i, μ=(r−1)X/S. Hence positivity of the last entry implies 13>(r−1)(r−2), so r<=5. The value of f/n² is (r−1)/(2[S²−(r−1)Q]); at r=2,3,4,5 respectively 1/780,1/659,3/1928,2/1285. Direct rational comparison selects r=5 uniquely. Its multiplicities are proportional to (33,25,17,9,1) at lengths (13,15,17,19,21), weighted cost1285 and edge count2570. All these lengths mutually nondivide. Thus E<=2n²/1285, so R<=E gives the desired upper bound. Equality would require this exact full-mass profile. But whenever E>0, removal of minimum-positive edges means R<E; if E=0, positive n still gives strict inequality.
+
+For the lower bound take t copies of the optimal profile, append exactly one cycle of length25, and fill any leftover budget with singletons. Their total nontrivial mass is 1285t+25. Among the five core lengths the smallest positive defect is12: edges from13 cost12, and 15--21 has gcd3 and cost12; all other distinct pairs have cost at least12. The marker edge 15--25 has gcd5, defect10. It is now the unique type of minimum positive defect (with 25t edges). Edges from25 to13,17,19,21 have gcd1 and defects12,16,18,20 and so survive. No core edge is removed. Therefore the exact shifted degree for this family is
+
+    R = 2570t² + 60t.
+
+For every sufficiently large n choose t=floor((n−25)/1285), obtaining the asserted lower bound. The single marker changes the common shift for the entire partition; an economical source of degree can be a rare exceptional cycle, not the average local interaction. This also shows the shifted polynomial requires quadratic maximum degree for exact termination, despite substantial finite-order interval tightening.
+
+**Check:** rational stationary values above computed with integer S,Q; literal defect matrix of core lengths and marker confirms all edge counts, e.g. t=1 gives n1310,R2630. For any t, the exact count follows from block multiplicities (no simulated orientations). The small-order sharp boundary n70 is inherited from S279, not rederived. 
+
+General caution: the same marker trick works only if a permitted pair's actual positive defect is strictly below every pair in the bulk optimal support. At cutoff5 this particular mechanism fails (the smallest defect4 already occurs in the bulk). Thus removing the ground state is not automatically asymptotically free for arbitrary backbones; separate weighted forbidden-edge optimization is needed. The present theorem matches the through-11 backbone actually used in the source. It does not bound required residue bits, prove faster A000568 counting, or settle Chan–Pak.

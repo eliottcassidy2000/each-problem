@@ -4408,10 +4408,18 @@
       "output": "chan-pak/shannon-s74-h-fiber-affine-hull-score-parity.md",
       "commit": "87b57e5dbef7458213fef2da35345a7b7c506bd3",
       "proof": "Exact affine hull of every relabel-and-converse-invariant code, score parity trichotomy, eventual distance-one padding; exhaustive n<=6 replay."
+    },
+    {
+      "index": 243,
+      "id": "kind-pasteur:2026-03-14:S75",
+      "output": "chan-pak/shannon-s075-fixed-star-adaptive-triangle-observer.md",
+      "commit": "715560d4d9892478cb08127944cfe8ccf470b253",
+      "proof": "sharp fixed edge-observation explained variance, adaptive three-read optimum; 87539 exact checks",
+      "raw_index": 244
     }
   ],
-  "next_index": 243,
-  "next_id": "kind-pasteur:2026-03-14:S75",
+  "next_index": 244,
+  "next_id": "kind-pasteur:2026-03-14:S76",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4440,6 +4448,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 244,
+  "raw_next_index": 245,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

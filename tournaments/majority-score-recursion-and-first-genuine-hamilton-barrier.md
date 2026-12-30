@@ -43,3 +43,61 @@ Orders 3 and 4 have only global peaks (H=3 and H=5 respectively). Thus the first
 **Replay.** Enumerate masks in ascending order. At each first unseen mask generate every vertex-permutation orbit, mark each member with that representative's index, record its size. Compute H for each representative with endpoint subset DP. Its neighbor class list is exactly the classes of its masks with each edge bit toggled. For every local peak with height h, run BFS within vertices of height >=f for each distinct height f<=h in decreasing order, stopping at the first f at which any height>h is reached. This gives both the sharp minimum loss h−f and the shortest witness at that threshold. The exact JS run had 12,56,456 classes at n=5,6,7. No sampling. The classification is finite; no assertion at n>=8.
 
 The archive's degree drop is separately covered by the all-order even-block Walsh lemma ([previous exact result](https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38)): reversing a selected odd-edge path component cancels its coefficient, whereas even-edge components contribute equal signed terms; an even path of maximum possible length proves degree 2 floor((n−1)/2). This transfer adds dynamics and the first true loss barrier, not that earlier theorem or a Chan–Pak solution.
+
+## Reproducible integer census
+```python
+from itertools import combinations, permutations
+from collections import deque,Counter
+def landscape(n):
+    E=list(combinations(range(n),2)); idx={e:i for i,e in enumerate(E)}
+    maps=[]
+    for p in permutations(range(n)):
+        dest=[]; base=0
+        for i,j in E:
+            u,v=p[i],p[j]; l=idx[tuple(sorted((u,v)))]
+            dest.append(1<<l)
+            if u>v: base|=1<<l
+        maps.append((base,dest))
+    C=[-1]*(1<<len(E));reps=[];sizes=[]
+    for b in range(len(C)):
+        if C[b]>=0:continue
+        i=len(reps);reps.append(b);size=0
+        bits=[l for l in range(len(E)) if b>>l&1]
+        for base,dest in maps:
+            c=base
+            for l in bits:c^=dest[l]
+            if C[c]<0:C[c]=i;size+=1
+        sizes.append(size)
+    def H(b):
+        rows=[0]*n
+        for l,(i,j) in enumerate(E):
+            if b>>l&1:rows[i]|=1<<j
+            else:rows[j]|=1<<i
+        D=[[0]*n for _ in range(1<<n)]
+        for i in range(n):D[1<<i][i]=1
+        for s in range(1,1<<n):
+            for i,v in enumerate(D[s]):
+                if not v:continue
+                a=rows[i]&~s
+                while a:
+                    z=a&-a;a-=z;D[s|z][z.bit_length()-1]+=v
+        return sum(D[-1])
+    h=list(map(H,reps)); A=[{C[b^(1<<l)] for l in range(len(E))} for b in reps]
+    out=Counter()
+    for i,a in enumerate(A):
+        if any(h[j]>h[i] for j in a):continue
+        if h[i]==max(h):out[h[i],None,None]+=sizes[i];continue
+        for f in sorted({v for v in h if v<=h[i]},reverse=True):
+            Q=deque([i]);dist={i:0};target=None
+            while Q:
+                u=Q.popleft()
+                if h[u]>h[i]:target=u;break
+                for v in A[u]:
+                    if h[v]>=f and v not in dist:
+                        dist[v]=dist[u]+1;Q.append(v)
+            if target is not None:
+                out[h[i],h[i]-f,dist[target]]+=sizes[i]
+                break
+    return len(reps),out
+for n in range(3,8):print(n,landscape(n))
+```

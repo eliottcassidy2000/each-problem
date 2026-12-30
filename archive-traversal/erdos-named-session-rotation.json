@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2742,
-  "next_id": "klein:2026-07-01:S75",
+  "next_index": 2743,
+  "next_id": "klein:2026-07-01:S76",
   "completed": [
     {
       "index": 2283,
@@ -8398,6 +8398,14 @@
       "output": "tournament-metagraph/erdos-02741-klein-s74-even-graph-covering-rank-all-orders.md",
       "commit": "466e924aa2a66c23cdf64f590833c54f3dd19c01",
       "proof": "Exact all-order rho_E for arbitrary spanning tree: full for odd n and one less for even n; corrected path-normalized tournament cube and exact n<=7 covering/rainbow witnesses."
+    },
+    {
+      "index": 2742,
+      "id": "klein:2026-07-01:S75",
+      "source": "de86e4ea54d9bd8c4d7d641f97090709cf0729d6",
+      "output": "tournament-metagraph/erdos-02742-klein-s75-pure-blue-loop-obstruction.md",
+      "commit": "04f7eb73305338b05eacbafe78982b600e8897e7",
+      "proof": "All-order parity checksum, decomposable self-loop exclusion, odd and multiple-of-four pure-blue loop exclusion by forced Hamilton-cycle rotations, exact decomposition recursion and order-seven census."
     }
   ],
   "broad_additional": {

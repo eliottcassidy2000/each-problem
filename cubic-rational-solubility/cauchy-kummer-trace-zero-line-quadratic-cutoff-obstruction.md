@@ -31,3 +31,11 @@ Three archive lenses:
 - [LRC decorrelation atom and scale threshold](https://github.com/eliottcassidy2000/math/commit/5f81575390a82651e4e3c42b7895661085e523f3): the cutoff scale itself requires proof; the trace-zero line gives a matching-order lower obstruction to the universal residue bound.
 - [Self-dual polynomial factorization and root product](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2624-from-boxeph-2026-07-20-boxeph-s173-tnc-proved-at-n-.md): preserve the actual root multiplicity condition rather than infer an admissible local root from a global degree. Our obstruction even uses simple binary roots.
 Atlas: [divisor symmetry and unit quotients](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/divisor-symmetry-unit-quotient/README.md), keeping residue-unit cosets separately from valuations. The actual avoidance-denominator and arithmetic seed burdens remain separate.
+
+## Follow-up: the larger smooth projective open also has a quadratic lower barrier
+
+Hardy's [projective proof](https://github.com/eliottcassidy2000/each-problem/commit/d93e0bcee6ff9f36e6dc64ad6e4a8adf7ac8384e) retains simple branch points, reducing the universal upper cutoff to (2d−4)². The simple-root counterexample above is deliberately evaded by that improvement. But squaring the entire binary form gives a squarefree-support, multiplicity-two variant:
+
+F₂(X,Z)=c₂ Z²(X^s−XZ^{s−1})²,   d=2(s+1), q=s²,
+
+with c₂w² noncube. Every nonroot value is still noncube, and every rational root, including infinity, is double. At such a root y=0, both partial derivatives of y³−F₂ in the relevant affine chart vanish. Thus the weighted projective cyclic equation has **no rational smooth point in either chart**. Its normalization does have branch points; this is not a counterexample to local solubility after normalization/alternative lifting. The new example lies at q=(d/2−1)². Therefore the quadratic order of the larger smooth-open degree-only tariff also cannot be removed, although the possible constant gap is substantial. The cusp singularity at a double root is precisely the information the smooth-open construction must discard. This example assumes unrestricted residue coefficient forms; the actual arithmetic parameter family may avoid it.

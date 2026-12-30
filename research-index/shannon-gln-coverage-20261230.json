@@ -45,12 +45,11 @@
     "Results/Clauses/Shtukas/OverIntegers.lean",
     "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean",
     "GaussianModel/Foundations/PlanarCrossing/Compression/Digits.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Compression/FrameSums.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Compression/FrameSums.lean",
     "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Description.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean"
   ],
+  "priority_next": [],
   "lexicographic_cursor": 0,
   "passes": [
     {
@@ -101,6 +100,14 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/85445a6f5784da88bb271744fe8101e9485b02c9",
       "finding": "Pinned count coordinate yields r²-bit alphabet; integer error flag gives extra β factor and exact multiset frame budget."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Description.lean",
+        "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/114fe18045c215124ecc60fc403f91e10eec5242",
+      "finding": "Literal UniversalSystem table threshold 25→24, exact redesigned independent row cutoff h=5; actual ribbon constraint audit."
     }
   ],
   "scope": "15/129497 complete files read in ledger; partial scans not counted. No kernel replay."

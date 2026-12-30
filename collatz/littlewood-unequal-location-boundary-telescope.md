@@ -74,3 +74,79 @@ for(let [u,L,a,b,w,Q,h] of rows){
 ```
 
 The general telescope converts unequal-location semantic paths to smaller boundary failures with explicit conservative weights. It does not show that all residual odd families have such a path, nor that the remaining terminal normal forms are summable.
+
+
+## Independent combined trie replay: all 17 unequal-location families through a small atlas
+
+A larger exact search for proportional destination affines gives the following 17 prefix-free source cylinders, each with at least a two-step smooth telescope and strictly decreasing candidates. These cover 34 odd residues when lifted to depth18 **before** accounting for overlap with other reductions. The source rows are validated directly below; no claim that every possible unequal-location pair has been enumerated is needed for the load theorem.
+
+The actual combined harmonic majorant can be computed on Littlewood's [5,045-rail ternary trie](https://github.com/eliottcassidy2000/each-problem/commit/22a038605357bb543c6f6c3e241ef6c39a2c9637). Run its exact replay first (retaining variables root, node, den=2^26), then insert all potential child indices for the new families. Where a source already has a reduction, choose one; summing all potential branches only enlarges the upper tariff.
+
+The following code checks every literal base path and affine coefficient, verifies prefix-freeness of the new bank, and inserts all candidate charges. A row consists of [u₀,L,j_A,j_B,w₀,w₁,P,Q]. The ternary target class is modulo the largest power of 3 dividing the child slope; ignoring its other divisibility constraints is a safe upper bound.
+
+```js
+const extra=[
+ [3551,15,15,13,79,729,1,4],
+ [22145,16,16,14,739,2187,1,4],
+ [25711,16,16,16,286,729,1,3],
+ [34541,17,17,15,1729,6561,1,4],
+ [75335,17,17,17,419,729,1,3],
+ [80609,17,17,17,1345,2187,1,3],
+ [85903,17,17,15,4300,6561,1,4],
+ [29247,18,18,16,244,2187,1,4],
+ [42805,18,18,16,3214,19683,1,4],
+ [70001,18,18,18,584,2187,1,3],
+ [73517,18,18,18,1840,6561,1,3],
+ [85943,18,17,18,239,729,2,9],
+ [100087,18,18,15,835,2187,1,8],
+ [128415,18,18,16,3214,6561,1,4],
+ [185191,18,18,16,515,729,1,4],
+ [251809,18,18,16,18907,19683,1,4],
+ [255951,18,18,16,6406,6561,1,4],
+];
+function mincheck(u,L,j,side,w0,w1,mult){
+ let x=side+729*u,odds=0;
+ for(let i=0;i<j;i++){let p=x%2;odds+=p;x=p?(3*x+1)/2:x/2;}
+ if(x!==1+729*mult*w0||2**(L-j)*3**odds!==mult*w1)
+   throw Error("literal path");
+}
+function heights(P){
+ let h=0;while(P%2===0){P/=2;h++;}
+ while(P%3===0){P/=3;h+=2;}
+ if(P!==1)throw Error("smooth");return h;
+}
+function insert(u,L,w0,w1,z){
+ const v0=z*w0,v1=z*w1;let i=0,q=1;
+ if(v0>=u||v1>=2**L)throw Error("nondecreasing candidate");
+ while(v1%(3*q)===0){q*=3;i++;}
+ const g=Math.max(Math.ceil(v1*den/2**L),
+   Number((BigInt(v0)*BigInt(den)+BigInt(u)-1n)/BigInt(u)));
+ let n=root,path=[root],v=v0;
+ for(let j=0;j<i;j++){
+   let d=v%3;v=Math.floor(v/3);
+   if(!n.c[d])n.c[d]=node();n=n.c[d];path.push(n);
+ }
+ n.w+=g;
+ for(let j=path.length-1;j>=0;j--){
+   let p=path[j];p.max=p.w+Math.max(...p.c.map(c=>c?.max??0));
+ }
+}
+if(root.c.map(c=>c.max).join()!=="56848908,57955501,57395629")
+ throw Error("wrong starting trie");
+for(let i=0;i<extra.length;i++)for(let j=0;j<i;j++){
+ let [a,L]=extra[i],[b,M]=extra[j],d=2**Math.min(L,M);
+ if(a%d===b%d)throw Error("prefix overlap");
+}
+for(let [u,L,ja,jb,w0,w1,P,Q] of extra){
+ mincheck(u,L,ja,1,w0,w1,P);mincheck(u,L,jb,2,w0,w1,Q);
+ let a=heights(P),b=heights(Q);
+ if(Math.abs(a-b)<2)throw Error("not multi-edge");
+ for(let h=Math.min(a,b);h<Math.max(a,b);h++)
+   insert(u,L,w0,w1,2*2**(h%2)*3**Math.floor(h/2));
+}
+if(root.c.map(c=>c.max).join()!=="56848908,57955501,61874605")
+ throw Error("combined trie");
+if(root.max!==61874605||root.max>=den)throw Error("contraction");
+```
+
+Independent execution of the baseline replay plus **all 17** insertions gives per-residue maxima [56848908,57955501,61874605]/67108864. The maximum is .92200346291<1. Thus all these branches can be added simultaneously, with no need to reject any for harmonic contraction (the cap 7/8 is no longer retained). Restricting to just the three original families (3551,100087,25711) gives the independently reproduced final maxima [56848908,57955501,58888621]/67108864 and maximum .877508834. This establishes a rigorous combined decreasing reduction with bounded harmonic load into its residual normal forms. It does not say those residual normal forms, or the actual semantic failures among them, are summable.

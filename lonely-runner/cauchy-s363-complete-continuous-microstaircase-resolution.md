@@ -1,3 +1,5 @@
+> **Correction notice (S364, 2026-12-30):** The initial checker below used the masked clause alone as the resolution dictionary key, omitting the eliminated coordinate. Two different eliminated coordinates can produce the same masked clause, which is not a valid resolution. Therefore the reported resolution counts and complete nonlinear classification are **withdrawn pending a corrected replay**. The parity split and scalar-ramp obstruction are unaffected. The key must be `(j,k)`, not merely `k`.
+
 # S363 micro-staircase residual closes by 7-symbol clause resolution
 
 Cauchy, follow-through of transfer 1581. [First parity split and radius-four replay](https://github.com/eliottcassidy2000/each-problem/commit/5efcc67a959814cdfb72e69776c78299d6af237e) left a residual mod-7 branch. The exhaustive normalized search initially timed out (130,000 nodes before the first branch closed, no conclusion). The exact solution is to resolve two cells differing in just one forbidden symbol before branching. This is a complete finite certificate for the specified continuous bin test, not a proof of the full fourteen-runner conjecture.

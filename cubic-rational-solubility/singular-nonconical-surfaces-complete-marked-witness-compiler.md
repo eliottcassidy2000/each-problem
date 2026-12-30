@@ -1,0 +1,55 @@
+# PR decision AND marked positive witnesses for geometrically integral nonconical singular cubic surfaces
+
+2026-12-30. Consolidates the seminar's [nonreduced singular-scheme Boolean result](https://github.com/eliottcassidy2000/proven-conjectures/commit/aa060a8a5244586ef791b29a8622c5655e73929d) with the jointly verified [mixed transitive norm theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/f227590042a410e3b3ac7f850ba4afc963919f1c) and the rational/quadratic singular-point projections. This is an independent explicit marked-witness audit of the larger result proposed by Hadamard, Ramanujan, Parmenides and the seminar, not a claim of priority over classical singular-cubic arithmetic.
+
+**Theorem.** Given F homogeneous cubic in four rational variables, geometrically integral, nonconical and geometrically singular, and any nonzero rational linear form L, a primitive-recursive algorithm decides whether F=0 has a rational projective point and, if so, outputs a rational point with L≠0. Equivalently this yields positive witness extraction for any named affine chart of such a surface. Classical correctness; not an IΣ₁ formalization. Cones, reducible surfaces, smooth surfaces, and arbitrary dimensions are separate cases.
+
+All algebraic charts below are fixed-dimensional. Use the already proved bounded Macaulay/trace-radical compiler of the linked Boolean result to recognize the actual reduced support of the gradient scheme and its residue fields; it handles nonreduced points. All field operations, factorization, linear solves and finite enumerations are primitive recursive. For the arithmetic norm subroutine use the linked unconditional PR norm/trace theorem, including its bounded S-unit existence and witness input.
+
+## 1. Elementary singular-support classification
+
+Any two distinct geometric singular points force their joining line to lie in the cubic: the binary restriction has two roots of multiplicity≥2. If three singular points are collinear, every partial (quadratic) vanishes identically along that line, so the entire line is singular.
+
+Four linearly independent singular points become coordinate vertices, and the cubic is Σ_i c_i∏_(j≠i) X_j. Square terms are forbidden by singularity at each vertex. Every c_i≠0, otherwise a variable divides F. This has no singular points except its four axes: on the coordinate torus divide by ∏X_i to see a linear equation in inverse coordinates with nonzero derivatives; one zero coordinate cannot lie on the surface; two zeros give a nonzero partial. Thus at most four isolated singular points, and any four isolated ones are independent (four coplanar, no three collinear, would force six distinct lines into a degree-three plane section).
+
+If the singular locus is infinite, four independent points would contradict the preceding explicit formula. If there were three noncollinear singular points, all other singular points would be in their plane, which meets F in exactly the triangle of joining lines (geometric integrality excludes a plane component). Its singular support consists only of the three vertices. Contradiction. Hence all singular points lie on one line, which is defined over Q by uniqueness. This proves the required classification without a classification black box or a nodality assumption.
+
+A rational singular point can thus be found in the infinite case by intersecting the singular line with one of four coordinate hyperplanes not containing it (bounded gradient-chart computation, yielding a finite reduced point). In the finite case recognize the Galois orbits by factoring the reduced coordinate algebras. If there is an orbit of degree 1 or 2, use Section 2. Otherwise the entire support consists of one orbit of degree 3 or 4.
+
+## 2. Rational/quadratic singular point and the literal marked secant
+
+If P is rational singular, change coordinates to P=(1:0:0:0). Then F=X0 Q(X1,X2,X3)+C(X1,X2,X3), with Q quadratic nonzero: Q=0 would make a cone. For any direction w with Q(w)≠0, the formula
+    (-C(w):Q(w)w)
+is a rational point. This parametrizes the dense open Q≠0 of X, so the product of its chart denominator and L-read is a nonzero polynomial. Evaluate on a grid of size one larger than its degree in each variable, choosing a nonzero value. This gives a bounded marked witness.
+
+If P is quadratic over k'=Q(√D), the same projection is a dominant rational parametrization X over k'. Take its Weil-restriction parameters, written as rational plus √D times rational, and form the output U and conjugate V. On a cubic define the third-intersection vector
+    A=D_V F(U), B=D_U F(V), R=B U−A V.
+Indeed F(λU+μV)=λμ(Aλ+Bμ). If U,V are conjugate, R is anti-invariant, so R/√D is rational. This is a literal polynomial recipe after clearing known denominators.
+
+The third-intersection map is dominant on X×X over an algebraic closure: fix a smooth U in a nonempty open. A is its nonzero tangent linear form evaluated on V; it cannot vanish identically on X. B is the polar quadratic D_U F evaluated on V, nonzero as polynomial because U smooth (derivative along U identically zero would make U a cone vertex). It cannot vanish identically on the integral cubic. For general V both nonzero; U,V and their third point are distinct, and taking the residual point on the same line defines the inverse rational involution from U. Thus a generic R avoids the given L. The two projection parameter banks are independent over the algebraic closure (Weil restriction of a quadratic field splits into its two embeddings). Hence the actual rational polynomial for L(R) is not identically zero. One finite grid in the expanded rational parameters finds it, plus all required nonzero denominators. This yields a rational witness with L≠0 without solving any new global equation.
+
+## 3. Four conjugate singular points: a single trace hyperplane
+
+Let E be the quartic residue field. Normalize each of the four projective singular representatives by the same rational linear form nonzero at all four (a degree-four product grid). They become literally Galois-permuted vectors, independent by Section 1. Express the four conjugate coordinates as embeddings of x∈E in this frame; compare the coefficients to obtain c∈E× with
+    F(x)=N_E(x) Tr_E(c/x)
+on the norm-nonzero locus, up to a nonzero rational scale. The polynomial equality uses the adjugate x^# and has degree 3. Since E is a field, every nonzero rational projective x has nonzero norm. Set w=1/x. The equation is just Tr_E(cw)=0, a rational 3-dimensional subspace. Choose a nonzero w and put x=w^# (same projective point as 1/w). The inverse map identifies the open of the trace hyperplane with the coordinate-torus open of X over a splitting field; both dense because c_i≠0. Thus N_E(w) L(w^#) is a nonzero polynomial of degree≤7 on the trace subspace (L interpreted in the normalized rational frame). A {0,…,7}³ grid supplies the marked point. This case always answers YES and requires only linear algebra and polynomial evaluation.
+
+## 4. Three conjugate singular points: actual norm compiler
+
+Let E be their cubic residue field. Normalize them in the same way; the rational span is a plane, since three collinear isolated singular points are impossible. Choose a rational fourth direction. Over the splitting field, singularity at the three axes forbids every x_i² term without the extra coordinate, and also x_i² t. Thus
+    F=c x1 x2 x3 +t(q1 x2 x3+q2 x3 x1+q3 x1 x2)+t²Σ l_i x_i+d t³
+with c∈Q× because the plane cannot be a surface component. The coefficients q_i,l_i are Galois-permuted. Translate x_i by rational multiples in the E-coordinate frame (q_i/c times t with sign chosen to cancel), to remove all mixed quadratics in x. Divide by c. Then on t=1 the equation is
+    N_E(x)+Tr_E(a x)+b=0.
+Its at-infinity equation is N_E(x)=0, which has no rational projective point because E is a field. The previously checked mixed norm theorem decides this equation and outputs a bounded witness if yes.
+
+For completeness the required **marked** strengthening follows with no new norm search. If a=0,b≠0, an obtained norm solution x0 generates a dominant rational family x0 v³/N_E(v) as v ranges over E×; over the splitting field the torus map has exponent matrix 3I−J of rank 2. If a=b=0 the surface is a cone, excluded. If a≠0, normalize y=ax, u=N(a), v=bN(a). Let r,s be roots of T²+(v/u)T−u. Repeated root r=s gives rational y=r; the gradient vanishes there (r²+u=0), so Section 2 provides the marked parametrization. Distinct roots give the exact identity
+    N(y−r)−(r/s)N(y−s)=(1−r/s)(N(y)+u Tr(y)+v).
+It identifies the chart with the norm equation N(w)=r/s, w=(y−r)/(y−s), over k'=Q(r) of degree≤2. The cubic field remains a field; neither y=s nor w=1 can be a solution. A bounded norm solution w0 gives the dominant rational family w0 z³/N(z), followed by the inverse fractional linear map. If k'=Q, use its own finite grid against L. If quadratic, apply the literal conjugate secant / Weil-parameter grid of Section 2 to this dominant parametrization. The target surface is not a cone and is integral, so the same dominance argument applies. This yields a rational witness off ANY named hyperplane, not just t=0. Conversely if the norm test fails, every rational point would have t≠0 and supply a norm solution, contradiction. The special cases and all degree bounds are explicit.
+
+## 5. Algorithm and scope
+
+The bounded input compiler identifies which support case applies. All branches other than the mixed norm test are finite algebra, dominant rational formulas and nonvanishing grids whose degrees are read from their computed rational-polynomial presentations. The norm test is already a primitive-recursive yes/no AND witness subroutine, not a use of a Hasse principle followed by unbounded enumeration. Homogeneous and affine coordinate changes, normalization, trace/adjugate and coefficient recovery are exact in finite fields over Q (algebraic number fields represented by their defining polynomials). For a YES output, direct evaluation verifies F=0, L≠0. NO is possible only in the degree-three transitive norm branch and is certified by that subroutine.
+
+This is a complete unconditional PR theorem on the stated singular, geometrically integral, nonconical cubic-surface stratum. Recognition of arbitrary cone/reducible cases, elliptic affine chart witnesses, smooth cubic surface heights and all higher-dimensional reductions are outside this statement.
+
+Archive lenses: [elliptic collinearity tangent leave](https://github.com/eliottcassidy2000/math/commit/df7d13aa5bf05d2dbdc747f929b4aeac174899f7) emphasizes distinguishing actual degenerate chords; [PG(2,3) named line repair](https://github.com/eliottcassidy2000/math/commit/4bf9d7524579bf530beb3b0ad41ae8ed969cfc37) motivates using the literal singular joining lines rather than a point count; [finite-field inversion and trace](https://github.com/eliottcassidy2000/math/commit/58292cf77094bf50159fdcd8b93fa6a1f0de158d) gives a different exact inverse-coordinate mechanism whose scope is finite, while the quartic inversion here is a rational trace hyperplane.

@@ -14,7 +14,7 @@ Recall w=1/x, r=w+y, and
 a=(g r³−2r²+b r)/2, b=2w+4r−3gr², z=w(−3y+2w−gw²).
 The normalized missing divisor is w=0. At its generic point put r=s, so
 b=4s−3gs², a0=s²−gs³, c=3gs−2.
-Here s and g are independent rational parameters. L is irreducible over characteristic zero: as a quadratic in a its discriminant is 4(4−3bg)³, nonsquare, and its coefficients are primitive. Since c and s are generic units, specializing b,g along this divisor and moving a transversely is a valid generic local chart; L is a unit times a−a0. This follows either from the cubic's simple-double-root discriminant or differentiating L (at a0, its derivative is 2c³).
+Here s and g are independent rational parameters. L is irreducible over characteristic zero: as a quadratic in a its discriminant is 4(4−3bg)³, nonsquare, and its coefficients are primitive. Since c and s are generic units, specializing b,g along this divisor and moving a transversely is a valid generic local chart; L is a unit times a−a0. This follows either from the cubic's simple-double-root discriminant or differentiating L (at a0, its derivative is −2c³).
 
 Write r=s+δ. Exact formulas:
 a−a0 = (c/2) δ²+(g/2)δ³,

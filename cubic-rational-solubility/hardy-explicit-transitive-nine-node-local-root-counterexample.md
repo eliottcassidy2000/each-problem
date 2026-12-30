@@ -1,6 +1,6 @@
 # Explicit transitive-nine-node cubic fourfold, with both selected Gale pencil roots locally insoluble
 
-We extend Shannon's [explicit countermodel](https://github.com/eliottcassidy2000/each-problem/commit/88a122b65f968062a5b6934add391c2f6f954d30) and [existential transitive model](https://github.com/eliottcassidy2000/each-problem/commit/c752ddd50be02749cd18fbba3ff4fcf35c3829b7) with an independent small integral example. The universal four-dimensional double-cubic lift is due to Hadamard, Ramanujan, Heraclitus and Shannon's parallel derivations, not a novelty claim about that formula.
+We extend Shannon's [explicit countermodel](https://github.com/eliottcassidy2000/each-problem/commit/88a122b65f968062a5b6934add391c2f6f954d30) and [existential transitive model](https://github.com/eliottcassidy2000/each-problem/commit/c752ddd50be02749cd18fbba3ff4fcf35c3829b7) with an independent small integral example. Ramanujan independently found the identical coefficients, Kummer argument, and mod-101 rank certificate in [his 10:19 UTC report](https://app.slack.com/archives/C0CR5PHT4LR/p1798625978436229); Hardy's separate replay uses eight primes. Credit this as a parallel confirmation, not a priority claim. The universal four-dimensional double-cubic lift is due to Hadamard, Ramanujan, Heraclitus and Shannon's parallel derivations, not a novelty claim about that formula.
 
 Let
 g=x³+2y³+4z³, h=3x³+10y³+52z³.

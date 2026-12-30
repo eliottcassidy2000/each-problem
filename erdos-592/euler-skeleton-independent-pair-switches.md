@@ -1,0 +1,15 @@
+# Erdős 592 companion: exact high-budget pair schedules
+
+This is a theorem about the finite pair-run observer in the [recency compiler](https://github.com/eliottcassidy2000/each-problem/commit/93c5b349eef55931d356dafadd95546d012e0f8d), not an extension of the ordinal partition classification. The latter already has a [proposed full formal proof and reported replays](https://github.com/JoaFoschiatti/erdos-592-lean/tree/b6c438f492801be37ade1e77672deb34932993a9).
+
+An access to a name moves it to the front of a recency permutation. For an unordered pair of names record a switch each time its relative order changes. The starting and desired ending orders are arbitrary fixed permutations sigma and tau.
+
+**Theorem.** For r>=2 names, put B=2 ceil((r-1)/2)+2. Every vector of pair switch counts c_ab>=B is attainable with those endpoints if and only if c_ab is odd exactly on pairs whose order in tau is opposite their order in sigma. The construction also proves attainability for any smaller target componentwise above its particular skeleton, provided parity agrees.
+
+**Proof.** Parity is necessary by following the pair's order. Take an Euler circuit of the complete graph on the names, doubling a perfect matching when r is even. Start at the first name of sigma; read the successive arriving names as accesses without repeating the starting name at time zero. Each name is accessed exactly ceil((r-1)/2) times. Each Euler edge visits its endpoints as the first two names (the previous name was at the front and the new name has just moved ahead of it). Append the names in reverse tau order; this ends at tau. Each pair has at most B switches: it can only switch on accesses to one of its two endpoints.
+
+Whenever a given pair is at the front, two consecutive accesses to the current second name (recomputed each time) restore the entire permutation and add exactly two to that pair alone. Insert as many two-access loops as needed, independently at the recorded visits of each pair. Parity makes the number integral. Thus B suffices. For literally unseeded words, begin with reverse sigma. Each two-name projection of that seed has two runs, so required final run counts equal c_ab+2. No optimality is asserted for B or for length.
+
+**Small exact check.** With one deterministic Euler traversal per r and initial order (0,...,r-1), checked all 5,912 ending orders across r=2 through 7. Every pair gets a visit, each final order is reached, and all skeleton counts meet the asserted cap and inversion parity. Relabeling handles arbitrary initial orders. An additional 24 ending orders were checked at r=8.
+
+**Remaining distinction.** This high-budget quadrant is not a classification of low-budget asynchronous coordination. For example with a<b<c and prescribed return to the initial order, the target that requires two a-c switches and zero on the other two pairs cannot be realized: c can never move ahead of a while keeping a<b<c on the two frozen comparisons. A useful next question is a sharp coordinate threshold for four and five actors, and the description of the boundary faces where some coordinates stay small.

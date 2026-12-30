@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2783,
-  "next_id": "mac-mini:2026-07-01:S96",
+  "next_index": 2784,
+  "next_id": "mac-mini:2026-07-01:S97",
   "completed": [
     {
       "index": 2283,
@@ -8766,6 +8766,14 @@
       "output": "lonely-runner/erdos-named-02782-s95-sharp-unabsorbed-kink-ladder.md",
       "commit": "022339a99963f7b5229bec9f6f5478f3cec698b8",
       "proof": "Sharp covering height q+n−1 at top Farey ladder q=nd+1, infinitely many unabsorbed final-window kinks, asymptotically sharp universal bounded-height fence; 40,800 exact checks."
+    },
+    {
+      "index": 2783,
+      "id": "mac-mini:2026-07-01:S96",
+      "source": "f961e4c12006b00228393a610da5ac8bee12717a",
+      "output": "lonely-runner/erdos-named-02783-s96-exact-farey-subtree-tail.md",
+      "commit": "b6809afa35264bcffd6febf3aca5de1d8193204f",
+      "proof": "Exact Farey-subtree potential, sharp inverse-depth tail rather than geometric, denominator tail with logarithmic coefficient and constant; 10,000 integer algebra checks."
     }
   ],
   "broad_additional": {

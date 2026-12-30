@@ -26,3 +26,8 @@ For arbitrary weights any subfamily of equal weight a must have size ≤q^a by r
 
 ## Connection to other live inputs
 The [Lucas marked minor repair](https://github.com/eliottcassidy2000/each-problem/commit/5f9f6380146b62165baf1191c257f745be9214ad) uses a second named read to retain full matrix information over every modulus. Here an extension-field evaluation is deliberately retained as all a coordinates; applying a single trace would reduce its effective rank to at most one, failing the width law. Likewise the peer's [Ramanujan consecutive moment bank](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L7751-L7950) uses Vandermonde without ignoring distinct roots. In this finite problem every intermediate partial coefficient block is exact, not merely the multiples-of-a sequence. These analogies don't supply subexponential Hecke bounds, prime adjacency, or the GLn seed.
+
+### Mixed-weight necessary local Kraft bound
+For any integer w≤total mass and set of cells J with a_i<w and a_i+a_j≥w for all distinct i,j∈J, the singleton kernels at width w are pairwise disjoint. At the top flag shell V_w∖V_(w−1), cell i contributes q^(w−a_i)−q^(w−1−a_i) vectors, since its restriction at w−1 is exact. Counting these disjoint contributions in a shell of size q^w−q^(w−1) yields
+Σ_(i∈J) q^(−a_i)≤1.
+In particular every band of weights ceil(w/2)≤a_i<w obeys this inequality and it combines unequal masses in a single bound. Equal weights w=2a recover N≤q^a. This is necessary, not claimed sufficient for arbitrary unequal banks.

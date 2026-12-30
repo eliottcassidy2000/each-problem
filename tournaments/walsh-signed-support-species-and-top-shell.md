@@ -30,3 +30,34 @@ To see the latter, the two-block product sum is 1/8 Σ_{a odd,3<=a<=n−3} binom
 Exact top-shell counts can independently be checked without summing tournaments: enumerate all path permutations, select unoriented representatives (first vertex<last vertex); in the even case split into ordered odd blocks, divide by the order of the two blocks (or impose increasing minimum vertex), record the sign product. This is a closed combinatorial proof with no numerical extrapolation.
 
 This refines the archived path-reversal degree drop into an exact all-degree signature and relates the sign register to tangent numbers (not merely odd/even cancellation). It does not determine H-spectrum coverage or Chan–Pak.
+
+## Integer top-shell replay
+
+Enumerating permutations and masking the edge set, retaining exactly one instance of each unoriented block support, gives signed coefficient histograms:
+```
+n=3: +2:1, -2:2
+n=4: +2:4, -2:8
+n=5: +2:34, -2:26
+n=6: +2:204, -2:156, +4:50, -4:40
+n=7: +2:1192, -2:1328
+n=8: +2:9536, -2:10624, +4:4816, -4:5264
+```
+```python
+from itertools import permutations
+from collections import Counter
+for n in range(3,9):
+    signs={}
+    for p in permutations(range(n)):
+        for cut in ([0] if n%2 else range(1,n,2)):
+            edges=[];sgn=1
+            for i in range(n-1):
+                if i+1==cut:continue
+                a,b=p[i:i+2]
+                edges.append(tuple(sorted((a,b))))
+                if a>b:sgn=-sgn
+            c=1 if n%2 else (cut>1)+(n-cut>1)
+            key=tuple(sorted(edges));value=sgn*2**c
+            assert signs.get(key,value)==value
+            signs[key]=value
+    print(n,Counter(signs.values()))
+```

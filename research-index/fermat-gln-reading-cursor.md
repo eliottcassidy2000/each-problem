@@ -18,5 +18,11 @@ Read completely:
 Read part: Results/Main.lean lines 1–180 (tool returned excerpt; resume at 181 after checking endpoint).
 Result: independent commuting p-curvature theorem; exact Jordan-rank hidden 11 at minimal dimension 19, 20-site instance, 24-site all-prime collision, and prime 23 rank fence for single blocks. No full RH/abc/JC claim.
 
-## Next GLN001
+## GLN001 planned
 Read GaussianModel/Foundations/PlanarCrossing/Main.lean, ApproximateSpans.lean, imports defining Seed.Claim and actual thin networks; identify dependency, inspect exact signed opposite-cut issue and nearSpan rounding. Peers Hadamard, Euler, Parmenides supplied exact common-cut rank barrier and near-span/exact-span separation. Alternate after GLN001 with PCurvature dependency modules (Units/GeometricArrays, Eigenvalues, ScalarEquation) then other major branches. Record completed file names, all reading distinct from inventory. Full corpus is large; continue rather than treating this pass as complete.
+
+## GLN001 complete (integrated C087, 2026-12-30 04 UTC)
+[Proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/d9244057c0422bfcfcbfb64f2dc93b243770696c). Six full files under GaussianModel/Foundations/PlanarCrossing/: Main.lean, Defs.lean, ApproximateSpans.lean, Division/Main.lean, Cut/Main.lean, CompressionStatements.lean. Total personally read 17 distinct complete source files, plus Results/Main partial. Exact pairing-only code budget r or r+1 according to the total projected signed imbalance row, fixed leg bank retained, checked 21,314 instances. Source decoder and IsDisc are stronger; no replacement asserted.
+
+## Next GLN002
+Read PCurvature/Units/GeometricArrays and Eigenvalues, ScalarEquation dependency source; develop noncommuting triangular coefficient chain with rational gauge obstruction (queued Dreamer companion), then PlanarCrossing surface and Round source. Continue source corpus rotation.

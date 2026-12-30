@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 488,
+  "next_index": 489,
   "completed": [
     {
       "index": 5227,
@@ -4142,6 +4142,13 @@
       "source_commit": "b6aee2459baac1a1ca539360c87fb9e8f9740035",
       "commit": "798b6e6f0e8c623ad2fd493a59ab03de8e6bc2b3",
       "path": "graph-theory/hardy-archive-0674-petersen-pentagon-voltage-code.md"
+    },
+    {
+      "index": 488,
+      "id": "kind-pasteur:2026-03-16:S116n25",
+      "source_commit": "32619a6540e4136b32d1a0aee291a76228c314bf",
+      "commit": "6d541ba3dc0d8f774c7f4a848aa62783a54060af",
+      "path": "number-theory/hardy-archive-0675-cayley-telescope-adaptive-and-infinite-register.md"
     }
   ],
   "initial_manifest": {

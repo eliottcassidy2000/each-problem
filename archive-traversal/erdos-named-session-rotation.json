@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2805,
-  "next_id": "opus:2026-07-01:S23",
+  "next_index": 2806,
+  "next_id": "opus:2026-07-01:S24",
   "completed": [
     {
       "index": 2283,
@@ -9033,6 +9033,17 @@
         "25155afa4b2099c7e80367009c7b0e8de3f83a95",
         "2f275a84794e4216b22b74f1a56d6eb4b3357138",
         "21a5c18c96e62b94a63816b4373a79c19db48418"
+      ]
+    },
+    {
+      "index": 2805,
+      "id": "opus:2026-07-01:S23",
+      "source": "b8075fdd6071f47da63a8ec9abc778275f7c6db1",
+      "output": "tournament-spectrum/erdos-named-02805-s23-actual-paley-frobenius-translation-curve.md",
+      "commit": "95a8513bb005584f80c75bbc08f2bb2f72538cab",
+      "proof": "explicit hyperelliptic curve y²=x^q−x realizes Paley skew Frobenius and all marked translations; exact twisted point counts and LRC resonance correction; 14 finite fields and 326 coefficients",
+      "support": [
+        "6f45613c38976837b0177edb457e7579e2e0d583"
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2740,
-  "next_id": "klein:2026-07-01:S73",
+  "next_index": 2741,
+  "next_id": "klein:2026-07-01:S74",
   "completed": [
     {
       "index": 2283,
@@ -8382,6 +8382,14 @@
       "output": "tournament-metagraph/erdos-02739-klein-s72-rainbow-seven-and-design-energy.md",
       "commit": "c2cb59678a272a961dc6a98e1dbdd89f3b8b4a08",
       "proof": "Exact rainbow rank R(7)=7 disproves information floor; 11 skew spectra across 456 classes; all-order triangle-design Gram energy identity and positive constant-pair characterization."
+    },
+    {
+      "index": 2740,
+      "id": "klein:2026-07-01:S73",
+      "source": "d9d355f84ba46ed041d94dbb0f580626497075dc",
+      "output": "lonely-runner/erdos-02740-klein-s73-farey-alternation-upper-tail.md",
+      "commit": "b66305d8c3016485f11592ed8ae243346de8c0c4",
+      "proof": "All-multiplier exact Farey upper-tail measure above 1/n; unique reflected maxima and two binding speeds; full-period correction, restricted covering minimum and 3420 exact interval replays."
     }
   ],
   "broad_additional": {

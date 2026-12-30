@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 52,
+  "next_chunk": 53,
   "completed": [
     {
       "chunk": 66,
@@ -746,6 +746,15 @@
       ],
       "commit": "9b46cffa12e280f394c047a84296ab096ea81cbe",
       "topic": "normalized powers converge isometrically to the 2-adic logarithm; exact folded-halving translation and sharp first erroneous parity clock"
+    },
+    {
+      "chunk": 52,
+      "lines": [
+        25501,
+        26000
+      ],
+      "commit": "b916e5bdfc613c67441a7b3b3adbde3c7a066d7d",
+      "topic": "all-prime subdivision local reciprocal fruit score classification: exactly binary and ternary seed"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

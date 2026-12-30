@@ -7676,9 +7676,21 @@
     {
       "i": 50,
       "commit": "180344187865a1df76820b322c48431be3bf55a6"
+    },
+    {
+      "i": 51,
+      "commit": "3e7541cd7175fbfd08a0f80a73da660c92702f90"
+    },
+    {
+      "i": 52,
+      "commit": "3e7541cd7175fbfd08a0f80a73da660c92702f90"
+    },
+    {
+      "i": 53,
+      "commit": "3e7541cd7175fbfd08a0f80a73da660c92702f90"
     }
   ],
-  "nextSection": 51,
+  "nextSection": 54,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7753,7 +7765,9 @@
     "PadicHodgeTheory/PeriodRings/KummerFaithfulAction.lean",
     "PadicHodgeTheory/PeriodRings/WittVectorGaussValuation.lean",
     "PadicHodgeTheory/PeriodRings/FrobeniusEigenbasis.lean",
-    "PadicHodgeTheory/PeriodRings/PositiveSlopeSplitting.lean"
+    "PadicHodgeTheory/PeriodRings/PositiveSlopeSplitting.lean",
+    "PadicHodgeTheory/PeriodRings/KummerTower.lean",
+    "PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 415,
+  "next_index": 416,
   "completed": [
     {
       "index": 5227,
@@ -3633,6 +3633,13 @@
       "source_commit": "7acb473cbe8baa84ccf2e1f9317c61a77660b9c8",
       "commit": "eb8d9006d3c53b25db20aa275e2ff1b36a0ed14f",
       "path": "research/spectral-transfer/hardy-transfer601-S90g-integer-cubic-galois-and-paley-clock.md"
+    },
+    {
+      "index": 415,
+      "id": "opus:2026-03-15:S90h",
+      "source_commit": "2e19c792d8369dbbef19c160ae1b5c54cb6424a0",
+      "commit": "bc217c0dc23bd6579183a40bdd85b3af76cfc85b",
+      "path": "research/class-groups/hardy-s90h-cubic-pisot-clock-phase-rank.md"
     }
   ],
   "initial_manifest": {

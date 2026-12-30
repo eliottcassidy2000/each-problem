@@ -55,3 +55,19 @@ has exactly the squareclass of the quadratic sign extension of the marked cubic 
 The norm equation is a concrete necessary arithmetic interface for this pattern and automatically incorporates the three physical half-line determinant rows. A norm having square (or prescribed discriminant) squareclass does not imply that its element is a square in the cubic field, nor does the equation give a rational point on the norm-trace fourfold by itself. No Hasse principle or Mordell–Weil image statement is asserted for this new family. This does not exclude the exactly-two pattern and does not cover the exactly-three pattern. It may be useful for matching the actual V4 kernel of the parent node field against auxiliary quadratic radicals, but that matching is not proven here.
 
 The [one-exceptional parity line theorem](https://github.com/eliottcassidy2000/each-problem/commit/d5b0b00498a06e49f6c28b79879c19c3d1ea58d0) remains a separate positive witness branch. No unrestricted primitive-recursive cubic decision follows.
+
+## 5. Additional physical determinant-squareclass simplification
+
+In the exact normalization above,
+    det(Q1)=B A0/D, det(Q2)=1/D, det(Q3)=B/C,
+so their product is (B/D)² J. Under simultaneous cyclic relabeling B/D is fixed, and under the transposition it is multiplied by J (insert the normalized multiplier transport). The Hilbert90 choice therefore makes u0 B/D an E-scalar. Consequently the product of the three normalized determinants has squareclass κ=J/u0², since
+    ∏ det(Q_j)^norm=(u0 B/D)² κ.
+On the other hand the physical congruence to P1=I and independent multiplier normalization of each Q_i gives
+    ∏ det(Q_j)^norm=N(det q)/θ³,
+where N(det q) is the norm of the determinant of the actual ternary K-valued q matrix. Hence in E*/E*²
+    [θ]=[N(det q)/κ],
+    [β θ]=[β N(det q)/κ].
+The norm-square condition of §3 may thus also be written
+    [ β N(det q) N_K(κ N(t)/t−1) / κ ]
+       = [discriminant sign field].
+The determinants are those of the actual normalized ternary forms, and all changes of E-base coordinates affect the class only by squares. This does not identify N(det q) with a known constant just from ordinary nodes: a five-variable ordinary tangent quadratic is defined up to similarity, and its determinant in odd dimension changes squareclass when the representative is rescaled. Any further determinant relation must use the actual marked determinant-chart normalization, not just a nodal count. Credit: local_langlands' additional physical determinant audit.

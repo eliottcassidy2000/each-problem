@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2719,
-  "next_id": "kind-pasteur:2026-07-01:S27",
+  "next_index": 2720,
+  "next_id": "kind-pasteur:2026-07-01:S28",
   "completed": [
     {
       "index": 2283,
@@ -8138,6 +8138,19 @@
         "26262a50bdf53976393634b462b798e5358ad01f",
         "80e9cdfd133e07cfa7cc82f8c488394b9325bf5f",
         "d292082b9c1e839df84e3db92e4cfcab5cd3506c"
+      ]
+    },
+    {
+      "index": 2719,
+      "id": "kind-pasteur:2026-07-01:S27",
+      "source": "5ba04980206692e2ae9ce2f0504da4f2be46d938",
+      "output": "lonely-runner/erdos-02719-s27-dilated-ten-core-arbitrary-tail.md",
+      "commit": "afd3b9f34566d045084ffe5cf2c9b158bcb57e54",
+      "proof": "arbitrary extra speed and arbitrary dilation after bounded-shape ten-core, plus exact common-phase Farey limit",
+      "support": [
+        "8ad034df1d57e0e985064f9f6518c8b0cd2ab8dc",
+        "c32d36dbb5f2f2622b97ffd7a7716c29af3792bc",
+        "d5709782f66b17c8fe3059d9d580a8ffd1697727"
       ]
     }
   ],

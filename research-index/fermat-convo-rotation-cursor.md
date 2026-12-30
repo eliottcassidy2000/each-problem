@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **24/115**. Next **C088**. Continue C088…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **25/115**. Next **C089**. Continue C089…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -51,3 +51,5 @@
 |C086|[Sharp abelian good-pair saturation and weighted physical repair fence](https://github.com/eliottcassidy2000/each-problem/commit/1fd4d6c5e1302bf13c961f69d653dd2625baaf1b)|
 
 |C087|[Exhaustive Euler quartic certificate classification](https://github.com/eliottcassidy2000/each-problem/commit/2af094aeb6ba7b0a0be4885c24bf9bed5b631668); [GLN001 exact pairing-code companion](https://github.com/eliottcassidy2000/each-problem/commit/d9244057c0422bfcfcbfb64f2dc93b243770696c)|
+
+|C088|[Exact local critical-period Frobenius trace register](https://github.com/eliottcassidy2000/each-problem/commit/af023573f54539140c83373ae13672dc8d260d94)|

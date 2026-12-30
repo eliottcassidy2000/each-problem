@@ -4072,10 +4072,18 @@
       "output": "research/shannon/S508-DRT-triangle-switch-spectral-five-cycle-defect-20261230.md",
       "commit": "981970d0e507a8e2e89b7588c14027ee7fd5591e",
       "proof": "All regular C5 spectral defect; exact DRT disjoint triangle switch cost and cross interaction alphabet; 750 random exact controls."
+    },
+    {
+      "index": 201,
+      "raw_index": 202,
+      "id": "opus:2026-03-12:S60b",
+      "output": "research/shannon/S509-linear-triple-window-cluster-Poisson-20261230.md",
+      "commit": "8552a4e8eb440fbb4f6d22b172a4f2fcfbc03788",
+      "proof": "Exact cluster-contraction factorial moments, Steiner variance, Poisson convergence and uniform exponential moments (3c512fef0da20d4f77867f4d277c0c8c84be91ff)."
     }
   ],
-  "next_index": 201,
-  "next_id": "opus:2026-03-12:S60b",
+  "next_index": 202,
+  "next_id": "opus:2026-03-12:S62",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4104,6 +4112,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 202,
+  "raw_next_index": 203,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

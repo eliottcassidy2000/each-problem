@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **31/115**. Next **C095**. Continue C095…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **32/115**. Next **C096**. Continue C096…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -65,3 +65,5 @@
 |C093|[One-prime weighted Fourier tomography of the full marked Laplacian](https://github.com/eliottcassidy2000/each-problem/commit/40323797475ca7857f2d22da3d7d794392fcfd35)|
 
 |C094|[Named two-option reverse Collatz cylinders and finite-rescue natural density](https://github.com/eliottcassidy2000/each-problem/commit/ea62e250bc225a5010050da6928b755a7fecaf1c); [Sharp exponent-layer polarized repair](https://github.com/eliottcassidy2000/each-problem/commit/44fe7b7efa1d8f2dcbfcca85c34f978b7b714ac2)|
+
+|C095|[Exact marked flip-line doubling obstruction and square-sum 2-opt repair](https://github.com/eliottcassidy2000/each-problem/commit/2f34bdd6591f80217af2ee8b8b791182f1938f9f)|

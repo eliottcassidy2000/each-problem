@@ -22,3 +22,9 @@ For any such ellipse E, points with d dividing a and b have count area(E)/d²+O(
 The error is o(L²) since L²/M=M eps->infinity. Using 1/zeta(2)=6/pi² and sqrt(alpha beta)=125 sqrt(5)/(648 sqrt(3)) yields the formula. No independent residue approximation or random coprimality assumption.
 
 This counts near-maximizers on the unfolded averaged chart only, not the physical multi-runner good set. The result turns the exact two-dimensional defect into an arithmetic volume law and separates an optimizer's parity lane from the full near-optimal population. The critical tiny ellipse L=O(1) is instead the peer's discrete period-ten law.
+
+## Sharp mesoscopic extension: only L tends to infinity
+
+The earlier condition M eps -> infinity is unnecessarily strong. On the near-diagonal ellipses |h|=|b-a|<=C L. Exclude h=0 (no primitive point there at large M; its total lattice count is O(L)). For the remaining points, every common divisor of a,b divides the nonzero integer h, so d<=CL. At each d, subtract the diagonal points from the lattice count at cost O(L/d+1). Mobius inversion now runs only to CL and yields
+    primitive off-diagonal count = area(E)/zeta(2) + O(L log(2+L)).
+The tail of the main sum costs O(L²/L)=O(L). This proves the same asymptotic whenever eps -> 0 and M sqrt(eps) -> infinity, equivalently M² eps -> infinity, including epsilon of order 1/M and far smaller. A relative error bound is O(sqrt(eps)+log(2+L)/L), uniform in the real center M. Moving from the continuous 2/27 to the actual maximum changes the radius-squared by O(1) and so is negligible at every L tending to infinity. The discrete chart for bounded L remains genuinely arithmetical. This sharper truncation uses the physical diagonal difference as divisor budget, not the ambient height.

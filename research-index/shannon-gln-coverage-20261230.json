@@ -57,12 +57,16 @@
     "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean",
     "GaussianModel/Foundations/PlanarCrossing/Circuit/Arithmetic.lean",
     "GaussianModel/Foundations/PlanarCrossing/Circuit/Logic.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Circuit/PropertyCircuits.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/PropertyCircuits.lean",
     "GaussianModel/Foundations/PlanarCrossing/Machines.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Words.lean",
-    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean"
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean",
+    "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Packing/State.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -156,7 +160,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/0af3b618e040a18b2ad4b6aab307e0cb4ade1862",
       "finding": "Linear joint bit circuits and exact existential range exponent; no compiled patch."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Machines.lean",
+        "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Words.lean",
+        "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/8fd08b6a97729455eff066c0d3f8ba26bdabf73f",
+      "finding": "Exact rectangular mixed-radix port carrier and adjacent canonical-set comparison; no compiled patch."
     }
   ],
-  "scope": "30/129497 complete files read; partial scans excluded. No kernel replay."
+  "scope": "34/129497 complete files read; partial scans excluded. No kernel replay."
 }

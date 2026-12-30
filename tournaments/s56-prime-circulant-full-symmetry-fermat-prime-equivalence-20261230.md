@@ -25,14 +25,14 @@ For p≡3 mod4 there is exactly one such class, Paley (the two sets of quadratic
 
 Examples: p7 has one class with h=3 and one h=1; p11 one h=5 and three h=1; p13 one h=3 and five h=1; p19 one h=9, one h=3 and 28 h=1. The p19 count of 30 is independently the signed-shift orbit count in [the S58 Held–Karp replay](https://github.com/eliottcassidy2000/each-problem/commit/d8452718f7ecbba557f972b86f90d277d5060033).
 
-A genuine Fermat connection now follows:
+The inherited [THM-4644 Fermat/Wieferich circulant rigidity theorem](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/01-canon/theorems/THM-4644-fermat-primes-rigid-circulant-tournaments-wieferich-orbit-explosion.md) (with Akin's original multiplier invariant-set theorem) is thus recovered, not claimed anew. The extra output here is the *exact stabilizer-size distribution*, full signed normalizer, and its orbit quotient:
     p is an odd Fermat prime
     iff EVERY prime-order circulant tournament on p vertices has Aut=C_p
     iff every multiplier orbit on named connection sets has size p−1.
 Indeed triviality for all S means m=1 by the invariant-set formula, so p−1=2^s. Primality then forces s a power of two (factor 2^(uv)+1 for odd v>1). Conversely a Fermat prime has no odd nontrivial multiplier subgroup. The exact number of classes at a Fermat prime is 2^((p−1)/2)/(p−1). This is a rigorous equivalence of the user's tournament symmetry and Fermat-prime themes, not a proof there are exactly five Fermat primes. At p=3,5,17,257,65537 it applies as stated.
 
 ## Marked Hamilton-path divisibility, keeping anti-symmetry honest
-Automorphisms act freely on complete directed Hamilton paths (fixing the ordered list fixes every vertex). Hence p h divides H(T). The order-two anti-automorphism acts on paths only after reversing their list. In the signed affine group C_p⋊(±H) only identity automorphism or reversing involutions can fix paths; if a reversing map fixes a path, its square fixes the ordered sequence and is therefore identity. Thus if F is the number of paths fixed by one reflection (all p reflections conjugate by translations), the number of full signed-symmetry orbits on paths is
+As in the historical THM-4747 recalled in [the Fermat/Monster Hamilton count atlas](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/fermat_monster_hamiltonian_counts_prime_classes_20261102/README.md), automorphisms act freely on complete directed Hamilton paths (fixing the ordered list fixes every vertex). Hence p h divides H(T). The order-two anti-automorphism acts on paths only after reversing their list. In the signed affine group C_p⋊(±H) only identity automorphism or reversing involutions can fix paths; if a reversing map fixes a path, its square fixes the ordered sequence and is therefore identity. Thus if F is the number of paths fixed by one reflection (all p reflections conjugate by translations), the number of full signed-symmetry orbits on paths is
     (H(T)+p F)/(2 p h).
 This supplies an exact orbit and divisibility register with F named separately. Ordinary automorphism orbit count is H/(p h); it is not the dihedral order 2p quotient written in the archive. No proposed Hamilton-count lower bound is implied by this formula.
 

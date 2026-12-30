@@ -1,0 +1,28 @@
+# Three-state wall automata with total-order events realize exactly every labelled DAG (S582)
+
+Source [S582/HYP-2109](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L57148-L57156) and its [actual automaton code](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/tournament_three_state_automaton_s582.py) give local states L,M,R: M on input a side becomes that side; a side on identical input stays; opposite side input becomes M; M input resets to M. Here we impose a much stronger shared-input constraint: at every global time step all pair symbols must come from one strict total order of the same vertices (no local independent controls and no input M). The terminal label M means no arc yet; L/R records its directed arc. Initialize all cells M.
+
+**Theorem.** The global reachable ternary states are *exactly* all labelled directed acyclic graphs (DAGs, with at most one arc per unordered pair). Every DAG G with e arcs is constructively reachable in at most 2e global total-order events. Consequently, after resolving every terminal M using a fixed tie-order, **every labelled tournament** is reachable, even though each individual input event is transitive and every recorded side-to-side change passes through a literal M.
+
+Necessity is immediate: after any total-order input P, every non-M output arc agrees with P, because if its previous state disagreed it instead becomes M. Thus the terminal nonmiddle graph is a subgraph of the last total order.
+
+Sufficiency uses a two-event local editing gadget with an acyclic order constraint. Fix a topological order of the desired DAG G. Process its target arcs in decreasing distance between their endpoints in that topological order (ties arbitrary). Suppose the already attained graph H consists exactly of processed arcs, all other pairs M, and the target next arc is u→v of distance d. There can be no H-directed path u→v: all edges on a path of length≥2 have strictly smaller topological distance than d and are still unprocessed. There can be no path v→u because H⊂G acyclic. Thus u,v are incomparable in the reverse of H's transitive closure.
+
+Choose a total order P which reverses every existing H arc and places u immediately before v. Such a linear extension exists: in the reverse-H partial order, the union of predecessors of u and v is a downset containing neither, so order that downset first, then u,v consecutively, then complete the remaining poset. Let Q be the reverse order P^op with just the adjacent pair u,v interchanged. Then Q reverses every pair comparison of P except u,v itself, which it leaves oriented u→v. Apply P and then Q to every cell.
+
+- On each existing H edge, P is opposite, changing its state to M, and Q restores the original side.
+- On every untouched pair other than u,v, M becomes its P side, then Q's opposite resets it to M.
+- On u,v, M becomes the wanted side and remains that side on the identical second comparison.
+
+So the two globally transitive events add exactly one arc while preserving all previous processed arcs and all other middle states. Induction proves the claimed 2e bound.
+
+For any target tournament T and fixed tie-order, choose G to consist solely of T arcs opposite to the tie-order; all these arcs point backwards in the same linear order, so G is acyclic. After constructing G, the middle cells are oriented by the tie-order, giving exactly T. In particular even a directed triangle can emerge in the projection without any cyclic individual event or cyclic recorded nonmiddle state. Pair-state transitivity at the wall does not imply transitivity of its binary shadow.
+
+**Exact counting.** The reachable ternary global state count D_n is the labelled DAG count, not 3^{binom(n,2)}. Inclusion-exclusion on vertices that are sources gives
+    D_0=1,
+    D_n=sum_{k=1}^n (−1)^{k+1} binom(n,k) 2^{k(n−k)} D_{n−k}.
+For a specified source subset of size k, there are no arcs internal to it, outward arcs to the other n−k vertices are independent, and the remaining DAG is arbitrary; every DAG has at least one source. The first values n=1,2,3,4 are 1,3,25,543. Direct global state BFS (all strict total orders at each step) reproduced 3,25,543 at n=2,3,4 and all 2,8,64 binary projections. The theorem proves this for all n and gives an explicit construction, not extrapolation.
+
+The reachable middle-state count therefore has a precise physical constraint even before the binary projection. An independently updated local product would instead reach every one of 3^{binom(n,2)} states. Conversely a global total-order schedule is powerful enough to realize all binary tournaments. This is an exact obstruction to any proposed no-closed-middle inference relying only on local transitive event orders; a further numerical or arithmetic owner restriction would be necessary for Lonely Runner or Collatz.
+
+Connections: [S582 three-state wall automaton](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L57148-L57156), [S578 canonical score walk](https://github.com/eliottcassidy2000/proven-conjectures/commit/79e95b61951f8d2aa6ad0f18710bd08ef03469e7), [peer fixed-score capacity](https://github.com/eliottcassidy2000/each-problem/commit/fd574f0227e14942fb98b3ea3bf4b035bd0da609). The two-event editing gadget is a genuine global-order analog of independent named arc switches, but does not guarantee fixed tournament scores or physical arithmetic time realization. Local M is a necessary memory state, not a proof of global convergence.

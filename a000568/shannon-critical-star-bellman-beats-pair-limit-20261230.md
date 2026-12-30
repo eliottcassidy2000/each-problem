@@ -1,0 +1,25 @@
+# Critical-window Bellman recursion: partial candidates beat the repeated pair limit
+
+Responds to [Lagrange's pair-limit family](https://github.com/eliottcassidy2000/each-problem/commit/c4bf0d0e765a58e783f385d422fea147804b41b1). At any fixed reserved horizon h after the initial nonadaptive stars, the full asymptotic adaptive problem has just two integer state variables. We count untouched candidate triples u and partially verified candidate triples p (one member already queried, and two internal arcs opposite). The candidates are disjoint with probability 1-o(1) under both hypotheses. If candidate verification succeeds, the limiting event is singular under planted and has null probability o(1). Work with the negative-part TV identity under null; these singular events contribute no negative mass.
+
+A surviving untouched candidate has common likelihood factor, and each partial candidate half of it. With h steps remaining the final negative-part payoff at h=0 is
+    V_0(u,p)=(1-(u+p/2)/λ)_+.
+At each step any candidate not chosen survives with independent probability 1/4, since its new bits must all agree (for partial candidates, match the known bit of their selected vertex). Multiplying likelihood weight by four preserves the relative 1/2 weight for partials. The chosen candidate has one of three behaviors:
+- G: choose no candidate; both populations independently thin by 1/4.
+- T: choose an untouched candidate; remove it from u and add one partial with probability 1/2, independently of thinning the others.
+- V: choose a member of a partial candidate; remove that partial from negative mass by verifying it (null verification event exponentially rare); others thin as usual.
+These are all actions including choices among already rejected candidate vertices (a G action). Fresh arc variables for different untouched or partial candidate groups are disjoint; comparisons to earlier selected members merely supply known signs. The policy's transcript supplies no further likelihood-relevant parameter. Therefore exact Bellman recursion for arbitrary fixed h is
+    V_h(u,p)=max{
+      E V_(h-1)(Bin(u,1/4),Bin(p,1/4)),
+      E V_(h-1)(Bin(u-1,1/4),Bin(p,1/4)+Ber(1/2)), if u>0,
+      E V_(h-1)(Bin(u,1/4),Bin(p-1,1/4)), if p>0
+    }.
+The binomials and Bernoulli within a row are mutually independent. Initial u∼Pois(4^h λ), p=0. Hence optimal limiting TV for h adaptive reserve stars is exactly E V_h(u,0). This proves optimality for each fixed reserve horizon, not for horizons growing with N.
+
+## Strict four-star improvement
+At λ=1, h=4, u=3, p=0, exact rational Bellman value is 262103/262144. Two predetermined verification pairs give 262080/262144 (a deficit 23/262144). This is not floating-point evidence: use integer recursion scaled by 2·64^h, since total candidates ≤3 and every transition probability denominator divides 64. Terminal integer 2V_0=max(0,2−2u−p). For a thinning of u,p multiply each term by binom(u,i)3^(u−i)binom(p,j)3^(p−j), scale by 64/4^(u+p); for T sum the two partial-child states instead of one and use 64/(2·4^(u+p)) after first reducing u by one. Exact h=4 numerator 33549184 over 33554432, while fixed pair result 4095/4096. At h=3,u=2,p=1, the optimal T numerator is 522688 over 524288, compared with immediate V 522240/524288. So partial verification may optimally be *deferred* while targeting a fresh untouched candidate.
+
+## Strict improvement over even the iterated pair limit
+At λ=1, for arbitrarily large k≥3 reserve 2k stars, run k−2 verification pairs first, then substitute optimal four-star policy. The gain is nonnegative in every terminal state and ≥23/262144 if surviving count before the last four stars is 3. That event has uniform positive probability over k≥3: just before the final preceding pair, after k−3 pairs, the unpruned thinning process has Pois(4096) count and can be coupled to dominate the pair process with expected discrepancy ≤1/15 (each prior removed item is thinned by at least 1/16; sum the series). Therefore actual count lies in [4,8192] with probability bounded away from zero uniformly. Conditional on that count c, the next pair gives Bin(c−1,1/16), and the minimum probability of value 3 over this finite positive range is strictly positive. Thus the optimized reservation policy improves the pair value by an absolute strictly positive constant independent of k. Taking k→∞ proves the supremum over finite adaptive reserves is strictly above the iterated pair-limit value. Quantitative constant from this minorization is tiny; sharper actual values can be computed from finite recursion. No claim the complete adaptive-window supremum is attained or coincides with a growing-horizon policy.
+
+Three archive lenses: [joint-time Poisson thinning](https://github.com/eliottcassidy2000/math/commit/a941bed6e2b1a03c628bd205e8c64bbc892df219), [adaptive verification with errors/erasures](https://github.com/eliottcassidy2000/math/commit/68ff72e5fb3fc9da77b5aef65c8ce52a831af1a3), [exact feedback regret](https://github.com/eliottcassidy2000/math/commit/5790ff0e55e60ade295cf0fcc72d76b76b38a96a). No Hamilton spectrum or arbitrary adaptive raw-arc result.

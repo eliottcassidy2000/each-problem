@@ -4320,10 +4320,18 @@
       "output": "chan-pak/shannon-s064-sharp-all-order-two-three-defect.md",
       "commit": "76a5c7d5301efcc780af54fd268433ca020c0199",
       "proof": "Sharp all-order I(2)I(3)-I(6) defect, exact first independent-pair threshold via pack subsets."
+    },
+    {
+      "index": 232,
+      "raw_index": 233,
+      "id": "kind-pasteur:2026-03-14:S65",
+      "output": "chan-pak/shannon-s065-low-hamilton-count-all-order-founder-census.md",
+      "commit": "5e32f4b90224157ad5fdde64ae9cf496c6798332",
+      "proof": "Elementary strong-subgraph extension and exact H<=21 all-order SCC census, capped direct replay through 9; corrects false coverage inference."
     }
   ],
-  "next_index": 232,
-  "next_id": "kind-pasteur:2026-03-14:S65",
+  "next_index": 233,
+  "next_id": "kind-pasteur:2026-03-14:S66",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4352,6 +4360,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 233,
+  "raw_next_index": 234,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

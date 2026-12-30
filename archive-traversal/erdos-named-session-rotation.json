@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2804,
-  "next_id": "opus:2026-07-01:S22b",
+  "next_index": 2805,
+  "next_id": "opus:2026-07-01:S23",
   "completed": [
     {
       "index": 2283,
@@ -9020,6 +9020,19 @@
         "1e23fbf9e44c1fdd52dcb397265eff9f322d8743",
         "0643a1ff8dbc62a31834b694db318db9aaa12e4a",
         "d75decc61a780dc5e26000d6da953051ee5c23ab"
+      ]
+    },
+    {
+      "index": 2804,
+      "id": "opus:2026-07-01:S22b",
+      "source": "bba807b286f312f41f7bcc878233b58b81ab55ca",
+      "output": "langlands-program/erdos-named-02804-s22b-joint-pfaffian-orientation-sharp-mark-budget.md",
+      "commit": "1c454fc488569edf4e3c49173df1de26765e05ba",
+      "proof": "free action does not obstruct invariant SOS; sharp joint SO(2r) orientation detection with floor(log2(r+1)) actual marks, complete binary bank, 70508 checks",
+      "support": [
+        "25155afa4b2099c7e80367009c7b0e8de3f83a95",
+        "2f275a84794e4216b22b74f1a56d6eb4b3357138",
+        "21a5c18c96e62b94a63816b4373a79c19db48418"
       ]
     }
   ],

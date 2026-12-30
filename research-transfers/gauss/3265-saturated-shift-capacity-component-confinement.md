@@ -1,0 +1,9 @@
+# S33: finite per-base confinement whenever the translated cover saturates capacity
+
+Archive https://github.com/eliottcassidy2000/math/commit/fd902d639b0cc43bb9fb01847075f9a67bc7e535 (S33 switch obstruction and finite per-U check). The preceding closed danger argument gives a broader saturated-capacity case.
+
+Take notation of transfer3263 with g_i, q_i. Suppose 2h q_i is NOT integer for every tightener, and sum_i g_i ceil(2h q_i)=m. For every t in R, each closed danger interval meets at most g_i ceil(2h q_i) shifted sites (noninteger length in grid units), so the cover of all m sites must attain each capacity exactly, and the sets of covered labels must be pairwise disjoint. For each fixed shift j, define A_ij={t in R: ||w_i(t+j/m)||<=h}. These are relatively closed, pairwise disjoint, and cover R. Thus on each connected interval C of R every shift label has a constant owner i. Every tightener has positive capacity and must own at least one label throughout C, so all speeds obey w_i<=2h/length(C). If some 2h q_i is integer, the generic bound still holds, but a closed boundary could add extra sites; we do not claim connected ownership across that boundary. The m=2,h=1/14,k=2 case is covered without exceptions.
+
+A useful corollary for m odd prime <7 at h=1/14: k<m impossible (3263); k=m, if it covered every shift, would require every tightener <=1/(7 ell) using the longest component of R. This is a genuine finite constraint even when several tighteners can coordinate. Still no uniform all-U bound.
+
+Physical relation to the compact-induction draft's local support: the obstruction uses relatively closed disjoint named supports ON the relevant open R, not a scalar count of possible types. Finite per-base bounds do not establish termination of arbitrary refinement.

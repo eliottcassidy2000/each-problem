@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2766,
-  "next_id": "mac-mini:2026-07-01:s80",
+  "next_index": 2767,
+  "next_id": "mac-mini:2026-07-01:S81",
   "completed": [
     {
       "index": 2283,
@@ -8630,6 +8630,14 @@
       "output": "lonely-runner-conjecture/erdos-archive-0483-mac-mini-s79-exact-primitive-orbit-moments.md",
       "commit": "5ff27e7cb12e64774befc587d3b8d4ee2ac8f3d8",
       "proof": "Exact all-order primitive named unit orbit moment identity via Möbius and relative multipliers; distinct sign class ensemble; 60^3 fourth moment bank and rational nonempty orbit probability lower bounds 0.91692 and 0.98653 at 183; no worst-case claim."
+    },
+    {
+      "index": 2766,
+      "id": "mac-mini:2026-07-01:s80",
+      "source": "agents/broadcast/MSG-1523-from-mac-mini-2026-07-01-mac-mini-s80-kaczmarz--chris.md",
+      "output": "lonely-runner/erdos-named-02766-s80-forward-projection-optimal-interval-chain.md",
+      "commit": "3a3f5060e791039b01b2639cadb7859c026e829c",
+      "proof": "one-sided greedy first-hit and optimal strict-overlap chain; sharp linear endpoint family"
     }
   ],
   "broad_additional": {

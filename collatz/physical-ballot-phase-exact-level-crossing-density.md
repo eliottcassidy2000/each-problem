@@ -23,3 +23,7 @@ For 1≤p<3/2,
 by Minkowski and f_s=O((s+1)^(-3/2)). The factor 1/(λ y) is bounded on the range. In addition, every positive integer moment is now the pure jump ledger:
     E F^m = (1/(λ m)) Σ_s [(F_s^-)^m−(F_s^+)^m], m≥1.
 For m=1 this recovers the earlier mean K(1−a) exp(S)/λ from Σ f_s=exp(S). For m=0 normalization is Σ_s ln(F_s^-/F_s^+)=λ. The exact count limit therefore has a continuous distribution whose density retains the *number of downward value crossings*, rather than just its Fourier average. It concerns moving finite positive starts and does not imply an infinite integer trajectory or an ordinary Collatz proof.
+
+## The support is a full interval
+
+Let m=ess inf F and M=ess sup F. For a finite prefix F_B, every level strictly between its one-sided extrema is crossed upward (between jumps, where the function increases), and periodically must be crossed downward by at least one jump. Thus the finite multiplicity function is at least 1 a.e. between those extrema. The finite multiplicities converge to the infinite multiplicity in L¹: for each fixed s their interval endpoints converge, and the remaining interval lengths are summably bounded uniformly by K(1−a)f_s. Uniform convergence of F_B gives convergence of extrema. Hence Σ 1_(J_s)≥1 a.e. on (m,M), zero outside [m,M]. In particular the support is the whole closed interval [m,M] and ρ(y)≥1/(λ M) a.e. in its interior. Dense jumps do not create gaps in the limiting value distribution. This uses periodicity and the common upward growth law rather than an unjustified continuity assumption on F.

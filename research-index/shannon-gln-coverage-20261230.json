@@ -118,10 +118,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/BitCounts.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/CutBound.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Defs.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/FirstExpansion.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/FirstExpansion.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/HalfAxisCut.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 16,
+  "lexicographic_cursor": 17,
   "passes": [
     {
       "full_files": [
@@ -437,8 +438,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/2a58dcb4f8147df91b2b272290cea862fbd4cc8e",
       "finding": "Exact named first jet decodes independent normalized pair-state factor assignments, even repeated factors; full source read, no kernel replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/HalfAxisCut.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/7fe98869de9b445099b604ed680390e4aa6129d3",
+      "finding": "Exact activity slack 2(N−a)w, hot/cold gain interval and literal x+7/4 coefficient; complete source read, no kernel replay."
     }
   ],
-  "scope": "91/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 91
+  "scope": "92/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 92
 }

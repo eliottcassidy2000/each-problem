@@ -7472,8 +7472,21 @@
       "first": "theorem arthurForm : ArthurParameters.ArthurRamanujanSplitReductive ∧ SectionsAndComplements.Close.SplitReductiveGroups.Result ∧ ∀ (ι : Type) [Fintype"
     }
   ],
-  "sectionCoverage": [],
-  "nextSection": 0,
+  "sectionCoverage": [
+    {
+      "i": 0,
+      "commit": "475d8aad63b3bb77c494ac0fe16a6d636d2fd74d"
+    },
+    {
+      "i": 1,
+      "commit": "475d8aad63b3bb77c494ac0fe16a6d636d2fd74d"
+    },
+    {
+      "i": 2,
+      "commit": "475d8aad63b3bb77c494ac0fe16a6d636d2fd74d"
+    }
+  ],
+  "nextSection": 3,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7484,12 +7497,17 @@
     "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
     "GaussianModel/Foundations/Theta/Main.lean",
     "GaussianModel/Foundations/Cube/Main.lean",
-    "GaussianModel/Foundations/CostComplexityMeasures/Main.lean"
+    "GaussianModel/Foundations/CostComplexityMeasures/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",
     "comparator.json lines 1–30",
-    "Challenge.lean indexed all lines; selected definitions read, not all sections understood"
+    "Challenge.lean indexed all lines; selected definitions read, not all sections understood",
+    "Functoriality/SmallRank/Statements/SymplecticTransfer/Defs.lean lines 1–230",
+    "Functoriality/SmallRank/LFunctions/LocalFactors/Statement.lean first 10000 characters",
+    "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters"
   ],
   "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument.lean",
   "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."

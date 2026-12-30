@@ -4040,10 +4040,18 @@
       "output": "research/shannon/S504-regular-seven-cycle-disjoint-overlap-trace-20261230.md",
       "commit": "52346db3a34e657f04a86f3841fe93c7c7143b3d",
       "proof": "All regular tournaments: exact seventh trace and triangle/quadrangle disjoint overlap identity; 62 circulant checks."
+    },
+    {
+      "index": 197,
+      "raw_index": 198,
+      "id": "opus:2026-03-12:S56",
+      "output": "research/shannon/S505-circulant-affine-reflection-Hamilton-orbits-20261230.md",
+      "commit": "a9544297f2b469330cb7544a4ab77262735135c0",
+      "proof": "All odd circulants affine anti-reflection orbit formula; exact 62-board centered fixed-path checks and circulant maxima through 15."
     }
   ],
-  "next_index": 197,
-  "next_id": "opus:2026-03-12:S56",
+  "next_index": 198,
+  "next_id": "opus:2026-03-12:S57",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4072,6 +4080,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 198,
+  "raw_next_index": 199,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

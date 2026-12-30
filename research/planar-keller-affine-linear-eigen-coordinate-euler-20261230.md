@@ -1,0 +1,11 @@
+# Planar Keller criterion for a nonzero affine-linear derivation
+
+Combine the semisimple proof https://github.com/eliottcassidy2000/each-problem/commit/d3a6f8122ade71790be3c078c730e3ad16ccb3f8 with the remaining normal forms. Over C, if any component P of a planar Keller pair is an eigenpolynomial of any nonzero affine-linear derivation, the pair is invertible.
+
+If the affine vector field has a fixed point, translate that point to the origin. The diagonalizable case is the linked proof. A nonsemisimple linear field in dimension two has form λ(x∂_x+y∂_y)+x∂_y. Write P=Σ P_d by total degree. The nilpotent operator x∂_y acts nilpotently on each degree piece, hence (x∂_y+(λd−ω)I)P_d=0 forces λd=ω or P_d=0. For λ≠0 the nonzero gradient at the fixed point forces a single degree d=1. For λ=0, eigenvalue is zero and P∈C[x]; the constant Jacobian forces its derivative constant.
+
+If there is no fixed point, affine canonical forms are ∂_x, ∂_x+λy∂_y with λ≠0, and y∂_x+∂_y. To verify completeness, for invertible linear part there would be a fixed point. A singular diagonalizable nonzero linear part has a zero eigendirection with nonzero translation, rescalable to ∂_x; translate away the other constant. A nonzero nilpotent linear part has Jordan form y∂_x, and no fixed point means nonzero constant in the ∂_y direction; translate x/y and rescale to y∂_x+∂_y. Zero linear part gives a nonzero translation.
+
+For ∂_x+λy∂_y, an eigenpolynomial Σ p_j(x)y^j obeys p'_j=(ω−λj)p_j. Polynomial coefficients are zero unless ω=λj, in which case constant, leaving a single monomial y^j. The Keller condition forces j=1. The pure translation has only zero-eigenvalue polynomial eigenfunctions, since degree decreases under differentiation; they are polynomials in the transverse coordinate. The last affine form is polynomially straightened by u=x−y²/2,v=y, a constant-Jacobian change giving D=∂_v. Again P=f(u). The determinant forces f' a nonzero constant. In every case P is a polynomial coordinate. In its coordinate chart the Keller companion is λv+g(u), hence invertible.
+
+This independently checks the normal forms in Hadamard's shared Slack update 1798594296.774059. It rules out the affine-linear eigen-coordinate sector in full, not arbitrary nonlinear derivations or the unrestricted planar Jacobian conjecture.

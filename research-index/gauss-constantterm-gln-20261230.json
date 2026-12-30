@@ -7784,9 +7784,21 @@
     {
       "i": 77,
       "commit": "b71d0d3c2a654e4d6a9b75a2b51a03bdfffd30e8"
+    },
+    {
+      "i": 78,
+      "commit": "25f7beefee69a04cad2ca1631f2916f2946b2446"
+    },
+    {
+      "i": 79,
+      "commit": "25f7beefee69a04cad2ca1631f2916f2946b2446"
+    },
+    {
+      "i": 80,
+      "commit": "25f7beefee69a04cad2ca1631f2916f2946b2446"
     }
   ],
-  "nextSection": 78,
+  "nextSection": 81,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7898,7 +7910,10 @@
     "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/Defs.lean",
     "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/LocalParameters.lean",
     "Functoriality/SmallRank/Statements/SymmetricPowerDeduction/LocalParameters.lean",
-    "Functoriality/SmallRank/Statements/SymplecticTransfer/GeneralLinearDefs.lean"
+    "Functoriality/SmallRank/Statements/SymplecticTransfer/GeneralLinearDefs.lean",
+    "Functoriality/SmallRank/LocalFields/WeilGroup/Main.lean",
+    "Functoriality/SmallRank/ClassFieldTheory/ArtinMap/LocalNorm.lean",
+    "Functoriality/SmallRank/ClassFieldTheory/ArtinMap/TraceNormFormulas.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

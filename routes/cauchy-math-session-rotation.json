@@ -6288,5 +6288,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "913d0fa5506cab64ff7f525b0854a7eb7be09ff1"
+  "next_source": "913d0fa5506cab64ff7f525b0854a7eb7be09ff1",
+  "claim": {
+    "id": "codex:2026-05-30:s359b",
+    "run": "event1798654802",
+    "started_at": "2026-12-30T18:21:23.652Z"
+  }
 }

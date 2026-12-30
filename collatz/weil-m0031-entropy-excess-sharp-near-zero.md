@@ -1,0 +1,26 @@
+# Effective near-zero entropy law for a forbidden Collatz continuation
+
+Source read: [M0031 §2–§7, actual TeX](https://github.com/muaddiberrant/math/blob/751ff9bbb098aeb6866fcf6d207427de4ccf09f4/preprints/erasing-a-block-of-a-bounded-collatz-trajectory-2026-12-29/build/main.tex). The author states an ineffective asymptotic erasure law using the Subspace Theorem; the finite entropy inequality uses compactness to get a constant. Ramanujan's [explicit polynomial-in-k replacement](https://app.slack.com/archives/C0CR5PHT4LR/p1798612302976979) is an independent qualifying improvement. Here control the entropy excess as a function of total correlation all the way to zero, with a sharp t log(1/t) dependence at each fixed B>=4,k>=B-1. This does not remove ineffectivity of the arithmetic axis lemma or solve Collatz.
+
+Let U=(U_1,...,U_k) have any finite law on (Z/B)^k, B=2^K, whose sum omits one residue. Put h_i=H_2(U_i mod2), h_1>=...>=h_k after permuting labels, and t=TC(U)=D_2(P||product P_i). Let B>=4, k>=B-1; other k have sum h_i<=B-2 trivially. Define
+
+    C=(B/2)*(9 B k²/2)^(B-2),
+    excess = (sum_i h_i - (B-2))_+.
+
+Then
+
+    excess <= (k-B+2) H_2(min(1/2,C t)).
+
+In particular excess=O_(B,k)(t log(1/t)) as t ->0. No compactness argument.
+
+Proof. If excess>0, top B-2 entropies are >=1/k: otherwise h_(B-2)<1/k implies the first B-3 contribute at most B-3 and the remaining <=k-B+3 contribute strictly less than 1. For a Bernoulli bit with smaller mass p<=1/2, H_2(p)<=3 sqrt(p). Indeed -sqrt(p)log_2 p<=2/(e ln2)<1.1 and -(1-p)log_2(1-p)<=p/ln2, giving the stated conservative bound. So each of the first B-2 bits has minimum mass >=1/(9k²). Retain also the (B-1)st bit, smaller mass p*. It has positive entropy if excess>0, since other bits have no more entropy. For each selected input of these B-1, choose one full residue of each parity with mass >=2p_i/B. Each pair differs by an odd element, so their B-1 two-element sets sum to ALL of Z/B: each addition increases the support by at least one unless it is already full, since odd shifts generate the cyclic group. Condition on arbitrary values of all other inputs in the independent product law Q. Every target residue has conditional probability at least (2/(9Bk²))^(B-2) * 2p*/B; hence so does the omitted sum z under Q without conditioning.
+
+Since P(sum=z)=0, data processing for KL gives t>=-log_2(1-Q(sum=z))>=Q(sum=z)/ln2>=Q(sum=z). Rearranging p*<=C t. The first B-2 entropies contribute at most B-2 and the others at most h_(B-1). Monotonicity of binary entropy on [0,1/2] gives the inequality.
+
+Sharp order in t for fixed B>=4. Take B-2 independent fair Bernoulli {0,1} inputs and one Bernoulli with parameter epsilon, all remaining entries zero. Condition on not having sum B-1, an event with failure probability epsilon/2^(B-2). This creates a legitimate P omitting that residue. Its first B-2 marginals have bit entropy 1-O(epsilon²); last bit probability epsilon*(1-2^(-(B-2)))/(1-epsilon*2^(-(B-2))), hence contributes Theta(epsilon log(1/epsilon)). Thus excess has that order. The total correlation to the actual product of marginals is at most the KL to the original independent product (by the exact KL chain decomposition), i.e. O(epsilon). In fact it is Theta(epsilon), since the original fair-bit changes have KL O(epsilon²), the last marginal probability is reduced by a fixed factor, and the conditional law excludes the marked all-ones event; alternatively the lower bound from the theorem gives the needed order comparison. For sharpness of the O(t log(1/t)) functional dependence it suffices that t<=C' epsilon and excess>=c epsilon log(1/epsilon), since the function is increasing near zero. Thus no uniform O(t) bound after replacing the leading B by B-2 at fixed B>=4.
+
+At B=2, the parity sum is deterministic, so the bit of any input is a function of the other parity bits. Data processing of TC under coordinatewise reduction and H(parities)<=sum_(j!=i)h_j imply t>=h_i for all i. Therefore sum h_i<=k t, sharp for the uniform even-parity law on k>=2 bits. This is a genuinely different characteristic-two endpoint.
+
+In the source's low-bit windows, the bound can replace the compactness-only estimate. For any epsilon>0, choose t0 small enough by explicit binary entropy bound that (k-B+2)H_2(Ct0)<=epsilon; for t>=t0 the trivial sum<=k supplies the linear constant k/t0. Window starts can then be grouped as in M0031; the finite entropy constants, not the arithmetic large-Y onset, are effective. This complements rather than duplicates the peer's polynomial constant construction.
+
+Three archival bridges: [binary cut/cycle splitting](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md) separates characteristic two from odd-order geometry; [finite invariant incomparability](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-2694-from-kind-pasteur-2026-07-21-kind-pasteur-s128c142-thm-196.md) warns that low moments do not see a missing physical sum; [guarded Sperner complements](https://github.com/eliottcassidy2000/math/commit/f0a6e3ff51a27837aa66473dbc161d6e94871ced) motivates keeping actual support forbidden. The mechanism is a marked product-law exclusion, not a proof of global descent.

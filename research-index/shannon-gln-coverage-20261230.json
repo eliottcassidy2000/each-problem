@@ -99,13 +99,12 @@
     "GaussianModel/Foundations/Graphs/Heights/Relations.lean",
     "GaussianModel/Foundations/Graphs/Heights/PruningInduction.lean",
     "GaussianModel/Foundations/Slopes/TensorSlopes02.lean",
-    "GaussianModel/Foundations/Sheaves/MonoidAction.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/Sheaves/MonoidAction.lean",
     "GaussianModel/Foundations/Slopes/SubquotientSlopes.lean",
     "GaussianModel/Foundations/Slopes/TensorSlopes.lean",
     "GaussianModel/Foundations/Sheaves/ExactTensor.lean"
   ],
+  "priority_next": [],
   "lexicographic_cursor": 0,
   "passes": [
     {
@@ -343,8 +342,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/938477b26e8ee7a40eab60eb63ab5dd44a5f393c",
       "finding": "Integrated normalized h0 excess equals half centered convolution-factor variance; exact neutrality slope-law converse and sup bounds. Complete modules, no Lean build."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/Slopes/SubquotientSlopes.lean",
+        "GaussianModel/Foundations/Slopes/TensorSlopes.lean",
+        "GaussianModel/Foundations/Sheaves/ExactTensor.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/2f90866cfe859f0a82ebac015a54a39a5561737e",
+      "finding": "Exact Ferrers rank/meet/join lattice embedding, sharp mn fixed corner-bit necessity, named L-quotient transport under degree/admissibility conditions."
     }
   ],
-  "scope": "72/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 72
+  "scope": "75/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 75
 }

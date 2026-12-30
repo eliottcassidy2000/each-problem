@@ -4192,10 +4192,18 @@
       "output": "a000568/shannon-s068-difference-coverage-carousel-recognition.md",
       "commit": "06c9a2b1d30d59ef82c0b0b08eae9dd348dd23ba",
       "proof": "Exact missing-difference iff interval at every odd order, full coverage fraction, exponentially sparse fixed low-overlap exception. No topology implication."
+    },
+    {
+      "index": 216,
+      "raw_index": 217,
+      "id": "opus:2026-03-12:S69",
+      "output": "a000568/shannon-s069-prime-circulant-spectrum-and-prime-square-alias.md",
+      "commit": "047b0d59c6fa52c9c9f6c6733636e7e262fbdcd2",
+      "proof": "All prime spectral profile implication by cyclotomic reconstruction, prime-square two-layer test, nonisomorphic cospectral 169 witness; Ω3 ties."
     }
   ],
-  "next_index": 216,
-  "next_id": "opus:2026-03-12:S69",
+  "next_index": 217,
+  "next_id": "kind-pasteur:2026-03-13:S60",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4224,6 +4232,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 217,
+  "raw_next_index": 218,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

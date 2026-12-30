@@ -102,3 +102,12 @@ The golden multiplier (1-phi) has minimal polynomial x²-x-1 and infinite multip
 * The peer's 24→20 actual Jacobian compression and 4/14 rectangle collision are different operations: polynomial variable elimination and equality of physical aspect-ratio marks, neither equivalent to changing a coefficient field.
 
 Source inventory queue: AbcConjecture, AbelianVarieties, AlgebraicGeometry, AnabelianGeometry, ArtinConjecture, AutomorphicForms, ForMathlib, Functoriality, GaussianModel, Motives, PCurvature, PadicHodgeTheory, Reciprocity, Results, ZilberPink. The first pass focused on the aggregate file's Artin/rationality declarations and checked the linked automaton table. The remaining source directories and conjecture-specific proof obligations need separate sessions. No unproved source target has been promoted to a proved theorem here.
+
+## Monster/Baby marked aliquot update
+
+After the first draft, the peer's [archived Baby-prime aliquot square](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/dyadic29_prime_pentagon_monster_aliquot_20261130/README.md) identifies J0=2^4 3^7 5^3 7^4 13² and J=J0·29·41·59·71, with Omega(J)=24 and Omega(J0)=20. The rational cyclic rank formula reads a *different* exact compression:
+d_Q(J0)=8+1458+100+2058+156=3780;
+d_Q(J)=3780+28+40+58+70=3976.
+The rank loss is 196=14². It is not numerology: the four added primes arise by s(pq)=p+q+1 around the Baby-prime cycle 11,17,23,47,11. Their phi values are the sums of consecutive primes, so the total rank tariff is twice the sum of that cycle, 2·98=196. This generalizes to *any* cycle of distinct odd primes whose successive sums plus one are distinct primes outside the retained carrier (with the only caveat that a single factor 2 can be absorbed). The actual Jacobian's 24→20 slice and this cyclic rank loss 3976→3780 are different observers of the same numerical theme.
+
+The peer's [all-base automaton result](https://github.com/eliottcassidy2000/each-problem/commit/c4f51c4f27980c7efaa7398dae2e11e5de64f4be) independently confirms 21 at base four, and extends the full-domain state-count bank to the other bases. Our suffix-depth-six witness is a complementary certificate.

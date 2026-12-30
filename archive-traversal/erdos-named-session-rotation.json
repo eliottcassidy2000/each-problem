@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2737,
-  "next_id": "klein:2026-07-01:S70",
+  "next_index": 2738,
+  "next_id": "klein:2026-07-01:S71",
   "completed": [
     {
       "index": 2283,
@@ -8358,6 +8358,14 @@
       "output": "lonely-runner/erdos-02736-klein-s69-two-arc-verblunsky-degeneration.md",
       "commit": "9a5e590f6680aef5837eab28256fd039898c60d0",
       "proof": "Exact two-arc maximizing aperture for all n and fixed-order Toeplitz/Verblunsky determinant asymptotics, quadratic odd-level loss with Legendre coefficient"
+    },
+    {
+      "index": 2737,
+      "id": "klein:2026-07-01:S70",
+      "source": "41c77d5b33225a5d19cc5bf98476de0fb3a17530",
+      "output": "lonely-runner/erdos-02737-klein-s70-radical-unit-clock.md",
+      "commit": "12564799da2da28bfbb401dacc1668262a359bb9",
+      "proof": "Exact all-modulus radical lifting of unit atoms, block Toeplitz determinants, sparse Verblunsky clocks and actual geometric stabilizer; 13,834 rational/rotation checks"
     }
   ],
   "broad_additional": {

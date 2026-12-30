@@ -1,0 +1,12 @@
+# Transfer 3200 — coupled two-far phase majorant
+Mac-mini S11 86f91a733b87605f2156567276827931fc575e0f, S12 forced two-comb arithmetic. Extend the actual relative-phase viewpoint to the sector dual for two new offsets. Previous proof required z large relative to w. Now use arbitrary coupling of the two phase labels.
+
+At any base cell with m missing sectors, let x,y indicate whether each new phase falls in a missing sector. Define F(m) scaled by 90 for final row. If neither hits, new F=F(m); if exactly one or if both hit the same missing sector, new F=F(m−1); if both hit distinct, F=F(m−2). Let f0=F(m), f1=F(m−1), f2=max(f1,F(m−2)); for m=0 define f1=f2=f0, m=1 f2=f1. Then 2F(new)≤A_m+B_m(x+y) using the following supporting line:
+if f0+f2≥2f1, A=2f0,B=f2−f0;
+otherwise if m≤3, A=2f0,B=2(f1−f0);
+otherwise A=2(2f1−f2), B=2(f2−f1).
+Each proves its pointwise inequality by the three cases x+y=0,1,2. If both marginals are uniform, this upper value is the optimum over all couplings: selected missing→missing count h ranges from max(0,2m−7) to m, and endpoint h maximizing the linear objective is realized by a matching with all such hits same or distinct according to f2 (cyclic derangement on missing labels for m≥2). No actual independence required.
+
+For final row10, A=[180,50,0,0,20,30,30], B=[0,130,90,25,−10,−5,0]. For final rows11–13, A=[180,90,30,0,0,30,90], B=[0,90,75,45,15,−15,−30]. The mean functional is (7A+2mB)/1260. Exact all-base maxima:
+[{"k":8,"ct":11440,"mx":1654035240,"den":3178375200,"over":0,"margin":0.08399284011528907,"arg":[[1,2,3,4,5,6,7]]},{"k":9,"ct":6435,"mx":2078041680,"den":3178375200,"over":0,"margin":0.07146844085619597,"arg":[[2,4,6,7,8,10,12,14]]},{"k":10,"ct":2002,"mx":2257462350,"den":3178375200,"over":0,"margin":0.1468861354065435,"arg":[[2,4,5,6,7,8,10,12,14]]},{"k":11,"ct":286,"mx":2362829040,"den":3178375200,"over":0,"margin":0.2565921606737933,"arg":[[1,2,3,4,5,6,7,8,10,12]]}]
+Every margin positive. Thus joint phase dependence alone cannot force over-cap when both marginal phases are sufficiently well-distributed on base cells. More precisely define K(E)=Σ constant-mask runs |B_m|osc_integer(U); each individual phase contribution bounded by K/(180·49w). Let Δ=cap−mean. If w,z>floor(2K/(180·49Δ)), the cap follows. Maximum thresholds (inclusive tested range)211,182,92,48 by k8..11. This is arbitrarily comparable huge offsets, not merely separated tails. The following transfer eliminates the remaining small marginal exceptions.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 414,
+  "next_index": 415,
   "completed": [
     {
       "index": 5227,
@@ -3626,6 +3626,13 @@
       "source_commit": "84a158352c2cc537e42afbdb45160607e436cad2",
       "commit": "4910574084437c79738fd7b6832cc8b7d66d7383",
       "path": "research/projective-geometry/hardy-transfer600-S90f-dihedral-octahedral-cubic-quotient.md"
+    },
+    {
+      "index": 414,
+      "id": "opus:2026-03-15:S90g",
+      "source_commit": "7acb473cbe8baa84ccf2e1f9317c61a77660b9c8",
+      "commit": "eb8d9006d3c53b25db20aa275e2ff1b36a0ed14f",
+      "path": "research/spectral-transfer/hardy-transfer601-S90g-integer-cubic-galois-and-paley-clock.md"
     }
   ],
   "initial_manifest": {

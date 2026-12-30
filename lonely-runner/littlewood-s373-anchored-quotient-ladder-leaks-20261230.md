@@ -3,13 +3,9 @@
 Source: [S373 disproof hunt](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/lonely-runner-fourteen-disproof-hunt-s373.md), [chronological record](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59879-L59887). This is an exact structural limitation of its best near-miss family, not a general Lonely Runner proof.
 
 Let n=2m, m>=3, r=m-1. Take n-1 speeds {1} union {mk: 1<=k<n, k!=r}. Put x={mt}. For each reduced fraction a/r, 1<=a<r, and sign s=+1 or -1, define J=J(a,s) as the largest integer <=n-1 with aJ=-s mod r. Then all positive-length safe chambers on the x circle are exactly
-[
-x=a/r+s h,qquad rac1{2nr}le hlerac{n-r}{nrJ}.
-]
+`x = a/r + s h, 1/(2nr) <= h <= (n-r)/(nrJ).`
 Include also the finitely many unit fractions k/n (gcd(k,n)=1), if not already endpoints. These are all the safe x. Each chamber lifts to exactly m-1 safe time chambers since the anchor requires t in [1/n,1-1/n]. Therefore there are 2(m-1)phi(r) positive-length chambers, and the total safe mass is
-[
-rac{m-1}{m}sum_{a,s}rac{2(n-r)-J(a,s)}{2nrJ(a,s)}.
-]
+`(m-1)/m * sum_(a,s) (2(n-r)-J(a,s))/(2nrJ(a,s)).`
 The largest safe interval is the largest summand before multiplication by (m-1)/m, divided by m. Equivalently use the smallest J among all unit residue classes in [r+2,2r+1]. Every chamber is nonempty, because J<=2r+1<2(n-r)=2r+4. Thus this entire family cannot be a disproof. If r is even, no endpoint coincides with a unit fraction k/n (for equality at the outer boundary would require J=r+2, an even nonunit), so the exact number of exposed boundary witnesses is (m-1)(4phi(r)+phi(n)). For odd r there can be coincident unit endpoints; do not double-count them.
 
 Proof. If all differences ||kx||, 1<=k<n, are at least 1/n, the n points 0,x,...,(n-1)x have all circular gaps at least 1/n. Equality of their sum forces the regular n-gon and x a unit fraction k/n. Otherwise only the omitted difference r violates the bound; write rx=a+s rh with 0<=h<1/(nr). If gcd(a,r)>1, the proper divisor denominator of a/r also violates the bound, contradicting safety (including a=0 or r). Thus a/r is reduced. The listed speed 2r makes 2rh>=1/n; no wrap occurs because 2rh<2/n. For any nonzero residue of ka mod r, the displacement kh is less than 1/r. In the direction s=+1, residues other than r-1 cannot reach within 1/n of the next integer, and their distance from the lower integer is >=1/r. Only residue r-1 imposes kh<=1/r-1/n. The sign minus is reflection. The tightest condition is at J; J ranges from r+2 to 2r+1. Consequently the upper bound is <=1/(nr), and the two conditions are sufficient. The only nonzero multiple-of-r speed present is 2r. Distinct chambers cannot overlap, since the rational centers have separation 1/r and the two sign intervals have a strict gap. On scaling to t=(j+x)/m, precisely one of the m indices is excluded by the anchor for every x !=1/2. The chambers do not meet 1/2, including r=2. This proves the count, mass and width. No unrestricted statement follows.

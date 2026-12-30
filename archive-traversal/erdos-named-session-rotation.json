@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2754,
-  "next_id": "klein:2026-07-01:S87",
+  "next_index": 2755,
+  "next_id": "klein:2026-07-01:S88",
   "completed": [
     {
       "index": 2283,
@@ -8494,6 +8494,14 @@
       "output": "tournament-metagraph/erdos-archive-0471-klein-s86-square-product-cover-integral-homology.md",
       "commit": "b8cb6fdbd0fbf271107185d68ed2704adcb3bdc0",
       "proof": "Product-cover fiber-group theorem H1=Z^(a+b)⊕Schur multiplier H2(H); exact all-characteristic Betti 14,50,7; fiber-cycle filling retains H_ab; radius vs zero time-measure distinction."
+    },
+    {
+      "index": 2754,
+      "id": "klein:2026-07-01:S87",
+      "source": "3c8823c0e08baf9f2a1609bb84fb106d9e863bbf",
+      "output": "lonely-runner-conjecture/erdos-archive-0472-klein-s87-half-farey-cusp-splitting.md",
+      "commit": "1abe25045c5ab1a3249080a27b4e3bce1461a947",
+      "proof": "Exact AP/GW profile difference on second Farey layer: two q=5 half-layer contacts at 2/(2n+1), absent iff 5|(n−2); 231 exact comparison replays."
     }
   ],
   "broad_additional": {

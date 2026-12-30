@@ -18,8 +18,6 @@ In particular dim π_α(K)≤n−2 for every α. Choose a basis of r row functio
 
 This bounds the possible kernel dimension without requiring an MRD code or any special choice of protected columns.
 
-A sharper bound uses the fact that for *each* nonzero core every matrix must have rank r, not merely a nonzero row. Fix one core coset A+K of full-rank r×n matrices. A rank-revealing affine matrix-space theorem over F3 bounds its dimension at most rn−r(r+1)/2 (a rectangular version of the maximal affine space of nonsingular matrices), when applicable; we do not invoke this as a proved input here. The elementary quotient bound above is enough for comparison.
-
 The earlier named-basis construction protects r columns, using field multiplication of z(w), and leaves n−r generic columns free. Its kernel dimension r(n−r) gives the previous total order 3^[r(3a−r−4)+a−2]. For r=2 it reaches the elementary bound r(n−2) **exactly**. Therefore the original construction is optimal for r=2 among all linear quadratic profile codes with a protected zero triple, free affine terms and the guarantee that every nonzero core coset has full rank. This is not optimality for arbitrary norm-gate subgroups; it uses a deliberately stronger sufficient rank condition.
 
 ## A genuine non-coordinate optimal r=2 code

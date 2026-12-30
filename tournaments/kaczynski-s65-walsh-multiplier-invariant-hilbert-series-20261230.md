@@ -1,0 +1,19 @@
+# S65 transfer: exact Walsh invariant Hilbert series
+
+Source [opus S65](https://github.com/eliottcassidy2000/math/commit/09b4031f367f1691e2a7ef321fed903351ec61f1). Correct additive-energy numerator is pE(D)−m⁴ (not (p−1)⁴), with m=(p−1)/2 and nontrivial adjacency mass m(m+1). The causal inference IPR→Hamilton maxima is not proved. The Walsh character identity for two cube points is true but does not itself control signs. We instead count all independent multiplier-invariant reads at every degree.
+
+For prime p=2m+1, encode skew halfsets by signs x_i, i=1,…,m. The cyclic multiplier group G=F_p* acts as signed permutations of the coordinate cube. On homogeneous Walsh level r (multilinear squarefree products of r distinct signs), let b_r be the dimension of its fixed subspace. Then exactly
+
+   Σ b_r t^r = [Σ_{d|2m, d odd} φ(d)(1+t^d)^(m/d)
+                  + Σ_{d|2m, d even} φ(d)(1−t^(d/2))^(2m/d)]/(2m).
+
+Proof: an element of order d acts on the antipodal pairs in cycles of uniform length d for d odd, d/2 for d even, since cyclic F_p* has a unique involution −1. The product of signs around a coordinate cycle is +1 in the first case, −1 in the second. A monomial fixed as a support picks whole cycles, with trace equal to product of the corresponding signs; therefore the trace generating function is exactly the indicated product, not a determinant of a permutation matrix on the original sites. Average traces over G, using φ(d) elements of order d. This is coefficientwise integral by the Reynolds projector. Odd degrees vanish by −1. The sum at t=1 is the full orbit count of S63, as invariant functions are constant on each orbit.
+
+In particular b_2=floor((m−1)/2). Top degree m always vanishes: if m odd it is odd, and if m even the Gauss product character of a nonsquare is −1. (For primitive multiplier there is one negative signed cycle.) At p≡3 mod4 the degree m−1 fixed space is exactly one-dimensional: multiplying by ∏x_i identifies it with the Legendre-character subspace of degree one. The signed action of the multiplicative group on the m chords is induced from the sign representation on {±1}; each character restricting to −1 occurs once. The Legendre character restricts to −1 precisely when p≡3 mod4. The explicit near-top invariant is (∏x_i) Σ_i χ(i)x_i, which is invariant by multiplicativity of the Legendre symbol and Gauss product character. Thus any multiplier-invariant Hamilton count has a degree-(m−1) term proportional to this single polynomial; the scalar can still be zero or either sign and must be computed/proved.
+
+Direct signed support-orbit enumeration agrees for every p≤31:
+[[3,[1,0]],[5,[1,0,0]],[7,[1,0,1,0]],[11,[1,0,2,0,1,0]],[13,[1,0,2,0,3,0,0]],[17,[1,0,3,0,9,0,3,0,0]],[19,[1,0,4,0,14,0,10,0,1,0]],[23,[1,0,5,0,30,0,42,0,15,0,1,0]],[29,[1,0,6,0,73,0,212,0,217,0,70,0,7,0,0]],[31,[1,0,7,0,91,0,335,0,429,0,201,0,31,0,1,0]]]
+
+Methods: group acts on supports with signs; each orbit supplies one fixed vector iff every stabilizer element has sign +. This is an independent replay of coefficients, not a numerical approximation.
+
+Three archive lenses: [transpose collisions](https://github.com/eliottcassidy2000/math/commit/2f275a84794e4216b22b74f1a56d6eb4b3357138) motivate preserving whole orbit instead of scalar collision; [rigid-stratum Narayana counts](https://github.com/eliottcassidy2000/math/commit/2d6d6de533058930de152794bca33c92ce012de7) distinguish exact grammar from unrestricted extrapolation; [principal self-converse paths](https://github.com/eliottcassidy2000/math/commit/1f59048a8255dcf3cd1959aeb40ff839cc37979c) show why an invariant subspace count does not select the extremal path. Peer bridge: Hadamard's K3 invariant lattice uses integral sign projectors before considering the rank-one uncertainty. Here averaging signed monomial cycle traces gives the exact entire invariant register at each degree. No full Chan–Pak or Hamilton extremum.

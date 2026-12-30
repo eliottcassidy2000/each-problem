@@ -1,0 +1,25 @@
+# PR global frame correction (Astra §3.5)
+
+The source chooses, for each bad frame valuation, a compensating prime in an ideal class with relative degree one. A density argument alone does not supply a PR bound. The following marked Frobenius construction gives one, given explicit splitting fields and the finite bank of nonzero valuations.
+
+Let L/K be the cubic label field, M'/L the finite Galois torus splitting extension, and w a prime of L above a place of K without a degree-one label. Outside the bad bank M'/L is unramified. Fix W|w, D its decomposition group, E=(M')^D. The prime q of E under W has local degree one over w, and no other prime of E over w will contribute to the prescribed divisor q. The cocharacter n_w belongs to the D-fixed lattice. The required element is N_{E/L}(n_w(x)) with (x)=q/q' in E.
+
+## 1. Degree-one prime in the right class
+
+Write H_E for the Hilbert class field of E, N for its Galois closure over Q. For ideal class c=[q], take its Artin element a in Gal(H_E/E). Lift a to an element sigma of Gal(N/E) (restriction surjective since N is normal over E). A rational prime p with Frobenius class conjugate to sigma has a named place of N whose Frobenius is sigma. Since sigma fixes E pointwise, its contraction q' to E has absolute residue degree one over Q, hence relative residue degree one over K. The Frobenius in H_E/E is a, not an arbitrary conjugate after forgetting the place: choose the place of N with actual sigma. Thus q' lies in c. This is the precise named-place implementation of the source's relative-density argument.
+
+To force p outside a finite list, adjoin a quadratic field ramified at every forbidden rational prime (include 2 if necessary). The normal closure has a lift of sigma, and all its unramified Frobenius primes avoid the forbidden bank by definition. Effective Chebotarev in this enlarged Galois field bounds p by a fixed power of the absolute discriminant (Ahn–Kwon, 2019); no need to construct the Hilbert class field itself. Its degree h_E is bounded by the Minkowski ideal count, its relative discriminant is 1, so |disc H_E|=|disc E|^{h_E}. The compositum of conjugates has bounded degree and discriminant via the discriminant inequality for composita; a quadratic ramified at the forbidden primes has a coefficient and discriminant bounded by their product. Consequently the effective prime cap is PR in the input field model and forbidden bank.
+
+Search all p up to this cap and all primes q' of E above p of absolute degree one. Test [q']=[q] using the bounded class-group/unit presentation from the earlier modules (equivalently find a generator of q/q' using the unit-log parallelepiped). All loops have PR length. This produces a specific x, not just the existence of a Frobenius class.
+
+## 2. Simultaneous translation
+
+For each offending w run the same construction, forbidding every previously used compensation prime and all original bad primes, and any p below the uniform good-reduction cutoff. Take the product of the norm cocharacters N_{E/L}(n_w(x)). At w its valuation is n_w because q has local degree one over w; at other primes above the same original rational prime the element x is a unit. At compensation primes the only possible new nonunits lie above a prime where L has a degree-one factor over K (q' itself has degree one, so its contraction to L does). No new nonunit appears at any other no-label place. Thus the finite bank of valuations is corrected simultaneously; subsequent conjugation uses this one global translation, not independent locally selected lifts.
+
+The number and size of the original nonzero valuation cocharacters can be bounded from the numerator/denominator and Cartier-frame bank of the supplied explicit lift: form the product of bad prime norms from the spread model, partition the remaining prime support by exact valuations of nonzero coefficients and evaluate in an integral local trivialization at the label. The finite support is computable by ideal factorization, and for a known good integral model unramified local cocharacter valuations are just component valuations in the marked character basis. This is a PR bound, not an assertion that the geometric exceptional loci are already given without a chart model.
+
+## 3. Scope
+
+The correction closes §3.5's compensating-prime selection conditional on the explicit torus/lift charts and the good support bank. It uses effective Chebotarev only for a nonidentity ideal-class condition, unlike the elementary split-prime selection in §7.1. It preserves the property used in the source: at every no-label place the three conjugate parametrizations are integral up to units, hence the common-target Lang–Weil/Hensel argument applies.
+
+Sources: [Astra cubic surface manuscript §3.5](https://github.com/elliotglazer/astra-6-3-math/blob/cubic-surfaces-v1.0.0/cubic-surfaces/manuscript/cubic-surfaces.tex), [Ahn–Kwon effective Chebotarev](https://www.numdam.org/item/AIF_2019__69_3_1411_0/), and prior [Plücker chart bank](https://github.com/eliottcassidy2000/each-problem/commit/afb3cb2f42ffd3f628309f9d55a7faa7bfe0692b).

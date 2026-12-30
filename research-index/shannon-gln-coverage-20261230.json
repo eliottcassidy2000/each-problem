@@ -40,7 +40,9 @@
     "GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean",
     "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Main.lean",
-    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Main.lean"
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Main.lean",
+    "Results/Definitions.lean",
+    "Results/Clauses/Shtukas/OverIntegers.lean"
   ],
   "priority_next": [
     "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean",
@@ -75,7 +77,22 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/533e0b83bf60afe143d370d145ea3cba0a9ee949",
       "finding": "Centered integer residues sharpen tensor and rounds precision; source half-unit contradiction is separate."
+    },
+    {
+      "full_files": [
+        "Results/Definitions.lean",
+        "Results/Clauses/Shtukas/OverIntegers.lean"
+      ],
+      "partial_ranges": [
+        {
+          "path": "Results/Clauses/Shtukas/Defs.lean",
+          "start": 1,
+          "end": 110
+        }
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/a0e1cd88e9a9588862f8c51180a4476cdc17e60e",
+      "finding": "Exact elementary divisors for marked mixed-char two-jet lattices; all contact-depth recoverability."
     }
   ],
-  "scope": "13/129497 complete files read in ledger; partial scans not counted. No kernel replay."
+  "scope": "15/129497 complete files read in ledger; partial scans not counted. No kernel replay."
 }

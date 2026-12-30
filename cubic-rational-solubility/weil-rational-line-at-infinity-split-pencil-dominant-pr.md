@@ -1,0 +1,35 @@
+# Rational line at infinity: uniform dominant PR compiler for smooth-leading affine cubics
+
+AI-assisted extension of the [rank-two binary norm secant](https://github.com/eliottcassidy2000/each-problem/commit/dcdc16d2d62e59cedf084808ea188a182402dc82) and the peer's independent varying-pencil split. The latter evaluates the pencil on a chosen isotropic direction, rather than assuming a rational discrimination root. Here it gives a direct all-arity chart with an explicit degree budget and no need for the constant-norm cubic/anchored-quartic fallback.
+
+**Theorem.** Let F∈Q[x_1,...,x_n] have total degree exactly three and smooth projective leading cubic f_3=0. If a rational projective line on f_3=0 is supplied (two independent rational spanning vectors), then F has a rational zero, and a uniform primitive-recursive compiler produces one outside any prescribed polynomial wall which is not identically zero on F=0. In coordinates adapted to the line, there is a dominant rational map from A^(n−1) whose coordinates have common denominator of degree at most 9 and numerators of degree at most 10. The input-height cost of the coordinate change and rational arithmetic is primitive recursive. Degree e wall avoidance needs at most (10e+16)^(n−1) integer parameter trials. This is a supplied-line theorem; finding a rational line on an arbitrary smooth cubic, or proving arbitrary cubic rational solubility, is not assumed or achieved.
+
+## Why the rank-two varying pencil is forced
+Make the two supplied vectors the first two coordinate vectors by rational linear algebra, writing the leaf coordinates v=(x,z), and the remaining coordinates y=(y_1,...,y_d), d=n−2. As the homogeneous cubic vanishes identically on the leaf plane,
+    F(v,y)=v^TQ(y)v + 2ℓ(y)^Tv + P(y),
+where Q=Q_0+Σ y_i Q_i is symmetric affine linear 2×2, deg ℓ≤2, deg P≤3.
+The restrictions of the derivatives of f_3 along the projective line are the homogeneous binary quadratics q_i(v)=v^TQ_i v in the transverse directions; derivatives along the line itself vanish. If their span had dimension zero or one, they would all vanish at a common projective point over the algebraic closure (every nonzero binary quadratic has a projective root). That point would be singular on f_3=0, contradiction. In fact this argument only needs the line to be disjoint from the geometric singular locus. Choose independent q_j,q_k among the linear coefficients by rational row reduction.
+
+## Literal split directions, no rational degeneration hypothesis
+Choose p=(1,h), q=(0,1). Set D(h)=p^TQ_jp, nonzero polynomial of degree≤2, and solve the isotropy equation by
+    y_j= −[p^TQ_0p+Σ_{i≠j} y_i p^TQ_i p]/D(h).
+All other y_i and h remain independent parameters. Each external coordinate now has numerator degree≤3 and common denominator D of degree≤2.
+
+The resulting Q is generically nonsingular: its coefficient of y_k is Q_k−(q_k(p)/q_j(p))Q_j. Since the two binary forms are independent, the ratio is nonconstant as a rational function of h. The determinant on their projective pencil is a nonzero quadratic: two independent symmetric rank-one matrices cannot span a line contained in the rank-one conic (if both are rank one, their kernels differ, and a general combination is nonsingular). Hence the coefficient of y_k is nonsingular generically, so det Q does not vanish identically on this parameter chart. In particular p^TQq≠0 there, since Q(p)=0 and (p,q) is a basis.
+
+Write v=s p+t q. The quadratic coefficient of s vanishes, and the equation is exactly linear:
+    F(s p+t q,y)=2[p^TQq·t+ℓ^Tp]s
+                +t² q^TQq+2 t ℓ^Tq+P.
+Solve for s when its displayed coefficient is nonzero. This coefficient is generically nonzero because of the nonzero t coefficient. The formula is a rational map with parameters h,t,y_i (i≠j), total n−1.
+
+For dominance, smooth leading f_3 is geometrically irreducible: if it factored, its two projective components would meet and all their intersection points would be singular (n≥3). Thus F is geometrically irreducible as well, by taking highest homogeneous terms of any factorization. Over a generic point of the image, y is fixed and h solves the nonzero polynomial Q(y)(1,h)=0 of degree≤2. Then t=z−hx, s=x, and the remaining y_i are fixed; the rational map is generically finite onto its image. Domain dimension n−1 equals dim{F=0}, proving dominance. No input rational point on F=0 was required.
+
+## Explicit degree and bounded avoidance
+After substituting y, numerator degrees for Q,ℓ,P with denominators D,D²,D³ respectively are at most 3,6,9. The coefficient of s has denominator D² and numerator degree≤7: the quadratic term costs at most 1+3+1+2=7, the ℓ term at most 6+1=7. The constant term has denominator D³ and numerator degree≤9. Thus s has denominator D N_1 of degree≤9 and numerator degree≤9. All original coordinates, including z=hs+t, share denominator D N_1 and have numerators of degree≤10. Require also nondegenerate Q by multiplying by its cleared determinant (degree≤6); this does not vanish identically, as proved above. Returning to original coordinates by the fixed linear basis change preserves these bounds.
+
+For any wall G of degree e not identically zero on F=0, clear its denominator using (D N_1)^e. Dominance proves the resulting numerator is nonzero. Multiply it by D N_1 and the determinant numerator, obtaining a nonzero polynomial of total degree≤10e+15 in n−1 parameters. A nonzero polynomial of total degree D' cannot vanish on all of {0,...,D'}^k, by induction on k and the univariate root bound. Hence bounded enumeration of the grid {0,...,10e+15} finds a valid point. The count (10e+16)^(n−1) and exact rational substitution are primitive recursive. Bit lengths are bounded by fixed-degree expressions in input coefficient heights and supplied line heights (summing at most polynomially many coefficients per substitution). This operational theorem neither searches for an unspecified rational line nor says a rational point alone supplies one.
+
+## Singular-leading side distinction
+For an arbitrary leading cubic with a supplied rational line and affine pencil Q(y), if every Q(y) has rank at most one, then the linear span of Q_0,...,Q_d has rank≤1 (homogenize det Q(y)=0). For symmetric 2×2 this span is either zero or one-dimensional, so it has a common rational kernel direction w in the leaf plane. F is linear in w, with coefficient polynomial in external coordinates of degree≤2. If it is nonzero, a {0,1,2} grid finds external coordinates with nonzero coefficient and gives a rational point by linear solution. If identically zero, F is independent of w, and one variable can be removed. This is an exact separate reduction, not a general solution to the remaining rank-one problem. A smooth leading form never encounters this common-kernel alternative on a supplied projective line.
+
+No claim of unrestricted cubic-rational-solubility, generic existence of a rational line, Birch–Swinnerton-Dyer, or IΣ₁ verification for arbitrary cubic inputs.

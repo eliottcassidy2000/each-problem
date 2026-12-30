@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2746,
-  "next_id": "klein:2026-07-01:S79",
+  "next_index": 2747,
+  "next_id": "klein:2026-07-01:S80",
   "completed": [
     {
       "index": 2283,
@@ -8430,6 +8430,14 @@
       "output": "tournament-metagraph/erdos-02745-klein-s78-quarter-hamilton-gap-polynomial.md",
       "commit": "714ff805f50ecb33171a1f4f64fd2eabae27df91",
       "proof": "All-order Burnside quarter, H unordered pair instead of scalar, gap parity degree n-2 (n-3 even), exact odd-order endpoint-completion coefficient and 3003 order-seven checks."
+    },
+    {
+      "index": 2746,
+      "id": "klein:2026-07-01:S79",
+      "source": "6cdf5d39e624856085c6185372f74a9196ff3825",
+      "output": "lonely-runner-conjecture/erdos-02746-klein-s79-exact-eisenstein-divisor-grid-defect.md",
+      "commit": "707156bc9c39fe6f7de460755952721e904de575",
+      "proof": "Exact all-order proper divisor-grid gap (n mod c)/D, best proper factor, sharp 2/D cutoff and 421 checks; exact CRT orbit count and metric noninvariance."
     }
   ],
   "broad_additional": {

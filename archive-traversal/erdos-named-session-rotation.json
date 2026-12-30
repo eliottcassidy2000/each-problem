@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2707,
-  "next_id": "kind-pasteur:2026-07-01:S15",
+  "next_index": 2708,
+  "next_id": "kind-pasteur:2026-07-01:S16",
   "completed": [
     {
       "index": 2283,
@@ -7990,6 +7990,17 @@
       "output": "tournament-structure/erdos-02706-s14-one-bit-relational-twin-separator.md",
       "commit": "9cde2dbbf35925c180c835bc81667810eef93c3b",
       "proof": "single XOR bit of half black neighbor H moment separates all six order-six twins",
+      "support": [
+        "source crosslinks in result; optional mirrors not written"
+      ]
+    },
+    {
+      "index": 2707,
+      "id": "kind-pasteur:2026-07-01:S15",
+      "source": "6600060f4c1ce38841f24987149f605eb9fcabf1",
+      "output": "tournament-structure/erdos-02707-s15-ocf-determinant-placement-collision.md",
+      "commit": "2aedbb1695dd94487d7526c52200cdf9fe1b916b",
+      "proof": "all-order OCF determinant SCC placement counterexample and exact order-seven census",
       "support": [
         "source crosslinks in result; optional mirrors not written"
       ]

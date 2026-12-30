@@ -1,0 +1,37 @@
+# The Catalan Gaussian spectra are literally decorated isoresidual plane trees
+
+This answers the question left by [Euclid's exact Catalan spectrum census](https://github.com/eliottcassidy2000/each-problem/commit/bafdf942e841cd3600fbc9000a969404f7712a6c) and [sharp quadratic witness theorem](https://github.com/eliottcassidy2000/each-problem/commit/df2d6d58c5d43493f17b17c496d298deaa499c22). It gives a geometric bijection with Dyck paths and noncrossing matchings, not just the numerical equality of counts.
+
+**Theorem.** Unordered sharp projective spectra of complex diagonal Gaussian quadratics in n variables, with their first 2n moments zero, correspond canonically to ordered rooted trees with n edges. Consequently each spectrum has a concrete Dyck word of length 2n and a noncrossing matching on 2n ordered sites. This uses an existing theorem in genus-zero meromorphic differential geometry, described below.
+
+## 1. From a Gaussian witness to a marked meromorphic differential, and back
+
+For lambda_i distinct and nonzero, put D(t)=prod_i(1-2lambda_i t), x_i=b_i^2, and M(t)=exp(ct) D(t)^(-1/2) exp(t^2 sum_i x_i/(1-2lambda_i t)/2), normalized by M(0)=1. The sharp witness condition and rational degree bound of Euclid give
+[
+L(t)=M'(t)/M(t)=C t^{2n}/D(t)^2,\quad C\ne0.
+]
+Every reciprocal eigenvalue is a double pole. The residue of L(t)dt at each finite pole is -1/2, since all differentiated rational terms have zero residue and the determinant contributes -D'/2D. At infinity the rational function has a nonzero finite limit, so the differential also has a double pole there; its residue is n/2 by the residue theorem. Its only zero is t=0 of order 2n.
+
+Thus omega=2L(t)dt is in the meromorphic abelian stratum H(2n,-2,...,-2) on the sphere with n+1 double poles, residue vector (n,-1,...,-1), up to biholomorphism. The pole with positive residue is distinguished; the n negative poles are unordered. Coordinate t is normalized by the zero at 0 and the positive pole at infinity. The remaining freedom t->a t is exactly common spectral scaling (taking reciprocal coordinates on the finite poles).
+
+Conversely, take any such differential, put its zero at 0 and its positive pole at infinity, and divide by 2. Its rational function is C t^(2n)/D², where the distinct finite poles determine nonzero lambda_i. At each finite pole subtract the simple-pole term -D'/2D. The remainder has no residues, and its double-pole coefficient can be matched uniquely by the derivative of x_i t²/[2(1-2lambda_i t)], because the latter has a genuinely nonzero double-pole coefficient per unit x_i at that pole. After all n such subtractions the residual rational function has no finite poles and is bounded at infinity, hence is a constant c. This reconstructs the Gaussian logarithmic derivative. Integrating at t=0 gives the uniquely normalized germ M with log M=O(t^(2n+1)) and nonzero order-(2n+1) coefficient. Complex square roots of x_i yield the physical quadratic, and sign changes of b_i are coordinate reflections. All operations are mutually inverse modulo coordinate scaling and permutation.
+
+## 2. Use the actual isoresidual-tree theorem
+
+The primary source is [Gendron and Tahar, Isoresidual fibration and resonance arrangements, arXiv:2007.14872v2](https://arxiv.org/pdf/2007.14872), Definitions 3.6–3.9 and Lemma 3.10, PDF pages 10–12. The theorem gives a bijection between a real nonresonant residue fiber in a single-zero stratum and embedded directed trees with pole labels, prescribed numbers of attached half-edges, and a sign rule on each separating edge; the local rule is even half-edge count between like-oriented adjacent edges and odd between oppositely oriented ones. Each pole of order b has 2b-2 half-edges. The fixed residues determine the edge lengths. The inverse glues polar domains along these lengths. We use this existing theorem, not an independently reproved flat-surface classification.
+
+Here the residue vector is nonresonant: a proper subset without the positive pole has sum strictly negative, and a proper subset containing it has positive sum. All edges therefore point toward the unique positive-residue vertex; every vertex has exactly two half-edges because every pole is double.
+
+## 3. The half-edge marks are precisely the Catalan ordering
+
+At a nonroot vertex with at least one child, the parent edge points out and all the child edges point in. There are exactly two changes of edge orientation around the cyclic order. Each of the gaps at these changes must contain an odd number of half-edges. The total is two, so each such gap contains exactly one half-edge and all other gaps contain none. The parent edge therefore fixes a linear order of incoming children, read in the oriented cyclic order starting immediately after the parent. At a leaf there is just the parent edge and its two half-edges in its only gap.
+
+At the root all edges are incoming; the parity rule and total of two half-edges require both half-edges to occupy one gap between consecutive incoming edges. The marked gap fixes the first child and thereby its linear child order. The degree-one root has a single possible gap. Conversely, from any rooted ordered tree, direct all edges toward the root; place one half-edge on either side of each nonroot parent edge (both in its only gap if a leaf), and put both root half-edges in the gap between last and first child. This inverts the previous rule exactly.
+
+Relabeling the n equal negative poles acts only by forgetting nonroot labels; the positive pole remains root. The construction is compatible with these permutations. Thus our isoresidual fiber modulo negative-pole permutations is the set of rooted ordered trees on n edges, with no extra marking or mirror identification (sphere orientation is fixed). The contour traversal gives a Dyck word by recording down- and up-steps relative to the root. Matching each down-step to its return by a stack gives the usual noncrossing perfect matching, and the inverse recovers the tree. This is a literal geometric Catalan bijection for the physical sharp spectra. A formal sharp spectrum count by Bezout is not needed to establish the bijection; it is consistent with the earlier C_n exact count.
+
+## Scope and connections
+
+This classification concerns complex quadratics with simple nonzero spectra, not arbitrary polynomial moment nullcones or the general Jacobian conjecture. It uses the marked zero, positive pole, and oriented embedding; forgetting the root mark or quotienting by mirror reflection changes the carrier.
+
+Three archive lenses: [rigid-stratum Narayana counts](https://github.com/eliottcassidy2000/math/commit/2d6d6de533058930de152794bca33c92ce012de7) suggest the next exact degree/statistic refinement, [Catalan max-loss subset profiles](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/catalan-minimum-loss-subset-profiles.md) preserve the named tree boundaries, and [Mac Lane bracketed atlas via coherence versus cost](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/coherence-vs-cost/README.md) reads the Dyck contour as a bracketing rather than an unmarked count. This is a concrete complement to Ramanujan's independently checked projective reducedness proof: actual spectra encode the full ordered tree and not only its cardinality. The next natural question is which tree statistic corresponds to algebraic trace, reality, or the positive-real quadrature chamber.

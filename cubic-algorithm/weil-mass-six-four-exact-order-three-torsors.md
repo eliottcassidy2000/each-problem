@@ -1,0 +1,45 @@
+# Mass-six no-infinity bank: four genuine everywhere-local nontrivial 3-torsors
+2026-12-30. Completes the global arithmetic step for the 12 no-infinity survivors only, not the remaining mass-six flex/higher arity bank or the general PR algorithm. Credit: [four projective orbits, Macaulay local certificates, and flex obstruction](https://github.com/eliottcassidy2000/each-problem/commit/39919cd03b8556dfe68fef8a36d462d7e9b04131), and the team's Hessian coefficient identification. Here the Jacobian invariants and analytic rank-zero certificates are independently recomputed. No use of a database rank, BSD, or Sha finiteness.
+
+**Theorem.** Each of the 12 smooth plane cubics listed below is everywhere locally soluble but has no rational projective point. Their four distinct Jacobians have rank zero and trivial rational torsion. Consequently each projective torsor gives a nonzero element of exact order three in the Tate–Shafarevich group of its Jacobian: the degree-three hyperplane class kills the period, nonexistence of a rational point makes the period nontrivial, and the cited local proof gives local trivializations. This is not a claim about full Sha orders.
+
+## Exact identification
+In the coefficient order 1,x,y,x²,xy,y²,x³,x²y,xy²,y³, homogenized with z, independently regenerate all 2,268 mass-six canonical sign/swap marked forms (nonzero constant positive, both variables appearing at exponent>=2, degree<=3). There are 259 exact cubic forms without rational infinity; exact search through rational coordinate height15 solves 237. Ten of the remaining 22 fail mod4 or mod9; the other 12 are the cited smooth locally soluble forms. An independent weighted-denominator integer cubic search through coordinate height512 performs 4,684,488 numerator tests and finds no point on these 12 (this screen is not used to prove nonexistence).
+
+For F ternary cubic let H8=det Hess(F). Use the standard ternary cubic Hessian pencil identities with H=H8/8 (normalization of the coefficients checked against the Weierstrass form; see the invariant theory of genus-one models, T. Fisher, https://www.dpmms.cam.ac.uk/~taf1000/papers/g1inv.pdf). With h(F)=det Hess(F)/8 the t and t³ coefficients of h(F+tH) are -9AF and 27A²F-27BH; the Jacobian short coefficients are A,B, hence c4=-48A,c6=-864B. To avoid fractions in the pencil:
+```
+C1=(det Hess(F+H8)-det Hess(F-H8)-2 det Hess(H8))/2
+C1=-576 A F.
+det Hess(H8)=110592 A² F - 13824 B H8.
+```
+Compute A from any nonzero F coefficient, B from any nonzero H8 coefficient, then check every coefficient identity by rational cross multiplication. Directly expanded all 12. The underlying invariant theorem is used, not independently reproved here. Exact coefficients and flex-free reduction prime p:
+[[1,-1,-1,0,0,0,-1,0,-1,1],["11","3"],["-1025","108"],["-176","1"],["8200","1"],11,12]
+[[1,-1,0,0,-1,0,-1,0,0,-2],["-433","48"],["-27863","864"],["433","1"],["27863","1"],5,3]
+[[1,-1,0,0,0,-1,-2,0,0,-1],["2","1"],["-25","1"],["-96","1"],["21600","1"],7,6]
+[[1,-1,0,0,0,-1,-1,0,-1,-1],["11","3"],["-1025","108"],["-176","1"],["8200","1"],11,12]
+[[1,-1,0,0,0,-1,1,0,0,-2],["-1","1"],["-22","1"],["48","1"],["19008","1"],5,3]
+[[1,-1,0,0,0,0,1,-1,0,-2],["2","1"],["-25","1"],["-96","1"],["21600","1"],7,6]
+[[1,0,0,-1,0,0,-1,0,1,-2],["-1","1"],["-22","1"],["48","1"],["19008","1"],5,3]
+[[1,0,0,0,-1,1,-2,0,0,-1],["-433","48"],["-27863","864"],["433","1"],["27863","1"],5,3]
+[[1,0,0,1,0,1,-1,-1,0,1],["11","3"],["-1025","108"],["-176","1"],["8200","1"],11,12]
+[[2,-1,0,0,0,0,1,-1,0,1],["-1","1"],["-22","1"],["48","1"],["19008","1"],5,3]
+[[2,0,0,0,-1,0,-1,-1,0,-1],["-433","48"],["-27863","864"],["433","1"],["27863","1"],5,3]
+[[2,0,0,0,0,1,-1,-1,0,1],["2","1"],["-25","1"],["-96","1"],["21600","1"],7,6]
+
+The models matched *literal identical c4,c6 and equation* in the pinned [Cremona ecdata](https://github.com/JohnCremona/ecdata/tree/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/allcurves) (Cremona naming may differ from LMFDB label conventions). Only the conductor column is used in the argument:
+42067 a 1 [0,-1,1,4,-11] | allcurves/allcurves.40000-49999 blob 73e27153202034d16c8d003208753490e5c236a7
+402294 e 1 [1,0,0,-9,-33] | allcurves/allcurves.400000-409999 blob 0ffd5f4a92af1c1816387a42ddf0aa0d62dcd6c7
+209024 d 1 [0,0,0,-1,-22] | allcurves/allcurves.200000-209999 blob 5db033e2203f3bade33601a2483d4a723414c172
+270512 w 1 [0,0,0,2,-25] | allcurves/allcurves.270000-279999 blob be11000fc3c28f55bef00d5fbcc8b5c6371adc90
+
+## Rank zero with rigorous rational sums
+For each integral equation and conductor N, compute all coefficients a_n for n<=8000 from prime point counts. For odd p count via squares of the completed-square discriminant (including unique infinity); p=2 by literal enumeration. At good p use a_{p^j}=a_p a_{p^{j-1}}-p a_{p^{j-2}}, at bad p use a_p^j (multiplicative or additive); multiply at coprime factors. All displayed bad primes <=8000 are checked by singular residue counts. Hasse plus multiplicativity implies |a_n|<=tau(n)sqrt(n)<=2n, including bad factors.
+
+Let f be the weight-two newform of E by modularity. At y=1/(2sqrt N) and y=2/sqrt N, positivity of both f(iy) forces root number +1 by the Fricke involution, since f(iy) and f(i/(Ny)) are related by the root number times a positive factor. Then L(E,1)/2=sum_{n>=1} a_n exp(-2pi n/sqrt N)/n. Use fixed point rational scale S=10^36. Machin pi=16 atan(1/5)-4 atan(1/239), each 100 alternating terms, rounded outward, with first omitted term. sqrt N is bracketed by floor sqrt(N S²)/S and the next multiple. Evaluate exp(-x) with twenty alternating terms and first omitted term, again outward. Recursively multiply q interval powers outward; signed terms are summed with division rounded outward. For M=8000 and upper bound q, tails are at most 2q^(M+1)/(1-q) for the L/2 sum, and 2q^(M+1)*((M+1)/(1-q)+q/(1-q)^2) for f. This suffices without any special value tables. The intervals below have integer endpoints divided by 10^36. In each row q and sum intervals are in order y=1/(2sqrt N), 2/sqrt N, 1/sqrt N (last divided by n). 
+[209024,[0,0,0,-1,-22],[[2,0],[23,1],[71,1]],[["993152050928323418303369031528497176","993152050928323418303369031528497202"],["972888287829279177183496123199704763","972888287829279177183496123199704803"],["986350996263135112763781320108535097","986350996263135112763781320108535127"]],[["277200309452230674831747105522856096020","277200309452230674838062659663944717214"],["69300077363057668708726180227455352109","69300077363057668708726180227506366926"],["6443807409997571747334646982340102844","6443807409997571747334646982340141553"]]]
+[42067,[0,-1,1,4,-11],[[23,-1],[31,-1],[59,1]],[["984799521413817835190246878133549577","984799521413817835190246878133549609"],["940570417778057568149140908277105397","940570417778057568149140908277105461"],["969830097376884652924469339636872330","969830097376884652924469339636872373"]],[["189255831303239416531101840228453947896","189255831303239416531101840228623137306"],["47313957825809854132775460057126610819","47313957825809854132775460057142643358"],["8084070212507203924040009771621387667","8084070212507203924040009771621410492"]]]
+[402294,[1,0,0,-9,-33],[[2,1],[3,1]],[["995059135037159184979463022994090881","995059135037159184979463022994090906"],["980382531155596968680679764594524212","980382531155596968680679764594524248"],["990142682220899397927319741878308328","990142682220899397927319741878308356"]],[["211378791955779001430508944778882021570","211378791955819849820608305614685939391"],["52844697988949855288489335450607344741","52844697988949855288489335450704164175"],["5598234615145612697650307842325208805","5598234615145612697650307842325283015"]]]
+[270512,[0,0,0,2,-25],[[2,0],[11,1],[29,1],[53,1]],[["993977932258574921908088239386679825","993977932258574921908088239386679851"],["976128448580395320909533026256399667","976128448580395320909533026256399705"],["987992129817032156357387074757959865","987992129817032156357387074757959895"]],[["293349931588657309833441551618646500399","293349931588657315400730710008511720740"],["73337482897164328153983217899871760531","73337482897164328153983217899937816161"],["6543558014198682487165779333684801893","6543558014198682487165779333684852213"]]]
+In particular L(E,1)/2 > 6.443, 8.084, 5.598, 6.543 respectively at N=209024,42067,402294,270512. Thus modularity and Kolyvagin give algebraic rank zero. No BSD assumption.
+
+Good prime torsion injection gives gcd 1 for each model already using a small pair/triple of primes: N209024 #5=3,#7=4; N42067 #5=2,#7=4,#13=11; N402294 #5=3,#7=4; N270512 #5=2,#17=21. Therefore J(Q)=0. Independently enumerate all projective points at p=11,5,7,5 respectively as specified in the table and evaluate the cubic and Hessian determinant. There are no flexes (all good primes by cited local smoothness certificate). A rational flex would reduce to one. If C(Q) had P, [O_C(1)-3P]∈J(Q)=0, so a line would cut 3P and P would be a flex. Contradiction. Thus all 12 are globally insoluble. The argument applies even though their local points exist everywhere. 

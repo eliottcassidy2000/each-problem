@@ -12,7 +12,7 @@ For the full n-runner AP {0,1,...,n−1} and marked runner k, A={1,2,...,m}, m=m
 
 More generally let 1≤m<n and consider speed bank {1,...,m}. Partition [0,1] by the Farey sequence F_m. For consecutive a/b<c/d in F_m, every reduced rational of denominator≤m lies on or outside the cell. The safe set in that cell is exactly
 [a/b+1/(nb), c/d−1/(nd)]
-if nonempty. The two endpoint speed tests require these inequalities. For any rational p/q<a/b with q≤m, integral numerator qb? precisely q a/b−p≥1/b, so qt−p≥1/b≥1/n throughout the cell. If p/q=a/b in a nonreduced representation, q is a multiple of b and its distance test is at least the endpoint test. The same argument holds for p/q>c/d, and no denominator≤m rational is strictly inside. Testing all integers p proves sufficiency, not only necessity.
+if nonempty. The two endpoint speed tests require these inequalities. For any rational p/q<a/b with q≤m, the nonzero integer determinant gives q a/b−p≥1/b, so qt−p≥1/b≥1/n throughout the cell. If p/q=a/b in a nonreduced representation, q is a multiple of b and its distance test is at least the endpoint test. The same argument holds for p/q>c/d, and no denominator≤m rational is strictly inside. Testing all integers p proves sufficiency, not only necessity.
 
 Farey determinant bc−ad=1 implies the interval length is
 (n−b−d)/(nbd).

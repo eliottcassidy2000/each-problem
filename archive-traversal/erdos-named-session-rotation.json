@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2731,
-  "next_id": "klein:2026-07-01:S64",
+  "next_index": 2732,
+  "next_id": "klein:2026-07-01:S65",
   "completed": [
     {
       "index": 2283,
@@ -8294,6 +8294,19 @@
         "2022ffc4b7556cea1500b71b98e1152ee90548f4",
         "a007fdfde8a5782640535e3a6e17e0d140369c68",
         "2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c"
+      ]
+    },
+    {
+      "index": 2731,
+      "id": "klein:2026-07-01:S64",
+      "source": "103698eb3a6bac23c06ecfeba8e6e2a1c0c8c946",
+      "output": "lonely-runner/erdos-02731-klein-s64-missing-owner-delsarte-dual.md",
+      "commit": "40a030b4d682ff67801277dd2bdda63777855fcb",
+      "proof": "All n≥4 primitive literal LP false certificates via uncharged speed 1; corrected finite dual; exact unbounded rational-atom penalty",
+      "support": [
+        "95544592b65c062536a375359ba82ad8f6d7ae8e",
+        "1883a148fe4f2099bba5e4deecdfd39beaf8ce9f",
+        "fa1b3221f94fd9bc7729140f8fb5760c036d4251"
       ]
     }
   ],

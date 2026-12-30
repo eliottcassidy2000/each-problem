@@ -1,0 +1,16 @@
+# GLN literal circuit exponent tightening: maximum, not sum
+
+Full source modules read at pinned 9924a353b78b2920c20fdf585ae0e302d6206451: [Circuit.Part01](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean) and [Circuit.Arithmetic](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/Circuit/Arithmetic.lean). This is a direct bound on the witness budgets already exhibited by these proofs, not a Lean patch or an independent check of the global comparison.
+
+## Exact universal polynomial aggregation
+Given nonnegative integer exponents e_i, at every integer scale L>=2 the sum of independent size budgets Σ L^e_i is at most L^E, with the least such universal integer exponent E=ceil(log_2 Σ 2^e_i). Proof: E>=max e_i, and Σ L^(e_i−E) decreases as L increases. Worst scale is L=2. This is sharp for the abstract budget sum, not a lower bound on actual optimized circuits. In particular for m terms, E<=max e_i+ceil(log2 m). A literal shared gate/input can reduce size further, but does not need to be identified for this tightening.
+
+## Actual call lemma
+In IsPar.call the source obtains Easy witnesses with exponents A,B,C for the three joint input bit banks; k bounds the global size parameter hq, and K is the Fast exponent. The final 'linarith' combines size at most L^A+L^B+L^C+L^(kK), yet the stated existential witness uses A+B+1+C+1+kK+1. Keep the entire same Has.subst and input projection proof, replacing only the last size inequality with the exact aggregate E above (or the simpler max(A,B,C,kK)+2). The eventual output bit-length bound is separate and unchanged. Fixed parameter semantics, gate fan-in, and actual bit identities unchanged.
+
+## Actual loop lemma
+In Easy.limit, hq:Tame q supplies q(ω)<=size(ω)^k. The source chooses N=L^(k+1) and proves by induction Has with size L^K0+m*N^K at step m. But all uses of N require only L<=N and q(ω)<=N in the domain, hence N=L^max(1,k) suffices. The final cost at m=N is L^K0+L^[max(1,k)*(K+1)]. Replace the original K0+(k+1)*(K+1)+1 by the exact two-power aggregate, or max(K0,max(1,k)*(K+1))+1. All individual With contexts remain within N; the step-index bound m<=N remains the same. This applies also to derived Easy.loop, iterate, sum and pow, with their actual witnesses, rather than making a claim about the bit complexity of arbitrary integer operations.
+
+Example: A=3,B=4,C=5,kK=12 gives E=13 (old 27). K0=4,k=3,K=7 gives E=25 (old 37). The source's asymptotic Easy/Fast predicates do not change: only the explicit exponent certificate becomes smaller.
+
+Connections: [named slot matching](https://github.com/eliottcassidy2000/abstract-structures/commit/8aa77a47aa296b0ef1c700d61bf6fd976eb0f700), [digit-by-digit component precision](https://github.com/eliottcassidy2000/abstract-structures/commit/0b112d159c1df1926ee7137aa15e711d36b38488), [first-return isolation](https://github.com/eliottcassidy2000/math/commit/ea527990b8322a229b4172e00a4cfc023ce7ab9f). Compare Lagrange's [actual quadratic port refinement](https://github.com/eliottcassidy2000/each-problem/commit/a40dbd90f2806d411f1743c43a7dc366bcd4cfe9): that shrinks literal register fields, while this shrinks the abstract composition cost after their lengths are supplied.

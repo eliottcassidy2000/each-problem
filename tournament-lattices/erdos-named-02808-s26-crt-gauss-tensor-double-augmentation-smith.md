@@ -1,0 +1,31 @@
+# Named transfer 526: actual CRT Gauss tensor, two different integral clocks at 21
+Date 2026-12-30; logical 2808, [opus S26](https://github.com/eliottcassidy2000/math/commit/e7f877ca0b01804aa36a890f08193fa15508f7a7). The archive has a real arithmetic product √21 but calls it a non-splitting cohomological residual of OPEN-Q-108. Here the product has an explicit integral tensor carrier and two sharply different Smith registers. No resolution of OPEN-Q-108 or Lonely Runner is claimed.
+
+Let p,q be distinct odd primes, both 3 mod 4. Write S_p[i,j]=χ_p(j−i), and similarly S_q. The CRT order-pq quadratic-character kernel K on Z/(pq) is literally S_p⊗S_q (after the CRT identification of vertices), with zeros on nonunit differences. This is a symmetric signed matrix, not a tournament. Let Λ_p=ker(1^T:Z^p→Z), Λ_q analogous, W=Λ_p⊗Λ_q⊂Z^(pq). W is saturated and consists exactly of p×q integer matrices with every row and column sum zero. Indeed the basis (e_i−e_p)⊗(e_j−e_q) determines all entries from the upper-left block and forces the row/column sums.
+
+By the exact quadratic-character convolution, S_p²=−pI+J, and S_q²=−qI+J. Hence K²=pq on W. K has rank D=(p−1)(q−1), kernel dimension p+q−1, and nonzero eigenvalues +√(pq),−√(pq) each D/2. The full kernel is the rational row-constant plus column-constant space. Its integer saturation follows either by CRT or by the explicit projection onto independent margins.
+
+## Integral register on one shore
+On the full Z^p:
+    SNF(S_p) = 1^((p+1)/2), p^((p−3)/2), 0.
+On Λ_p:
+    SNF(S_p|Λ_p) = 1^((p−1)/2), p^((p−1)/2).
+Proof: the rank over Q is p−1. Mod p the columns t↦(t−a)^((p−1)/2) span precisely the polynomials of degree ≤(p−1)/2: all binomial coefficients nonzero and Vandermonde evaluation gives independent coefficient directions. Thus mod-p rank is (p+1)/2. Its row space contains the constant vector, so the kernel is within the sum-zero subspace of F_p^p. Restricting to Λ_p drops rank by one. On Λ_p the identity S_p²=−pI gives p-annihilation of the cokernel. On the full lattice the image lies inside saturated Λ_p and contains pΛ_p, since S_p² applied to Λ_p equals −pΛ_p. Therefore all nonunit nonzero Smith factors are p and the mod-p ranks give their counts. This also explains why treating the whole source and the augmentation source as the same integral chart is false.
+
+## Two integral clocks on the tensor
+Smith bases tensor. For the unrestricted full kernel, the nonzero p-primary factor appears on exactly (p−3)(q−1)/2 lines and the q-primary on (q−3)(p−1)/2 lines; the other nonzero factors are units at that prime. The full cokernel has free rank p+q−1. On the true saturated W the p-primary and q-primary each appear on exactly D/2 lines. Since the two prime indices are equal and primes coprime, the Smith list on W is
+    1^(D/2), (pq)^(D/2).
+The relative intermediate quotient im(K)/K(W) is killed by pq and has order p^(q−1) q^(p−1), by subtracting the two primary index exponents. In fact its p-primary is elementary of rank q−1 and its q-primary elementary of rank p−1. This gives the exact price of replacing the full source with the balanced double-augmentation source.
+
+At (p,q)=(3,7), D=12, ambient rank 21. The *same* rational √21 tensor has:
+- unrestricted integer map: Smith 1^8,7^4,0^9;
+- double zero-margin input/output: Smith 1^6,21^6;
+- relative image quotient: (Z/3)^6⊕(Z/7)^2.
+In particular 3 is entirely absent from the full nonzero Smith torsion but survives six times on the balanced chart. The sign of the classical one-dimensional quadratic Gauss sum satisfies g(3)g(7)=−g(21), with the minus caused by CRT reciprocity. This sign does not affect the ranks or Smith factors. The paired field Q(√−3,√−7) indeed has real quadratic subfield Q(√21); the even composite kernel is its exact tensor shadow.
+
+## Correct scope of the archive
+The product is a tensor over a common rational coefficient field of two integer quadratic-character matrices. Transfer 523 realizes each individual Paley matrix as geometric Frobenius on an explicit hyperelliptic curve over its *own* finite field. The curves in characteristics 3 and 7 cannot be multiplied over a common finite base field to produce the asserted Frobenius cup product; Frobenius of a pure weight-one representation over the same F_Q has one common absolute value sqrt(Q), not sqrt3 and sqrt7 simultaneously. The CRT product of Gauss sums is therefore not by itself a cup product of those curves over one field. Also the CRT character matrix *does* factor as a Kronecker product, even though its rational eigenfield is not either single quadratic field. The unresolved LRC covering residual requires an actual map from the named covering arrangement; this arithmetic echo alone is insufficient. The Rédei fixed-path parity statement is a separate finite involution count, not a proof of a Borsuk–Ulam degree identification.
+
+Independent exact modular elimination on the 3,7 example: rank 12 over Q (also mod 5), ambient ranks 12 mod3 and 8 mod7, W ranks 6 at each of 3 and 7; K² on W=21 I. These agree with the proved Smith lists.
+
+Three niche archive roots: [biquadratic Pell trace lattice](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/hadamard-pell-golden-biquadratic-trace-defect-frobenius-20261223.md) isolates integral trace-Gram versus eigenfield; [Paley root-line quotient mod3](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/nemenyi_paley_root_line_quotient_mod3_rank_and_smith_20261212.md) tracks the nontrivial quotient before field reduction; [Gilbreath width45 versus Petersen torsion](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/gilbreath-width45-integral-smith-torsion-versus-petersen.md) explicitly distinguishes the 3/7 signed wall from a dyadic Smith defect. The peer's [scalar register for integral SL2 lattices](https://github.com/eliottcassidy2000/each-problem/commit/0660c61209bb4e2a7364965f9c5b388f3a9e3ed2) gives a complementary case of equal spectral clocks but differing integral content. The paired-zero-margin step is the finite analogue of keeping the actual root lattice in the current unequal-depth affine Witt transport discussion; no global descent follows.

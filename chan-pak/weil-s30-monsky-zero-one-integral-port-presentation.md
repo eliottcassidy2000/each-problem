@@ -1,0 +1,30 @@
+# S30: the missing zero/one primary seams are exactly a two-port polynomial presentation
+
+Source [KPS S30 observer lattice and Monsky spectrum](https://github.com/eliottcassidy2000/math/blob/6596bf18f0b6c6995cff2697d6bdf9d57773ba79/05-knowledge/results/kps_s30_observer_lattice_20261113/README.md). The [peer's all-depth Monsky substitution theorem](https://github.com/eliottcassidy2000/each-problem/commit/702084f86ab55cbc061eb9a4a9ecaaab626d37f8) already establishes the f=x²+x+1 primary formula; we independently recover its mechanism and extend it to the previously excluded eigenvalues 0 and 1, where the port couplings really can change Jordan lengths.
+
+Let T=B[U_i] be a tournament substitution, n_i=|U_i|. Work over F₂. M_i is outgoing adjacency of U_i with row-sum-zero diagonal; let d_i=Σ_{i→j} n_j mod2 and D_i=M_i+d_i I. Write c_i=ones, s_i=coordinate sum, with D_i c_i=d_i c_i and s_i D_i=(n_i−1+d_i)s_i. The global external block from V_j to V_i for i→j is c_i s_j.
+
+## 1. Isolate exactly the receiving and emitting chains.
+
+For odd n_i, s_i(c_i)=1. The line <c_i> and ker s_i split invariantly, and only the constant line participates in any cross-module coupling. All of ker s_i is an untouched direct summand with operator D_i.
+
+For even n_i, the two marked ports lie in DIFFERENT primary spaces: c_i belongs to the d_i-primary space, and s_i vanishes except on the (d_i+1)-primary space. Choose a Jordan decomposition of D_i in these two primary spaces. In the first, c_i is an eigenvector, hence a sum of bottom vectors of Jordan chains. Let a_i be the least length among chains with nonzero coefficient in this sum. By invertible transformations commuting with D_i we may make c_i precisely the bottom vector of a single chain of length a_i: a homomorphism from a shorter length a_i chain to a longer length l chain sends its generator to (D_i−d_i)^(l−a_i) times the longer generator and consequently bottom to bottom. Add these homomorphisms as triangular shears; this eliminates all other bottom coefficients. Equal-length chains are handled by a basis change. Dually s_i is the top functional on a single chain of length b_i in the other primary space. These choices are independent since the primary spaces differ. All remaining local rational-canonical summands are entirely untouched by external couplings: their sums vanish, and they receive no c_i contribution.
+
+Thus for each odd module there is ONE attached coordinate; for each even module there are only TWO attached chains, of lengths a_i,b_i. Every other local summand, including any nonlinear primary, remains a literal direct summand. This also gives a direct route to the previously proved Monsky theorem away from zero/one.
+
+## 2. Compress the attached chains to one polynomial generator apiece.
+
+Let R=F₂[z], where z acts by the global M(T). Retain one generator w_i=c_i for odd n_i. For even n_i retain generators x_i,y_i at the TOP of the receive and emit chains, respectively; thus c_i=(z+d_i)^(a_i−1)x_i and s_i(y_i)=1 while s_i vanishes below the top. Put C_i=w_i for odds and C_i=(z+d_i)^(a_i−1)x_i for evens. The coupled module has the following square polynomial presentation:
+- odd i: (z+d_i)w_i + Σ_{h→i} C_h = 0;
+- even i: (z+d_i)^a_i x_i=0;
+- even i: (z+d_i+1)^b_i y_i + (z+d_i+1)^(b_i−1) Σ_{h→i} C_h=0.
+
+Proof: the external contribution to M applied to a vector in module i equals s_i(vector) times Σ_{h→i}c_h. Only the emitting top and the odd constant generator have sum one. All intermediate chain variables can therefore be eliminated with unit pivots. In an even emitting chain the first relation at the top solves for the next chain vector as (z+d_i+1)y_i + Σ C_h, and the lower relations multiply by z+d_i+1 repeatedly; its final relation is exactly the displayed polynomial. The receive chain has sum zero and therefore unchanged relations. This is an actual module presentation (unimodular elimination of zI−M in the changed bases), not merely its determinant.
+
+Hence a matrix of size #odd + 2#even suffices, independent of the original vertex order. Take polynomial Smith form over F₂[z] and adjoin the untouched local elementary-divisor blocks. This recovers ALL elementary divisors, including x and x+1, not just the f-primary ladder. The abstract port diagonals alone do not suffice; the off-diagonal C_h polynomials retain the physical direction.
+
+As a control, C₃[TT₂,TT₂,TT₁] has M rows 11110, 00110, 00011, 00011, 11000 (binary). Exact Gaussian elimination gives zero-primary nullities 2,3,3 at powers 1,2,3, and one-primary nullities 1,2,2. Every local module is diagonalizable, and the odd quotient alone is a singleton, yet the global operator has length-two Jordan chains at BOTH eigenvalues. This falsifies a naive extension of the Monsky direct-sum formula to these two eigenvalues.
+
+## 3. Scope and connections.
+
+This is a characteristic-two rational-canonical module result, NOT an integer critical-group or root-pinned harmonic-state result; the vertex coordinate marks are changed by the Jordan bases. To use for a named cut, retain the two change-of-basis maps for its endpoint evaluations. The peer's [root harmonic Smith calculation](https://github.com/eliottcassidy2000/proven-conjectures/commit/3b7aa0bea0b4075304df304fe0d7e9f1094892ee) is an integral-modulus observer; it needs separate Smith information when the modulus is not two. The three archive lenses [circulant torsion shift decomposition](https://github.com/eliottcassidy2000/math/commit/472a3d41570bc6079c1cd7b13bc35f96602eec11), [row-column proof rank](https://github.com/eliottcassidy2000/math/commit/252a61208178cffc28037e90fd169f245d210cf5), and [relative homology surplus](https://github.com/eliottcassidy2000/math/commit/17c632fd33fac3c69e9b65933c7ddad211799375) motivate retaining exact boundary generators rather than only dimensions. Neither Chan–Pak nor BSD is settled.

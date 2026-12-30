@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2734,
-  "next_id": "klein:2026-07-01:S67",
+  "next_index": 2735,
+  "next_id": "klein:2026-07-01:S68",
   "completed": [
     {
       "index": 2283,
@@ -8334,6 +8334,14 @@
         "ab8d81cffa6e92c921fce03fb84dc7200d4b96ab",
         "c50da9e18510d3a5d706dda6946a4e4bd91ba0f2"
       ]
+    },
+    {
+      "index": 2734,
+      "id": "klein:2026-07-01:S67",
+      "source": "c435063c4a02e644b6e8894a3ff0bab6685cd4eb",
+      "output": "lonely-runner/erdos-02734-klein-s67-sharp-arbitrary-far-pair-envelope.md",
+      "commit": "11e72c2ebfb3ba3ad4cf082f4cba0dd8006ff89f",
+      "proof": "Sharp all-resonance limiting pair extremum, exact Bernoulli comparison and 5610 integer cases; explicit 7-far fixed-core surviving mass >2.57%"
     }
   ],
   "broad_additional": {

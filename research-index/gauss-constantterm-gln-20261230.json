@@ -7496,9 +7496,21 @@
     {
       "i": 5,
       "commit": "bd5f20e6078d654d454d15cdce5755826bed632b"
+    },
+    {
+      "i": 6,
+      "commit": "e17992f4c882c2b40f12698c76859100e74167d9"
+    },
+    {
+      "i": 7,
+      "commit": "e17992f4c882c2b40f12698c76859100e74167d9"
+    },
+    {
+      "i": 8,
+      "commit": "e17992f4c882c2b40f12698c76859100e74167d9"
     }
   ],
-  "nextSection": 6,
+  "nextSection": 9,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7514,7 +7526,13 @@
     "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean",
     "Functoriality/SmallRank/Statements/SymplecticTransfer/Defs.lean",
     "GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean",
+    "AutomorphicForms/GeneralLinear/Background/Defs.lean",
+    "AutomorphicForms/GeneralLinear/Background/Statement.lean",
+    "AutomorphicForms/GeneralLinear/NormTwist/Statement.lean",
+    "AutomorphicForms/GeneralLinear/NormTwist/Reduction.lean",
+    "AutomorphicForms/GeneralLinear/InducedParameters/Statement.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

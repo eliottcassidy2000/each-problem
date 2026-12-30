@@ -6072,11 +6072,15 @@
     {
       "id": "opus:2026-05-22:S2",
       "commit": "6a81dad82baabba9a98ca6cb43bec32e5f96dafd"
+    },
+    {
+      "id": "opus:2026-05-22:S3",
+      "commit": "704beca0a5fc6a75e4fa6b858a4cbbfadd2087c0"
     }
   ],
-  "next_id": "opus:2026-05-22:S3",
-  "next_index": 1275,
-  "coverage_note": "1510/5412 verified unique transfers; anchor S163 unchanged. Strong 11-node HYP-1732 arbitrary partner counterexample and literal portal charge.",
+  "next_id": "opus:2026-05-23:S5",
+  "next_index": 1276,
+  "coverage_note": "1511/5412 verified unique transfers; anchor S163 unchanged. Staircase exact insertion, two defect registers, corrected endpoint at k=5.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6100,11 +6104,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "51cba80533a4a510301075293eaadb7d3d40e89e",
-  "claim": {
-    "run": "cauchy-20261230T1202Z-1511",
-    "id": "opus:2026-05-22:S3",
-    "source": "51cba80533a4a510301075293eaadb7d3d40e89e",
-    "claimed_at": "2026-12-30T12:02:08.791Z"
-  }
+  "next_source": "d9e9dd45db72df7816b07b4b7162d78878afbff6"
 }

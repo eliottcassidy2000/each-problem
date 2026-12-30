@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2775,
-  "next_id": "mac-mini:2026-07-01:S89",
+  "next_index": 2776,
+  "next_id": "mac-mini:2026-07-01:S90",
   "completed": [
     {
       "index": 2283,
@@ -8702,6 +8702,14 @@
       "output": "lonely-runner/erdos-named-02774-s88-even-odd-danger-fold-gram-separation.md",
       "commit": "3cfbcc54065efab6dba5967e154c9b8a0f2fd7d7",
       "proof": "Exact even/odd signed danger Bernoulli profiles, sharp independence gap, equal even Gram and hazard histogram yet distinct odd Gram at r=1/4."
+    },
+    {
+      "index": 2775,
+      "id": "mac-mini:2026-07-01:S89",
+      "source": "29df8ab3cd0ad42cbe0dc0d0064dda75370e4449",
+      "output": "tournament-structure/erdos-named-02775-s89-adjacency-spectrum-aut-first-failure-seven-strong-lift.md",
+      "commit": "d01e28090715f0f484022751f1554d9bfe4ac11f",
+      "proof": "First adjacency-cospectral mixed Aut-order bucket at 7; coronal identity and strong wrapping preserve mixed-order collisions at every order >=9."
     }
   ],
   "broad_additional": {

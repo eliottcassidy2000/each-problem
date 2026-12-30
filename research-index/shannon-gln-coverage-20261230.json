@@ -70,10 +70,13 @@
     "GaussianModel/Foundations/PlanarCrossing/Packing/Value.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/RoutingMachine.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/Bounds.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Packing/Words.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Words.lean",
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean"
   ],
   "priority_next": [
-    "GaussianModel/Foundations/PlanarCrossing/Packing/Encoding.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Trees/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Division/Main.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -204,8 +207,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/2494f7f061408d69324f736004249a36130a89b2",
       "finding": "Exact polarity-separated collision debt in spread multisets; 66429 checks; no compiled patch."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/18374ad5e216aa5b9cdd7ee05eb5183118a6b593",
+      "finding": "Single positive integer interval flux detects exact partition for arbitrary unbounded multiplicities and endpoints; optimal N+O(log N) bit order; 55986 checks. Encoding.lean proposed path returned 404."
     }
   ],
-  "scope": "43/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 43
+  "scope": "44/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 44
 }

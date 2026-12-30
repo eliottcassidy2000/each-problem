@@ -52,7 +52,7 @@ Exact histogram:
 H       9 17 23 27 29 31 33  37 41 43 45
 masks   2 18 36 12 90 36 72 144 36 36 30
 ```
-The 9 masks are exactly m=0,511; the 17 masks have Hamming weight one or eight, exactly one cross arc reversed from a uniform orientation. This is a finite complete certificate in the actual physical tournament, not merely a matching alpha vector.
+The H=9 masks are exactly m=0,511; the H=17 masks have Hamming weight one or eight, exactly one cross arc reversed from a uniform orientation. This is a finite complete certificate in the actual physical tournament, not merely a matching alpha vector.
 
 ## Second-rung equality classification
 

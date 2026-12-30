@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 450,
+  "next_index": 451,
   "completed": [
     {
       "index": 5227,
@@ -3879,6 +3879,13 @@
       "source_commit": "edfcad56b62b57691d62e931eae8f612866be5cd",
       "commit": "d8bc19d0d6d8bda05c5189492ffd5b559b73a2ce",
       "path": "research/number-theory/hardy-transfer636-s116m-chebyshev-first-hit-prime-power-clock.md"
+    },
+    {
+      "index": 450,
+      "id": "kind-pasteur:2026-03-16:S116m2",
+      "source_commit": "638e739da39e09e073084efb221553b2c329d343",
+      "commit": "3987ded41430097590ce6c5e25e20b43098c05c0",
+      "path": "research/number-theory/hardy-transfer637-s116m2-eisenstein-seven-radix-carry-spectrum.md"
     }
   ],
   "initial_manifest": {

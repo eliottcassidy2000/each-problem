@@ -1,0 +1,20 @@
+# Quantitative tail of heptagon unshadowed rescue cylinders
+
+Inspired by Kaczynski's [third](https://github.com/eliottcassidy2000/each-problem/commit/7aa932fd189fe9b329f72aee252f1afa318277a2), [fourth](https://github.com/eliottcassidy2000/each-problem/commit/88d85f8677ba7db2163dcbff715e2f3a9bb67105) and [fifth](https://github.com/eliottcassidy2000/each-problem/commit/cc3ae5f598f94ea4281c9f7af0e4ee8a33b074f7) unshadowed digit classifications. This controls total 3-adic mass of late rescue classes *under the slope fence*, not forward convergence, and does not exclude smaller seeds whose affine intercept compensates a slope >1.
+
+Let x=2^(11k)q−17, h=v3(q)≤6, v=2^(11k)(q/3^h) a ternary unit. Use the [negative shadow bound](https://github.com/eliottcassidy2000/each-problem/commit/706334c2c47ee40fe260b81c096516e8080dafd6) for any positive endpoint in the named prefix. When r unshadowed inverse odd departures are stripped, the remaining shadow has odd magnitude n and slope A₀=2^D/3^h≥1 with n/A₀<20. Let e_1,...,e_r≥1 be the chronological forward halving counts of the unshadowed part (the final count may be partial if the endpoint is even). The slope fence is
+    A=2^(Σ e_i) A₀/3^r < 1.
+For each named (n,D) and e-word, its inverse affine expression is (2^(D+Σe_i)(x+17)−3^h B)/3^(h+r), where B=2^(Σe_i)n+Σ_{j=1}^r 3^(j−1)2^(e_(j+1)+...+e_r). Integrality requires a single congruence v modulo 3^r because 2 is invertible modulo 3. It may be a nonunit or fail another physical condition; neither increases the count.
+
+**Uniform exponential tail.** With normalized Haar measure on the ternary units, let E_r be the set of v belonging to any slope-fenced rescue cylinder at exact extra unshadowed budget r≥1, allowing all named prefixes and all admissible shadow pairs. Then
+    μ(E_r) ≤ 60 β^r,  β=3^(log₂(8/3))/5≈0.94661736 < 19/20.
+    μ(⋃_{r≥R} E_r) ≤ 1200(19/20)^R.
+The same holds for natural upper density conditional on h for any finite union of cylinders in the first display; the infinite-union bound is a Haar statement, not an exchange of natural-density limits.
+
+Proof. Put t=3/8 and λ=−log₂t. For fixed A₀, summing t^(sum e) over all positive e-words gives (t/(1−t))^r. If the fence holds, t^(sum e)>(A₀/3^r)^λ. Consequently word count is at most (3^r/A₀)^λ(t/(1−t))^r. For fixed D and h there are at most 10 A₀ possible positive odd n<20 A₀ (since A₀≥1, the small odd integer n=1 is ineligible: all negative magnitudes in the shadow of −17 are≥17, so the floor inequality is strict with room). Normalize one unit cylinder by 1/φ(3^r)=(3/2)3^−r. Sum over D≥ceil(h log₂3). The weighted sum of possible shadows is at most
+    Σ_D 10 A₀^(1−λ) ≤ 10/(1−2t)=40.
+Here 2^(1−λ)=2t=3/4 and the first A₀≥1. Multiplying by 3/2 gives 60 and the stated β. The inequality β<19/20 can be checked using λ<17/12 (3^12>2^19) and 19^12>4^12·3^17. Geometric summation proves the tail.
+
+Scope: all sufficiently large x at any *fixed* r obey the slope fence for a smaller rival, since a slope exceeding 1 is separated from 1 by the integer numerator and the negative shadow bound plus finite affine intercept. This argument is not uniform in unbounded r at a given fixed x, so the tail is intentionally restricted to fenced routes. The candidate cylinder set overcounts physical witnesses, which is safe for this upper estimate.
+
+Interpretation: late rescue mass is summably small. A finite uncovered bank of measure greater than 1200(19/20)^R after excluding every fenced cylinder with r<R would certify a positive Haar measure of all-depth fenced inverse-avoidance units. Conversely, the upper bound alone cannot prove that any actual uncovered integer persists, and does not imply high probability of coverage. The quantitative bound applies even when the number of admissible shadows increases with r; the geometric weight A₀^-λ pays for their linear height growth. The next sharp test is an exact finite-prefix measure with a more economical tail constant, potentially using the actual count of negative shadows at each D.

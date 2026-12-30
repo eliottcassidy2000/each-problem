@@ -7628,9 +7628,21 @@
     {
       "i": 38,
       "commit": "b948a732ebe666a3b5cc7685ba5e85f43cf74eab"
+    },
+    {
+      "i": 39,
+      "commit": "c69247f703b0ded2292070f8762ef059f2c2668e"
+    },
+    {
+      "i": 40,
+      "commit": "c69247f703b0ded2292070f8762ef059f2c2668e"
+    },
+    {
+      "i": 41,
+      "commit": "c69247f703b0ded2292070f8762ef059f2c2668e"
     }
   ],
-  "nextSection": 39,
+  "nextSection": 42,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7696,7 +7708,11 @@
     "Functoriality/SmallRank/Statements/SymmetricPowerDeduction/SymmetricPowers.lean",
     "Functoriality/SmallRank/Statements/CMFields/GaloisRepresentations.lean",
     "Functoriality/SmallRank/Assembly/CMFields/TensorSymmetricPowers.lean",
-    "PadicHodgeTheory/PeriodRings/Defs.lean"
+    "PadicHodgeTheory/PeriodRings/Defs.lean",
+    "PadicHodgeTheory/PeriodRings/Tilt.lean",
+    "PadicHodgeTheory/PeriodRings/TiltValuation.lean",
+    "PadicHodgeTheory/DeRham/Global/Statement.lean",
+    "PadicHodgeTheory/DeRham/Global/PeriodRingComparison.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

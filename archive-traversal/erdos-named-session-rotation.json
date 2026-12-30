@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2807,
-  "next_id": "opus:2026-07-01:S25",
+  "next_index": 2808,
+  "next_id": "opus:2026-07-01:S26",
   "completed": [
     {
       "index": 2283,
@@ -9055,6 +9055,18 @@
       "proof": "folded cubic D determines all conductor phases, exact injectivity prime/semiprime, prime-cube unit-mask collision 27 minimum, exact necklace and six-family replay",
       "support": [
         "6f45613c38976837b0177edb457e7579e2e0d583"
+      ]
+    },
+    {
+      "index": 2807,
+      "id": "opus:2026-07-01:S25",
+      "source": "aa912321193ea971a20cda1e38685ed9230b483e",
+      "output": "lonely-runner/erdos-named-02807-s25-euler-gap-barcode-pair-law-collision.md",
+      "commit": "9946cd68e841d58f257194c2f782a479c592c37f",
+      "proof": "exact closed Euler gap barcode; infinite unmarked pair-clearance-law collision with max distinction formula, 160720 integer capacity checks",
+      "support": [
+        "d3b00cd96230e91441b7debe64aa2ef1ee17b3da",
+        "9e3161b650d5271fc040b25d47f19b0a47ca32b3"
       ]
     }
   ],

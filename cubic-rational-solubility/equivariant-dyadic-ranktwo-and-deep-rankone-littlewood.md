@@ -48,3 +48,16 @@ which is a multiple of three. Since q integral and has nonzero residue (trace on
 ## Remaining scope
 
 Dyadic rank-one reduction that cannot be gauged to V≡J modulo π^m with m>2e is not settled by this argument. Ordinary balanced charts have their own complete dyadic proof; unbalanced shallow rank-one charts remain a real next target. The local field extension K/E here is unramified; totally ramified cubic extensions genuinely admit failures of ambient local solubility, as shown in [the tame ramified p31 example](https://github.com/eliottcassidy2000/each-problem/commit/3a3e4bbb3d7bd46da60c6a53cf9e1939e93bb440). None of these native local seed constructions implies a global point or its descent from a marked degree-five field.
+
+## Addendum: Fermat's exact residue law for rank-two Vbar
+
+The two-hyperplane test in §1 is in fact a single hyperplane, as Fermat independently observed. Here is the intrinsic proof. In characteristic two take a native nonzero a∈ker Vbar. Write the quadratic form L_q(y)=Σ q_i y_j y_k. Its values on columns v_j are z_j², while its cross polar on v_j,v_k is (Bq)_i. The alternating matrix Vbar^T O(q)Vbar has kernel containing a; its opposite-entry vector Bq either vanishes or spans its kernel. Hence Bq=L a for some scalar L. Evaluating L_q(Σ a_j v_j)=L_q(0)=0 gives
+```
+0=Σ a_j² z_j²+Σ a_j a_k (Bq)_i
+ =(Tr(a z))²+N(a)L.
+```
+The three equal products in the last sum give one product in characteristic two. Since a native nonzero, N(a)≠0. Therefore
+```
+L=(Tr(a z))²/N(a),    Tr(z Bq)=Tr(a z)³/N(a).
+```
+Thus exactly Q²(Q−1) of the Q³ residue choices z make the c numerator nonzero, where Q is the residue-field size. This gives a sharper one-linear-kernel choice, and independently validates existence in §1. It requires Vbar rank2 and Dbar invertible as already proved there. The completed shallow rank-one argument is in a separate note; no rank-one case is asserted by this addendum.

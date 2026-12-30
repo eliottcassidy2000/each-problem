@@ -25,3 +25,11 @@ At α=1, integrate log(1+x/t) on [0,R], use the primitive (R+x)log(R+x)−R log 
 At α=2, the fixed first moment and coefficient inequality e2(Q)≥e2(Q^C) give ΣQ_i²≤Σ(Q_i^C)² strictly except for the carousel. Thus the participation ratio is globally minimized by the carousel, not merely evaluated there. Finally concavity/convexity of scalar powers (and Shannon concavity) gives the flat-spectrum maximum for every order; if not DRT it is strict.
 
 This proof gives an explicit quantitative entropy gap from any known lower bound on the Pfaffian fourth-coefficient excess: the prior product inequality inserts a positive lower bound into R(t), which can be integrated against the displayed powers. The method does not assert the minimum for α>2: the sign of the corresponding subtracted higher-moment integrals cannot be read from one product ordering alone. It also does not infer a Hamilton count from an entropy statistic, since the spectral proxy forgets injective cycle overlap.
+
+## Ordinary spectral majorization already fails on nine vertices
+
+The product order above is genuinely weaker than ordinary majorization; one cannot extend the proof to all convex functions that way. A regular nine-vertex witness has outneighbor lists (zero-based):
+    0:1,2,3,4; 1:2,3,4,5; 2:3,5,6,7;
+    3:4,5,6,8; 4:2,5,7,8; 5:0,6,7,8;
+    6:0,1,4,8; 7:0,1,3,6; 8:0,1,2,7.
+Its squared skew-frequency polynomial is (t²−22t+9)(t²−14t+1). An integer replay is tr(S²),tr(S⁴),tr(S⁶),tr(S⁸)=−72,1320,−25512,509256, which Newton identities convert to that polynomial. Its two largest squared frequencies are 11+4√7 and 7+4√3, whose sum exceeds 35.48. The carousel's two largest are cot²(π/18) and 3, with sum <35.3: use tan x≥x+x³/3 (integrate tan'=1+tan² and tan≥x), x>157/900, and the resulting rational bound. Therefore the carousel does not majorize this competing regular spectrum, despite minimizing its product and every Rényi entropy through order two. Affine transformation Q=(1+t)/4 and normalization preserve this majorization failure. The exact entropy proof above avoids that false shortcut.

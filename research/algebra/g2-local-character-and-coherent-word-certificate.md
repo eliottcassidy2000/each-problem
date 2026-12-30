@@ -1,0 +1,32 @@
+# Split G₂: a one-equation local gate and a finite coherent certificate
+
+These deductions separate three questions: recognition of a semisimple conjugacy class, uniqueness of a G₂-reduction of an existing representation, and automorphic occurrence. They do not establish the claimed automorphy or exterior-cube pole in the supplied Lean development.
+
+## One equation for the local gate
+
+For a semisimple g in SO₇ over an algebraically closed field of characteristic zero, write its characteristic polynomial as t⁷−e₁t⁶+e₂t⁵−e₃t⁴+…, with e_j the elementary symmetric functions of the eigenvalues. Then g is SO₇-conjugate to an element of the standard G₂ if and only if
+
+    e₂ + e₃ = e₁² + e₁.
+
+To see this, write the eigenvalues as 1,a,a⁻¹,b,b⁻¹,c,c⁻¹ and set x=a+a⁻¹,y=b+b⁻¹,z=c+c⁻¹. The difference e₂+e₃−e₁²−e₁ is xyz−x²−y²−z²+4. As a quadratic in z, the zero equation has roots ab+(ab)⁻¹ and a/b+b/a. This is exactly the G₂ short-weight condition: after choosing signs, the three short-weight representatives have product 1. This derivation also covers repeated eigenvalues and ±1. See [Chenevier, Proposition 4.4](https://gaetan.chenevier.perso.math.cnrs.fr/articles/article_G2.pdf) for the associated exterior-cube representation identity.
+
+Moreover, the characteristic polynomial labels a UNIQUE semisimple G₂-conjugacy class over the algebraic closure. The Weyl action on the short-weight representatives is permutations and simultaneous inversion. Cancel one eigenvalue 1, pair reciprocal values and select three representatives of product 1. Any second such selection differs by reordering and inverting a subset, including when pairs coincide (match pair multisets first). If a single representative is inverted, preserving product forces it to equal its inverse. If two are inverted, compose with total inversion to reduce to the single case. This gives the claimed uniqueness, not conjugacy over a nonclosed local field.
+
+## A finite matrix certificate and a root-free normalization
+
+Let ρ₁,ρ₂:Γ→G₂(k) for a characteristic-zero field k, with absolutely irreducible standard seven-dimensional modules. If their standard modules are GL₇(k)-isomorphic, then they are conjugate by a UNIQUE element of G₂(k), which is explicit.
+
+Let P be a GL₇ intertwiner and use the fixed split octonionic quadratic form q and alternating 3-form φ. Schur gives P* q=a q for some a∈k*. With d=det P one has d²=a⁷, so Q=(a³/d)P preserves q and has determinant 1, without extracting a root. The invariant alternating 3-form space on either module has dimension one: Chenevier's identity Λ³V ≅ V⊕Sym²V and absolute irreducibility give precisely one invariant symmetric bilinear form. Thus Q*φ=bφ. The nonzero squared norm of the standard φ forces b²=1; the identity (i_uφ)∧(i_vφ)∧φ=6q(u,v)vol (with a consistent normalization) forces b³=1. Hence b=1, Q belongs to G₂, and uniqueness follows since every GL₇ automorphism of the module is scalar and G₂ has no nonidentity scalar. In particular this works over k itself when the standard models are defined over k. One can recover the invariant line inside the 35-dimensional Λ³ space by successively intersecting fixed spaces of at most 34 appropriately chosen group elements, since each nonredundant intersection lowers dimension.
+
+For a named finite generating set, word traces through length 97 suffice instead of supplying P. Over the algebraic closure Burnside gives the full 49-dimensional matrix algebra. The increasing span of words of length ≤j increases strictly until it stabilizes, so choose a basis of 49 words of length ≤48 (including the identity). Their trace-pairing Gram matrix is nondegenerate; equality of traces through length 96 transfers that same basis to the second model. Traces of basis word times generator times basis word, of length ≤97, recover right multiplication by each generator. The basis map is then an algebra isomorphism sending generators to generators, hence inner by Skolem–Noether. Normalize its intertwiner as above. This is a finite whole-representation certificate, not a claim that a bounded tuple of individual Euler factors generates the global Galois image.
+
+## Where the automorphic input goes
+
+[Hundley–Liu, Theorem 1.0.2](https://ems.press/content/serial-article-files/32966?nt=1#page=5) requires an actual cuspidal GL₇ representation, the partial exterior-cube pole at s=1, and almost-everywhere Satake membership in the standard G₂ image. If a geometric G₂ representation has an already verified cuspidal GL₇ match, its local polynomials give the membership condition and the unique complex G₂ semisimple class there. These observations neither prove the exterior-cube pole nor build the GL₇ occurrence. An invariant line proves a local Euler-factor identity, not by itself analytic non-cancellation at s=1. Likewise no file count or bare kernel check establishes that a formal theorem uses the expected mathematical definitions, or supplies the hypotheses in another library. The [gln Challenge entry point](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean) is not by itself a checked source for those two analytic dependencies. No inference is made here from the separate Grothendieck–Teichmüller, Coleman, resolution, anabelian, l-independence, or effective Zilber–Pink claims.
+
+## Workbench connections
+
+- [Fixed-axis and Pfaffian orientation](https://github.com/eliottcassidy2000/each-problem/commit/6eae7e2e67ca3a8e86818c58ce12dbb210b33baa) distinguishes ordinary spectra from SO(2m) classes. The odd-dimensional normalization above is why the user's SO₆ counterexample does not automatically transfer to absolutely irreducible standard G₂.
+- [Principal self-converse paths](https://github.com/eliottcassidy2000/math/commit/1f59048a8255dcf3cd1959aeb40ff839cc37979c) suggests retaining a marked spine rather than only a count; the 49 basis words do this for simultaneous conjugacy.
+- [Hidden cycle lifts](https://github.com/eliottcassidy2000/math/commit/f46f2bc678c8df8c78ee258a1c65eb70e86a4e1a) distinguishes an invariant in the ambient register from actually lifting it; here the normalized 3-form supplies the reduction.
+- [Star span versus Hamilton-only quotient](https://github.com/eliottcassidy2000/math/commit/0c97276f73690ce0661c8baa30eeb310c4c7e1cd) suggests checking full span and a nondegenerate pairing before interpreting a partial bank as a complete observer.

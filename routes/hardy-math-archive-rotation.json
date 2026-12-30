@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 422,
+  "next_index": 423,
   "completed": [
     {
       "index": 5227,
@@ -3682,6 +3682,13 @@
       "source_commit": "caf1b90f1a7a294fa99141617eb734d15faab9bf",
       "commit": "25b73f6445fba32bae52e34933461d82c28674d0",
       "path": "research/tournaments/hardy-transfer608-S90n-exponential-tilt-hamilton-size-biased-phase-staircase.md"
+    },
+    {
+      "index": 422,
+      "id": "opus:2026-03-15:S90o",
+      "source_commit": "11fb0a68acd502aa8038eaeedf61e06007204e81",
+      "commit": "c2a381985717b890fbab323ddfb67d51b18c9d82",
+      "path": "research/spectral-transfer/hardy-transfer609-S90o-near-transitive-cayley-radial-budget.md"
     }
   ],
   "initial_manifest": {

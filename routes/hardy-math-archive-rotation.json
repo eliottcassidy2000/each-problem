@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 429,
+  "next_index": 430,
   "completed": [
     {
       "index": 5227,
@@ -3732,6 +3732,13 @@
       "source_commit": "015a11d7243863eb482628c21c15136a00dc56c6",
       "commit": "bdae4abe78d4a6e0181435de9b7abc11b264ed76",
       "path": "research/number-theory/hardy-transfer615-s116j-cayley-prime-product-equidistribution.md"
+    },
+    {
+      "index": 429,
+      "id": "kind-pasteur:2026-03-16:S116j2",
+      "source_commit": "470875b38f2e062f6637823cde5831ed358dbbd4",
+      "commit": "67c0f3883868752b339b6ff997209e22969f72a0",
+      "path": "research/tournaments/hardy-transfer616-s116j2-fortytwo-dihedral-dictionary.md"
     }
   ],
   "initial_manifest": {

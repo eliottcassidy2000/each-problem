@@ -23,9 +23,9 @@ Thus c²+4N(q)=kappa² N(g). This is the actual discriminant identity for F=N(x)
 
 All entries and all 2x2 minors of U are nonzero. Over K the diagonal cofactor has class delta=[-677] (nonsquare, by reality of K), the off-diagonals are squares. Hence the cofactor diagonal relative test holds **before any gauge changes**, with exactly the nontrivial delta pattern. In the contact coefficients [-D_{rj}D_{sj}] using cofactor notation D here (distinct from diagonal map above), the matched coefficients have class [-1], the unmatched [-delta]. This is the specified absolute gauge as well. The six-cycle ratio is a quadratic norm from K(sqrt(delta)) by the cofactor identity, so no contradiction with the quadratic-norm test.
 
-Let b(z) be the off-diagonal map of U^T O(z) U. The proposed graph x=-kappa*b(z) (equivalently rescale the off-diagonal map according to the cited graph convention) has residual condition
+Write B=Lq, with L the opposite off-diagonal map of U^T O(q) U. Let b(z)=L^T z, equivalently the opposite off-diagonal map of U O(z) U^T. The proposed graph x=-kappa*b(z) has residual condition
     N(z) = (2/(det U)^2) N(b(z)).
-Indeed the polarized sum identity sum_i z_i B_i(z²)=sum_i b_i(z) q_i(z²) with b the opposite off-diagonal map is just cyclic contraction of the rank-one symmetric products; check termwise by interchanging the two complementary index pairs. Substitution cancels the trace and yields the displayed equation, as in the peer rank-two section.
+Indeed z^T B=z^T Lq=(L^T z)^T q. Substitution cancels the trace and yields the displayed equation, as in the peer rank-two section.
 
 At Q_2 a nonzero z in K_2 has nonzero field norm. Any nonzero b(z) has norm valuation divisible by 3, as does N(z). But v_2(2/(det U)^2)=-1; if b(z)=0 the equation is also impossible. Thus there is no nonzero Q_2 point on the proposed graph, regardless of the invertibility of b.
 
@@ -33,7 +33,7 @@ The ambient F, however, is smooth-locally soluble at 2. Set z=(1,1,1), S=8*19+19
 
 ## Exact geometric certificate
 
-Reduce the rational chart modulo 43 (none of the required denominators vanish). The diagonal map, q-coefficient matrix, off-diagonal map b, and B-coefficient rows are respectively
+Reduce the rational chart modulo 43 (none of the required denominators vanish). The diagonal map, q-coefficient matrix, off-diagonal map L, and B-coefficient rows are respectively
 
     D = [[10,23,11],[11,10,23],[23,11,10]]
     Q = [[36,13,38],[38,36,13],[13,38,36]]
@@ -42,7 +42,7 @@ Reduce the rational chart modulo 43 (none of the required denominators vanish). 
 
 Q_i are diagonal forms, G_i have diagonal B row i and the one symmetric offdiag pair 1 opposite i. All q determinants=25, all G determinants=22. Every 2x2 Q minor is nonzero (unsigned complement matrix rows [28,38,30],[13,28,38],[5,13,28]). In det(G0+t G1), coefficients from constant through cubic are (22,39,19,22), discriminant 15; cyclicity gives all pair pencil discriminants. Degree-four Macaulay matrix ranks for (G0,G1,G2) and the nine (G_j,G_k,q_i) triples are 15/15. Thus the conics are smooth and pairwise simple on G, the three G have no common point, and no q vanishes on a pair G crossing, also in characteristic zero.
 
-For the residual graph form N(z)−(2/48906²)N(Lz), coefficients in order z3³,z2 z3²,z2² z3,z2³,z1 z3²,z1 z2 z3,z1 z2²,z1² z3,z1² z2,z1³ are (15,14,41,15,41,13,14,14,41,15) modulo43. The three partial derivatives times all degree-two monomials have rank15. This certifies geometric smoothness, not merely absence of singular F43-points.
+For the residual graph form N(z)−(2/48906²)N(L^T z), coefficients in order z3³,z2 z3²,z2² z3,z2³,z1 z3²,z1 z2 z3,z1 z2²,z1² z3,z1² z2,z1³ are (15,41,14,15,14,13,41,41,14,15) modulo43. The three partial derivatives times all degree-two monomials have rank15 (equivalently exchange z2,z3 in the L chart, since L is circulant). This certifies geometric smoothness, not merely absence of singular F43-points.
 
 Reproduction of the exact ranks: enumerate exponent tuples (i,j,d-i-j), i=0..d,j=0..d-i. For each of the three input quadratics h and each degree-two exponent e, use row coeff(h*z^e) in degree4; eliminate mod43. For the residual form use h=partial_i of the coefficient list above. All ten quadratic triples and the derivative matrix have row rank15. Inverse and determinant computations are ordinary 3x3 modular arithmetic; the matrices above permit reproduction without a hidden seed search.
 

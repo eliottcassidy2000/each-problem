@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2701,
-  "next_id": "kind-pasteur:2026-07-01:S9",
+  "next_index": 2702,
+  "next_id": "kind-pasteur:2026-07-01:S10",
   "completed": [
     {
       "index": 2283,
@@ -7931,6 +7931,16 @@
           "verified": true
         }
       ]
+    },
+    {
+      "index": 2701,
+      "id": "kind-pasteur:2026-07-01:S9",
+      "source": "66ef67461d4085e7785039a87ccb9af3c0bd5ce1",
+      "output": "lonely-runner/erdos-named-02701-s9-paley-inverse-projective-repair.md",
+      "commit": "9db38e119760e73499af9e113d0c28c35830522b",
+      "proof": "exact Paley arithmetic inversion arc count, optimal switched-converse repair, projective switching lift",
+      "support": [],
+      "support_status": "Cross-link publication in supporting repositories not completed; exact proof and source links are present in each-problem."
     }
   ],
   "broad_additional": {

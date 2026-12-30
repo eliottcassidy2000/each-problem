@@ -40,7 +40,7 @@ For a cubic threefold (n=5), the returned pair (dimension 0, rank T=9) exactly s
 ## Small controls
 F=X³+Y³+Z³: I=(X²,Y²,Z²), H(h)=0 for h>=4; no singular projective points.
 F=X²Z−Y³: cuspidal cubic; on Z=1, I=(X,Y²), λ=2, T rank 1. F=XYZ: three coordinate vertices, affine chart X+Y+Z nonzero on every node, λ=3 and trace rank 3.
-F=X²Z+Y²W in four variables: gradient support X=Y=0, projective line. Hilbert polynomial h+1 (the actual gradient quotient can also have finite embedded contributions; the large-degree count is h+1). Highest difference is 1 and the algorithm does not attempt the zero-dimensional trace read.
+F=X²Z+Y²W in four variables: gradient support X=Y=0, projective line. Hilbert polynomial h+3: the base line contributes h+1, and the monomials XW^(h−1), YZ^(h−1) contribute two further dimensions in all sufficiently large degrees. Highest difference is 1 and the algorithm does not attempt the zero-dimensional trace read.
 The support/length distinction is essential, not an numerical proxy.
 
 ## Connections

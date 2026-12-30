@@ -1,0 +1,14 @@
+# Two actual first-hit markers per primitive ray
+
+Follow [Gauss's exact two-read staircase](https://github.com/eliottcassidy2000/each-problem/commit/14678207a859387c71bf0aba3b589c085d2aef16). Keep his definitions of X_d,Y_b,R_q,H_q. Put D_q=first d>=0 with X_d=Y_0 and X_(d+1)≠Y_0, infinity if absent. Write J_q=2^(-D_q)/q, zero if infinite. Then
+    J_q <= R_q <= (4/3)J_q.
+Indeed two departures must be separated by at least one return, so subsequent departure times are >=D_q+2j, and sum 4^(-j)=4/3. This improves a naive factor-two first-hit bound, sharply for alternating labels. The exceptional H_q is already one actual first-return marker. Consequently the literal birth bank has
+    J_q+H_q <= B_q <= (16/3)J_q+3H_q.
+Sharpen the upper constant for J_q using the proof's charging rather than first using 4R. Every departure's own inner bank is at most 3*(1-(2/3)^(d+1)) times its weight. Each subsequent return toward Y_0 costs at most its immediately preceding departure weight. Thus 16/3 holds; with only arbitrary synthetic X,Y labels this is not asserted sharp. No repeated arithmetic-history scan is needed to specify the two distinguished sites, although determining their existence still requires actual oracle labels.
+
+Define A_d={primitive q>=5 : D_q<=d} and C_{h,r}={primitive q>=5 : exceptional return at h, first changed Y label at r<=h}, with C disjoint over (h,r). By a nonnegative sum interchange,
+    sum_q J_q = (1/2) sum_{d>=0} 2^(-d) sum_{q in A_d}1/q,
+    sum_q H_q = sum_{h>=r>=1} 2^(-h)(2/3)^r sum_{q in C_{h,r}}1/q.
+(First identity: sum_{d>=D}2^(-d-1)=2^(-D).) Thus the exact earlier Collatz equivalence is reduced to two marked depth-weighted harmonic sums. One sufficient input for the first is a bound O(2^((1-eta)d)) on the harmonic mass of A_d for all d, with eta>0. Any divergent harmonic mass at a fixed d already defeats summability. At logarithmic-average scale only, if each A_d and each C_{h,r} has harmonic mass o(log X) below X, uniform geometric tails show the total marked charge below X is o(log X), since every primitive set has harmonic mass <=1+log X. This weaker conclusion is not the unweighted all-time summability criterion and cannot be substituted for it. This suggests testing the semantic two-first-hit density directly rather than polynomial moments of formal valuation words.
+
+The critical symbolic [first-hit tail](https://github.com/eliottcassidy2000/each-problem/commit/51057ee140e09559914abc3495c807d60d038abd) measures a different event. The [carried-log weak-L1 endpoint resolvent](https://github.com/eliottcassidy2000/each-problem/commit/46e7268d69620e77dfbfee64b9baba97f9603ef2) can pay sharply restricted continuation banks, but does not bound either A_d or C_{h,r}. The two first-hit marks are the physical constraints to retain in a prospective bridge.

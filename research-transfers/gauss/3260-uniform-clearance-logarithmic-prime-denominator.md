@@ -1,0 +1,13 @@
+# S28: uniform strict margin implies a logarithmic prime witness, with all exact resonances retained
+
+Archive https://github.com/eliottcassidy2000/math/commit/5d6d9011829737bb0431069017cd7c6bb20a4a64 (S28 capacity argument, HYP-4054). Raw CRT density cannot by itself bound the least integer representative: a rare set can contain a specified tiny tuple. The proposed short-resonance test also must retain exact relations m dot v=0 rather than treating them as bad primes.
+
+Fix r,h and epsilon>0, with h+epsilon<=1/2. For any r integer speeds v_i (max absolute M>=1), suppose C(t0)=min ||v_it0||>=h+epsilon. Then there is a prime p=O_(r,h,epsilon)(log(2M)) and a numerator a giving C(a/p)>h. This is unconditional on the stated uniform strict margin, not general LRC.
+
+First establish uniform safe mass, independent of M. Partition the r-torus into K^r half-open cubes of side 1/K, K>4/epsilon. For independent uniform s,t in R/Z the chance that (v_i s) and (v_i t) lie in the same cube is sum of cell masses squared >=K^(-r). Their difference is uniform; hence B={u:max_i||v_i u||<=1/K} has measure >=K^(-r). On t0+B, C>=h+3epsilon/4. Choose a continuous piecewise-linear f:T->[0,1] zero when ||x||<=h, 1 when ||x||>=h+epsilon/2. Thus the integral of F(t)=prod_i f(v_it) is >=K^(-r).
+
+Choose a fixed real trigonometric polynomial P approximating f uniformly to eta>0 so that r eta (1+eta)^(r-1)<K^(-r)/4 (e.g. Fejer approximation by uniform continuity). Its cutoff B0 depends only on epsilon,r,h. The products of P differ from F by <K^(-r)/4 pointwise. For a prime p not dividing any nonzero integer m dot v with |m_i|<=B0, integration of prod_i P(v_it) and averaging over a/p give EXACTLY the same value: both retain all zero-frequency monomials and no nonzero ones. The finite average of F is therefore >=K^(-r)/2 and gives a strict safe numerator. Include p=2 if eligible; a=0 is never strict because h>=0.
+
+The product of all nonzero m dot v has log absolute value <= (2B0+1)^r log(r B0 M). If every prime up to X divides it, Chebyshev's lower bound theta(X) >> X gives X=O_(r,h,epsilon)(log(2M)). Thus the first strict prime witness has a logarithmic upper bound on the uniformly loose regime. This also proves the archive's bounded-arity small-resonance implication with exact zero relations handled by the positive integral, not by heuristic independence.
+
+The genuine open point is the uniform strict margin for the relevant covering class, not the above arithmetic budget. The argument complements the earlier fixed-span tent and the actual S26 first-free-prime counterexample.

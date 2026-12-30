@@ -1,0 +1,7 @@
+# S31: all-divisor lifted tightener capacity
+
+Archive https://github.com/eliottcassidy2000/math/commit/ec786885d91e991277aad7652e85535ea596825c (THM-612 local-max transfer and one odd tightener). The source correctly notes GW={1..11,13,24} is tight, not only AP.
+
+Let h in (0,1/2), a block of velocities mU, and other velocities w_i not divisible by m. Suppose R={t:min_{u in U}||mu t||>h} nonempty. It is open and invariant under t+j/m. If the enlarged bank has maximum<=h, its tighteners must cover every point of each orbit in R by CLOSED danger sets ||w_i t||<=h. Put g_i=gcd(w_i,m), q_i=m/g_i. The orbit of w_i phases is an equally spaced q_i-grid repeated g_i times. A closed arc of length 2h meets at most floor(2h q_i)+1 grid sites; at generic t (outside finitely many boundary contacts), at most ceil(2h q_i). Therefore necessarily
+  sum_i g_i ceil(2h q_i) >= m.
+This applies regardless of exact congruence classes of the phases. Proof by choosing a generic point of the nonempty open R, then counting the m shifted inputs covered by each tightener. If m is prime, k tighteners require k ceil(2hm)>=m. For h=1/14 and primes m<7, each bad set covers at most one site, so at least m tighteners are required. For a single tightener q_i>=2, ceil(2h q_i)<q_i when h<1/4 (at q_i=2 the strict generic arc covers one), hence impossible for every m>=2, not just m=2. If U has at most 12 positive distinct speeds and lower-rank LRC gives strict slack, this eliminates the single-tightener branch uniformly. No full confinement or arbitrary LRC14 proof.

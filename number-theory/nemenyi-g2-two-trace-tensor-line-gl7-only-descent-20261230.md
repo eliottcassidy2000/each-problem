@@ -74,3 +74,16 @@ For profinite Galois groups this is not a claim of a uniform finite Frobenius sa
 - [Cayley derivative and chi7 even quotient](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-2532-cyclic-tournament-cayley-algebra-and-chi7-even-quotient.md) distinguishes an oriented lift from its converse-even quotient; here simultaneous inversion is a genuine G2 Weyl symmetry locally and the coherent line fixes the global normalization.
 
 The 7-site Fano geometry, 35 triples and restriction to symmetric-square coefficients give a concrete reusable representation-theoretic bridge. No assertion about arbitrary geometric occurrence, Coleman finiteness, Grothendieck–Teichmüller surjectivity, or cubic rational decidability follows without its own hypotheses.
+
+## Addendum: two fundamental character reads work integrally, even at 2
+
+Let a=Tr_V(g), c=Tr_ad(g) on the 14-dimensional adjoint module. The standard exterior-square identity Λ² V=V+ad gives c=(a²−b)/2−a in characteristic zero, where b=Tr_V(g²). Thus the symmetric torus parameters in §1 satisfy S=a−1, P=c−a+2. Expanding the reciprocal cubic product gives the denominator-free identity
+
+```
+det(tI-g|V)=t^7−a t^6+(a+c)t^5−(a²−c)t^4
+                +(a²−c)t^3−(a+c)t²+a t−1.
+```
+
+This is an integral character identity for the split group (it can be checked on the torus, or lifted from the characteristic-zero identity using the integral character ring); in particular it applies to the reduction of any integral characteristic-zero G2 representation at **every** prime. Conversely the two leading nonconstant coefficients recover a and c without division. Hence at any modulus the two fundamental-character readings are exactly equivalent to the full seven-dimensional characteristic polynomial, with no extra precision. If only power traces a,b are provided, at odd primes both need precision h; at 2 it suffices to read b one additional digit, since changing a by 2^h changes a²−2a by a multiple of 2^(h+1). No claim of sharpness of this latter extra digit on the restricted G2 family is made.
+
+Compare the [optimal general-rank ghost precision theorem](https://github.com/eliottcassidy2000/each-problem/commit/a66073296bf17431cb98aaa23e65be2429ad23ba): general integral matrices of rank seven need the whole rank-seven trace bank (except the first-layer p-chain redundancy) and can require h+floor(log_p 7) uniform digits. The named G2 tensor constraint allows a smaller integer-polynomial register. In no characteristic does an unmarked local characteristic polynomial itself supply the global joint word code.

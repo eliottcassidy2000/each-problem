@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2733,
-  "next_id": "klein:2026-07-01:S66",
+  "next_index": 2734,
+  "next_id": "klein:2026-07-01:S67",
   "completed": [
     {
       "index": 2283,
@@ -8320,6 +8320,19 @@
         "c99c4ce3bec535554fe7ebef50eb6b2375f4ce3e",
         "8101a4ddc73126a78d3cbf021be0d553f4bf6b02",
         "53751a34df617459fbe8ab20aef1e064119f69ba"
+      ]
+    },
+    {
+      "index": 2733,
+      "id": "klein:2026-07-01:S66",
+      "source": "e2a6750d4bec0c5a619120e936a5dd074db1d1b5",
+      "output": "lonely-runner/erdos-02733-klein-s66-critical-seven-far-comb-closure.md",
+      "commit": "98b7fe828f39f554aaaa7ddba4dfbfe293f16018",
+      "proof": "Complete conditional affine subtorus limit; uniform positive fixed-core clearance at first critical k-comb radius 1/(2k); coprime near-resonant pair rate",
+      "support": [
+        "3f58d3cff4224c6ef96ba2fd19ab79b53e294ca1",
+        "ab8d81cffa6e92c921fce03fb84dc7200d4b96ab",
+        "c50da9e18510d3a5d706dda6946a4e4bd91ba0f2"
       ]
     }
   ],

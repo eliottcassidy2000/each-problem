@@ -22,6 +22,6 @@ The remaining mixed Hessian equation at edge ij reads
     H_j v_i = [q_ji e_ji(v_i)-c_i] e_ji.
 Substitution using the row sums gives a scalar relation between c_i,c_j and the weighted row sums of the skew reciprocal matrix. This is a concrete next arithmetic test; no point on X has yet been derived.
 
-## Rank-four branch actually impossible
+## Corrected mixed signs and a remaining scalar
 
-Write R_i=Σ_(k≠i)1/q_ik. The normalized edge values above at edge ij are e_ij(v_j)=c_j(1/q_ij−R_i) and e_ij(v_i)=c_i(1/q_ij+R_j). Consequently the mixed Hessian coefficients are H_i v_j=−c_j q_ij R_i e_ij and H_j v_i=+c_i q_ij R_j e_ij. Equality gives R_i/c_i=−R_j/c_j for every pair. Since the graph contains a triangle, all R_i=0. It follows that every e_ik(v_j/c_j)=1/q_ik, INCLUDING j=i or k. Thus the five normalized apex flows are literally identical. This contradicts distinct apex lines (or the rank-four assumption). Therefore the rank-four apex dependence is impossible; the five apices are independent in the actual projective frame.
+Write R_i=Σ_(k≠i)1/q_ik. The normalized edge values at edge ij are e_ij(v_j)=c_j(1/q_ij−R_i) and e_ij(v_i)=c_i(1/q_ij+R_j). Consequently H_i v_j=−c_j q_ij R_i e_ij and H_j v_i=−c_i q_ij R_j e_ij (the last minus is from e_ji=−e_ij). Equality yields R_i/c_i=R_j/c_j=λ, not its negative. The λ=0 case is excluded because then the five normalized flows coincide; λ≠0 remains. Summing R_i=0 gives Σ c_i=0. This is also consistent with the normalized apex relation, since each edge's contribution sums to Σ c_i/q_ik + c_i R_k−c_k R_i=0. The rank-four branch has NOT been excluded. The remaining case is a single nonzero scalar and a skew row-sum vector.

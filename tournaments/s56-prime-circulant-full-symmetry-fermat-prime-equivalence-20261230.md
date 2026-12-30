@@ -1,6 +1,6 @@
 # Transfer S56 (198): full prime-circulant symmetry classification and exact Fermat-prime equivalence
 
-[Historical opus S56](https://github.com/eliottcassidy2000/math/commit/272058e51ff21369e5efb37f01165b90c80f4712), transfer 487. The source [THM-127](https://github.com/eliottcassidy2000/math/blob/272058e51ff21369e5efb37f01165b90c80f4712/01-canon/theorems/THM-127-dihedral-anti-automorphism.md) identifies rotation and reflection but gives Paley-specific meaning to a UNIVERSAL cyclic-tournament symmetry. This transfer supplies the complete marked group and exact isomorphism census at prime order, and a literal Fermat-prime equivalence.
+[Historical opus S56](https://github.com/eliottcassidy2000/math/commit/272058e51ff21369e5efb37f01165b90c80f4712), transfer 487. The source [THM-127](https://github.com/eliottcassidy2000/math/blob/272058e51ff21369e5efb37f01165b90c80f4712/01-canon/theorems/THM-127-dihedral-antiautomorphism.md) identifies rotation and reflection but gives Paley-specific meaning to a UNIVERSAL cyclic-tournament symmetry. This transfer supplies the complete marked group and exact isomorphism census at prime order, and a literal Fermat-prime equivalence.
 
 Let p be odd prime, S a skew choice of one member of each antipodal pair of F_p^*. For any such circulant tournament, translation preserves arcs. Negation reverses them, since −S is its complement. This is true also for ANY odd composite cyclic-tournament order; no Legendre symbol required. Thus the dihedral symmetry cannot select Paley as a Hamilton extremizer.
 

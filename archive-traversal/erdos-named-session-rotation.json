@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2758,
-  "next_id": "klein:2026-07-01:S91",
+  "next_index": 2759,
+  "next_id": "klein:2026-07-01:S92",
   "completed": [
     {
       "index": 2283,
@@ -8526,6 +8526,14 @@
       "output": "lonely-runner-conjecture/erdos-archive-0475-klein-s90-origin-nest-threshold-multispeed.md",
       "commit": "9b9c487d9eaeb798f97e17e45f921c9622fb718b",
       "proof": "All-cardinality exact first non-origin overlap radius via pair-denominator finite bank; connected graph sufficient, 9/10/13 gap 3/19 vs 1/22; named first-knot slopes."
+    },
+    {
+      "index": 2758,
+      "id": "klein:2026-07-01:S91",
+      "source": "5e7b84a7982e739a740982d7db07515920f1dbd7",
+      "output": "lonely-runner-conjecture/erdos-archive-0476-klein-s91-sharp-triple-nest-cap-envelope.md",
+      "commit": "8148af16439826b7c7f87b8e03f4a67523eb608c",
+      "proof": "Sharp triple-nest radius 1/V for all V>=3; exact totient and pair-hinge formula, all 8191 caps independently replayed; complete thirteen subcritical envelopes."
     }
   ],
   "broad_additional": {

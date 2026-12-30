@@ -28,3 +28,18 @@ Proof: choose a common coordinate order and echelon pivot basis for V. Its inter
 This gives an exact worst-P relaxation after dropping forced c, and prices joint overlap, not only independent directional leak counts. It does not prove the actual rule always holds: the forced constant atom and the actual P_i can give additional rebates, and prime choice remains arithmetic.
 
 Three archive mechanisms: [marked comparison gluing](https://github.com/eliottcassidy2000/math/commit/fa635c9a848f2c90ec5b22a7f8c73575f271e002), [joint proper-face repair](https://github.com/eliottcassidy2000/math/commit/c32339b42f1c827212b5e5b6be84154a300d83fd), [weighted monomial Newton basis](https://github.com/eliottcassidy2000/math/commit/74c91f961424bbcb754f52df6543cf22d2336836). The shared polarization is what makes previously separate atom charts compatible.
+
+## Stronger completion: the constant atom c IS simultaneously coordinate
+
+The caveat above can be removed for the actual M56484 constant atom. Its primal subspace is the strict low weighted filtration w240864(ω,γN) with ω≥0. It is invariant under all the Witt translations used above (weighted homogeneity and inverse translation); the additional shifts of marked outside-T degree-one variables preserve it as well. In each fixed spectator block its projection into the S quotient is precisely the monomial span
+
+    w_ω(I)+Σ_i ω_i a_i < γN, |a|≤m.
+
+The common derivative diagonal rescaling does not change this monomial span. After homogenization to degree m it is still a weighted filtration if z0 has weight zero. Now choose the linear basis consisting of z0 AND all active forms l_i=x_i+a_i z0 (including x_i when a_i=0). The change x_i=l_i−a_i z0 preserves that weighted filtration in BOTH directions, since replacing x_i or l_i by z0 can only decrease weight (ω_i≥0). This works for arbitrary unequal ω_i, including zero. Consequently the primal constant cutoff is coordinate in exactly the same homogeneous basis as all U_i. Its annihilator c is coordinate too.
+
+Explicit receipt: index the block by b_i≥0, Σb_i≤m, with homogeneous monomial z0^(m−Σb_i) Π l_i^b_i and dual basis e_(I,b). Then
+- c membership iff w_ω(I)+Σω_i b_i ≥γN (strict low filtration in source);
+- an inside-T marked D_i with nonzero shift and h_i≤d has membership iff b_i<max(0,m−(d−h_i)); if h_i>d or shift zero it is all of the block;
+- an outside-T marked D_i has membership iff its actual spectator exponent j_i<h_i.
+
+For each e let a_e=Σβ_i 1[e∈D_i]−(B−γ). The forced-V objective in Gauss's exact unrestricted-P envelope is therefore **exactly** Σ_{e∈c} a_e + Σ_{e∉c} max(a_e,0). This retains all marked directions, the true γ and ω cut, and the forced constant assignment. Computing it is finite monomial enumeration with no subspace search. Whether the resulting worst-case defect is ≤tolerance for every admissible arithmetic input remains a distinct question; the actual P_i can give additional nonnegative rebates. No external source claim or Lean verification is asserted.

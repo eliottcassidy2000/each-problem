@@ -7592,9 +7592,21 @@
     {
       "i": 29,
       "commit": "e6eb2cc2f14850d3ed6d4578340f8b3959afea62"
+    },
+    {
+      "i": 30,
+      "commit": "3b7dbe933c82f12ab7223165db4d1e5628990626"
+    },
+    {
+      "i": 31,
+      "commit": "3b7dbe933c82f12ab7223165db4d1e5628990626"
+    },
+    {
+      "i": 32,
+      "commit": "3b7dbe933c82f12ab7223165db4d1e5628990626"
     }
   ],
-  "nextSection": 30,
+  "nextSection": 33,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7651,7 +7663,9 @@
     "Functoriality/SmallRank/GaloisRepresentations/Automorphy/PadicHodgeProperties.lean",
     "Functoriality/SmallRank/GaloisRepresentations/Automorphy/GaloisModel.lean",
     "Functoriality/SmallRank/GaloisRepresentations/AutomorphyLifting/Defs.lean",
-    "Functoriality/SmallRank/Statements/SymmetricPowerDeduction/FieldAndLocalHypotheses.lean"
+    "Functoriality/SmallRank/Statements/SymmetricPowerDeduction/FieldAndLocalHypotheses.lean",
+    "Functoriality/SmallRank/ClassFieldTheory/ArtinMap/LocalReciprocity.lean",
+    "Functoriality/SmallRank/AutomorphicForms/ClozelConjugation/LocalConsequences.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

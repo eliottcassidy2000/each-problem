@@ -97,11 +97,14 @@
     "GaussianModel/Foundations/Graphs/Heights/Sections.lean",
     "GaussianModel/Foundations/Graphs/Heights/Pruning.lean",
     "GaussianModel/Foundations/Graphs/Heights/Relations.lean",
-    "GaussianModel/Foundations/Graphs/Heights/PruningInduction.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/Graphs/Heights/PruningInduction.lean",
     "GaussianModel/Foundations/Slopes/TensorSlopes02.lean",
     "GaussianModel/Foundations/Sheaves/MonoidAction.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/Slopes/SubquotientSlopes.lean",
+    "GaussianModel/Foundations/Slopes/TensorSlopes.lean",
+    "GaussianModel/Foundations/Sheaves/ExactTensor.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -332,8 +335,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/72074b37b45dfbe631b0aeb0fe75e5bb31571bf7",
       "finding": "Exact elementary-symmetric tail replaces exponential flag-count majorant under original hypotheses; full modules read, no Lean build."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/Slopes/TensorSlopes02.lean",
+        "GaussianModel/Foundations/Sheaves/MonoidAction.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/938477b26e8ee7a40eab60eb63ab5dd44a5f393c",
+      "finding": "Integrated normalized h0 excess equals half centered convolution-factor variance; exact neutrality slope-law converse and sup bounds. Complete modules, no Lean build."
     }
   ],
-  "scope": "70/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 70
+  "scope": "72/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 72
 }

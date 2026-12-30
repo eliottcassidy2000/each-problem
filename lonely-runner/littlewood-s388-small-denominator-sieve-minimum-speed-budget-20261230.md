@@ -46,7 +46,16 @@ for(let n=3;n<=9;n++){
   if(best!==n*(n+1)/2-m||ties!==1||winner.includes(m))throw Error(n);
   rows.push([n,best,ties])
 }
-console.log({checks,rows})
+let midpointChecks=0;
+for(let n=4;n<=100;n++){
+  let m=Math.floor(n/2),l=2*m*n,r=m*n*(n%2?n:n-1),u=n-m;
+  let den=2*l*r*m,num=2*l*r+m*(r+u*l);
+  for(let j=1;j<=n;j++)if(j!==m){let z=j*num%den;
+    if(n*Math.min(z,den-z)<=den)throw Error([n,j]);midpointChecks++}
+}
+console.log({checks,rows,midpointChecks})
 ```
+
+59,274 enumerated speed subsets and 4,947 exact positive midpoint inequalities passed.
 
 Scope: optimizes a necessary arithmetic sieve, not actual LRC feasibility.

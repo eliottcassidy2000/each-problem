@@ -4216,10 +4216,18 @@
       "output": "a000568/shannon-s061-sigma-adjacency-spectral-equivalence-and-c7-collision.md",
       "commit": "7bfad2f47f614491536f656e098bbe0e1920f5f5",
       "proof": "All-order spectral equivalence, explicit strong 7-site equal-score cospectral collision c7=6 vs 7 verified independently."
+    },
+    {
+      "index": 219,
+      "raw_index": 220,
+      "id": "kind-pasteur:2026-03-13:S62",
+      "output": "chan-pak/shannon-s062-annealed-beta-parity-and-mod-poisson-packs.md",
+      "commit": "5a85a627a877928a4c38ef4e68745faec97062f3",
+      "proof": "Exact beta recurrence, asymptotic alternating signs at each fixed degree, mod-Poisson pack law and unconditional-first CLT; checks to n=1000."
     }
   ],
-  "next_index": 219,
-  "next_id": "kind-pasteur:2026-03-13:S62",
+  "next_index": 220,
+  "next_id": "opus:2026-03-13:S67f",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4248,6 +4256,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 220,
+  "raw_next_index": 221,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

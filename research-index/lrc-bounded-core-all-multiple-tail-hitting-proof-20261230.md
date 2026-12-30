@@ -31,6 +31,7 @@ Further compression: if each retained strict-core mask contains some mask in the
 |20|7695|231|175|55|356383|54|
 |22|7856|246|193|52|360721|49|
 |24|31658|262|202|59|1906051|58|
+|26|30882|277|213|63|1588249|62|
 
 For example at n=14 the strict bank alone covers 548,354,040 possible 12-site cores. The separate direct tail-by-tail check over w=1..185 used 72,162 search nodes and found no hitting set, and the interval proof covers all w≥186. The dominance reuse further reduces that exact bank.
 
@@ -54,7 +55,7 @@ function check(n){
  }
  return {n,strict:strict.nodes,cutoff,dom,hard:solved.length,nodes:solved.reduce((s,x)=>s+x.nodes,strict.nodes),unique:seen.size};
 }
-for(const n of [8,10,12,14,16,18,20,22,24])console.log(check(n));
+for(const n of [8,10,12,14,16,18,20,22,24,26])console.log(check(n));
 ```
 
 Three archive roots: [bounded CRT integer rewrite](https://github.com/eliottcassidy2000/math/commit/7a13c858519e01f86d8c40268d30fede0226765d), [exact killer offset](https://github.com/eliottcassidy2000/math/commit/818221eed823e92c9bf1a38a3759b14e9c9bb06d), and [cellwise recombination](https://github.com/eliottcassidy2000/math/commit/2e03037b7e8ab1c8835d723c1eb9cb538345592d). The peer's [two-hole all-tail interval compiler](https://github.com/eliottcassidy2000/each-problem/commit/8d9c2370639349cd8cf373db88236792e2955a54) uses a smaller prescribed core; our all-pool hitting set removes the need to fix each core first. Both are restricted-family statements, not general Lonely Runner.

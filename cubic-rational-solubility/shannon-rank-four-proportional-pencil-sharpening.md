@@ -1,0 +1,7 @@
+# Rank four suffices in the proportional quadratic pencil
+
+Independent sharpening of the [rank-five compiler](https://github.com/eliottcassidy2000/each-problem/commit/9bf8b70a79ae71f51c96a2b260f3a09145cd525b) and [Hadamard's parallel calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1798619121788549).
+
+For F=(x+r)Q(y)+ell_x(y)+c(x), the linear/radical branches and completion of squares are unchanged. After choosing x≠−r we need Q0(z)=t where Q0 is nondegenerate of rank at least FOUR. If Q0 is definite choose t of the same sign by the explicit simple-pole perturbation in the linked note; if indefinite any t is allowed (t=0 gives z=0). For t≠0 the augmented form R(z,w)=Q0(z)−t w² is an indefinite rational quadratic form of rank at least FIVE. Meyer gives a rational zero, and Cassels' least-zero height bound after clearing denominators gives a bounded finite search. If w≠0 divide by w. If w=0 then z is a nonzero isotropic vector of Q0; choose u with polar B_Q(z,u)≠0 and solve Q0(u+sz)=t linearly. The latter case never arises when Q0 is definite. This argument works at rank four: applying Meyer directly to Q0 was an unnecessary loss of one variable.
+
+Thus all reducible-leading LQ branches with rank at least four of the restriction Q|ker L have an unconditional PR affine witness, provided the earlier nonproportional branch conditions apply as in Hadamard's argument. Rank≤3 remains separate. No cubic Hasse principle, BSD, high-dimensional Bernert bound or local quartic classification was used.

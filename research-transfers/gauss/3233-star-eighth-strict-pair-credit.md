@@ -1,0 +1,7 @@
+# Transfer 3233: named eighth-runner strictness
+
+Source [S26](https://github.com/eliottcassidy2000/math/commit/32f01b2914c58367fdd86a41d7ebf1d780c5da70), full-circle star capstone. For center A0 and leaves A_i, put M=Σ_i1_{A_i}. Exact identity:
+mu(safe)=1−Σ_i mu(A_i)+Σ_{i>0}mu(A0∩A_i)+∫_{A0 complement}(M−1)_+.
+This is pointwise: on the center the tree correction is exact, off it excess multiplicity is (M−1)_+. With eight sets of mass 1/7 and independent center-leaf pairs, the first three terms vanish. Thus positive safe measure is equivalent to a positive-measure overlap of some two leaves outside the center. Any leaf pair of overlap >1/49 supplies strict positivity, because its triple overlap is at most its center-leaf overlap.
+
+Arithmetic center w divisible by 7, seven leaves not divisible by 7: three independent sufficient certificates: (i) two leaves smaller than w (take t slightly above 1/(14w)); (ii) gcd(a,b) not dividing w (take t=k/gcd(a,b), where center phase has order at least two and choose k strictly clearing it); (iii) reduced pair u=a/g,v=b/g with dist(u−v,14Z)<dist(u+v,14Z). Transfer 3234 derives the exact positive covariance used for (iii). Example center7 and leaves8,9,10,11,12,13,15: pair8,9 has distances1 and3, so strictness follows although center is smallest. No claim that arbitrary leaf banks satisfy these tests. This extends the star ledger only, not general LRC14; LRC with eight active runners is already known by other means.

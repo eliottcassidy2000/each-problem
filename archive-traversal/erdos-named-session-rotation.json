@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2812,
-  "next_id": "opus:2026-07-01:S30",
+  "next_index": 2813,
+  "next_id": "opus:2026-07-01:S31",
   "completed": [
     {
       "index": 2283,
@@ -9115,6 +9115,19 @@
         "a7066bdefaebf8a59e923658c583d97caaaa45f2",
         "a74f03e5e2eb8953cb5e3428b470c252dd6d1bc7",
         "e34a31e05585719a17565c1ab8acc35c44db7054"
+      ]
+    },
+    {
+      "index": 2812,
+      "id": "opus:2026-07-01:S30",
+      "source": "2bf3b505155d6404dd89106d2364a6beffd44413",
+      "commit": "f0eb2d79028a3a308e7cf10d3ba5e4fa845aa779",
+      "output": "lonely-runner/erdos-named-02812-s30-heptagon-tori-soundness-repair.md",
+      "proof": "eight separate tori; exact Tjoin soundness; one involution connects, circle bundle free H1/H2, Cheeger iff fixed-width soundness",
+      "support": [
+        "1c17adcaa8f7f5639200d2390fee4ad0f00c28fe",
+        "a4c0dd2fb13e80282fab10fc46f6c3719325bf30",
+        "709392a46a623d0369a15c8c28837dca25294ebe"
       ]
     }
   ],

@@ -138,7 +138,7 @@ for(let normal of lines.values()){
 console.log({lines:lines.size,squares,choices,indep,success});
 if(lines.size!==58||squares.length!==4||choices!==24||indep!==24||success)throw Error("boundary");
 ```
-To verify that the displayed G is exactly the discriminant, expansion gives c0² XYZ + 4/v prod Q = scalar prod G; match the ten coefficient entries of cubics in X,Y,Z or use Euclid's earlier exact node-square quotient. The argument uses the verified transverse pair intersections, and distinct twelve points each lying on two conics ensure exactly the twelve pair intersections by degree 2*2 for each pair.
+Direct coefficient expansion verified D=32 prod G mod43. In the order X³,X²Y,X²Z,XY²,XYZ,XZ²,Y³,Y²Z,YZ²,Z³ the coefficient vector of D is (32,21,16,16,12,21,32,21,16,32), exactly 32 times the vector of prod G. This independently verifies the literal discriminant factorization rather than depending on the point census. The argument uses the verified transverse pair intersections, and distinct twelve points each lying on two conics ensure exactly the twelve pair intersections by degree 2*2 for each pair.
 
 ## Archive crosswalk
 

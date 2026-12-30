@@ -4184,10 +4184,18 @@
       "output": "a000568/shannon-s067e-regular-fibonacci-amplification-normalization.md",
       "commit": "f7320d1ffec62c39e3ab1a21a9796f4b4cb7cb6c",
       "proof": "Uniform superexponential amplification lower bound in every regular tournament; exact multiplier orbit at all odd orders; normalized asymptotic Paley/Interval ratio from Divoux–Wang."
+    },
+    {
+      "index": 215,
+      "raw_index": 216,
+      "id": "opus:2026-03-12:S68",
+      "output": "a000568/shannon-s068-difference-coverage-carousel-recognition.md",
+      "commit": "06c9a2b1d30d59ef82c0b0b08eae9dd348dd23ba",
+      "proof": "Exact missing-difference iff interval at every odd order, full coverage fraction, exponentially sparse fixed low-overlap exception. No topology implication."
     }
   ],
-  "next_index": 215,
-  "next_id": "opus:2026-03-12:S68",
+  "next_index": 216,
+  "next_id": "opus:2026-03-12:S69",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4216,6 +4224,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 216,
+  "raw_next_index": 217,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

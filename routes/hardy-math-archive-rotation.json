@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 445,
+  "next_index": 446,
   "completed": [
     {
       "index": 5227,
@@ -3844,6 +3844,13 @@
       "source_commit": "501b9006e977b28ce49436218aad46ef26ed77a3",
       "commit": "a9a81c347b43547dc48bab5ef9e5e4109166d602",
       "path": "research/number-theory/hardy-transfer631-s116l3-lucas-primitive-product-and-dyadic-fibers.md"
+    },
+    {
+      "index": 445,
+      "id": "kind-pasteur:2026-03-16:S116l4",
+      "source_commit": "8d44f25692d9acf396da45051753d622e93997e9",
+      "commit": "69fcc612d494a844f5c36d5f4825909858fc2cae",
+      "path": "research/number-theory/hardy-transfer632-s116l4-fundamental-prime-pisano-half-period-ledger.md"
     }
   ],
   "initial_manifest": {

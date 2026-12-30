@@ -1,6 +1,6 @@
 # A coherent stable three-form gate for finite G2 representations
 
-Let V=C^7 with the standard nondegenerate symmetric form and a standard normalized split-octonion stable 3-form φ, whose stabilizer in GL(V) is G2. In the chosen normalization G2⊂SO(V), the induced norm (φ,φ) is nonzero, and the bilinear 7-form-valued tensor Bφ(x,y)=(ι_xφ)∧(ι_yφ)∧φ is a nonzero scalar multiple of the metric times the fixed volume. Both properties follow directly from the standard seven-term octonion form (or the usual construction of metric and volume from a stable form).
+Let V=C^7 with the standard nondegenerate symmetric form and a standard normalized split-octonion stable 3-form φ, whose stabilizer in SO(V) is G2 (we make no assertion that the full complex GL stabilizer has no extra scalar component). In the chosen normalization G2⊂SO(V), the induced norm (φ,φ) is nonzero, and the bilinear 7-form-valued tensor Bφ(x,y)=(ι_xφ)∧(ι_yφ)∧φ is a nonzero scalar multiple of the metric times the fixed volume. Both properties follow directly from the standard seven-term octonion form (or the usual construction of metric and volume from a stable form).
 
 **Theorem.** Let H be finite, and ρ,σ:H→G2 have equal GL7 characters. If the invariant 3-form space for ρ has dimension one, the homomorphisms are G2-conjugate. No irreducibility assumption is needed for this sufficient gate.
 

@@ -1,0 +1,17 @@
+# Second energy equality class for skew half-sets: an exact two-interval analysis
+
+This completes the equality question in [S511](https://github.com/eliottcassidy2000/each-problem/commit/bbbd256ec4d986fe2e67f2ec2b9b9ac7f82abf7f): for every prime p=2m+1>=7, the second-highest energy is attained ONLY by dilations of A*={1,...,m−1,m+1}. Thus there are exactly m normalized sign patterns containing +1 for p>=11, and one at p=7 (the Paley class has a nontrivial multiplier stabilizer).
+
+Proof for m>=5. Equality in the sharp bound forces S_t(A)−t(2m−t)=2 for every t=1..m−2, and 0 at t=m−1,m. Since A is not an AP, r(x)<=m−2 for all nonzero x (r=m−1 would give a single run in the cyclic shift order). Subtract the threshold equations at m−2 and m−3: exactly five residues have r>=m−2, consisting of 0 and two opposite nonzero pairs of shifts with r=m−2. Scale one such shift to 1. The number of A-runs in this cyclic order is m−r(1)=2. Because A is skew, its complement outside zero is its reflection under minus; after possibly negating, the binary word on 1,...,2m starts with A, ends with −A and has precisely four runs (A runs cannot wrap through 0). Reflection forces their lengths u,v,v,u with u,v positive, u+v=m. Thus A=[1,u] ∪ [m+1,m+v]. For k=1,...,m, direct ordered-difference counting gives
+ r(k)=(u−k)_+ +(v−k)_+ +min(v,(k−v)_+)+min(u,(k−u−1)_+).
+The first two terms are same-interval pairs; the last two count cross differences k or −k.
+
+For u,v>=2 and 2<=k<=min(u,v) this is <=m−4. In the middle range u<k<=v when u<v it is <=v−u−1<=m−5; if v<k<=u when v<u it is <=u−v<=m−4. Above max(u,v), the expression is nondecreasing. Therefore the required second positive shift with r=m−2 forces r(m)>=m−2, hence exactly m−2. Now
+ r(m)=2u if u<v, and 2v−1 if u>=v.
+For odd m=2h+1, equality forces u=h+1,v=h; for even m=2h it forces u=h−1,v=h+1. In either case multiplying A by 2 modulo p gives A* directly: the first interval supplies even positions, the second supplies odd positions 1,3,...,2v−1. The resulting union is 1..m−1 together with m+1.
+
+For u=1 (v=m−1), the same middle bound <=v−u−1=m−3 holds and r(m)=2<m−2 for m>=5. Hence no second positive maximizer shift. For v=1, A already equals A*. At p=7 (m=3), direct eight-word check gives three interval dilation pairs and one other pair (A* and its converse), which are Paley.
+
+Count uniqueness: for m>=5 there are exactly two positive difference pairs carrying r=m−2, namely {±1,±2} for A* (by its swapped endpoint profile). A multiplier stabilizing A* must permute these, so its residue is ±1 or ±2. The negative sign cannot preserve a skew set. If multiplier ±2 permutes {±1,±2}, then 4≡±1 or ±2 mod p, impossible for p>=11. Therefore stabilizer is trivial and there are p−1 distinct dilation sets. Each pair of converse sets has exactly one containing +1, hence m normalized patterns. At p=7 the stabilizer is order three as noted.
+
+This establishes the full first and second convex-order extremal families simultaneously for any strictly convex discrete potential f with positive second differences at each t=1..m−2 (and nonnegative at m−1). Mathematical proof independent of the earlier finite check. Not a theorem about the next Hamilton count.

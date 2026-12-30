@@ -66,3 +66,30 @@ for(let f=1;f<=14;f++){
 }
 ```
 Archive/peer connections: [Weil's literal bounded carry synchronization](https://github.com/eliottcassidy2000/each-problem/commit/3d6fbbf39a2cde3de844e6232db54f6fe2377424) also keeps the actual endpoint, rather than just equality of affine slopes. Three archival lenses: [reference-word observer](https://github.com/eliottcassidy2000/math/commit/fa41803eeb671b34d7c0c2d350f983186ae9dc41), [terminal probes](https://github.com/eliottcassidy2000/math/commit/93894a0d75e47abd7ae8b534d00e7cd5e4eb184d), [synchronized power joins](https://github.com/eliottcassidy2000/math/commit/3db6e90ac4a3f326306c5349f7b0cf2535cea2c4). The actual next test is a family with wider cumulative residue coverage (or a positive theorem on all roots), not just more and more affine relations.
+
+## All-depth closure for exactly nine R letters (new after Euclid's independent depth-13 census)
+
+[Euclid's independent, broader depth-13 census](https://github.com/eliottcassidy2000/each-problem/commit/326026d770d7f19c9712a351579580bd792dd07a) recovers the same 102214 gap and counts **both** endpoints through depth thirteen, obtaining 27 cylinders. The earlier density here counts larger endpoints only, which are the useful side for a smaller-root certificate. We now replace the finite v<=14 experiment by an exact all-depth theorem in the nine-R, f-only sector.
+
+For a word with u=9 R letters and v f letters, denote by r_j the number of R letters that precede the jth f. This is a nondecreasing sequence in {0,...,9}. In z=3x+1 coordinates, f(z)=(8z−14)/9. Hence the intercept of the total word is
+−(14/9) sum_{j=1}^v 4^(9−r_j)(8/9)^(v−j).
+Two equal-count words have a common legal input cylinder precisely if their intercept difference in x is an integer (automatically even). Necessity follows from integral odd images. For sufficiency, at an input legal for one word, the other word has integral odd final image. A nonintegral intermediate denominator power of three cannot be cleared by R or f, because both numerators have unit coefficient modulo 3. Thus all intermediate images integral and odd, so native guards hold, and large inputs ensure positivity.
+
+Let i be the first differing position in two sequences r_j and r'_j. In the difference of common-denominator intercept numerators the earliest term has valuation 2(i−1)+1+v3(r_i−r'_i) by LTE, while every later term has valuation ≥2i+1. To achieve the necessary total valuation ≥2v+1, the earliest difference must have v3≥2. Therefore r_i−r'_i=±9: one word has used all nine R's, the other none. All earlier r_j are zero in both by monotonicity. Remove the common initial f^(i−1) prefix. One remaining word is R^9 f^l, and the other has r_1=0.
+
+For a remaining sequence r=(0,r_2,...,r_l), define
+N_j=8 N_(j−1)+9^(j−1)(4^(9−r_j)−1), N_0=0.
+The full gap is 14|N_l|/3^(2l+1); compatibility iff 3^(2l+1) divides N_l. Future terms cannot change the residue mod3^(2j+1), so every prefix must pass 3^(2j+1)|N_j. Direct exact integer recursion with 0≤r_prev≤r≤9 now has only four levels:
+```
+ j | cumulative R counts | N_j / 3^(2j+1)
+ 1 | 0                  | 9709
+ 2 | 0,2                | 9237
+ 3 | 0,2,6              | 8213
+ 4 | 0,2,6,7            | 7301
+ 5 | NONE               | -
+```
+For verification this entire branching computation is:
+```js
+let S=[{r:[],N:0n}];for(let j=1;j<=5;j++){let T=[];for(const a of S)for(let r=(a.r.at(-1)||0);r<=(j===1?0:9);r++){let N=8n*a.N+9n**BigInt(j-1)*(4n**BigInt(9-r)-1n);if(N%3n**BigInt(2*j+1)===0n)T.push({r:[...a.r,r],N})}S=T;console.log(j,S.map(x=>[x.r,String(x.N/3n**BigInt(2*j+1))]))}
+```
+Thus **all possible distinct equal-count compatible words with exactly nine R letters and arbitrarily many f letters are common f-prefix extensions of precisely the four displayed tail pairs**. After v>=4, there are exactly four collision pairs per fixed v, and no smaller gap than 102214 can occur in this sector at ANY depth. Extra common f prefixes only restrict the common root progression of an existing tail, hence they create no new larger-endpoint cylinder. The four disjoint larger-endpoint cylinder densities are 2^-22,2^-25,2^-28,2^-31, total 585/2^31 absolute (585/2^30 among odds), so this nine-R sector has an exact all-depth coverage ceiling as well. This improves both independent finite censuses and explains the plateau in the v<=14 test; to beat it the number of R letters or the g count really must change. No such ceiling is asserted on the full three-letter language.

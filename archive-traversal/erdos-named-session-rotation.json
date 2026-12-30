@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2703,
-  "next_id": "kind-pasteur:2026-07-01:S11",
+  "next_index": 2704,
+  "next_id": "kind-pasteur:2026-07-01:S12",
   "completed": [
     {
       "index": 2283,
@@ -7951,6 +7951,16 @@
       "proof": "regular balanced-shore feedback polynomial, affine AP order congruence modulo p², Paley optimal-order census p=7,11,19",
       "support": [],
       "support_status": "Supporting-repo writes blocked by review; exact archive lenses retained in each-problem."
+    },
+    {
+      "index": 2703,
+      "id": "kind-pasteur:2026-07-01:S11",
+      "source": "50976751d29a4478c72c292c4485e3924a81d91b",
+      "output": "tournament-structure/erdos-02703-converse-parity-burnside-and-crt-projective-sign.md",
+      "commit": "95a16d80ad06597a80a977c557f1b7d5602191f9",
+      "proof": "anti-automorphism cycle structure and sign, odd-part Burnside asymptotic first correction, projective prime-power determinant sign and complete CRT loss",
+      "support": [],
+      "support_status": "Supporting-repo writes blocked by review; proof and source lenses preserved in each-problem."
     }
   ],
   "broad_additional": {

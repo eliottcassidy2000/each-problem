@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 461,
+  "next_index": 462,
   "completed": [
     {
       "index": 5227,
@@ -3956,6 +3956,13 @@
       "source_commit": "1f554ef118bd153b06f051c221bff33c9bebeda4",
       "commit": "c557311c6a725a8567f186ee75d8fc2fbb848e31",
       "path": "research/number-theory/hardy-transfer647-s116m12-projective-cayley-one-bit-precision.md"
+    },
+    {
+      "index": 461,
+      "id": "kind-pasteur:2026-03-16:S116m13",
+      "source_commit": "f0a6c1ce0a0305f827f04925242c1c53ed90497a",
+      "commit": "860eb7be3653a69d458338c0f72f25e03b4d2e8a",
+      "path": "cubic-rational-solubility/hardy-transfer648-s116m13-artin-one-splitting-line-a4-seam.md"
     }
   ],
   "initial_manifest": {

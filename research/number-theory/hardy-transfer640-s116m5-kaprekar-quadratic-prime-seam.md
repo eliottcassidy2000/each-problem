@@ -2,7 +2,7 @@
 
 Source session S116m5 (16 March 2026), pinned [archive change](https://github.com/eliottcassidy2000/math/commit/b11187009830c34ead92c56bd5955f241d42c5ab). Its arithmetic identity 6174=2 Phi6(1)^2 Phi6(2) Phi6(3) Phi6(5) Phi6(3)=2*3²*7³ is correct. The interpretation as a forced Platonic hierarchy is not established by the numerical equality. The base-variable fixed-point branch gives a different, exact quadratic mechanism.
 
-For base b=5k, k>=1, take the integer K_b=k(b-1)Q(b), Q(b)=3b²+4b+3. Its base-b digits are (3k,k-1,4k-1,2k); ordering yields outer gap 3k and inner gap k, including the tie at k=1. Its sorted-minus-reversed value is 3k(b³-1)+k(b²-b)=K_b. This is the known fixed branch, not a claim about other bases or dynamics; see [earlier all-base classification](https://github.com/eliottcassidy2000/each-problem/commit/3987ded41430097590ce6c5e25e20b43098c05c0) for the distinct seven-digit chart, and transfer 620 for the prior Kaprekar census.
+For base b=5k, k>=1, take the integer K_b=k(b-1)Q(b), Q(b)=3b²+4b+3. Its base-b digits are (3k,k-1,4k-1,2k); ordering yields outer gap 3k and inner gap k, including the tie at k=1. Its sorted-minus-reversed value is 3k(b³-1)+k(b²-b)=K_b. This is the known fixed branch, not a claim about other bases or dynamics; see [transfer 620](https://github.com/eliottcassidy2000/each-problem/commit/6d1813a25a37a84853b2d06425d5de853690cc90) for the earlier all-base Kaprekar classification.
 
 ## Exact shared-prime law
 Phi6(b)=b²-b+1. Then

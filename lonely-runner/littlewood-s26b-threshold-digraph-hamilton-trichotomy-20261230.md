@@ -1,0 +1,24 @@
+# S26b: exact threshold-digraph Hamilton and isolation trichotomy
+
+Source [S26b H-as-half-turn-meter](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/05-knowledge/hypotheses/HYP-1970-h-half-turn-loneliness-meter.md) calls for alpha=1/k comparators. This note gives a literal extension, retaining nonedges rather than completing them into arbitrary tournament arcs.
+
+Let n≥3 distinct labeled points on an oriented unit circle, with successive positive circular gaps g_1,...,g_n summing to 1. For 0<α≤1/2, put arc i→j iff its strictly positive clockwise displacement is <α. Call this loopless oriented threshold graph D_α; no antipodal ties are completed. Define B=#{i:g_i≥α}.
+
+## Theorem
+* If B=0, D_α contains the successor Hamilton cycle and is strongly connected; its Hamilton-path count is at least n.
+* If B=1, D_α is a DAG weakly connected along its unique linear successor path, and has exactly one directed Hamilton path.
+* If B≥2, D_α is a DAG with exactly B weak components and no spanning Hamilton path. Each component has a unique internal spanning Hamilton path.
+* A marked vertex is isolated iff both incident circular gaps are ≥α. Consequently for α=1/n this is exactly the Lonely Runner stationary condition (for distinct positions).
+
+Proof. A clockwise arc cannot cross any gap ≥α, since its displacement would be at least that gap. Once a long gap exists, cutting there gives a linear order in which every arc points forward. Every shorter gap supplies its consecutive arc; the long gaps are precisely the breaks of the underlying undirected components. A spanning directed path in such a component must visit its vertices in increasing order, and the consecutive arcs realize it. If there are no long gaps, the consecutive arcs wrap into a Hamilton cycle (n starting choices of Hamilton paths). Finally, a vertex has any outgoing arc iff its immediate clockwise gap is short; incoming arcs obey the reversed condition. This gives the marked isolation rule exactly, with equality safe.
+
+At α=1/2 the graph is a tournament when no pair is antipodal. B≥2 is impossible for n≥3 distinct points, and mean gap alone says nothing about the rest. Thus H=1 exactly when B=1; boundary equality can be handled by the strict digraph without arbitrary ties. For α=1/n the sum-of-gaps forces B≥1, so the threshold graph is ALWAYS acyclic, and its Hamilton count is only 0 or 1. That count distinguishes one long gap from multiple, but not the sought marked isolation. The full weak-component deck distinguishes all runs of short gaps; the isolated marked singleton is the precise local target.
+
+## Sharp unmarked counterexamples
+At n=5, α=1/5, gaps (3,3,8,3,3)/20 have a single long gap, so H=1 and no vertex is isolated. Gaps (4,2,4,2,8)/20 have three long gaps, isolated vertices and H=0. Reorder them as (4,4,8,2,2)/20: same gap multiset and H=0, but the count and positions of isolated vertices change. In the first order every short gap is separated except for the cyclic seam between 8 and4; count exactly one adjacent long-long pair, while in the second there are two. A still clearer marked example uses gaps (4,4,3,3,6)/20: the point between the two 4 gaps is safe; the point between the two 3 gaps is not, although the same unmarked graph and every unmarked invariant are unchanged by moving the root mark. These are legal rational circle configurations; at time 1/20 they can be realized by distinct integer speeds from the partial sums of the gaps after setting the chosen root at 0. With collisions among moving positions, retain the literal multiplicities when marking; the theorem as stated assumes distinct points, and a collision at the root always violates loneliness.
+
+## 3-cycle geometric formula
+For the nondegenerate half-turn tournament (distinct, no antipodal pairs), every triple either has a gap >1/2 and a transitive orientation, or all three gaps <1/2 and a directed 3-cycle. Thus cyclic triples are precisely triples not contained in any semicircle. Each transitive triple has one source, counted once by choosing two outneighbors of that source. Therefore c₃=binom(n,3)−Σ_v binom(d⁺(v),2). This proves the requested triple reading without any Hamilton count approximation.
+
+## Archive connections
+[Two-neighbor exact maximizing deck](https://github.com/eliottcassidy2000/each-problem/commit/0a3768c1caf18de078a56e49776f257023ed0637) tracks the stationary mark; [cyclic interval unique large gap](https://github.com/eliottcassidy2000/each-problem/commit/de28ba290849bbd69159f235876d6d1f87ca78eb) uses a related single circular cut; [joint gate-cover insufficiency](https://github.com/eliottcassidy2000/each-problem/commit/ea28759ea643e948d0539063a93371637658ef11) warns that unmarked/global constraints fail to force the needed local witness. This threshold graph is a reformulation and exact cell invariant, not a general Lonely Runner proof.

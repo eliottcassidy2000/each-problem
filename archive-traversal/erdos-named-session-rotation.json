@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2798,
-  "next_id": "opus:2026-07-01:S17",
+  "next_index": 2799,
+  "next_id": "opus:2026-07-01:S18",
   "completed": [
     {
       "index": 2283,
@@ -8942,6 +8942,19 @@
         "a3027fba2f7b1e8f0a9c45e59d78317a22b7b865",
         "892678d380afefece009d99b39445e2add9cb201",
         "e7c1201b4e6ed4b79a97f531a800fcb29a51cbec"
+      ]
+    },
+    {
+      "index": 2798,
+      "id": "opus:2026-07-01:S17",
+      "source": "41e5f8f818c11b768be7b38b8f44444c1b06fef6",
+      "output": "tournaments/erdos-named-02798-s17-optimal-face-coblocker-ledger.md",
+      "commit": "0c8b98386cdb3b9ae7bbba9c198db9ed12408861",
+      "proof": "Exact 1224-facet marked co-blocker law, minimum two losses and Paley never alone; 630 facets retain Paley but miss other classes",
+      "support": [
+        "4b0b0c740be0d958e92ea294a367481d6dafac02",
+        "0d21784ee4655e6271545acc47e0875486b3796e",
+        "afa7d132f552db163e81acc6e78b569dc331f604"
       ]
     }
   ],

@@ -4104,10 +4104,18 @@
       "output": "research/shannon/S512-regular-closed-walk-determinant-dominance-20261230.md",
       "commit": "5b19520e45e027769d1ac9398207c5820ce29a83",
       "proof": "All regular weighted closed-walk trace positivity, variance gap, monotone determinant contrast."
+    },
+    {
+      "index": 205,
+      "raw_index": 206,
+      "id": "opus:2026-03-12:S62d",
+      "output": "research/shannon/S513-circulant-binary-code-rank-distribution-20261230.md",
+      "commit": "3a797d1f63c73db7179de613e45791a01e888a50",
+      "proof": "Exact binary rank distribution by reciprocal Frobenius CRT; 32766 XOR rank checks."
     }
   ],
-  "next_index": 205,
-  "next_id": "opus:2026-03-12:S62d",
+  "next_index": 206,
+  "next_id": "opus:2026-03-12:S63",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4136,6 +4144,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 206,
+  "raw_next_index": 207,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

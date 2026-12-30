@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2795,
-  "next_id": "opus:2026-07-01:S14",
+  "next_index": 2796,
+  "next_id": "opus:2026-07-01:S15",
   "completed": [
     {
       "index": 2283,
@@ -8904,6 +8904,18 @@
         "7aa86d85a019c1b5744e217af7c38e608234b470",
         "6f45613c38976837b0177edb457e7579e2e0d583",
         "fd574f0227e14942fb98b3ea3bf4b035bd0da609"
+      ]
+    },
+    {
+      "index": 2795,
+      "id": "opus:2026-07-01:S14",
+      "source": "a093f00bd874e5edc17f691cb589d571096d88a2",
+      "output": "tournaments/erdos-named-02795-s14-cayley-finite-order-parity-classification.md",
+      "commit": "8f2862fa809a08cb6dcdb5e5cd2214ce24d90b83",
+      "proof": "Nonintegral finite-order Cayley clock dimensions exactly multiples of four; exact transitive-block order lift",
+      "support": [
+        "7aa86d85a019c1b5744e217af7c38e608234b470",
+        "96f1ebd11cdc2c0b9493afd88a874b796886c08d"
       ]
     }
   ],

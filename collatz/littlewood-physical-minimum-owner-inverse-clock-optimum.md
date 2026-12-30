@@ -136,3 +136,19 @@ for(let m=1;m<=16;m++){
 This theorem retains the complete integer affine receipt at each marked root and enforces a globally weighted selection constraint on every prefix of a physical minimum owner's actual forward orbit. It is complementary to [the exact minimal record tariff](https://github.com/eliottcassidy2000/each-problem/commit/6f9cf345de1df73cdf27e953d2e93c84e6f7cc08) and [the finite-block embedding obstruction](https://github.com/eliottcassidy2000/each-problem/commit/8ec2218e0c866927540d58b4adfa6ad27b0bbe65). The latter is sound: a preparatory reverse exponent in one congruence class modulo 2·3^d can accommodate any fixed literal block, but it does not establish that the resulting word is a minimum-clock optimum for an actually minimal physical source. Here the marked state remembers both clocks and the carry; removing either the terminal residue or the equal-K carry would discard exact minimum-owner exclusions.
 
 The existing 7/4 seed and first-crossing results still apply separately after descent-record decomposition. A global minimum owner need not itself be a 7/4 no-return seed, so this forward selection theorem must not be silently imposed on all no-return terminal seeds. It applies at the physical minimum, and gives a long forward guard whose relation to the later record cutting is a further open direction. No proof is claimed that the surviving optimal word language has no infinite physical trajectory.
+
+## 5. Independently audited exact reciprocal-spend strengthening
+
+The local_langlands audit confirms alternate inverse legality, positivity, and minimum-component scope. The physical carry admits the exact product
+
+    n+B_m = n product_{j=0}^{m−1}(1+1/(3u_j)).
+
+This follows from B_{j+1}−B_j=(n+B_j)/(3u_j), not from a slope approximation. If a competing word landing at the same terminal residue saves Δ=K−K'≥1 valuations, then
+
+    n'/n = 2^(−Δ) product_{j}(1+1/(3u_j)) − C'_m/(n 3^m).
+
+The carry C'_m is strictly positive for m≥1, so even equality of the product to 2^Δ forces n'<n. A minimum owner therefore requires every available valuation saving to satisfy
+
+    Δ < sum_j log_2(1+1/(3u_j)).
+
+In particular Δ≤ceil(m log_2(1+1/(3n)))−1. This strict named reciprocal-spend inequality extends the uniform no-saving prefix horizon and incorporates physical excursions (large u_j cost less than small ones). Equal-K maximal carry remains unconditional. No proof yet that a saving exceeding the physical spend must occur along every orbit.

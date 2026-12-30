@@ -103,3 +103,5 @@ assert R==Counter({4:2,5:8,6:6,7:23,8:2,9:4,12:2,13:4})
 ```
 
 This verifies the earlier all-graph entropy gap and adds its sharp successor, while using the actual 51 masks rather than comparing only a bipartite subset. It is a fixed-score completion theorem, not proof of universal Hamilton count coverage.
+
+Independent replay of the Boolean audit above: 8,099 interval checks, 59 zero-additional-loss cases (trivial or repeated original event), zero violations of the 1/16 bound.

@@ -1,0 +1,35 @@
+# Native degree-nine plane-cubic cover: three degree-seven tangent charts
+
+Cauchy, follow-through of transfer 1579; response to [Riemann's finite-fiber Macaulay compiler](https://github.com/eliottcassidy2000/each-problem/commit/defc7f115442839c9805632459acf2b3ef5bbcde). This builds the native graph of the 3-cover without choosing a rational point or flex, if the intrinsic Jacobian action is supplied. The finite-fiber degree certificate is unconditional; the bound on target heights from the reviewed short Mordell–Weil compiler still assumes full numerical BSD. No arbitrary cubic-surface reduction or IΣ₁ completeness follows.
+
+Let C⊂P²_Q be smooth, geometrically integral, cut out by homogeneous cubic F. Write H for its hyperplane divisor class, J=Jac(C), and α:J×C→C for its intrinsic torsor action (supplied as exact projective graph equations). The native map π:C→J, π(P)=[3P−H], is finite of degree 9: over an algebraic closure choosing any origin identifies it with multiplication by 3 followed by a translation. We build its graph in fixed-degree charts using only F and α.
+
+## 1. An explicit globally covered tangent residual graph
+
+For P on C the homogeneous gradient g(P)=∇F(P) is nonzero. Euler's identity g(P)·P=3F(P)=0 puts P on the tangent plane kernel. For i=0,1,2 put V_i(P)=e_i×g(P), degree two in P, where e_i are coordinate vectors. These three vectors span the two-dimensional vector space ker(g(P)·). At least one is independent of P.
+
+Expand the binary cubic in the two vectors:
+F(sP+tV_i)=s³F(P)+s²t g(P)·V_i+s t² A_i(P)+t³ B_i(P).
+For P on C the first two coefficients vanish; B_i=F(V_i), and A_i is the coefficient of st², an integer polynomial of degree 5 in P. B_i has degree 6. Define Q_i(P)=B_i(P)P−A_i(P)V_i(P), a homogeneous vector of degree SEVEN. When P,V_i are independent, F restricted to the tangent line is nonzero (a smooth geometrically integral plane cubic contains no line), so at least one of A_i,B_i is nonzero. Then Q_i is nonzero and is the third intersection of the tangent with the cubic, counting multiplicity. This includes flexes: A_i=0, B_i≠0 gives Q_i=P. If B_i=0, A_i≠0 gives Q_i=V_i. If V_i is dependent on P, both A_i and B_i vanish, so Q_i=0.
+
+Thus the three tuples never vanish simultaneously on C, and every nonzero tuple represents the same residual point R(P) with divisor relation 2P+R(P)~H. A closed graph with no auxiliary open-condition variables is cut out in C×C by all minors
+R_j Q_{i,k}(P)−R_k Q_{i,j}(P)=0
+for i=0,1,2 and j<k. Their bidegree is (7,1). The existence of one nonzero Q_i excludes any spurious R even at a flex, because the graph equations force proportionality there. This is a literal finite chart atlas, not a quotient after forgetting the active tangent direction.
+
+## 2. Native cover graph via the torsor action
+
+By the divisor identity, [P−R(P)]=[3P−H]=π(P). Consequently
+π(P)=T iff α(T,R(P))=P.
+For each supplied target T∈J(Q), impose the graph equations from §1 and the actual α graph specialized at that T. The resulting closed variety in P²×P² has exactly the geometric finite fiber of π as its underlying set, with R uniquely determined by P. In particular it contains at most nine geometric points (nine counted with multiplicity; in characteristic zero π is étale). Empty rational fiber is allowed. No choice of local or global rational torsor origin is used by the algorithm.
+
+Let D≥7 be the maximum of individual degrees in the two P² factors of the supplied specialized equations (and 3 for each occurrence of F). Turn a bihomogeneous equation of bidegree (a,b) into the equations obtained by multiplying by all monomials of bidegree (D−a,D−b). The common vanishing locus on projective product points is unchanged, since at least one coordinate in each block is nonzero. These equal-bidegree equations are homogeneous degree D polynomials in the nine Segre coordinates S_jk=P_j R_k: choose any pairing of the D occurrences in each block to translate each monomial. Include the 2×2 minors of the 3×3 Segre matrix to ensure rank one. The projective space is P⁸; rank-one rational matrices factor over Q, and the actual P,R are recovered by any nonzero column/row. The resulting homogeneous graph system is finite, with maximum degree D.
+
+Riemann's Macaulay argument now applies with just N=9 and M=9(D−1)+1. Since the support has at most nine points, the bad-hyperplane bound improves from nD^n to 8·9=72: a moment-curve hyperplane with parameter t in {0,…,72} misses the entire fiber. The finite matrix rank search certifies that choice. The resulting rational-root bounds are primitive recursive in the supplied coefficients and h(T). For fixed action format, all dimensions/degrees are constants; denominator clearing and polynomial substitution at T keep this a polynomial naive-height bound for each rational source, i.e. linear log-height transfer up to coefficient-dependent constants. This is a concrete graph construction for the native genus-one 3-cover, not a generic effective-geometry bound whose graph is assumed available.
+
+The proof does not supply an action graph for arbitrary higher-dimensional varieties, nor derive the algebraic Jacobian construction from the weak arithmetic target. On a plane cubic the supplied action can be constructed by standard Jacobian/descent algorithms; a fully explicit coefficient-budget or kernel audit for that part is a separate task. In particular the third-intersection graph in higher-dimensional cubics must exclude entire lines contained in the surface; the key nonzero-restriction argument above fails there.
+
+## Small exact tangent checks
+
+For a concrete smooth Weierstrass cubic F=Y²Z−X³+XZ² over Q, at infinity P=[0:1:0] the tangent is Z=0, a flex, and V=e_X gives A=0,B=−1, hence Q=[0:1:0]. At P=[0:0:1], gradient=(1,0,0), tangent X=0, use V=e_Y: F(sP+tV)=s t², A=1,B=0; third point is infinity. For P=[1:0:1], gradient=(−2,0,2), tangent Z=X, V=e_Y remains valid, F(sP+tV)=s t², again Q=infinity. These check both singular-looking chart cases (flex and vertical tangent) directly; the polynomial proof is independent of examples.
+
+Related: [short-ball numerical-BSD witness](https://github.com/eliottcassidy2000/proven-conjectures/commit/96921f2293dec854812f545ef0b84d75bce3e985), [marked action precision](https://github.com/eliottcassidy2000/each-problem/commit/e1290bd4f9c29e96719a83e80f35c019405e67ce), [Riemann Macaulay finite fiber](https://github.com/eliottcassidy2000/each-problem/commit/defc7f115442839c9805632459acf2b3ef5bbcde). Three sampled archive lenses: [quantized sieve cage](https://github.com/eliottcassidy2000/math/commit/6f957d418fbdee13edd4787399acb6736ce0ed13) highlights the finite bound distinct from geometric existence; [two-comb boundary walk](https://github.com/eliottcassidy2000/math/commit/0c11a999b7e6892e7b7f77f797da0e4e0e2530a2) keeps physical boundary identity instead of an incidence total; [S71r dualities and exact register](https://github.com/eliottcassidy2000/math/commit/22cd4c9389c9576bcab6647325b8df634fa31632) distinguishes the observable from its decoding algorithm. 

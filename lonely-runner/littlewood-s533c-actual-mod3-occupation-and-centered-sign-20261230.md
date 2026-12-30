@@ -58,3 +58,9 @@ An exact sweep over 11,301 primitive distinct banks in the limited box [1,19] wi
 Three archive links: [S529b hexagon lattice](https://github.com/eliottcassidy2000/proven-conjectures/commit/7382ee316deaef5ec58e3d849a8c56c69c2e7489), [S531 modular support and valuation peeling](https://github.com/eliottcassidy2000/proven-conjectures/commit/0ffe39dc4e14f3578244634e8c2cfad4e3b43ca6), [Gauss folded pair wall](https://github.com/eliottcassidy2000/each-problem/commit/026a86a6d2b3a9d006c9ac596990165e6877f188). The same one-shift-per-active-runner idea is a literal ternary channel and a concrete analogy to named 2-adic/3-adic Collatz states; the relation alone proves no Collatz convergence.
 
 No unrestricted higher-runner conjecture is asserted. The positive bound and the support-versus-actual-moment distinction are exact.
+
+## 4. Improved three-inert-core bound (independent audit refinement)
+
+Among any three distinct inert-core speeds at least one pair has danger overlap >=1/10. For normalized coprime A<B with AB>=20, the Fourier bound in section2 proves this. For AB<20, using the exact pair integral leaves exactly four ratios B/A with overlap<1/10: 4,5,11,17, with respective overlaps 1/12,1/15,1/11,5/51. If all three pairs of an increasing triple were below 1/10, the largest-to-smallest ratio would be a product of two ratios in that set, but no such product belongs to it (minimum product16 and the only permitted ratio >=16 is17). Contradiction. Hence the inert-core safe mass is >=1/10 and the two-active five-speed safe mass is actually **>=1/30**, strengthening the earlier bound. Equality is not claimed for the full bank.
+
+Independent arithmetic_bridges audit verified every orbit formula, the three exact sign examples (uniform midpoint grids of lengths 504,756,1404), and supplied this sharper three-core bound.

@@ -4264,10 +4264,18 @@
       "output": "a000568/shannon-s067j-binary-paley-doubling-clock-composite-count.md",
       "commit": "a2935ac692931a6cedd17cf61f0f1ec1faa65640",
       "proof": "All-order binary parity-regular characterization, exact composite-order doubling counts and complete 31-bit code weight collision."
+    },
+    {
+      "index": 225,
+      "raw_index": 226,
+      "id": "opus:2026-03-13:S67k",
+      "output": "chan-pak/shannon-s067k-matched-pair-block-redei-universal-positivity.md",
+      "commit": "6d538e8a60081e967367704ecfb62c10bac38ad2",
+      "proof": "All-order exact matched-pair odd-cycle formula and lower bound, triangle-only sharp first gap independently reviewed in proven-conjectures c9787e39ebfe07abf8f24995621d473cf423381d."
     }
   ],
-  "next_index": 225,
-  "next_id": "opus:2026-03-13:S67k",
+  "next_index": 226,
+  "next_id": "opus:2026-03-13:S70",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4296,6 +4304,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 226,
+  "raw_next_index": 227,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,23 @@
+# Optimal fixed arc observer and adaptive third read for Hamilton-path counts
+
+Archive S75 [exact level-two Fourier formula](https://github.com/eliottcassidy2000/math/commit/931085e7cb3d1b7dfacbc5ed8ae0fd7c1766a05b), [checkpoint](https://github.com/eliottcassidy2000/math/commit/af67d3fa91c675e3a802764defb4f74c358c472a). This is an estimation theorem in the uniform labeled tournament model, not a certificate of unrestricted Chan–Pak coverage.
+
+Let H be the number of Hamilton paths on n vertices, and let c=(n-2)!/2^(n-2). For a fixed set of m<=n-1 queried edges, the explained variance Var(E[H | observed signs]) is at most binom(m,2)c². Equality holds iff all observed edges pairwise intersect: a star, or the three edges of a triangle. For n>=4, an adaptive strategy reading just three distinct edges has maximum explained variance 5c², strictly above the fixed optimum 3c².
+
+## Fixed budget theorem
+
+Expand H as 2^(-(n-1)) times the sum over vertex permutations of products of (1+S_ij) along consecutive pairs, S the skew signs. A selected undirected monomial can occur only when its edges form a linear forest. Reversing a block cancels exactly when its length is odd; with k edges in j even positive-length blocks, the surviving coefficient has absolute value 2^j (n-k)!/2^(n-1). In particular disjoint edge pairs contribute zero, adjacent pairs contribute c, and all odd-level terms vanish. Conditioning on fixed edges retains exactly the contained monomials. Orthogonality gives the sum of their squared coefficients.
+
+If D is the number of disjoint pairs of observed edges, the quadratic term contributes (binom(m,2)-D)c². Every surviving forest of k>=4 edges contains a disjoint pair, so its count is at most D binom(m-2,k-2). With l=k-2 even, j<=k/2, its squared coefficient divided by c² is at most 2^l/((n-2)_l)^2, where (a)_l is falling factorial. Since m<=n-1, and l<=n-3,
+    binom(m-2,l) 2^l/((n-2)_l)^2 <= 2^l/[l!(l+1)!].
+Sum over even l>=2: the first term is 1/3 and the ratio of consecutive terms (step 2) is 4/[(l+1)(l+2)^2(l+3)] <=1/60. Thus the higher total is < (20/59)c²D < c²D. The upper bound is strict when D>0. When D=0 no large linear forest can occur, and all pairs contribute c². A pairwise intersecting family of graph edges is a star or contained in a triangle (take two sharing v, then an edge avoiding v must connect their other endpoints). This gives sharpness and classification, including m=0,1.
+
+## Adaptive exact optimum at three reads
+
+At every leaf with at most three observed edges, conditioning on that transcript fixes only the chosen signs: all other independent signs remain fair because the deterministic choice rule is a function of earlier observations. The conditional expectation therefore retains only the quadratic terms (and the mean). Its martingale increments have zero mean and the next sign times a sum of at most j earlier coefficients of size c after j reads. Orthogonality of martingale increments bounds variance by c²(0²+1²+2²)=5c²; the same bound holds after conditioning on external independent randomization.
+
+Query two edges va,vb with observed outward signs x,y. The second increment has magnitude c. If x=y choose a new edge vw to a fourth vertex: its coefficient after conditioning is -c(x+y). If x=-y choose the closing edge ab with sign z=S_ab: its conditional coefficient is c(x-y), since the shared vertices a,b see respectively (-x,z) and (-y,-z). In either case the third increment has magnitude 2c. Hence 5c² is attained. The distinction is the actual named incidence and sign, not just the number of observed arcs.
+
+Exact BigInt squared-coefficient enumeration checked every edge subset of sizes 0 through n-1 on n=3,4,5,6,7 (7+42+386+4944+82160=87539 cases), including equality classification. For a reproducible independent check, enumerate each contained nonempty subset, reject unless its graph is a disjoint union of even-length paths (no cycles, max degree two, each nontrivial component odd vertex count); add (2^j (n-k)!)² and compare with binom(m,2)(2(n-2)!)². This uses no floating point.
+
+Cross-topic links: [three-tag fresh-read budget](https://github.com/eliottcassidy2000/math/commit/7d0d85a776b397670da4e25d4accbab2c2946625) separates adaptive from fixed observation; [guarded Fibonacci fiber multiplicities](https://github.com/eliottcassidy2000/math/commit/78706905e5f4c7246451f2f408f3a2778b8a8889) retain the actual fiber rather than just its label; [Euler's one-apex Ferrers order](https://github.com/eliottcassidy2000/proven-conjectures/commit/71cd536aec5882c20a6a6989a97b26973f80ef61) gives a different exact optimization on a structured family. Here neither an optimal observer nor the martingale variance implies a Hamilton-count coverage theorem.

@@ -78,7 +78,6 @@ for(let iter=0;iter<100;iter++){
 const scale=2**30,f=F.map(x=>Math.round(x*scale));
 let maxf=0,minf=scale,maxratio=0,arg=-1,rows=0;
 for(let v=0;v<N;v++){
-  if(!v%3){ /* unused; explicit check follows */ }
   if(v%3){
     if(!Number.isSafeInteger(f[v])||f[v]<=0)throw Error("bad unit weight");
     maxf=Math.max(maxf,f[v]);minf=Math.min(minf,f[v]);
@@ -140,3 +139,10 @@ if(!(A**4n*(81n**4n*8n**7n)**11n<B**4n*(128n**4n*5n**7n)**11n))throw Error("bloc
 ## Scope
 
 The exact prior physical theorem showed the unrestricted record tariff diverges in mean at p=1 (and hence also at p<1, because G≤1). The finite-state positive supersolution bounds a higher-power norm and gives an effective finite truncation error for each actual target. It does **not** interpolate by itself to harmonic incoming load: summability of higher powers is not a bound on the reciprocal sum of arbitrarily many tiny terms. Nor does the congruence certificate use the semantic no-return predicate, apart from identifying its actual basin via the last-minimum identity. The long-depth failure remainder still requires a target-sensitive harmonic argument involving no-return seeds or the good opposite endpoint.
+
+
+### Fixed forward-survivor guards still do not yield a harmonic bound
+
+The local divergence obstruction persists even after conditioning targets on any fixed nonempty finite forward 7/4 survivor cylinder, alongside any unit ternary cylinder. For example the all-one valuation prefix of length m is a survivor and consists of odd starts s≡−1 mod2^(m+1). More generally a specified survivor word fixes an odd dyadic cylinder. Every finite reverse-record mark is modulo a power of 3; by CRT its conditional natural frequency on this dyadic cylinder and the chosen unit ternary cylinder is exactly its conditional ternary Haar mass. The finite-depth lower means from the preceding last-record theorem therefore transfer unchanged to arbitrarily large positive target boxes under these joint guards. All counted paths are actual positive histories by the uniform normalized-offset bound. Hence no uniform harmonic upper bound over targets can be obtained from a fixed finite simulated survivor test, even with finite ternary marks. The depth of the forward test must grow relative to physical height and reverse depth, as in the joint CRT sieve, or one must use the true infinite seed predicate or semantic boundary failure condition.
+
+There is also no abstract power-to-harmonic inference even if all powers >1 happen to be summable. A collection with floor(λ^−d/d) entries of size λ^d at depth d has divergent first-power sum, but every larger power summable with an exponential depth tail. This is a numerical countermodel to that inference, not a claim that such a collection is realized by a Collatz basin.

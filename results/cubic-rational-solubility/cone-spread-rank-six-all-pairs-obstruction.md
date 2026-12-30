@@ -1,0 +1,10 @@
+# Complete cone spread: all ten pairs cannot have independent physical normals
+
+Assume the actual 15-node smooth contact PG(3,2) geometry and exactly five cone charts forming a binary line spread, as in [the four-cone upper bound](https://github.com/eliottcassidy2000/each-problem/commit/73eabf88ed907be0ddfd51fee029481dcc448a0d). This is a geometric reduction; no rational witness is yet inferred.
+
+Let T_i, i=1,...,5 be the five disjoint triples of physical hyperplane labels, U_i the three-dimensional span of the respective covectors, and v_i the cone apex. A spread partitions all fifteen labels. Define K_i=ker U_i. For the following contradiction suppose the physical rank is six on all ten pairs; no rank-five exclusion is asserted.
+
+If U_i⊕U_j is the entire dual six-space, symmetry gives Hess F(v_i)v_j=0, by the intersection-of-images argument. Hence v_j∈K_i, while v_i∉K_i (all three forms evaluate nonzero). Choose any form a_i∈U_i with a_i(v_i)=1. On the five apices the evaluation matrix is the identity. Thus the five apices are independent and the rational Galois-stable space they span has projective dimension four. Moreover each K_i contains the four independent vectors v_j, j!=i, which contradicts dim K_i=3.
+
+Consequently **at least one pair of spread triples must have dependent physical normals**. This deduction needs no rank lower bound for that pair, and makes the all-independent route impossible rather than deriving an independent-apex theorem. A sharper local consequence: if four distinct spread partners of T_i have physical rank six with it, their apices lie in the same K_i (a projective plane); they cannot be independent. If those four partners themselves have pairwise rank six, their vertex independence follows exactly as above; hence among them some pair is dependent. Equivalently the graph of rank-six pairs on five cone labels is K5-free. The meaningful remaining question is whether rank-five pair charts imply an actual descended line, not merely an off-X point.
+

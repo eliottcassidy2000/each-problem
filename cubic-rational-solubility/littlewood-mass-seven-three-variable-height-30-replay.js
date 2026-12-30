@@ -33,7 +33,7 @@ for(let x of late){let a=byKey.get(JSON.stringify(x.p));
  a.h=x.h;a.w=x.w
 }
 function bgcd(a,b){if(a<0n)a=-a;if(b<0n)b=-b;while(b)[a,b]=[b,a%b];return a}function F(a,b=1n){a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=bgcd(a,b);return [a/g,b/g]}
-const add=(a,b)=>F(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),mul=(a,b)=>F(a[0]*b[0],a[1]*b[1]),sub=(a,b)=>add(a,[-b[0],b[1]]),div=(a,b)=>F(a[0]*b[1],a[1]*b[0]);
+const qadd=(a,b)=>F(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),mul=(a,b)=>F(a[0]*b[0],a[1]*b[1]),sub=(a,b)=>qadd(a,[-b[0],b[1]]),div=(a,b)=>F(a[0]*b[1],a[1]*b[0]);
 function strictPositive(p){let M=Array.from({length:4},()=>Array.from({length:4},()=>F(0)));M[3][3]=F(p[0]);
  for(let [i,c]of p.slice(1)){let e=mons[i],k=e.indexOf(2);if(k>=0){M[k][k]=F(c);continue}let q=e.map((x,i)=>x?i:-1).filter(i=>i>=0);if(q.length===1)q.push(3);M[q[0]][q[1]]=M[q[1]][q[0]]=F(c,2)}
  let live=[0,1,2];while(live.length){if(live.some(i=>M[i][i][0]<0n))return null;let i=live.find(i=>M[i][i][0]>0n);

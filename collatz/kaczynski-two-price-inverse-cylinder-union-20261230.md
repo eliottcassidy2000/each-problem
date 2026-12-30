@@ -32,3 +32,7 @@ let cnt=W.map((s,k)=>[...s].filter(r=>!cov(k-1,r)).length),num=cnt.reduce((a,b,k
 console.log(union(16));
 ```
 For the tail, use a BigInt row indexed by total exponent E, extend by 1..4, compare powers exactly, retain counts of first hits after K, accumulate them over common denominator 3^500, then add 16(15/16)^501. These are deterministic arithmetic calculations.
+
+## Depth-22 extension
+
+The identical compiler at K=22 gives 33,854,541 visits and the exact union 14673365427/31381059609 = 0.4675866783922019… . Its terminal histogram is [0,1,1,0,1,0,2,8,0,28,0,119,563,0,2257,0,10805,0,55153,292385,0,1303234,0]. First-hit word DP through500 plus the same geometric remainder now yields δ_Haar < 0.469923191557 (rounded upwards by exact rational arithmetic). The physical lower-density bound increases to the exact depth22 fraction, still distinct from a two-sided physical density theorem.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2767,
-  "next_id": "mac-mini:2026-07-01:S81",
+  "next_index": 2768,
+  "next_id": "mac-mini:2026-07-01:S82",
   "completed": [
     {
       "index": 2283,
@@ -8638,6 +8638,14 @@
       "output": "lonely-runner/erdos-named-02766-s80-forward-projection-optimal-interval-chain.md",
       "commit": "3a3f5060e791039b01b2639cadb7859c026e829c",
       "proof": "one-sided greedy first-hit and optimal strict-overlap chain; sharp linear endpoint family"
+    },
+    {
+      "index": 2767,
+      "id": "mac-mini:2026-07-01:S81",
+      "source": "5f33595c46d69dabc2e91dac2b89bc3e1f8e4bd6",
+      "output": "tournament-structure/erdos-named-02767-s81-universal-fixed-pattern-lazy-caterer-counterexample.md",
+      "commit": "dd96670998cf2c087738f91b5fae820c777dd4e4",
+      "proof": "recursive universal fixed-arc pattern refutes linear saving at 22; Theta(n log n) saving"
     }
   ],
   "broad_additional": {

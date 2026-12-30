@@ -38,3 +38,13 @@ Several new b=n sectors follow immediately:
 * If both deletions are units a,d and the replacement residues ca^{-1},cd^{-1} mod n are distinct (in particular when gcd(c,n)=1), then either some chart has a good initial residue or the two residues are precisely Q,Q+1. Choose the Q chart. Hence c≥n(n−1), or more generally Q+k_0≥n−1, suffices with these two distinct unit charts.
 
 This does not settle all b=n tuples. For example n=8, deletions3,7, replacements8,14 have r=2 in both named charts, U_j=1/6, u_*=3/14>1/6; the local inward corridors fail. This is not a counterexample to the conjecture or to the complete finite safe-box compiler: other geometric charts remain available. The obstruction is precisely the retained residue-2 speed, not absence of an averaged phase. Together with S569, these results narrow the smaller-divisible-replacement unit-deletion problem to b=n at a named finite-height residue seam, while leaving the no-unit-deletion branch and other lone-unit larger-replacement cases open.
+
+## 3. Distinct unit charts and a sharper residual Diophantine test
+
+For two distinct unit deletions a,d, the two replacement residues r_a=c a^{-1},r_d=c d^{-1} have gcd with n exactly g=gcd(c,n). If r_a≠r_d and g>1, at most one of the adjacent bad residues Q,Q+1 mod n can have gcd g, so one chart is already good at u_0=1/n. The same conclusion holds for g=1 if one of Q,Q+1 is not a unit. In particular **if n is even, both removed entries are units and c is coprime to n, the b=n branch is completely safe by one of the two initial charts**, for every c>n. Distinctness holds in this coprime case automatically. For general g, equality of the two chart residues is equivalent to a≡d mod n/g, by multiplying the inverse congruences by the two units.
+
+There is also an arithmetic refinement of any failing inward chart at Q≥2. Let σ=0 if r≡Q and σ=1 if r≡Q+1, and write its retained residue-2 speed k_2=n−L, L≥1. Failure means
+
+    (Q+σ+1)L < (σ+1)n−k_0
+
+by rearranging k_2(Q+σ+1)>c. Since k_0≡(Q+σ)a mod n and 2a≡−L mod n, the quantity 2k_0+(Q+σ)L is a positive multiple of n. The strict bound above makes it <(σ+2)n. Hence it must be exactly n if σ=0, or n or 2n if σ=1. These conditions sharpen the necessary failure arithmetic and can be checked without enumerating all replacement times. In particular, if both distinct charts fail and their bad residues differ, then gcd(c,n)=gcd(Q,n)=gcd(Q+1,n)=1 (consecutive residues), so n must be odd. This still refers only to the two named inward corridors, not the whole continuum.

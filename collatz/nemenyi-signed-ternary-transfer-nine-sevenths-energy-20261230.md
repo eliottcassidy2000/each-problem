@@ -67,3 +67,18 @@ A numerical check sampled 32,768 equally spaced theta on one turn, verifying bot
 - [Locked spectral phases](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/cauchy-tournament-clock-locked-phase-independent-sets.md): a forbidden combination of adjacent phases constrains a recurrence, not just its individual spectrum.
 
 These are concrete analogies of keeping phase data. No equivalence with tournament topology or the 7/4 Collatz credit is claimed.
+
+## Addendum: two-sided phase diagonal envelope
+
+The same block formula proves the sharper lower bound **7/9**, not just 5/7 from term-by-term absolute correlations. It also obtains the upper bound with a blockwise positive-semidefinite certificate, so no assumption of the 4:1 ratio on each individual triple is needed.
+
+In the order (V_1,V_2), set L=diag(55,25)/189 and U=diag(75,105)/189. The compressed two-phase block M_2 has both diagonal entries d and off-diagonal of modulus c. For all D in [3969,4225], its two diagonal differences from L and U are positive (use 1365/4225<=d<=65/189). Since d²-c²=425/D,
+
+    det(M_2-L) = (1375/35721)(1-3969/D),
+    det(U-M_2) = (7875/35721)(1-3969/D).
+
+Both are nonnegative, proving L<=M_2<=U in the Loewner order on every triple. Sum these bounds over all Q_n³ eigentriples and use the *global* squared energy ratio 4:1. The normalized sandwich is [7/27,3/7], therefore
+
+    7/9 <= E_(n+1)(B_(n+1)(w) f)/E_n(f) <= 9/7
+
+for nonzero actual prior outputs. At theta=0 each diagonal envelope is singular, and the null vector has amplitude ratio 2:1. Thus the two-sided interval is optimal for the relaxation that retains the global phase energies but allows arbitrary phase alignment within a resonant triple. It need not be sharp for the actual signed recursion. The interval is reciprocal, so log-energy change lies in [-log(9/7),log(9/7)], a genuine bounded-increment heptagon tariff but not a drift estimate.

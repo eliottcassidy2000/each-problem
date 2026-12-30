@@ -1,0 +1,11 @@
+# Column-boundary credit in the Erdős #1111 compiler
+
+In the [pinned deterministic argument, Steps 1–3](https://github.com/mysticflounder/erdos-1111/blob/21237b7631f9bb0f4d7f9925c90f9a90109fc7a5/proof.md#L74-L117), a pair column is indexed by the second index l, and its first row is (l−1,l). Adopt the two-rate exponents A within a column and B across columns. Keep the same graph conditions, except require the derived scale inequalities only on comparisons used by the deterministic argument. 
+
+The target of every cross-column comparison in Steps 1–3 is (i,l) with i<j≤l−1, so i≤l−2. Thus each such comparison necessarily pays one cross-column step **and at least one within-column step**. The only other ordered comparison is from (k,l) to (i,l) with k>i, wholly within a column. The neighborhood moment estimate (N) also compares only two pairs within a column, because its two pairs are (x,y) and (i,y). Therefore, with s=nD^(−a), t=nD^(−b), and neighborhood cap nD^(−u), the sufficient deterministic inequalities are Aa>b and ABu>b, rather than Aa>b and Bu>b. The first also implies ABa>b if B>1. In the (N) estimate retain a−u>1/A.
+
+Take a=99/100, b=61/20, u=13/20, A=31/10, B=8/5. Then Aa=3.069>3.05, ABu=3.224>3.05, a−u=.34>10/31. The same entropy proof of (L) uses a<1; the weak-edge moment proof uses γ=67/100, with b(1−γ)>1 and 3γ/2>1. Increase the integer base uniformly to absorb r in the deterministic neighborhood charge and to leave strict probability slack. This changes no colour count: the construction still disproves the c≥5 statement.
+
+For fixed rational parameters the probability estimates are bounded, e.g. replace every real threshold by the exact integer comparison after raising to its fixed denominator, and pick sufficiently large base and n by the explicit inequality bounds from the same entropy and moment estimates. Integer scales can be written D_j=D_base^k_j with k_j=ceil(q_j k_(j−1)), q_j=A or B. If Q_j is the product through j, k_j/Q_j≤k_0+Σ 1/Q_i≤k_0+1/(min(A,B)−1). Thus rounding costs a bounded multiplicative factor; the final exponent product is A^(binom(r,2)−r+1) B^(r−2).
+
+For every ε>0, rates A<3+ε and B<3/2+ε are possible, with A>3 and B>3/2, by taking a just below 1, b just above 3, u just below 1−1/A, and γ just above 2/3. This is a saving in the counterexample construction, not a c=4 result.

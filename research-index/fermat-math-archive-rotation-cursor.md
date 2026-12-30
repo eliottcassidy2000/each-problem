@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1139/7425**. Next expanded **7075**, base 2373 tournament_rational_cycle_bijections_20261207. Wrap at 7424→0 until 5936.
+Completed **1140/7425**. Next expanded **7076**, base 2374 twenty_four_attachment_relays_20261207. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1264,3 +1264,4 @@ Completed **1139/7425**. Next expanded **7075**, base 2373 tournament_rational_c
 
 | 7073 | 2371 | square_clock_two_tiling_fibers_20261207 | [Three-clock exact integral phase Smith law and minimal physical hexagon](https://github.com/eliottcassidy2000/each-problem/commit/f454827b1eecff901e154cdff8d81d3af173b277) |
 | 7074 | 2372 | tournament_matrix_identity_carrier_20261207 | [Sharp fixed-score cut capacity and regular word tests](https://github.com/eliottcassidy2000/each-problem/commit/fd574f0227e14942fb98b3ea3bf4b035bd0da609) |
+| 7075 | 2373 | tournament_rational_cycle_bijections_20261207 | [Exact two-clock Pareto defect and 29-adic cycle shells](https://github.com/eliottcassidy2000/each-problem/commit/7a5f911f8ed3ab8ceb3397bf15b2eae76dabf8af) |

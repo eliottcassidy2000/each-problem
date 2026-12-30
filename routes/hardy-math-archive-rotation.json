@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 423,
+  "next_index": 424,
   "completed": [
     {
       "index": 5227,
@@ -3689,6 +3689,13 @@
       "source_commit": "11fb0a68acd502aa8038eaeedf61e06007204e81",
       "commit": "c2a381985717b890fbab323ddfb67d51b18c9d82",
       "path": "research/spectral-transfer/hardy-transfer609-S90o-near-transitive-cayley-radial-budget.md"
+    },
+    {
+      "index": 423,
+      "id": "opus:2026-03-15:S90p",
+      "source_commit": "c1e2ba433718c69f44d8b9aa54aa3839f26d1bb6",
+      "commit": "4d97bce8149ca9477ebd22b2f6852976f3165b4d",
+      "path": "research/number-theory/hardy-s90p-golden-shadow-exact-small-norm-class-orders-20261230.md"
     }
   ],
   "initial_manifest": {

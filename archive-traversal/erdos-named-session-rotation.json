@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2779,
-  "next_id": "mac-mini:2026-07-01:S92",
+  "next_index": 2780,
+  "next_id": "mac-mini:2026-07-01:S93",
   "completed": [
     {
       "index": 2283,
@@ -8734,6 +8734,14 @@
       "output": "lonely-runner/erdos-named-02778-s91-marked-fourier-robust-speed-decoder.md",
       "commit": "03910387537970a4cbec99e6a6a35a320eeceebc",
       "proof": "Marked linear hazard Fourier divisor inversion; uniform half-coefficient noise margin, sharp consecutive cutoff with known count and cap, exact rational-grid local-moment recovery. No LRC implication."
+    },
+    {
+      "index": 2779,
+      "id": "mac-mini:2026-07-01:S92",
+      "source": "d8ab1bb37eb0d240169bf91325195637e861ac2a",
+      "output": "tournament-structure/erdos-named-02779-s92-psl-seven-one-generator-double-coset-repair.md",
+      "commit": "9107ab68977ed35f6c2153b3330b17ce638a0d60",
+      "proof": "PSL(2,7) double-coset repair exact census: 108 left and 147 right one-generator connectors; order24 proper complementary factor suffices; cross-component edge counts."
     }
   ],
   "broad_additional": {

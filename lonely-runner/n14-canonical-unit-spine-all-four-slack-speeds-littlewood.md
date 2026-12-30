@@ -77,3 +77,23 @@ Independent review: Fermat reconstructed the entire rational arrangement afresh 
 ## Stronger unbounded result: any four additional speeds, not only multiples of three
 
 In fact no residue restriction at all is needed for the four extra speeds. Keep the exact unfolded spine-good set X (computed by the code before its projection to P) and do the same tail recursion directly in t, using additional speeds v rather than u=v/3. Skip any v already in the fixed nine-speed set. The periodic measure guard applies unchanged. The exact certificate is the previous code with just these two substitutions: (i) replace P by X at the initial call; (ii) replace the loop body by `if(![1,2,4,5,7,8,10,11,13].includes(v))walk(clip(A,v),v,[...word,v]);`. It gives prefix counts [1,17,175,439,247], i.e. 879 nodes; max B [26,54,73,52] at prefixes [],[6],[3,18],[3,9,12]; 538 fast-only terminal prefixes; no empty leaves or zero-length internal sets; exactly two zero-length full leaves [3,6,9,12] and [3,6,9,24]. All other leaves and all upper tails contain a positive-length safe set. The same strictness proof therefore establishes M>1/14 for every other choice of four distinct additional positive speeds outside U, without any height or residue constraint. The equality time deck remains the same six points. This strictly extends the folded proof and makes the sector a literal fixed-nine-subset theorem. Arbitrary unit-shell representatives remain a different issue.
+
+## Any eight of the canonical unit speeds suffice, with five arbitrary additional speeds
+
+Remove any one h from U and fix U\\{h}. In the unfolded-time recursion use r=5−depth, start X computed from the eight fixed speeds, and skip any added speed in that fixed set. The discrepancy guard remains valid since r≤5<7. Exact BigInt replay for all nine omissions gives:
+
+|h|prefix counts depth0..5|max B depth0..4|fast-only|
+|--|--|--|--|
+|1|1,40,606,1711,1217,247|48,64,61,73,52|3028|
+|2|1,40,822,4338,3933,649|48,75,81,81,52|7962|
+|4|1,40,843,5358,7027,941|48,96,97,89,52|11685|
+|5|1,40,801,3931,3288,438|48,71,78,73,52|7027|
+|7|1,40,629,1896,1148,291|48,64,61,73,52|3174|
+|8|1,40,720,2841,2239,502|48,71,69,73,52|5045|
+|10|1,40,795,3855,3958,846|48,71,85,73,62|7500|
+|11|1,32,480,1912,1623,295|40,54,64,73,52|3437|
+|13|1,34,604,2381,1848,326|42,64,71,73,52|4205|
+
+For every omission h there are no empty full leaves or zero-length internal intervals, and precisely two zero-length full leaves: sort {h,3,6,9,12} and sort {h,3,6,9,24}. Thus **any 13-speed set containing at least eight members of U satisfies M≥1/14**, and equality is exactly the same AP and V* sets. This proves a yet larger unbounded sector of the original problem, but not arbitrary lifts or all 14-runner configurations. The same exact code reproduces the table by looping over h, filtering the initial spine, setting initial remaining count to 5, and excluding only the eight fixed speeds. The analytic tail remains strict and needs no numerical estimate.
+
+Independent Fermat audit of the earlier 9 fixed plus 4 arbitrary extension passed, using an entirely fresh unfolded arrangement reconstruction with the same 879 nodes and all two threshold decks. The eight-fixed extension is separately queued for review.

@@ -66,3 +66,15 @@ for n in range(3,8):
 ```
 
 The theorem supplies the actual codebook radius and every equality board, while the prior [noise regularization theorem](https://github.com/eliottcassidy2000/each-problem/commit/9d993e326b0b931b58f7bd1d8acc6eced4933ec5) identifies a nontrivial regime whose expected-H maximizers are in this codebook. Being balanced does not generally mean maximizing H. Thus this does not identify the covering radius of the unsmoothed Hamilton-maximizer code or resolve Chan–Pak.
+
+## Farthest-board probability under uniform labels (all-order asymptotic)
+
+Because the equality description is explicit, the rare farthest class has an exact leading probability. For odd n=2m+1 it is
+    2 binom(2m+1,m) 2^(-m(m+1)) · (1+O(m² 2^(-m))).
+For even n=2m it is
+    [binom(2m,m)+4 binom(2m,m−1)] 2^(-m²) · (1+O(m² 2^(-m))).
+In particular the quadratic information cost is n²/4+O(n), quite different from typical score variance.
+
+Proof: a two-block forward cut of size i has probability 2^(-i(n−i)) for each of binom(n,i) first shores. At odd order the relevant i are m,m+1; at even order m−1,m,m+1, giving the leading expressions. Any two forward cuts must be nested: otherwise an edge between their two set differences would have to point both ways. Different nested ranks here differ by at most two; for a fixed first cut only O(m²) other cuts can be nested, each imposing at least m−1 additional independent arc directions. Hence pair intersections are O(m²2^(-m)) relative to the leading sum.
+
+For a genuine three-block ordered partition, fix middle B of size t=m or m+1 and split its complement r=n−t into nonempty end blocks of sizes a,r−a. Its probability is 2^(-tr−a(r−a)). Sum over B and splits, using Σ_{a=1}^{r−1} binom(r,a)2^(-a(r−a))=O(r²2^(-r)): separate a=1,r−1 and bound the remaining a<=r/2 by a(r−a)>=ar/2 and the exponential binomial tail. Since r is m+O(1), the complete three-block contribution is also of the stated error order. Every farthest board is a two- or three-block witness by the dual equality theorem. Bonferroni on the two-block events and this union bound prove both formulas. This counts labeled boards, not H-maximizers.

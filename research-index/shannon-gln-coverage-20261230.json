@@ -71,12 +71,17 @@
     "GaussianModel/Foundations/PlanarCrossing/Packing/RoutingMachine.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/Bounds.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/Words.lean",
-    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean",
     "GaussianModel/Foundations/PlanarCrossing/Trees/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Main.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Division/Main.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Division/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Soundness.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PlanarNetworks.lean",
+    "GaussianModel/Foundations/PlanarCrossing/PlaneNetworks.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Division/Pieces.lean",
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SimpleGraphs.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -214,8 +219,25 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/18374ad5e216aa5b9cdd7ee05eb5183118a6b593",
       "finding": "Single positive integer interval flux detects exact partition for arbitrary unbounded multiplicities and endpoints; optimal N+O(log N) bit order; 55986 checks. Encoding.lean proposed path returned 404."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Trees/Main.lean",
+        "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Main.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Division/Main.lean",
+        "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Soundness.lean"
+      ],
+      "partial_ranges": [
+        {
+          "path": "Challenge.lean",
+          "start": 29260,
+          "end": 29420
+        }
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/adb3f778e02221aebf846510f744313aa1d345af",
+      "finding": "Literal labelled certificate bank exponent C=32 instead of 76; tree digit carry 3s->2s with one spare K rung; HasseWeil comparator statement inspected, not proof body."
     }
   ],
-  "scope": "44/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 44
+  "scope": "48/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 48
 }

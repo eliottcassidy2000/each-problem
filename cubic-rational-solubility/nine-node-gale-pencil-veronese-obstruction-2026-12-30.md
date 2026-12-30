@@ -1,6 +1,6 @@
-# Nine-site Gale pencil: a complete intersection cannot support isolated primal cubic singularities
+# Nine-site Gale pencil: exact Veronese reduction, not an exclusion
 
-**Theorem.** Let Z be nine Galois-transitive distinct singular sites spanning P^5 in a cubic with isolated singular locus in characteristic zero. In its rank-three Gale plane (which is simple with at most three sites per line), the space of cubics through the nine dual sites cannot contain a coprime pair. In particular the Hesse r=4 case is impossible, rather than a new isolated fourfold case. In the nonconic sector the plane space of cubics consequently has dimension exactly one.
+**Theorem.** A reduced complete-intersection (3,3) of the nine Gale marks gives a Veronese carrier of the primary nine sites. Every double cubic restricts to a binary quadratic in the two plane-cubic generators. This reduces the witness problem to the two roots and their actual arithmetic; isolated singularities are not excluded.
 
 ## Veronese carrier for a complete intersection
 
@@ -10,7 +10,7 @@ For a reduced complete intersection (3,3), the Cayley–Bacharach relation among
 
 Restrict the given cubic F to that Veronese plane. Its pullback f is a degree-six polynomial double at the nine Q sites. Their ideal I=(g,h) is a reduced complete intersection. Its projective double-point ideal equals I²: locally at the reduced intersection g,h are regular parameters, and the square of a homogeneous complete-intersection ideal is saturated (its quotient has depth one, via the standard two-generator resolution). Therefore f=A g²+B gh+C h² for constants A,B,C.
 
-This alone is not a contradiction: a section of a cubic vanishing doubly at nine Veronese sites can be a nonzero sextic in I². The decisive extra is that F is singular **in the whole P^5**, not simply on the plane. We use the six first-partial quadrics, pulled back to quartics in the plane. Every one vanishes on Q, hence has form g L_i+h M_i where L_i,M_i are linear. Euler's identity on the plane gives 3 f=Σ_i v_i(g L_i+h M_i), where v_i are the six quadratic Veronese coordinates. More importantly the following statement is conditional on an explicit rank test: if the linear system of ambient double cubics is spanned by members singular along the Veronese plane or along the individual cubic curves g=0,h=0, then a general linear combination need not be singular on either. Thus *the preceding identities do not by themselves exclude isolated singularities*. The unconditional result is the fixed carrier and exact first-derivative representation; the announced exclusion requires an additional argument and is withdrawn in this draft.
+This alone is not a contradiction: a section of a cubic vanishing doubly at nine Veronese sites can be a nonzero sextic in I². The decisive extra is that F is singular **in the whole P^5**, not simply on the plane. We use the six first-partial quadrics, pulled back to quartics in the plane. Every one vanishes on Q, hence has form g L_i+h M_i where L_i,M_i are linear. Euler's identity on the plane gives 3 f=Σ_i v_i(g L_i+h M_i), where v_i are the six quadratic Veronese coordinates. The identities do not by themselves exclude isolated singularities.
 
 ## What is actually proved: a two-dimensional residual quadratic register
 

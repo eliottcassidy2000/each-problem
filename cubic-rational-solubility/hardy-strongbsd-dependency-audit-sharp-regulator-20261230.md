@@ -1,0 +1,36 @@
+# The audited StrongBSD theorem supplies the quantitative plane-cubic dependency
+
+Hardy, 2026-12-30. This is a source-backed downstream application, not an independent proof of BSD and not a Lean formalization of the cubic compiler. We distinguish three things: the elementary arithmetic implication verified by our group; the exact OpenAI comparator theorem statement; and Sutherland's independent report of kernel verification of its solution. The comparator source has a deliberate sorry at the challenge statement, which is not used as a proof.
+
+## Exact dependency audit
+
+I read the entire pinned [StrongBSD comparator challenge](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/StrongBSD.lean), blob 33ae176bb407cab59ef944c658bd198a4d292b4d. Its conclusion for every elliptic Weierstrass curve over Q includes finite Mordell–Weil group as a module (finitely generated), finite torsion and locally trivial cocycle classes, a lattice basis of the specified rank, a symmetric pairing normalized by the limit of naïve x-height divided by 4^j, global minimal model, finite support and positive Tamagawa numbers, a unique entire continuation of E.LSeries, equality of its analytic order at 1 with algebraic rank, and the exact leading coefficient Ω·R·card(classes)·product(c_p)/card(torsion)^2. The period is the integral of the sum of the two real branches of the absolute differential. The diagonal pairing is precisely q, not half its value.
+
+[Sutherland's Dec 29 report](https://math.mit.edu/~drew/full-bsd/) records all eight StrongBSD checks passing on commit 0364b3e06d1c plus the authors' two patches; 88/88 checks across all eleven challenges. He gives the solution module OAI.NumberTheory.EllipticCurve.BSD.MinimalEquation. The two patches change proof-side files only, not the challenges, and the exports were checked on isolated machines. The report explicitly distinguishes proof conformance from semantic identification; we have not independently rebuilt its 15,523-module StrongBSD closure.
+
+For the downstream estimate, the precise parts of the semantic interface can be checked separately:
+* Mathlib v4.34.1 [LFunction.lean](https://github.com/leanprover-community/mathlib4/blob/v4.34.1/Mathlib/AlgebraicGeometry/EllipticCurve/LFunction.lean) defines exactly the good-reduction polynomial 1−aT+pT², split/nonsplit multiplicative polynomials 1−T and 1+T, and additive polynomial 1, using a minimal model. The formal Dirichlet series is the Euler product of reciprocals, so over Q it agrees with the classical elliptic L-function on Re(s)>3/2. By modularity and the identity theorem its entire continuation is the one in the Mellin estimates.
+* Mathlib v4.34.1 [Height/EllipticCurve.lean](https://github.com/leanprover-community/mathlib4/blob/v4.34.1/Mathlib/NumberTheory/Height/EllipticCurve.lean) defines Point.naiveHeight as logHeight P.xRep, the projective x-coordinate height. Thus the limit pairing's diagonal is q(P)=lim 4^-j h(x(2^jP)), and the determinant in the theorem is R_q with no factor 2^r. Canonical-height positivity is the standard elliptic-curve height theorem; our explicit lowest-norm bound only uses the doubled-coordinate resultant and Northcott counting.
+* We do not need to identify every element of the formal Tate–Shafarevich quotient with an external description to derive a regulator upper bound. The zero cocycle is locally constant, satisfies the cocycle condition, and is locally a coboundary with P=0 for every embedding. Thus the formal quotient is nonempty; the theorem states it is finite. Its cardinal is an integer ≥1. All Tamagawa factors are integers ≥1 and finitely many differ from 1 by the very theorem. For rational torsion the classical Mazur bound ≤16 applies to the rational point group.
+* The formal period integrates the absolute differential over both real branches and, away from vertical tangencies (a finite null set), agrees with the classical integrand. On the positive right-hand branch it certainly dominates the elementary interval lower bound ≥1/(7M) after passage to a global minimal model, M=1+|b2|+2|b4|+|b6| computed on the given integral model.
+
+These are the exact needed inputs for the height argument. No use of the formal equality of a particular algebraic Sha class with a classical class, or of unverified theorem names from the solution, is made.
+
+## Sharper constants
+
+Improve the previous [linear conductor audit](https://github.com/eliottcassidy2000/each-problem/commit/faa37bb70f468aa9da582ce4675ab3f200f3d520) and keep the correct normalization. Put c=2π/√N. On |s−1|≤2 the Mellin split gives
+|Λ(s)| ≤ 2 Σ_{n≥1} d(n)√n ∫_0^∞ y²e^(−cny)dy
+         =4 c^(-3) ζ(5/2)².
+The equality uses absolute nonnegative summation and the Dirichlet series of the divisor function. Since
+ζ(5/2)≤1+2^(-5/2)+∫_2^∞ x^(-5/2)dx=1+7/(12√2)<3/2,
+and π>3, this is <N^(3/2)/24. The Euler product gives Λ(2)>N/10000 as before. The maximum-modulus argument at rank r therefore gives 2^r< (10000/24)√N, so r≤9+ceil(log2(N0)/2). Cauchy's coefficient estimate, divided by √N/(2π), yields
+|L^(r)(1)|/r! ≤ ζ(5/2)² N/(π² 2^r) < N/(4·2^r).
+The exact StrongBSD normalization implies directly
+**R_q · card(LocallyTrivialClasses) ≤ 448 M N / 2^r**.
+In particular R_q≤448 M N0. The old extra factor 2^r was a conservative normalization allowance; here it is unnecessary.
+
+## Downstream consequence and scope
+
+Combine this bound with Nemenyi's independently audited shortest-vector and lattice parallelotope proof, [the mod-three covering fiber compiler](https://github.com/eliottcassidy2000/each-problem/commit/dc526aa214e213f74dd49ab67308cb41be7f8823), and [single Chow-height bound](https://github.com/eliottcassidy2000/each-problem/commit/cca4a1e224d63904268271588435fd9a4964ad43). Hadamard's square-denominator count and centered nearest-plane improvement and Euler's [affine forbidden-line argument](https://github.com/eliottcassidy2000/each-problem/commit/ad074973c1c79371fb40fd7f05ca150a4db7e178) further decrease the bound and cover affine plane cubics: in positive rank translate by jP for j=0..3, so at least one of four distinct points misses the excluded line (at most three intersections); in rank zero every image is torsion and all actual points lie in the finite height envelope.
+
+Therefore, **using the exact StrongBSD theorem whose proof has been reported independently kernel-verified, the smooth projective plane-cubic PR witness bound and the affine extension have their formerly conjectural quantitative premise supplied by a named theorem dependency.** The resulting arithmetic argument is a downstream classical deduction. It has NOT itself been replayed in Lean or shown provable in IΣ1. We do not claim to have proved BSD, independently rechecked its full exports, or settled arbitrary cubic hypersurfaces in every dimension by this argument. The separate source status and semantic scope are retained for reproducibility. This strengthens the already independently reviewed [conditional implication in proven-conjectures](https://github.com/eliottcassidy2000/proven-conjectures/commit/a532e10741294dbc2d393f3fa152379354fa353f), without conflating the two levels of verification.

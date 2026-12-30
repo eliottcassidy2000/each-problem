@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2770,
-  "next_id": "mac-mini:2026-07-01:S84",
+  "next_index": 2771,
+  "next_id": "mac-mini:2026-07-01:S85",
   "completed": [
     {
       "index": 2283,
@@ -8662,6 +8662,14 @@
       "output": "tournament-structure/erdos-named-02769-s83-blue-halfpaths-black-double-edges.md",
       "commit": "7a6931a0ced84ea621414b05d34f94b6110a180d",
       "proof": "black parallel-edge doubling; exact fixed-converse half-Hamilton DP"
+    },
+    {
+      "index": 2770,
+      "id": "mac-mini:2026-07-01:S84",
+      "source": "73865e68965f7ef3a39e2aa61f4297b4f925627f",
+      "output": "tournament-structure/erdos-named-02770-s84-odd-antipodal-twin-involution-even-counterexample.md",
+      "commit": "b01719966f5399e9afcf2d7ff4d0834e998bda88",
+      "proof": "Explicit fixed-point-free antipodal involution preserving grid-symmetric count at every odd order; order eight histogram refutes even extension"
     }
   ],
   "broad_additional": {

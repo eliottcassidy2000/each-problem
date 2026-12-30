@@ -1,0 +1,21 @@
+# Conditional Fano carrier: all-nonzero coefficient bank has exactly seven multiplicative parameters
+Follows the [symmetric determinant / complement-Fano gate](https://github.com/eliottcassidy2000/each-problem/commit/065ebd3694e2161b71ab10a58e756311868be133), and Euclid's parallel [Fano globalization](https://github.com/eliottcassidy2000/each-problem/commit/61096f819ea556bd90704d97885590f5db7163f2), which still requires audit of degenerate symmetric sections. Work on the conditional rank-six chart Σ x_i=0 on the seven labels of F₂³−{0}; seven lines are supported on the Fano triples. The cubic is ∑_{non-Fano triples T} c_T prod_{i∈T}x_i. Assume all 28 c_T are nonzero, and the two distinct singularities per marked line hold.
+
+For each Fano line L, the four outside derivatives are binary quadratics with the same two roots; the three pair monomials form a basis on Σ_{i∈L}x_i=0. Hence the 4×3 table (c_{P∪{j}}), P a pair inside L, j outside, has rank one. Its binomial equations generate a saturated integral relation lattice of rank 21, with all nonzero solutions exactly
+  c_{ijk} = a_i a_j a_k
+over an algebraically closed field of characteristic zero, where the seven a_i are nonzero. In particular there are no hidden discrete components of this torus of solutions.
+
+Proof and exact integer replay: use triples in lexicographic order on labels 1..7, with Fano triples (123),(145),(167),(246),(257),(347),(356), obtained from a xor b. For each line take ordered outside labels o_0<...<o_3 and pairs p_0=(l_0,l_1), p_1=(l_0,l_2), p_2=(l_1,l_2). For each i=1..3,j=1..2 form the row
+  e_(o0+p0)+e_(oi+pj)−e_(oi+p0)−e_(o0+pj)
+in Z^28. This produces a 42×28 integer matrix. Use the following exact row and column elimination (indices zero-based):
+  for z=0..27, scan i>=z in ascending order then j>=z until |M[i,j]|=1;
+  swap row i with z, column j with z; negate row z if necessary;
+  subtract M[k,z] times row z from every row k≠z;
+  subtract M[z,l] times column z from every column l≠z.
+The successive selected (i,j) are
+(0,0),(1,4),(2,2),(3,5),(4,4),(5,6),(7,6),(8,8),(9,8),(10,9),(11,10),(13,16),(14,14),(15,14),(17,14),(19,15),(20,18),(22,17),(25,21),(26,20),(31,22).
+The remaining 21×7 block is ZERO. Thus the Smith form has exactly 21 unit entries. Every row is killed by the incidence map Z^28→Z^7 taking each triple to its three unit labels. That map has rank seven: for any two labels i,j choose a pair of other labels such that each union triple is non-Fano, giving e_i−e_j in the image (among ten pairs of other labels at most four pairs are forbidden); any triple adds a vector of total sum three. The relation lattice has rank21 and is saturated, hence equals the entire kernel. Its quotient is exactly the incidence image, index3 in Z^7. A solution of all binomials is a character of this image into the multiplicative group. Extend it to Z^7 by taking one cube root (over the algebraic closure), proving the factorization and its sole simultaneous μ₃ ambiguity. The a_i/a_j ratios are literal single ratios c_(i,pair)/c_(j,pair), so the projective vector is intrinsically Galois-equivariant in the seven-coordinate chart. There is no independent sign or root-of-unity bank beyond the global cube root.
+
+Under y_i=a_i x_i the cubic becomes the universal sum over the 28 non-Fano triples, and the hyperplane becomes Σ (1/a_i)y_i=0. This is a precise seven-parameter weighted hyperplane model with Fano monodromy, not a proof its rational twist contains a point. All-zero entries or mixed support can change the relation lattice, the original rank-six/Fano gate may fail, and the underlying arithmetic remains. The useful next test is the zero-support classification forced by rank-one blocks and ordinary nodes; if all coefficients are forced nonzero, only the weighted Fano model survives.
+
+Archive links: [binary Golay support](https://github.com/eliottcassidy2000/math/commit/c275ecc75826257b8c213ef6e4a1d746eff3e265), [binary cut/cycle integral split](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md), [toric gluing saturation](https://github.com/eliottcassidy2000/math/commit/506d23c1f08e7a9074733a5ffd546052e009778e).

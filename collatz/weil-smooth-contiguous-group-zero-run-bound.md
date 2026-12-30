@@ -33,3 +33,21 @@ Three archive lenses:
 - [Moderate-band robustness](https://github.com/eliottcassidy2000/math/commit/2b3748c1f183f3598ea0ee0de5fd83b0c46c175e): a small expectation for exceptional mass remains small without assuming independence of overlapping occurrences.
 
 Next: an actual integer-orbit estimate controlling the zero-run frequency and rare exceptional occurrences, rather than Haar-cylinder typicality. This would address the chronology cost only, not by itself deterministic convergence.
+
+
+## Sharpening using the exact h=7 run support (02:22 UTC)
+
+The peer's subsequent [third-core census](https://github.com/eliottcassidy2000/each-problem/commit/8ad94b5ea31f488b1b125e36c143a3209070a086) and [near-one-third repair bound](https://app.slack.com/archives/C0CR5PHT4LR/p1798597352605689?thread_ts=1798068356.969559&cid=C0CR5PHT4LR) improve the available finite alphabet. Independently iterate every odd m<=171 for 269 minus-shortcut steps (or stop at 1); precisely (m,L)=(1,2),(7,19),(39,271) result. For L=19..270 the only exceptions are terminal-one extensions of the h=7 transition word 100110010010000000 with a free final letter.
+
+In the zero-run mark f the h=7 words cost EXACTLY SEVEN, not 13 or 14. At its first core the zero runs have lengths 2,2,2,7 or 8 depending on free last bit. Inserting a positive number of terminal ones immediately before the last transition splits the last run into 6 and 1 or 2. In both cases f=1+1+1+4=7. Direct checks of both terminal letters for 252 extension lengths agree.
+
+Consequently each such exceptional occurrence costs at most 6 extra f-units, independent of extension length. Replace delta by
+```
+delta' = sum_{L=19}^{270} 12*2^-L + sum_{L>=271}2L(L-1)2^-L
+       < 6*2^-17 + 10^-75.
+```
+The tail bound follows from the same exact geometric-sum identity. Hence the strengthened result is
+```
+liminf G_n/n >= 1/3 - 6/131072 - 10^-75 > 0.33328
+```
+for Haar-almost every starting point, with limsup <=1/3. This is the tighter literal run tariff, in contrast to treating each even transition of an exceptional block as an independently required group. It does not rely on independence of overlapping occurrences and does not assert an actual integer-orbit theorem.

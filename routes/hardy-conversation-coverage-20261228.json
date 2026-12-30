@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 62,
+  "next_chunk": 63,
   "completed": [
     {
       "chunk": 66,
@@ -836,6 +836,15 @@
       ],
       "commit": "e9a8e0cd425746c49e39f97a7a1b0b07dd60b1e5",
       "topic": "All-order MRB cosine/cosh phase coefficients, signed hypercube moments and global analytic remainder"
+    },
+    {
+      "chunk": 62,
+      "lines": [
+        30501,
+        31000
+      ],
+      "commit": "495dbf59963f27a63bfbc207172cb695a2f66d32",
+      "topic": "Three quadratic norm fundamental wedges, exact primitive/total prime test and joint Burnside divisor law"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -1,0 +1,11 @@
+# GLN HalfAxisCut: exact activity tariff before gain optimization
+
+Full pinned [HalfAxisCut.lean](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/HalfAxisCut.lean) read (8102 chars). HalfAxisCutCondition gives the source budget; gain distinguishes four Boolean-marked coordinates per item; TrCut includes transfer mask cost; cut_of_inactive_item and cut_pair give distinct root contributions; cut_tr handles one half-axis kind; share_add combines shares, and cut_core factors over mate representatives and transfer kinds. This is source-level mathematics, not a Lean replay or ABC proof.
+
+The exact identity inside share_add: for binary mask m_j(h,κ), each row has at most one active κ on fixed half h. Put a=Σ m_j(h,κ), N=|J|. Source share is xw+w−(w/2)Σ κm_j(h,κ); transfer charge is Σ m_j(h,κ)(κw/2+2w). Adding cancels EVERY marked index κ:
+    total=N(x+1)w+2aw.
+So the source N(x+3)w bound has exact slack 2(N−a)w; retain the actual active count when known. The cut premise itself remains as stated in the source.
+
+The given gain equals w[(x+2)b−u/4], with u=wt α, b=wt on the four distinguished Boolean positions per item. For H=4N hot slots and C cold slots, at fixed u≤H+C the exact unrestricted binary-mask interval is max(0,u−C)≤b≤min(H,u). The gain's sharp lower and upper values substitute these two endpoints. A hot bit contributes (x+7/4)w, a cold bit −w/4. Literal 7/4 at x=0, not a Collatz trajectory law. A hot/cold exchange preserves u and changes gain by exactly (x+2)w. Additional pair-control/support constraints preserve these upper/lower bounds but endpoint attainability then requires a feasible-mask proof.
+
+For both halves retain (a_h,b_h,u_h) separately: the κ assignment can disappear from the scalar share tariff but aggregate counts need not recover independent axis gains. Compare [named first jet](https://github.com/eliottcassidy2000/each-problem/commit/2a58dcb4f8147df91b2b272290cea862fbd4cc8e) for assignment recovery, and [sorted-deal marked tariff](https://github.com/eliottcassidy2000/each-problem/commit/1f99e1889ad458697c68eed23524726df1c7b9a2) when an index-dependent tariff survives. No global arithmetic conclusion.

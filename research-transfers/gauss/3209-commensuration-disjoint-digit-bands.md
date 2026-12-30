@@ -1,0 +1,9 @@
+# Multi-comb commensuration by disjoint prime digit bands
+
+Source [S2 and THM-602 addendum](https://github.com/eliottcassidy2000/math/commit/c0f9c82e09ceac2905a48bd49fa2016fb11f0131): at radius 1/14, if reduced ratio contains 7, the phased pair overlap is exactly 1/49. This extension allows heterogeneous widths and any prime.
+
+Let w_i positive integers, p prime, B_i={t: w_i t+theta_i mod1 lies in a fixed arc of length a_i/p^{r_i}} with integer a_i in [0,p^{r_i}], r_i>=1. Arbitrary phases theta_i. Sort by k_i=v_p(w_i), and suppose k_{i+1}>=k_i+r_i (disjoint digit bands). Then every Boolean mask of the B_i has exactly the independent probability: for the intersection of prescribed passes/fails multiply a_i/p^{r_i} or 1-a_i/p^{r_i}.
+
+Proof: for smallest k_i, average by t→t+j/p^{k_i+r_i}, j=0,...,p^{r_i}-1. Every later comb phase is preserved because its speed divisible by p^{k_i+r_i}. The first phase moves through a full p^{r_i}-grid, because w_i/p^{k_i} is prime to p. Any half-open arc with grid-multiple length a_i/p^{r_i} hits exactly a_i points (closed endpoints are measure-zero). Thus first event averages to its fixed density against *any* combination of later events. Iterate. This includes shifted arcs and complements and does not approximate a correlation. More generally for a union of disjoint half-open arcs each having grid-multiple length, the same proof applies.
+
+The all-mask factorization requires genuinely disjoint bands, not just distinct valuations when precision exceeds one bit/digit. Counterexample p=2, w1=1,w2=2, both danger centered at 0 and width1/4: actual overlap1/8, independence gives1/16. Even though their valuations differ, their length-denominator bands overlap. The exact condition is a sufficient independence gate; a single pair may have special cancellations outside it. This extends the archive and the earlier single-digit strata rule while preserving the exact phase quantifier. Not a universal LRC statement.

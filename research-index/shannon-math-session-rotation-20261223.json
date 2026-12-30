@@ -4168,10 +4168,18 @@
       "output": "a000568/shannon-s067c-fibonacci-minimum-majorization-obstruction.md",
       "commit": "da2df53cb07271090052944bb29ff32af1c0fcaf",
       "proof": "Infinite single-step reversal spectral majorization obstruction at odd orders; exact product minimum for p=7..31."
+    },
+    {
+      "index": 213,
+      "raw_index": 214,
+      "id": "opus:2026-03-12:S67d",
+      "output": "a000568/shannon-s067d-morgan-voyce-prime-owner-law.md",
+      "commit": "1b2e9f0fa08324db6dc621e4465c1e701a57b474",
+      "proof": "Exact prime ownership and ramified valuation for integer Morgan-Voyce norm products, correct quadratic field; 443592 checks."
     }
   ],
-  "next_index": 213,
-  "next_id": "opus:2026-03-12:S67d",
+  "next_index": 214,
+  "next_id": "opus:2026-03-12:S67e",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4200,6 +4208,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 214,
+  "raw_next_index": 215,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

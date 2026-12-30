@@ -107,10 +107,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Concentrator.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Cycles.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs/Faces.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs/Faces.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 5,
+  "lexicographic_cursor": 6,
   "passes": [
     {
       "full_files": [
@@ -379,8 +380,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/66d014092ac9f9666203f65266a19855a9aeac08",
       "finding": "Exact spanning-forest minimal equality-net size and incremental quotient rank; complete source, no Lean build. Read via explicit import, lex cursor unchanged pending directory check."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/5e4ab73f141f4149b7176608e9cfab8f69168be5",
+      "finding": "Geometric successive admissible shrink resource ledger with exact ceiling loss; no global guard or Lean build."
     }
   ],
-  "scope": "80/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 80
+  "scope": "81/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 81
 }

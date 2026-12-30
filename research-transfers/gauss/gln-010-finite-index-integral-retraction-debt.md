@@ -1,0 +1,16 @@
+# GLn reading pass 010: finite-index semisimplicity and the exact integral averaging debt
+
+Pinned 9924a353b78b2920c20fdf585ae0e302d6206451. Challenge sections 27–29 lines 2164–2262. Actual files read: Functoriality/SmallRank/AutomorphicForms/SymmetricPowerDeduction/GaloisBrauerInduction.lean (actual IsGalois Q Om instance via IsAlgClosure.isGalois, open subgroup finite-quotient arguments, induced character comap, Brauer hypotheses); Functoriality/SmallRank/PadicHodgeTheory/AdmissibleRepresentations/TransportToPlaces.lean (actual Ind, res, res_spec, local pullback, hodge weights, etc); Functoriality/SmallRank/AutomorphicForms/Definitions/AttachedGaloisRepresentations.lean (literal IsSemisimpleOn₂, IsAutC, IsAct and toG, plus source IsGal conditions); Functoriality/SmallRank/GaloisRepresentations/Automorphy/PadicHodgeProperties.lean (ht_tr and iso/res/ten laws, explicitly parameterized by HodgeTateDeRhamProperties); and GaloisModel.lean, AutomorphyLifting/Defs.lean, FieldAndLocalHypotheses.lean. No Lean kernel replay or proof of the headlines.
+
+## Exact integral debt associated with source's semisimple-on interface
+For a G-stable submodule W of an R[G]-module V, let H≤G of finite index d, and suppose there is an H-equivariant retraction P:V→W with P|W=1. Let
+
+    T=sum_{gH∈G/H} g P g^{-1}.
+
+Every summand is well-defined independent of representative since P is H-equivariant. Left G permutes the cosets, and W is G-stable, so T is G-equivariant V→W and T|W=d·1. Over any characteristic zero field divide by d; any G-stable subspace has a G-stable complement whenever restriction to H is semisimple. This does not require H normal, finite group, or a chosen trace basis.
+
+Over R=Z_p, write d=p^a u where u is a unit. Then u^{-1}T restricts to p^a·1, giving an exact p-adic retraction debt bound: p^a copies of the identity can be retracted G-equivariantly, or after inverting p the splitting has denominator at most p^a. In particular if p∤d there is an actual integral retraction. If p|d this is not a claim of integral semisimplicity.
+
+The uniform debt a is *sharp at every finite subgroup index*, with a literal permutation lattice. Take V=Z_p[G/H], W=Z_p·sum_{x∈G/H}e_x. H fixes the coset H, so the coordinate evaluation there followed by multiplication by the sum vector is an H-equivariant retraction. Every G-equivariant map V→W is a scalar multiple of the augmentation (all input basis positions lie in one orbit); its restriction to W is necessarily d times that scalar. Thus no lower p^b with b<a works. Even the full rational character of this permutation module does not encode the integral retraction map unless the actual constant line is retained. The Hodge–Tate tensor/comap and weighted divisor fiber work have the same distinction between rational splitting and integral transfer price.
+
+This is a local representation-theoretic consequence on the literal source interface and an exact integral counterexample to discarding the index. It is not a proof of the separate IsGal existence axiom, automorphy lifting, or a complete absolute shtuka construction. The actual source toG definition explicitly defaults to the trivial representation if IsHom fails; the theorem is about actual representations, not that fallback branch.

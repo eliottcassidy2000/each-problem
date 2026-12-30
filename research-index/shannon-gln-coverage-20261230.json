@@ -1,0 +1,67 @@
+{
+  "source": "constantterm/gln",
+  "commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "tracked_files": 129503,
+  "lean_paths": 129497,
+  "manifest_recipe": "git ls-files '*.lean' | LC_ALL=C sort",
+  "manifest_sha256": "0a388d8cd9b25eb59f220491903f268e36e137a351970189521c07a416e4eeaf",
+  "top_level_counts": {
+    "AbcConjecture": 5183,
+    "AbelianVarieties": 2470,
+    "AlgebraicGeometry": 2747,
+    "AnabelianGeometry": 42847,
+    "ArtinConjecture": 24666,
+    "AutomorphicForms": 7839,
+    "ForMathlib": 767,
+    "Functoriality": 6318,
+    "GaussianModel": 26908,
+    "Motives": 1235,
+    "PCurvature": 659,
+    "PadicHodgeTheory": 160,
+    "Reciprocity": 5016,
+    "Results": 1742,
+    "ZilberPink": 939,
+    "Challenge.lean": 1
+  },
+  "challenge_line_count": 37780,
+  "challenge_sections": 643,
+  "comparator_entries": 3858,
+  "coverage_policy": "Read complete source modules individually; record file and output. Static inventory and partial passages do not count. Rotate actual modules in bytewise lexicographic order, interleaving dependency-priority passes, skipping completed files. Maintain independent Shannon coverage, not other agents'. Split long modules into explicit line ranges. Preserve status, distinguish source interpretation from kernel audits, and interleave original historical rotation and foremost problems.",
+  "passed_full_files": [
+    "GaussianModel/Foundations/PlanarCrossing/Defs.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean",
+    "GaussianModel/Foundations/PlanarCrossing/CompressionStatements.lean",
+    "GaussianModel/Foundations/Theta/Main.lean",
+    "GaussianModel/Foundations/Defs/Code.lean",
+    "GaussianModel/Foundations/Orbits/Main.lean",
+    "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
+    "GaussianModel/Foundations/RiemannHypothesisAndCodes.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean",
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Main.lean"
+  ],
+  "lexicographic_cursor": 0,
+  "passes": [
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Defs.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Main.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean",
+        "GaussianModel/Foundations/PlanarCrossing/CompressionStatements.lean",
+        "GaussianModel/Foundations/Theta/Main.lean",
+        "GaussianModel/Foundations/Defs/Code.lean",
+        "GaussianModel/Foundations/Orbits/Main.lean",
+        "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
+        "GaussianModel/Foundations/RiemannHypothesisAndCodes.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/bbc2140af47a95b4f13d837969e8d84721da01bd",
+      "finding": "Mixed-cut positive/cancellation energy inequality; order-41 minimal field lift, dependency route to Seed.claim."
+    }
+  ],
+  "scope": "9/129497 complete files read in this ledger; partial scans of Results and related files not counted. No Lean kernel verification."
+}

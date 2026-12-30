@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2713,
-  "next_id": "kind-pasteur:2026-07-01:S21",
+  "next_index": 2714,
+  "next_id": "kind-pasteur:2026-07-01:S22",
   "completed": [
     {
       "index": 2283,
@@ -8060,6 +8060,19 @@
         "0fd060b2c712eab05f4df60cd1f8bbbc20a0d6ee",
         "7d94a404a5eed42f5aa2cb844ad0a09ce4e34783",
         "85a78845e37e79e6532854418b6e5c8ada13556e"
+      ]
+    },
+    {
+      "index": 2713,
+      "id": "kind-pasteur:2026-07-01:S21",
+      "source": "f8ddaec60a4cd7bfc390541f79ae1f334f6a2bde",
+      "output": "lonely-runner/erdos-02713-s21-quadratic-field-separation-masked-degree.md",
+      "commit": "3c2fc0590a15bef6995e378862c6069ee830d32c",
+      "proof": "independent CF quadratic fields, exact masked Galois degree and physical inverse-residue realization",
+      "support": [
+        "afe004b7cd081b9a4df49626904076b337b6c50b",
+        "43ee4f14e280cadd1261336ac324d67fd378615f",
+        "6d94c0b0a2ac406dac99efa855e3d2e163f05f87"
       ]
     }
   ],

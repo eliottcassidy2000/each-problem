@@ -7760,9 +7760,21 @@
     {
       "i": 71,
       "commit": "294e2c78e219ba4a19c9575a1e56e39a32eb3f23"
+    },
+    {
+      "i": 72,
+      "commit": "1e6f68a5c23ae89450385e7c28b462cfab300606"
+    },
+    {
+      "i": 73,
+      "commit": "1e6f68a5c23ae89450385e7c28b462cfab300606"
+    },
+    {
+      "i": 74,
+      "commit": "1e6f68a5c23ae89450385e7c28b462cfab300606"
     }
   ],
-  "nextSection": 72,
+  "nextSection": 75,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7866,7 +7878,10 @@
     "Reciprocity/AllWeights/Assembly/MainTheorems/Reciprocity.lean",
     "Reciprocity/AllWeights/Assembly/MainTheorems/ConditionalReciprocity.lean",
     "AutomorphicForms/GeneralLinear/BridgeRamanujan/Adeles.lean",
-    "AutomorphicForms/GeneralLinear/BridgeRamanujan/SatakeParameters.lean"
+    "AutomorphicForms/GeneralLinear/BridgeRamanujan/SatakeParameters.lean",
+    "AutomorphicForms/GeneralLinear/BridgeRamanujan/TransportOfPlaces.lean",
+    "AutomorphicForms/GeneralLinear/BridgeRamanujan/FinitePlaces.lean",
+    "Functoriality/SmallRank/AutomorphicForms/StrongMultiplicityOne/Statement.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

@@ -4128,10 +4128,18 @@
       "output": "research/shannon/S515-carousel-five-cycle-pair-localization-20261230.md",
       "commit": "49e142e9c7bef28cf8b70e3c0cf4debe55553ae5",
       "proof": "Exact carousel J5 pair formula and all-order monotonicity, DRT flatness; 11639 checks."
+    },
+    {
+      "index": 208,
+      "raw_index": 209,
+      "id": "opus:2026-03-12:S65",
+      "output": "research/shannon/S516-additive-energy-exact-triangle-pair-ledger-20261230.md",
+      "commit": "36a09babbefc2f6c714a6025a33c0bbce04ee60e",
+      "proof": "Exact all-regular fourth singular-value moment and disjoint triangle pair formula; p=13 energy/pair collision splits D3 by 117, 872 exact circulant checks."
     }
   ],
-  "next_index": 208,
-  "next_id": "opus:2026-03-12:S65",
+  "next_index": 209,
+  "next_id": "opus:2026-03-12:S66",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4160,6 +4168,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 209,
+  "raw_next_index": 210,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

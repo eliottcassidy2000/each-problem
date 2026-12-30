@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2777,
-  "next_id": "mac-mini:2026-07-01:S90c",
+  "next_index": 2778,
+  "next_id": "mac-mini:2026-07-01:S91",
   "completed": [
     {
       "index": 2283,
@@ -8718,6 +8718,14 @@
       "output": "cubic-rational-solubility/erdos-s90-fixed-degree-cassels-swinnerton-dyer-compiler.md",
       "commit": "c0a939e48ea68eb359cbb64512550f572207303b",
       "proof": "Fixed-degree prime-to-three algebraic point on cubic surface admits polynomial-height rational compiler by generic-point finite stratification; explicit biquadratic bound in all dimensions; source flip-rank hypothesis not claimed."
+    },
+    {
+      "index": 2777,
+      "id": "mac-mini:2026-07-01:S90c",
+      "source": "b9327866b0ecd646f1ed031de1a6847703b06214",
+      "output": "tournament-structure/erdos-named-02777-s90c-self-converse-tournament-graph-chart-rare-census.md",
+      "commit": "a31a85d4cf508600b0cb7b5e7b2e2bee6050fab5",
+      "proof": "Paired SC chart equivalence with tournament/graph/vertex-color data and all-order cycle index; rare SC counts at 8,9 both four, with named modules and Aut histograms. No flip-rank excess equality inferred."
     }
   ],
   "broad_additional": {

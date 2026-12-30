@@ -47,10 +47,11 @@
     "GaussianModel/Foundations/PlanarCrossing/Compression/Digits.lean",
     "GaussianModel/Foundations/PlanarCrossing/Compression/FrameSums.lean",
     "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Description.lean",
-    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean"
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean",
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Runs.lean",
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/System.lean"
   ],
   "priority_next": [
-    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Runs.lean",
     "GaussianModel/Foundations/PlanarCrossing/Surface/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/System.lean",
     "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean"
@@ -113,6 +114,14 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/114fe18045c215124ecc60fc403f91e10eec5242",
       "finding": "Literal UniversalSystem table threshold 25→24, exact redesigned independent row cutoff h=5; actual ribbon constraint audit."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Runs.lean",
+        "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/System.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/0c0189922c70c988b4d4a9136d08196194021c2c",
+      "finding": "Exact canonical run count #X+2^h, gap composition and fixed-table key tariff."
     }
   ],
   "scope": "15/129497 complete files read in ledger; partial scans not counted. No kernel replay."

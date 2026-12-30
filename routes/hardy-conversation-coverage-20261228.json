@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 58,
+  "next_chunk": 59,
   "completed": [
     {
       "chunk": 66,
@@ -800,6 +800,15 @@
       ],
       "commit": "2f566b976e034675845350f43e4dccea902f35e4",
       "topic": "All odd cycle-count sectors: first three relative Burnside bits and arbitrary precision nonunit arity tariff"
+    },
+    {
+      "chunk": 58,
+      "lines": [
+        28501,
+        29000
+      ],
+      "commit": "695adc17c727f3781922ae422f251642090adffc",
+      "topic": "Parity reversal in named paired square-shell sieve covariance over complete CRT periods and finite triangular scans"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

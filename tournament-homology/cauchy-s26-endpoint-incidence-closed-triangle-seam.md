@@ -1,0 +1,45 @@
+# S26: degree-three forbidden constraints are graph incidence; the closed-path seam is a cyclic-triangle complex
+
+Source [kind-pasteur S26](https://github.com/eliottcassidy2000/math/commit/acb60e8053d084b31fb16af3238f8c7045dbab52) uses distinct-vertex allowed paths, truncated SVD calculations, and the seesaw quantity S=dim ker d1-dim Ω2+dim Ω3. The exact identity over any field is S=β1−β2+β3+rank d4. Dropping β2 requires a theorem for the actual convention; truncating the incoming differential at the reported top degree also changes that top Betti number. For a transitive n-tournament Ωp consists of increasing vertex subsets and S=binom(n-1,4), so S is not even bounded on the simplest family. Full homology there is that of a simplex.
+
+## 1. Literal two-endpoint decomposition
+
+[Shannon's root decomposition](https://github.com/eliottcassidy2000/each-problem/commit/0994a7e2139587e28e7ca69fb02c6e2ab324a6bb) keeps the first vertex of forbidden faces. In fact **both** endpoints remain: deleting the first or last vertex of an allowed path is always allowed, hence only the interior deletions contribute to the forbidden matrix K_p. This holds in arbitrary degree, under either distinct-vertex or ordinary regular-path convention (nonregular faces are killed). The actual allowed differential need not preserve endpoints.
+
+In degree 3, fix endpoints a,d. Use the distinct-vertex convention a!=d first. Partition the other vertices:
+U={z:a→z→d}, R={z:a→z and d→z}, L={z:z→a and z→d}; the remaining reverse-middle vertices are unused. An allowed 3-path a,b,c,d corresponds to an arc b→c with b∈U∪R and c∈U∪L. Its forbidden column has:
+- neither row if b,c∈U;
+- +1 at R_b if b∈R,c∈U;
+- −1 at L_c if b∈U,c∈L;
+- +1 at R_b and −1 at L_c if b∈R,c∈L.
+These are exactly the columns of an oriented multigraph incidence matrix with row at a distinguished ground vertex omitted. Its vertices are R∪L∪{ground}; the first type yields a loop at ground, the second/third ground edges, fourth a physical bipartite edge. Parallel edges are retained because the allowed paths are distinct. Unused vertices are isolated.
+
+Consequently K3 has only unit nonzero Smith factors over Z, and Ω3 is integrally the direct sum of cycle lattices of these endpoint graphs. For block (a,d) its dimension over every field is the number of allowed 3-paths with those endpoints minus |R|−|L|−1 plus the number of components including isolated vertices and ground. A spanning forest gives an integral basis of fundamental cycles (each loop itself a cycle). In degree 2 the forbidden block has one row of −1's or none, yielding Ω2 dimension #allowed 2-paths minus the number of reversed endpoint pairs with at least one allowed 2-path. These are exact rank formulas without floating SVD. The actual higher differential and its homology are not determined by these graph ranks alone.
+
+## 2. Adding closed 3-paths under the regular convention
+
+In a tournament an allowed 3-path cannot repeat at distance two (there is no directed digon). The only additional paths in the regular convention are (a,b,c,a), cyclic triangles with a named starting vertex. The endpoint blocks a=d are therefore disjoint from all distinct blocks. Here U is empty, R=N^+(a), L=N^-(a), and the graph G_a has edges b→c from R to L. There is no ground edge. Thus the extra Ω3 is the direct sum of cycle lattices Z_1(G_a), and Ω2 is unchanged. Write C=sum_a dim Z_1(G_a).
+
+Define a simplicial 2-complex K_cyc on all tournament vertices and undirected edges, with exactly the cyclic directed triples as 2-faces and no higher faces. Orient each 1-edge by the tournament and each face by its directed cycle. Every face boundary is the sum of its three arcs. Let E be this edge-triangle incidence matrix. We have an exact identification, over every field and over Z:
+**ker(d3 on the added closed blocks) ≅ ker E = H2(K_cyc).**
+Proof: write z_{a,tau} for the coefficient of closed cyclic triangle tau starting at a. Membership in Z_1(G_a) says its two endpoint marginals vanish at all incident incoming/outgoing arcs. The allowed boundary of (a,b,c,a) is (b,c,a)-(a,b,c). For each oriented triangle, the three cyclic paths are independent rows, so their boundary combination vanishes iff z_{a,tau}=z_{b,tau}=z_{c,tau}. This holds also in characteristic two (replace signs by their images in the field). With that common triangle coefficient, the root endpoint constraints become exactly the sum over triangles containing each named arc equals zero, or E z=0. Conversely any such triangle 2-cycle defines valid closed-block circulations whose allowed boundary is zero. This is a canonical kernel bijection.
+
+It follows that the rank of the **new raw boundary image** is C−β2(K_cyc), not a count of closed paths. To obtain the actual change in H2 one must additionally quotient this raw new image by its intersection with the old distinct-path boundary image; the natural map H2_distinct→H2_regular is surjective, with kernel just that image in H2_distinct. No claim that C−β2(K_cyc) is the Betti loss itself. This also exhibits precisely where characteristic-dependent ranks might enter: not the degree-three forbidden constraint graph, but the triangular incidence and actual allowed boundaries.
+
+Example Paley7: each G_a is 2-regular on 3+3 vertices (each arc in exactly two cyclic triangles), and is a single six-cycle. Hence C=7. There are 14 cyclic triangles and edge-incidence rank 13 (independently checked mod 2,3,5; alternatively its transpose is incidence of the connected bipartite cubic triangle-adjacency graph, since each edge belongs to one triangle of each translated type). Thus raw additional boundary rank is 6 in every characteristic. Old H2 already zero, so these six directions need not create a new image modulo the old boundaries. This is a graph-to-2-complex transition in the actual path space.
+
+## 3. Exact source correction, including the apparent β2=1
+
+The printed Random_2 line is internally inconsistent: Ω2=35, rank d2=15, rank d3=20 imply β2=0, but the displayed β vector says 1 and its β1+β3 line also disagrees with the vector. Reproduced the Python MT19937 integer seed 314 and its 53-bit random draws exactly; the five 7-vertex masks (lexicographic pairs, set bit means lower→higher) are
+1179319,1554547,1548281,907167,690841.
+All five agree with the source's Ω2,Ω3 and d2,d3 ranks; every β2=0 over F2,F3,F5 in both conventions. For the suspicious mask 1548281, exact unit elimination on the raw K and stacked full boundary gives:
+- degree 2: 51 allowed columns, ranks K=16,[K;D]=31;
+- distinct degree 3: 99 allowed columns, ranks K=64,[K;D]=84;
+- regular degree 3: 123 allowed columns, ranks K=87,[K;D]=107.
+Every nonzero elimination pivot is ±1; remainder zero. This certifies Ω2=35, rank d2=15, distinct Ω3=35, regular Ω3=36, both rank d3=20, in every characteristic. Moreover the stacked image is primitive (unit Smith factors); its intersection with the allowed-coordinate lattice has image d3(ker K) primitive, since both are intersections of saturated sublattices. The rank equals ker d2, hence H2=0 also integrally on this board. The archived line is a transcription/calculation reporting discrepancy, not a counterexample to β2=0.
+
+Replay rank procedure (integer): form columns from each allowed path with alternating deletion signs, separating forbidden K and allowed D. For each matrix K or [K;D], find a nonzero entry ±1 in the remaining rectangle, swap to upper-left and eliminate all entries below by integer row addition. Repeat, assert the final rectangle is zero. In the certificate above this gives the listed numbers without dividing by any nonunit. Rank of restricted D over a field equals rank [K;D] minus rank K. The top truncated transitive β5=1 in the source is likewise explained by missing degree-six incoming boundary, not an actual simplex homology class.
+
+Three archive lenses: [round tournament local sink](https://github.com/eliottcassidy2000/math/commit/3fb67ed99d46b572e2bdcf8e4a542629498e2302) motivates named endpoint classification; [tightness residue localization](https://github.com/eliottcassidy2000/math/commit/d7383c2848ed398cfe360df0fc9692c74c7223cd) separates local conditions from a genuinely global class; [succession-polynomial audit](https://github.com/eliottcassidy2000/math/commit/159f31f96bff82c62a47ea72a9d1c2e08b1b333a) distinguishes two independent descriptions of one observable. The [marked integral lattice atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/marked-integral-lattice/README.md) supplies the unit Smith vs full-boundary distinction.
+
+Scope: exact integral degree-three constraint compiler, new regular-vs-distinct seam kernel identification, and correction of one archived apparent counterexample. No general vanishing of H2 or seesaw proof is asserted.

@@ -51,3 +51,19 @@ Multiplying this fold coefficient by W_m (divisible by 2^m), the contribution to
 On seeded boards of n=5,7,9,11,13, directly calculated squared principal Pfaffians, formed the E_j by triangular integer subtraction and checked every E_j modulo 4^j. No failures. The theorem explains why the mod64 and mod256 tests were stronger than initially predicted. It establishes a universal *bounded seed count for every fixed 2-adic precision*, with odd support folding priced by binomial and tangent factors. It does not determine the full characteristic polynomial without all seeds; no implication to Hamilton extremality or arbitrary cubic PR.
 
 Classical tangent/Bernoulli connection was derived here from the displayed generating functions, not assumed as a numerical resemblance. This makes the user's historical odd/even–sin/cos–Pfaffian analogy literal at every binary precision.
+## Short independent proof: rank-one update and the integral reflection ring
+
+There is a substantially shorter proof of exactly the same divisibility. Let A be ordinary 0/1 adjacency and J the all-ones matrix. S=2A−J+I, so for p(x)=det(xI−S),
+```
+Q(z):=p(2z+1)/2^(n−1)
+=2 det(zI−A)+1^T adj(zI−A)1 ∈ Z[z].
+```
+This is just the rank-one determinant lemma, valid as a polynomial identity even at singular matrices. For n odd, p is odd, hence Q(−1−z)=−Q(z). Any integer anti-invariant polynomial for that reflection has even leading coefficient: it vanishes at −1/2, so the primitive linear polynomial 2z+1 divides it in Z[z] by Gauss's lemma. Its degree is odd. For odd d, the polynomial z^d+(z+1)^d is itself anti-invariant and has leading coefficient 2. Subtract an integral multiple of it to cancel the leading term, then repeat. The degree drops by at least two each time. Thus uniquely
+```
+Q(z)=Σ_(j=0)^floor(n/2) q_j [z^(n−2j)+(z+1)^(n−2j)], q_j∈Z.
+```
+Undo x=2z+1:
+```
+p(x)=Σ_j 2^(2j−1) q_j [(x−1)^(n−2j)+(x+1)^(n−2j)].
+```
+The leading term gives q_0=1; the coefficient x^(n−2) is always binom(n,2), so q_1=0. The triangular seed E_j equals 4^j q_j for j≥1, giving the theorem without tangent numbers. The local-support and tangent proofs remain useful because they explain which named motif information the rank-one compression forgets.

@@ -17,3 +17,11 @@ Take t=2: H−2h=319, 3R=21·2^7. Thus s=k−2 gives
 The peer's finite bank covers k=1,2; together 319 is now certified for every k≥1. Tests of all t=1..4, s=1..3 also match (at t=2: H=5695,11071,21823). This is an all-width construction, not a fit to those tests.
 
 This brings the combined fifth-depth bank to 31/32 infinite intercepts. The last intercept 293 remains open; t=3 gives an alternate target H−6h=293, R=3·2^j. No general Chan–Pak coverage asserted.
+
+## Second witness: all 32 fifth-depth rails
+
+Core rows [230,76,128,357,239,326,132,42,215], v=8. Exact marked DP gives H=427, h=67, R=1792=7·2^8. At t=2, H−2h=293 and 3R=21·2^8. Taking s=k−3 realizes 293+21·2^(k+5) for every k≥4, and the peer finite bank supplies k=1,2,3. Direct expanded tests t=1..4, s=1..3 all agree (t=2: 11045,21797,43301). Search used a precomputed unmarked base profile and all choices of the marked vertex's outgoing set: R_v=H(base)+Σ_{j∈O}R_j(base), H_v=E_full(I)+S_full(O)+Σ_{i∈I,j∈O}D_ij, I the complement of O. This makes the slope gate linear before checking the intercept. The actual board is the witness; search heuristics are irrelevant to proof.
+
+Independently replayed all 30 original marked profiles and all 23 needed finite exceptions from the pinned peer table, including the 293/319 exceptions. Thus every odd a=257,259,...,319 and every k≥1 is realized by a tournament with Hamilton count a+21·2^(k+5). This proves the entire fifth-level signed-doubling family, not arbitrary sixth levels or the conjecture.
+
+Complete scoped theorem: https://github.com/eliottcassidy2000/proven-conjectures/commit/ba480d430cfffc594d13a2b748a17e0e5d5a9a88

@@ -1,0 +1,4 @@
+# Weil chronological continuation 711 (2026-12-30)
+After [710](https://github.com/eliottcassidy2000/each-problem/commit/17601cc71eb8896e239e380fdf626b9db43b292c). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 711/5415 contiguous transfers.
+- 711 index5358 S295 (2026-11-13) [full selective-forest coefficient formula and exact dyadic content](https://github.com/eliottcassidy2000/each-problem/commit/05b51ea71fa6d76b13056fbc8546e596bec43232); singleton-core minimal-exterior family, no general dyadic or count coverage. Includes provenance correction for S294 independently rederived S295 weighted envelope.
+- Next index5359 S296 folder 05-knowledge/results/session296_multicore_metagraph_20261113, manifest line715.

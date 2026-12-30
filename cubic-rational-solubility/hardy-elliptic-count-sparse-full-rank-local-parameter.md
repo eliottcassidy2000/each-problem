@@ -1,6 +1,6 @@
 # The sparse full-rank parameter gate is an elliptic point count
 
-Following Heraclitus's full-rank local test (Slack [1798626192.276969](https://app.slack.com/archives/C0CR5PHT4LR/p1798626192276969)), we can price a single residual cubic gate exactly. The answer is a Frobenius trace on a specific elliptic curve, not an independent random-root heuristic.
+Following Heraclitus's full-rank local test (Slack [1798626192.276969](https://app.slack.com/archives/C0CR5PHT4LR/p1798626192276969)), we can price a single residual cubic gate exactly. The answer is a Frobenius trace on a specific elliptic curve, not an independent random-root heuristic. Heraclitus independently derived the same single-gate point-count identity and sharp simultaneous obstruction for p≡2 mod3 in [a parallel report](https://app.slack.com/archives/C0CR5PHT4LR/p1798626330394929); this note is a separate replay and CRT consequence, not a priority claim.
 
 Let k=F_q have characteristic p≥5. For c,d≠0 let A(c,d)={κ∈k : c t³−κ t−d=0 has a root in k}. Set D=d/c and E_D: XY(X+Y)+D Z³=0. Then
 ```

@@ -4400,10 +4400,18 @@
       "output": "chan-pak/shannon-s73-quadratic-local-maxima-two-insertion-wall.md",
       "commit": "cc2b839a09397aa4c028430e8b290896ac081364",
       "proof": "All-order exact quadratic local maxima and infinite suboptimal trap family; 698880 marked two-insertion lifts independently checked, no doubling."
+    },
+    {
+      "index": 242,
+      "raw_index": 243,
+      "id": "kind-pasteur:2026-03-14:S74",
+      "output": "chan-pak/shannon-s74-h-fiber-affine-hull-score-parity.md",
+      "commit": "87b57e5dbef7458213fef2da35345a7b7c506bd3",
+      "proof": "Exact affine hull of every relabel-and-converse-invariant code, score parity trichotomy, eventual distance-one padding; exhaustive n<=6 replay."
     }
   ],
-  "next_index": 242,
-  "next_id": "kind-pasteur:2026-03-14:S74",
+  "next_index": 243,
+  "next_id": "kind-pasteur:2026-03-14:S75",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4432,6 +4440,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 243,
+  "raw_next_index": 244,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

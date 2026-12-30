@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 53,
+  "next_chunk": 54,
   "completed": [
     {
       "chunk": 66,
@@ -755,6 +755,15 @@
       ],
       "commit": "b916e5bdfc613c67441a7b3b3adbde3c7a066d7d",
       "topic": "all-prime subdivision local reciprocal fruit score classification: exactly binary and ternary seed"
+    },
+    {
+      "chunk": 53,
+      "lines": [
+        26001,
+        26500
+      ],
+      "commit": "10e976ac8ea492a56aaa016e18a093c33d815fd9",
+      "topic": "Square-shell wheel discrepancy coboundary and class-number Möbius transform; exact cancellation at 210"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

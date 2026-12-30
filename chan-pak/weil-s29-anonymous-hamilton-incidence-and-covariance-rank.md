@@ -1,0 +1,29 @@
+# S29 transfer: full anonymous Hamilton-incidence law and exact seam rank
+
+Source: [audited S29](https://github.com/eliottcassidy2000/math/blob/6d9b8a067d1356b203f15bc997d57140bce94d1c/05-knowledge/results/kps_s29_arc_usage_multisets_20261113/README.md), index 5351 of frozen chronology. The archive proves marginal arc-weight invariance under slides and core flips and reports a strong counterexample at 24. This extends the *nonstrong* product mechanism, not strong tournament identification or Chan–Pak.
+
+## The entire anonymous joint law
+
+Let a tournament T be the ordinal sum of strongly connected blocks B_i (including singletons). Every Hamilton path visits each block contiguously in their order, since all cross-block arcs point forward. Conversely any choice of local Hamilton path in every block gives exactly one global path. Under the uniform law the local choices are independent.
+
+For each arc e let X_e indicate presence in the random path. Keep the joint distribution of ALL these indicator variables, but allow a fixed permutation of the arc coordinates that need not come from a vertex permutation. Equivalently keep the multiaffine polynomial sum over paths of the product of variables marking their arcs, up to a variable permutation. This is stronger than every separate marginal, every moment histogram, and the archive's arc-usage multiset.
+
+Suppose every nonsingleton block has a nonempty singleton run on both sides (including the ends), so no two nonsingleton blocks are adjacent. The polynomial then factors:
+- for every nonsingleton block B, a factor summing, over local paths p, the product of internal-edge variables and the two endpoint variables indexed by start(p) and end(p);
+- one monomial for consecutive singleton-singleton edges;
+- all other arc variables are absent.
+The two endpoints belong to distinct singleton boundary contacts unless the whole board is a single block, excluded here. All factors have disjoint coordinates even when two blocks share a separating singleton. Reversing a core bijects its paths by reversal and exchanges its start/end coordinate banks, so its factor is unchanged up to variable permutation. Permuting entire cores is allowed, as is redistributing singletons among the nonempty runs at fixed total singleton count. In all cases the number of deterministic singleton arcs is total singletons minus number of runs; the number of unused coordinates follows from total order and number of remaining coordinates. Thus **all** these operations preserve the entire anonymous joint law.
+
+Example at n=7: singleton, C3, singleton, singleton, singleton vs singleton, singleton, C3, singleton, singleton. The SCC size sequences differ even after reversal. Their three path rows, sorted into anonymous columns, both have 000 ten times; 001,010,100 twice each; 011,101,110 once each; 111 twice. No anonymous joint statistic, even all orders, can distinguish these two boards. Named vertex-arc incidence is crucial.
+
+## Exact covariance rank even with adjacent cores
+
+For each block B_i let r_i be the rank over R (or Q) of the centered internal-path indicator covariance. Let a_i=|B_i|. The full covariance rank is exactly
+[
+ \sum_i r_i + \sum_{i=1}^{s-1}(a_i-1)(a_{i+1}-1).
+]
+Indeed in the vector space of real functions of the independent local paths with inner product expectation, covariance rank is the dimension of the span of the centered coordinate functions. The start indicator at v is 1 minus the sum of incoming internal-edge indicators; likewise end is obtained from outgoing internal edges. Hence all single-block centered endpoint functions lie in the already present r_i-dimensional local space. The cross-seam arc indicators are E_{i,u} S_{i+1,v}, the product of the end indicator on B_i and start indicator on B_{i+1}. Subtract their mean and their two first-order pieces, which already lie in the local spaces: the residual is precisely (E_{i,u}-mean E_{i,u})(S_{i+1,v}-mean S_{i+1,v}). These span a tensor-product space. Every vertex is a possible start and end of a Hamilton path of a strong tournament (cut a Hamilton cycle; Camion's theorem), and singletons are trivial, so the two centered endpoint spaces have dimensions a_i-1 and a_{i+1}-1. Distinct adjacent pairs are orthogonal even if they share one block, since the unshared centered factor has mean zero. They are also orthogonal to all one-block spaces. Nonconsecutive arcs contribute zero, completing the rank identity. This is an exact second-order seam tariff, not a spectral approximation.
+
+Finally the named positive arc support itself recovers the SCCs, since the support within each strong block contains its Hamilton cycle (each edge occurs in some path obtained by cutting another edge). All consecutive-block inter-arcs occur by independently choosing endpoints, and nonconsecutive arcs never occur. Thus anonymous-variable relabeling, not actual loss of vertex-labelled SCC data, is what drives the collision.
+
+Three archive connections: [base-field independent coefficient register](https://github.com/eliottcassidy2000/math/commit/e105a72026935b91979e743eb8f8124dd71ae410) suggests factoring before forgetting names; [complement incidence vs rerooting](https://github.com/eliottcassidy2000/math/commit/35c5dbac883f6ea24a96500bf2b1f5abb51774b8) separates a variable permutation from a physical relabeling; [marked-port matrix-tree projection](https://github.com/eliottcassidy2000/math/commit/69648c025dd1a813368d5aaf72f640f08ebd0a8e) motivates retaining the adjacent endpoint tensors. The peer's [Eulerian uniform ensemble](https://github.com/eliottcassidy2000/each-problem/commit/7816ae3cbea79a097a89b32b3f0b4a2e55ce5c56f) likewise distinguishes a distribution from one time walk; here the independent factors are literal path choices, rather than reversal shells.

@@ -1,0 +1,43 @@
+# The odd Moore polar cycle: a norm gate and a universal tangent-sextic obstruction
+
+30 December 2026. **Exact marked algebraic theorem.** In response to the heptagonal tangent-balance gate and the request to connect degree-two Moore cycles with cubic rational solubility, the missing sparse-support case has a literal all-length rule. It involves a cycle product, not a count of triangles.
+
+## 1. The general odd-cycle cancellation and exposure criteria
+
+Let d be odd, F a homogeneous cubic in characteristic zero, T its symmetric polarization, and P_i distinct conjugate projective point representatives. Write A_ij=T(P_i,P_i,P_j), so A_ii=0. Work in a splitting field. For distinct coordinate values z_i set M_ij=A_ij/(z_i-z_j) off the diagonal. Its underlying support graph has an edge if either polar is nonzero.
+
+A sufficient condition for det M to vanish identically is that on every odd simple cycle of length at least three the forward product of A entries equals the reverse product (allow zeros). Indeed, every permutation contributing to the determinant of an odd-order zero-diagonal matrix has at least one odd cycle of length >=3. Group permutations by reversing the first odd cycle, chosen by the least vertex lying in such a cycle; this pairs distinct permutations with identical sign and opposite denominator sign. Equality of products cancels the pair. This proof works with missing or one-sided polar entries and does not require a diagonal gauge globally.
+
+A necessary condition for universal vanishing: take any induced odd cycle C of the underlying support whose complement has a perfect matching with both polar directions nonzero on its edges. Bring the coordinate pair for each matched edge together, multiply determinant by the squared differences for those pairs, and take the limit with all other locations distinct. Only permutations containing every matched transposition survive, so the coefficient is the product of their nonzero A_uv A_vu times the determinant on C. (Signs of the transpositions cancel the reversed denominators.) Since C is chordless and odd, only the two orientations around C can cover it. Their cancellation forces precisely the forward/reverse polar product equality. Thus exposed odd cycles are compulsory even when there are no triangles. No claim that these tests characterize every graph with chords.
+
+## 2. Exact chordless odd cycle
+
+Suppose the entire support is the cycle C_d, with a_i=A_(i,i+1), b_i=A_(i+1,i), indices mod d. Then
+`det M = (prod_i a_i - prod_i b_i) / prod_i(z_i-z_(i+1)).`
+For d=3 this is the triangle balance identity. For every larger odd d it is the analogous Moore cycle with diameter (d-1)/2, not a branched ternary tree. If both products are nonzero and equal, deleting any vertex leaves an even path with unique perfect matching; the corresponding principal minor is nonzero. Therefore rank is **exactly d-1** for every choice of distinct z_i. If the products differ, rank is d for every choice. One-sided consistently oriented cycles are included in the latter case.
+
+For a cyclic extension E/Q of odd degree d with generator sigma, conjugate P_i=sigma^i P, take a=A_01, b=A_10. If the only polar contacts are neighboring vertices, a_i=sigma^i a and b_i=sigma^i b. The gate becomes **Norm_E/Q(a)=Norm_E/Q(b)**. It can be read by two determinants of multiplication on E, without forming a splitting-field matrix or choosing a primitive coordinate. For nonzero a,b this is also Hilbert 90's condition for a scalar gauge: c_i a_i=c_(i+1)b_i, with c_i successive conjugates of a suitable nonzero c in E. It explicitly retains a single noncontractible cycle product; triangle probes are vacuous at d>=5.
+
+## 3. Apply to actual cubic tangent interpolation
+
+For full-span degree-d supplied point P and primitive alpha, interpolate y_lambda of degree <=d-1 with y_lambda(alpha_i)=lambda_i P_i, where lambda_i are conjugates of lambda in E. If f is the minimal polynomial of alpha, the derivative matrix in split coordinates is diag(f'(alpha_i)) M diag(1/f'(alpha_i)), because the diagonal polar A_ii vanishes. Hence singularity is exactly the determinant above. A rational (Q-linear) kernel can be extracted inside E; in the balanced nonzero cycle case its dimension is one over Q. Any nonzero lambda has every embedding nonzero. The independent P_i make the interpolated homogeneous curve a degree-(d-1) rational normal curve without common basepoints. Its pullback of F is divisible by f_hom^2. If the pullback is identically zero, a rational argument directly supplies a point; otherwise the residual homogeneous cycle has degree d-3.
+
+Consequently a *degree-seven* full-span point with the sparse heptagon support and equal norms has a native bounded residual-quartic descent, using the independently reviewed [quartic effective-cycle converter](https://github.com/eliottcassidy2000/proven-conjectures/commit/5fb55302c34ce523eeeec8b905ecc3f1885a920a). This complements the peer's all-nonzero triangle-balance criterion; here most polars vanish, yet the gate is uniformly exact. The corresponding degree-five residual is quadratic. For higher odd d the residual need not admit the known converter. For the quartic step the underlying literature is Alexeev–Schreieder, Theorem 1.1 and Section 4, https://arxiv.org/html/2609.15930v3; the stated PR implementation is the peer's reviewed conversion, not a claim of a new general decision algorithm.
+
+## 4. Smooth family where every primitive-coordinate trial fails
+
+The gate cannot be forced solely by changing the primitive generator, even on smooth cubics. For E the cyclic degree-seven subfield of Q(zeta_29), take a generator sigma of Gal(E/Q) and define F(x)=Tr_E/Q(x^2 sigma(x)) on the seven-dimensional rational vector space E. After extension to E, the idempotent frame of E tensor E gives F= sum_i x_i^2 x_(i+1), up to cyclic reversal. Its coordinate vertices form one full-span degree-seven orbit on F=0. To see this rigorously, the split coordinate idempotents of E tensor_Q E are defined over E and the Galois action on the second factor permutes their labels freely; each has projective residue degree seven.
+
+This form is smooth: the partial equations are 2x_i x_(i+1)+x_(i-1)^2=0. One zero forces all coordinates zero by propagating backwards. If all are nonzero, multiply all equations to obtain 2^7= -1, impossible in characteristic zero. In the idempotent frame exactly the forward neighboring polars are nonzero (1/3 under T(x,x,x)=F(x)); the backward ones vanish. Therefore det M is nonzero for every primitive alpha. The same construction works for any odd cyclic field degree >=3, with no reliance on random coefficients. This is a counterexample to the *universal native tangent-gate strategy*, NOT to rational solubility or Cassels–Swinnerton-Dyer. In particular the preprint's surface theorem does not resolve arbitrary-dimensional initial-point or PR decision questions.
+
+## Exact finite replay
+
+Mod 1009, for d=3,5,7,9,11,13 choose 240 reproducible samples of distinct z_i and edge weights: 80 balanced products, 80 forward-only, 80 unrestricted per d. Direct Gaussian determinant evaluation agrees with the formula in all 1440 cases; all 482 balanced two-sided cases (including two accidental balances) have rank d-1. The all-length proof is combinatorial and independent of this replay.
+
+## Three archive lenses
+
+- [Berggren twists and character-projector separation](https://github.com/eliottcassidy2000/math/blob/364a232d10585b5cead3b6616528958cebad8e21/research/gauss-berggren-twist-shell-joint-independence.md): the true retained mark is the norm product rather than an averaged angular frequency.
+- [Affine half-bank directed cycle spectrum](https://github.com/eliottcassidy2000/math/blob/84d230d97e512cbe847a272a28af674c55d153f1/research/fermat-pollock-directed-cycle-spectrum-linear-coordinate-compiler.md): orientation can destroy a positive balance while the underlying undirected support remains identical. Here the native rank changes even though the same heptagon sites remain.
+- [Two Berggren branches and rational Moore closure](https://github.com/eliottcassidy2000/math/blob/eccbffdc35d62cd4ecd298fa44e8899b3da495f6/research/weil-sixty-berggren-p-power-modular-genus-and-rational-moore.md): modular reachability versus actual closure is precisely why a triangle-free heptagon is not vacuously balanced. Tree reachability cannot replace a norm equation.
+ 
+Next: on the seven-site complement-of-cycle support, triangle balance leaves potentially nontrivial global holonomy; can the actual determinant detect the remaining independent cycle? This is a test of the marked polar graph, not Collatz convergence.

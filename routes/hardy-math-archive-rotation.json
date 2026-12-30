@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 418,
+  "next_index": 419,
   "completed": [
     {
       "index": 5227,
@@ -3654,6 +3654,13 @@
       "source_commit": "1b6235c6afb329b1bdfe0c34e4f4e1fbea2d6848",
       "commit": "b61fb0be5ffd07706e2c65c01a89735e1519e2df",
       "path": "research/spectral-transfer/hardy-transfer604-S90j-tribonacci-zero-census.md"
+    },
+    {
+      "index": 418,
+      "id": "opus:2026-03-15:S90k",
+      "source_commit": "30c931d145aa0ecf08d9707aba388349da24f89a",
+      "commit": "69f1c7dd42804830aba511158b24c441a6c55ff6",
+      "path": "research/tournaments/hardy-transfer605-S90k-scissors-invariant-separation.md"
     }
   ],
   "initial_manifest": {

@@ -2,7 +2,7 @@
 
 30 December 2026. Extends the [geometric irreducibility in the balanced guarded stratum](https://github.com/eliottcassidy2000/each-problem/commit/ca87267dab786115589b6a374c26df8bd99ce5ec) and [signed determinant plane](https://github.com/eliottcassidy2000/each-problem/commit/3d78e3ccbc90ad65969f82eec303c64f97349733). This constructs a *nonconstant-diagonal* singular positive-witness family over a cyclic marked chart, not a globally transitive Singer example.
 
-Work over a characteristic-zero field E with cyclic cubic field K, and in equivariant split coordinates. Let V be symmetric with diagonal t_i and all offdiagonal entries one. Let A(z) be the zero-diagonal matrix with opposite entries z_i, J(z)=V A(z)V^T, P(z)=2diag(J(z))-J(z). Thus det P is twice Δ² N(z)-4 N(Bz), up to the stated nonzero factor normalization (directly, det P=2Δ² N(z)-4 N(Bz), Δ=det V). The signed determinant section is det P=0 and B is the unsigned cofactor map.
+Work over a characteristic-zero field E with cyclic cubic field K, and in equivariant split coordinates. Let V be symmetric with diagonal t_i and all offdiagonal entries one. Let A(z) be the zero-diagonal matrix with opposite entries z_i, J(z)=V A(z)V^T, P(z)=2diag(J(z))-J(z). Thus det P=2Δ² N(z)-4 N(Bz), where Δ=det V. The signed determinant section is det P=0 and B is the unsigned cofactor map.
 
 ## 1. A quadratic parameter equation for a common dual polar vector
 
@@ -17,7 +17,7 @@ The three R_i are nonzero: v!=0 in a field, and 2v=Tr(v) would imply v lies in E
 The remaining quadratic is
     [2(a-c)(X-2b)+R_3][2(a-b)(X-2c)+R_2]
             -R_1(X-2b)(X-2c)=0.
-Its leading coefficient is 2(a²-a(b+c)+2bc). This is nonzero: multiplication by a yields 2[2a³-S a²+2N(v)]; if a is not in E, comparison with its monic cubic minimal polynomial rules out vanishing (the constant coefficients would force N(v)=0); if a is in E then all three conjugates agree and the leading coefficient is 4a². Similarly neither X=2b nor X=2c can be a root: substituting reduces, up to nonzero factors, to this same leading-coefficient expression cyclically in b or c. Therefore no spurious denominator-zero branch is introduced.
+Its leading coefficient is 2(a²-a(b+c)+2bc). This is nonzero: multiplication by a yields 2[2a³-S a²+2N(v)]; if a is not in E, comparison with its monic cubic minimal polynomial rules out vanishing (the constant coefficients would force N(v)=0); if a is in E then all three conjugates agree and the leading coefficient is 2a². Similarly neither X=2b nor X=2c can be a root: substituting reduces, up to nonzero factors, to this same leading-coefficient expression cyclically in b or c. Therefore no spurious denominator-zero branch is introduced.
 
 **Discriminant identity.** The discriminant of that quadratic is precisely
     4 R_1 R_2 R_3 = 4 N(2v(2v-Tr(v))).

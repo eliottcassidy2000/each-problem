@@ -7544,9 +7544,21 @@
     {
       "i": 17,
       "commit": "e223ca416b5d1514605188752ac8bcf5ef74cb6b"
+    },
+    {
+      "i": 18,
+      "commit": "abfa3cfb9047de5fbc10e242cbdea17fd82397fd"
+    },
+    {
+      "i": 19,
+      "commit": "abfa3cfb9047de5fbc10e242cbdea17fd82397fd"
+    },
+    {
+      "i": 20,
+      "commit": "abfa3cfb9047de5fbc10e242cbdea17fd82397fd"
     }
   ],
-  "nextSection": 18,
+  "nextSection": 21,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7578,7 +7590,11 @@
     "GaussianModel/Foundations/PlanarCrossing/Cut/Tilings.lean",
     "Functoriality/Statements/LocalFields/WeilDeligneConductor/Defs.lean",
     "Functoriality/Statements/LocalFields/WeilDeligneConductor/ConductorFunction.lean",
-    "Functoriality/Statements/LocalFields/ArtinConductor/Defs.lean"
+    "Functoriality/Statements/LocalFields/ArtinConductor/Defs.lean",
+    "Functoriality/Statements/Statements/LocalLanglands/FactorsOfPairs.lean",
+    "Functoriality/Statements/Statements/LocalLanglands/WeilDeligneOperations.lean",
+    "Functoriality/Statements/Statements/LocalLanglands/Tempered.lean",
+    "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/SatakeNormalisation.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

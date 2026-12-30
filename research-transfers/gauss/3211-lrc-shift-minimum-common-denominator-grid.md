@@ -7,3 +7,11 @@ For speeds v_1,...,v_j positive integers and common clearance h=A/B with A,B cop
 Thus the global minimum is attained at a grid point and is exactly an integer multiple of 1/D. Equivalently allowable angular phases theta_i=v_i s_i modulo1 have denominator D/v_i. Because simultaneous time translation leaves F unchanged, set s_1=0 (and apply the same arrangement to the reduced box). A finite search of at most product_{i>1}(D/v_i) grids certifies the exact min over ALL real independent shifts, no numerical optimization or irrational minima. Use bitmasks of D elementary cells: every tooth endpoint is a grid boundary, so safe length is exactly (D minus covered-cell count)/D.
 
 If the minimum is zero, the closed safe set can still have boundary witnesses; measure is not existence. The theorem resolves the generic finite shift-minimization *representation*, not positivity of the actual HNF census classes or boundedness of all speed patterns. For h=1/14 and j<=6 independent shifts have positive floor 1-j/7 by direct union bound. The generalized disjoint-band theorem in transfer 3209 is an alternative exact reduction for phase-independent strata.
+## Exact grid replay
+For h=1/B, enumerate time shifts s_i/D, s_1=0, other s_i in [0,D/v_i). Test elementary-cell midpoints (2l+1)/(2D) by integer modular distances. Results: v=(1,2,3), B=8: min 14/48 at shift indices (0,11,8), 384 grids; B=7: 11/42 at (0,8,6), 294; v=(1,2,4), B=8: 10/32 at (0,6,1), 128; v=(1,3,5), B=8: 42/120 at (0,20,4), 960; v=(1,2,3,4), B=8: 16/96 at (0,18,10,9), 36864. Total 38630 exact grid evaluations. These are global independent-shift minima by the proved grid theorem.
+
+```js
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+function run(v,B){let D=B*v.reduce((a,b)=>a*b/gcd(a,b),1),masks=v.map((w,i)=>Array.from({length:i?D/w:1},(_,s)=>{let M=0n;for(let l=0;l<D;l++){let a=((2*l+1-2*s)*w)%(2*D);if(a<0)a+=2*D;if(Math.min(a,2*D-a)*B<2*D)M|=1n<<BigInt(l)}return M}));let best=D,hit=[],cnt=0;function pop(x){let n=0;while(x){x&=x-1n;n++}return n}function rec(i,M,s){if(i===v.length){cnt++;let n=D-pop(M);if(n<best){best=n;hit=s}return}for(let k=0;k<masks[i].length;k++)rec(i+1,M|masks[i][k],[...s,k])}rec(0,0n,[]);return {v,B,D,best,hit,cnt}}
+for(let [v,B] of [[[1,2,3],8],[[1,2,3],7],[[1,2,4],8],[[1,3,5],8],[[1,2,3,4],8]]) console.log(run(v,B))
+```

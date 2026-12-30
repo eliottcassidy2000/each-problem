@@ -58,3 +58,9 @@ Taking the union of their matching blocks gives the full 12 and 56 orbit indices
 - [S531 modular harmonic support](https://github.com/eliottcassidy2000/proven-conjectures/commit/0ffe39dc4e14f3578244634e8c2cfad4e3b43ca6) corrects the source's equation of the n6 top-support gate with absence of all cubic/higher corrections: the unique unit can peel, but the remaining speeds may retain their own resonances.
 
 The arithmetic valuation theorem is all-order. The exact cover results are finite, not a closed formula for a(n) or general Chan–Pak/LRC proof.
+
+## 4. A sharper even-order mod-4 law (independent audit extension)
+
+For even n>=8, the normalized count a(n)/2^(n/2) is congruent modulo4 to +phi(n)/2 if n=2 mod4 and -phi(n)/2 if n=0 mod4. The t>=6 types have at least two extra 2-adic powers by the earlier bound. At t=4 the exponent gap is >=4 and the repeated-length factorial valuation is <=2 unless all four odd lengths coincide; in that last case n>=8 forces common length>=3 and the gap is much larger. At t=2 equal lengths are odd>=5 and contribute at least three extra powers; unequal noncoprime lengths contribute at least two. Each remaining coprime pair contributes 1/(l1*l2) mod4, which is +1 when their sum is 2 mod4 and -1 when it is 0 mod4. Thus v2(a(n))=n/2+1 exactly when v2(phi(n))=2 for even n>=8; v2(a(n))>=n/2+2 iff v2(phi(n))>=3. The exceptional n6 equal-length type contributes at the next bit, so the restriction is essential.
+
+Independent arithmetic_bridges replay checked both the complete n5/n6 minimum covers and the Burnside valuation proof, and supplied the mod4 sharpening.

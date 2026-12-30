@@ -36,3 +36,17 @@ Small checked illustration: C=2, L=12, s=14, M=lcm(1,…,28). Taking n=s+2M give
 * [Marked CRT phase packet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-2059-crt-fiber-product-phase-packet.md): here CRT intentionally creates simultaneous local obstructions, not a common safe phase.
 
 The next useful target is the total mass and largest surviving interval after adding one tail across this CRT family, rather than a false uniform first-width hypothesis.
+
+## Near-linear replacement is universal: n^(1+ε) for every ε>0
+
+The counterfamily rules out a uniformly linear cutoff, but the exponent loss can be arbitrarily small. For EACH high hole h set t=n−h and
+
+    L_h= floor(2^ω(h) h/φ(h))+1.
+
+In any interval of L_h consecutive integers, inclusion–exclusion over divisors of h gives a unit count of at least L_h φ(h)/h−2^ω(h)>0 (each floor interval count differs from its length divided by the divisor by less than one). Thus there is a coprime J in [t,t+L_h−1]. If L_h>h, simply use a full residue period, which also lies within that window and gives a J in [t,n−1]. By the exact puncture formula its one-sided safe interval has length
+
+    U=t/(nhJ) ≥ t/[nh(t+L_h−1)] ≥ 1/(n² L_h).
+
+There is a corresponding interval in the half circle, by reflection and the distance of reduced centers from the half-circle boundaries. Since the full core with additional holes only enlarges that interval, the best available high-hole L_h may be chosen. For a low hole the earlier uniform width gives the same claim with L=4.
+
+For every ε>0 there is an explicit C_ε such that L_h≤C_ε h^ε: write 2^ω(h)h/φ(h)=∏_{p|h} 2p/(p−1). For p>4^(1/ε), each factor ≤4≤p^ε. The finitely many smaller primes contribute an explicit constant (e.g. 4 raised to their number), and the product of the other p^ε is ≤h^ε. Therefore every punctured core has longest safe interval Ω_ε(n^(−2−ε)), and for any fixed r further integer tails with n>2r the simultaneous large-tail cutoff is O_{ε,r}(n^(1+ε)). This is an unconditional elementary replacement for the disproved O(n) bound and improves the earlier O(n²) first cutoff for all high holes. It is still a first-cutoff theorem, not proof that all small-tail intersections have positive width.

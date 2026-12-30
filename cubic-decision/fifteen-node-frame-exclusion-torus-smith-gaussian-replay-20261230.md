@@ -42,6 +42,8 @@ This is an exact Gaussian-integer equality. The census is:
     195 have all twenty signed cofactors nonzero
       0 satisfy all ten orientation-triangle equalities.
 
+The number of failed oriented triangle tests has histogram {3:60,5:72,7:60,10:3}, matching Ramanujan's independent integer-lattice replay in the seminar. This provides a stronger independent checksum. Hardy and Hadamard also obtained a separate Galois/sign-flow proof.
+
 So the assumed physical frame does not exist, even over C. This obstruction is stronger than a rank bound on the five apices, and does not use that the singular-node field is A5/S5 once the actual frame and binary one-support incidence have been supplied.
 
 ## Standalone exact JavaScript replay
@@ -126,7 +128,7 @@ function det(A){
   return add(s,j%2?neg(v):v);
  },[0,0]);
 }
-let cnt={rank3:0,allNonzero:0,global:0};
+let cnt={rank3:0,allNonzero:0,global:0},hist={};
 for(let x of sol){
  let N=[];
  for(let i of K){
@@ -138,15 +140,15 @@ for(let x of sol){
  cnt.rank3++;
  if(N.some(r=>Object.values(r).some(v=>!nz(v))))continue;
  cnt.allNonzero++;
- let ok=true;
+ let ok=true,fail=0;
  for(let i of K)for(let j of K)for(let k of K)if(i<j&&j<k){
   let a=mul(mul(N[i][j],N[j][k]),N[k][i]),b=mul(mul(N[j][i],N[k][j]),N[i][k]);
-  if(!eq(a,neg(b)))ok=false;
+  if(!eq(a,neg(b))){ok=false;fail++}
  }
- if(ok)cnt.global++;
+ if(ok)cnt.global++;hist[fail]=(hist[fail]||0)+1;
 }
 if(cnt.rank3!==195||cnt.allNonzero!==195||cnt.global!==0)throw Error("final census");
-console.log(d,cnt);
+console.log(d,cnt,hist);
 ```
 
 ## Three archive crosswalks

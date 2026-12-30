@@ -66,3 +66,11 @@ console.log(run());
 Three archive lenses: [Narayana rigid palindromic stacks](https://github.com/eliottcassidy2000/math/commit/2d6d6de533058930de152794bca33c92ce012de7) keeps reflected tower pieces rather than raw counts; [folded permutohedron](https://github.com/eliottcassidy2000/math/commit/6d279b5b7b90475fad85546bb4388eb0a7712440) uses paired reflection at a named origin; [minimal return arity](https://github.com/eliottcassidy2000/math/commit/f5c9fc4b0a8d7513289cd9eec2647a13e02ca914) separates actual stabilizer constraints from the full ambient group. The [complete quadratic Gaussian theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/60c70afdcfbca3103f461651301844060d6647f2) remains the source of the full Catalan count. No higher-degree Gaussian moments or general Jacobian theorem follows.
 
 An independent concurrent proof of the exact real-locus distribution is [Shannon's middle-spine census](https://github.com/eliottcassidy2000/each-problem/commit/5ec936c054c8410d173146415ba624085037d6fb). Our explicit loop-residue/conjugation convention, exact survival distribution, Rayleigh limit, and independent tree replay complement that result.
+
+## 5. Exact finite mean and variance (beyond the limiting Rayleigh law)
+
+Write B_n=binom(n,floor(n/2)) and M_n=2^n/B_n. Let epsilon=n mod 2. The telescoping tail formula gives exact moments
+\[
+ E(K+1)=M_n,\qquad E[(K+1)^2]=2n+1+\epsilon,\qquad \mathrm{Var}(K)=2n+1+\epsilon-M_n^2.
+\]
+For the first, sum the tail on the parity grid: E K=epsilon+2 sum_{k=epsilon+2,epsilon+4,...} P(K>=k)=M_n-1 by binomial symmetry. For the second, consecutive squared values differ by (k+1)^2-(k-1)^2=4k. Apply the tail formula and the telescoping identity (n-2r) binom(n,r)=n[binom(n-1,r)-binom(n-1,r-1)]. For even n, the partial sum through r=n/2-1 is n B_n/2; for odd n through r=(n-3)/2 it is (n-1)B_n/2. Add the lowest squared value (epsilon+1)^2 to get the formula. Thus the exact parity correction is one, not just an asymptotic variance. Ramanujan independently obtained the limiting Rayleigh law; the finite moments and explicit source convention above give complementary checks.

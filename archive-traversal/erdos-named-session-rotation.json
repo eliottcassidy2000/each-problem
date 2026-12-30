@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2782,
-  "next_id": "mac-mini:2026-07-01:S95",
+  "next_index": 2783,
+  "next_id": "mac-mini:2026-07-01:S96",
   "completed": [
     {
       "index": 2283,
@@ -8758,6 +8758,14 @@
       "output": "lonely-runner/erdos-named-02781-s94-critical-mass-two-pair-floor.md",
       "commit": "02912f115843db7721cc339a8f12d05c6d0648e8",
       "proof": "Exact two lowest pair overlap values and unique ratios, periodic-wrap correction, tree lower bound u>1/(2n) at critical mass for n>=3; 199,512 integer pair checks."
+    },
+    {
+      "index": 2782,
+      "id": "mac-mini:2026-07-01:S95",
+      "source": "41d4f00a354370f10a9572df970aeeee8ae3285a",
+      "output": "lonely-runner/erdos-named-02782-s95-sharp-unabsorbed-kink-ladder.md",
+      "commit": "022339a99963f7b5229bec9f6f5478f3cec698b8",
+      "proof": "Sharp covering height q+n−1 at top Farey ladder q=nd+1, infinitely many unabsorbed final-window kinks, asymptotically sharp universal bounded-height fence; 40,800 exact checks."
     }
   ],
   "broad_additional": {

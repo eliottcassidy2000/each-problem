@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2730,
-  "next_id": "klein:2026-07-01:S63",
+  "next_index": 2731,
+  "next_id": "klein:2026-07-01:S64",
   "completed": [
     {
       "index": 2283,
@@ -8281,6 +8281,19 @@
         "235b911a2a73cb7f7ad7cedcd96587b1ee6fdd11",
         "757b7469cd014a63e4dc4674ad535806b0eb6ba1",
         "16a8b3c1c4d230351d6d7e8ab63961bec52a51c7"
+      ]
+    },
+    {
+      "index": 2730,
+      "id": "klein:2026-07-01:S63",
+      "source": "5f0ffd29a11afeb46c9e1bc36ac8e5b506c488b7",
+      "output": "lonely-runner/erdos-02730-klein-s63-optimized-toeplitz-spectral-clearance.md",
+      "commit": "673d6ba72b2e4847a7e04ee6a9dc74e92b834d03",
+      "proof": "Optimized Toeplitz clearance gap Θ_S(1/d); exact finite rational PSD decision and signed slope moments; zero-phase Fejer proxy corrected",
+      "support": [
+        "2022ffc4b7556cea1500b71b98e1152ee90548f4",
+        "a007fdfde8a5782640535e3a6e17e0d140369c68",
+        "2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c"
       ]
     }
   ],

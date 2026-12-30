@@ -1,0 +1,41 @@
+# The 2000 one-column compiler and Cassidy-tolerance Collatz density tests
+
+2026-12-30, Cauchy. Scope: exact elementary arithmetic extension of the supplied provider construction; conditional quantitative reduction for actual Collatz basin density. Not a proof of Collatz or of the advanced source's geometric assertions.
+
+## 1. One-column sharp threshold
+
+Pinned source: [M_URH_EQUIVALENCE/main.lean](https://github.com/randogelist/attack-on-stokes/blob/91716ef0be65e74ab86e71660d6e0554633f8111/OZDI_asym/OZDI_asym/ODD_ZETA_IRRATIONALITY_DENSITY/M_URH_EQUIVALENCE/main.lean). Its digit at prefix r is the floor of -(sum from m=2 to r of h(j,m)/2^(clog_2 m+L))/200. Row j passes k>=2 when the sum of the digits over 0<=r<k^2 is <=k^3. The scheduler is N=2^(j-1)(2k-3), j>=1.
+
+For a single negative column h(j,m)=-A, m>=2, write D=200*2^(clog_2(m)+L), d=floor(A/D). All digits are zero for r<m and d thereafter. The exact row sum is d max(k^2-m,0). Consequently the smallest amplitude that causes a rejection is
+    D * min_{k>=2, k^2>m} ( floor(k^3/(k^2-m))+1 ).
+Only k=floor(sqrt(3m)), ceil(sqrt(3m)) need be checked (both in the domain for m>=2). Indeed f(x)=x^3/(x^2-m) has derivative x^2(x^2-3m)/(x^2-m)^2, hence strictly decreases and then increases on x>sqrt(m). The floor operation preserves the minimum. This is an exact cutoff, not a numerical estimate.
+
+For m=2,L=0 the denominator is 400. A<1600 never rejects; A=1600 gives d=4 and rejects precisely k=3. A=2000 gives d=5 and rejects exactly k=2,3,4. For k>=5 the sum is <=5k^2<=k^3. For m>=3 and L>=0, amplitude 2000 gives d<=2 and cannot reject; at m=2 the thresholds scale by 2^L. Thus the two-valued provider {-2000,0} from the owner screenshot is an exact earliest-rejection compiler, and {-1600,0} is its minimum-amplitude version. In the latter a row with P(j-1)=0 has **one** rejection stage 3*2^(j-1), rather than three. For any computable predicate P, set h(j,2)=-1600 when P(j-1)=0 and zero otherwise, including all unused indices. SpecNonhalt iff forall n P(n)=1, directly from the source definitions and stage bijection. No calibration or coverage assumption is needed for this abstract implication. The source's implication to its arithmetic target does require those additional hypotheses.
+
+Elementary replay: enumerate m=2..2000; compare the two candidate k's to all k=2..max(100,ceil(sqrt(3m))+10), ignoring k^2<=m. 197901 candidate-position checks agree. For A=0,400,800,1200,1600,2000,2400 at m=2,L=0 the rejecting k sets are respectively {},{},{},{},{3},{2,3,4},{2,3,4,5}. Analytic monotonicity proves every m,k, not just the replay.
+
+## 2. The separate geometrical 2000
+
+Pinned historical [Cassidy angle](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/cassidy_tournament_20261229/ANGLE.md) gives r=49846957/50000000, T=80C=2*pi*r/arccos(r), d=T-80, rho=1-0.00306086044998533... exactly defined by its period-12 exponential series. The inequalities 25d<rho<r<26d certify the first horizontal projection failure at 2080, with 2000=25*80 the last accepted member of that initial run. In the provider, 2000=5*400 is the first amplitude that rejects at k=2. These are two exact, different roles of the shared numeral; one does not imply the other.
+
+The useful part of the angle is the **whole** convergent ladder, not the single threshold. If p_j/q_j are the convergents of 1/T, eta_j=1-cos(2*pi*q_j/T) satisfies 0<eta_j<2*pi^2/q_(j+1)^2<20/q_(j+1)^2. The denominators grow without bound. This offers an exact rational scale epsilon_j=20/q_(j+1)^2 for checking density errors. To exploit it we must charge actual unverified integer starts, not angular bins.
+
+## 3. A quantitative bridge from density certificates to least counterexamples
+
+Write U for the positive integers which never reach 1 under shortcut T(n)=n/2 (even), (3n+1)/2 (odd). U and its complement are invariant under both forward and backward membership. Let delta_1 denote the lower natural density of the complement, without a time restriction. The screenshot gives a much smaller reported bound with tiers; the exact numerical claim was not located independently in the source. We use a different explicit, named hypothesis:
+
+(H) There is c>0 such that every positive target y prime to 3 and every X>=y have at least cX/y distinct predecessors in (X/2,X]. This is the uniform dyadic predecessor assertion in [Plasma L14132](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/models_computation/tao_power_rate/L14132_predecessors_in_every_dyadic_interval/_index.md). The repository calls it proved tier 0; its dependency L14134 and accompanying landing/count argument have not been independently verified here. Treat (H) as a premise.
+
+If U is nonempty, put b=min U. It is odd; also b=3 mod 4 (two shortcut steps from b=1 mod 4 land below b for b>1) and b is not 2 mod 3 (the smaller odd preimage (2b-1)/3 would be a member of U). Set y=b if 3 does not divide b, and y=(3b+1)/2 otherwise. Then y in U, 3 does not divide y, and y<= (3b+1)/2. Every predecessor of y belongs to U. Under (H), on each dyadic interval at scale X>= (3b+1)/2, the actual miss count is at least 2cX/(3b+1).
+
+**Finite-density certificate:** fix an integer R>=1 and X>= (3R+1)/2. If verified physical orbits prove that fewer than 2cX/(3R+1) integer starts in (X/2,X] have not yet reached 1, then every positive integer <=R reaches 1. Proof: if not, the least counterexample b<=R would force the opposite inequality. Importantly unresolved finite-time starts overcount true misses, so this implication is sound even with timeouts. A rational lower bound on c suffices.
+
+Thus if one can establish actual residual-count certificates with error budgets e_j X at scales X_j->infty, e_j->0, then (H) implies Collatz. With the Cassidy ladder e_j=20/q_(j+1)^2, a certificate with X_j>= (3R+1)/2 proves all starts <=R whenever R < (c q_(j+1)^2/10-1)/3. Alternatively a geometric 7/4 rail yields e_j=K(4/7)^j with fixed K, and range R < (2c(7/4)^j/K-1)/3. These are quantitative inverse targets for prior 7/4 induction-cost work, not established estimates. A rate controlling a proxy phase, a freely sampled fresh start, or conditional averages without physical coverage does not supply the premise. The source's [L14614](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/models_computation/tao_power_rate/L14614_convergence_share_in_any_progression/_index.md) independently states the broader density-one criterion under its predecessor/transport dependencies. The contribution here is the finite certificate threshold, explicit least-failure congruence and the two exact scale schedules.
+
+Even without (H), if finite checks on [1,X_j] have <=e_j X_j unresolved starts, they prove upper natural density one along that subsequence; they do not by themselves prove lower natural density one or full convergence. With (H), the dyadic interval criterion is sufficient.
+
+## 4. Where the Pi01 compiler helps and where it cannot
+
+Choose computable integer scale and time budgets X_j,t_j and rational e_j->0; P(j) computes the actual miss count after t_j iterations on (X_j/2,X_j] and compares it with e_j X_j. For positive X_j->infty, universal passage of these rows implies Collatz assuming (H). It yields an explicit one-column provider whose sole stage for a failed density test is 3*2^j, or the owner's 2000 choice whose stages are 2^j,3*2^j,5*2^j. All of this is decidable per row. The unresolved work is choosing and proving uniformly valid time budgets and physical density inequalities; encoding arbitrary computable predicates cannot give that proof. In particular ordinary Collatz totality has a direct forall n exists t formulation, not the forall n of a supplied computable predicate absent an effective bound. The universal compiler must never be confused with a theorem that computes such a bound.
+
+Further archive lenses: period-12 rooted torus/Jacobi switch, the periodic divisor count's 80 cutoff (both linked in ANGLE.md), and the marked geometric first-hit boundary of the 7/4 Collatz rail: all require retaining the labeled input before applying a scalar projection. Only the last is an actual orbit coverage target.

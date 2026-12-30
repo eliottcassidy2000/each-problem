@@ -78,3 +78,23 @@ In particular the quadratic information cost is n²/4+O(n), quite different from
 Proof: a two-block forward cut of size i has probability 2^(-i(n−i)) for each of binom(n,i) first shores. At odd order the relevant i are m,m+1; at even order m−1,m,m+1, giving the leading expressions. Any two forward cuts must be nested: otherwise an edge between their two set differences would have to point both ways. Different nested ranks here differ by at most two; for a fixed first cut only O(m²) other cuts can be nested, each imposing at least m−1 additional independent arc directions. Hence pair intersections are O(m²2^(-m)) relative to the leading sum.
 
 For a genuine three-block ordered partition, fix middle B of size t=m or m+1 and split its complement r=n−t into nonempty end blocks of sizes a,r−a. Its probability is 2^(-tr−a(r−a)). Sum over B and splits, using Σ_{a=1}^{r−1} binom(r,a)2^(-a(r−a))=O(r²2^(-r)): separate a=1,r−1 and bound the remaining a<=r/2 by a(r−a)>=ar/2 and the exponential binomial tail. Since r is m+O(1), the complete three-block contribution is also of the stated error order. Every farthest board is a two- or three-block witness by the dual equality theorem. Bonferroni on the two-block events and this union bound prove both formulas. This counts labeled boards, not H-maximizers.
+
+## Prior-canon credit, exact near-extremal defect and strong farthest classification
+
+The [prior exact metagraph-radius theorem](https://github.com/eliottcassidy2000/math/commit/01024af2d4f36c6002568d9c169e20cb31921069) already proves these two radius VALUES and that maximum distance among strongly connected tournaments equals R_n−1. The min-cost dual here is an independent route; the contribution is the full equality description and asymptotic farthest mass, and the following stronger near-extremal statement.
+
+For an integer potential π let A_1 be the number of unordered vertex pairs whose potential gap is one, D_far=Σ_{i<j: |π_i−π_j|>=3}(|π_i−π_j|−2), and J(T,π) the number of original arcs pointing from strictly lower to strictly higher potential. Notice that for every nonzero gap, choosing the wrong orientation loses exactly **one** from the maximum per-pair dual term. Thus the exact dual losses are
+    R_(2m+1) − d(T,B_n) = min_π [(m(m+1)−A_1+D_far)/2 + J(T,π)],
+    R_(2m) − d(T,B_n) = min_π [(m(m−1)−A_1+D_far+Σ|π_i|)/2 + J(T,π)].
+The bracket is always nonnegative by the earlier parity-cut arguments. This quantifies the near-extremal geometry in terms of potential-level imbalance, lost gap-one pairs, long jumps, and literally misoriented cross arcs; it is not a bound derived only from scores.
+
+If T is strongly connected and R_n−1>0, its maximizing potential is nonconstant and must have J>=1: if every nonlevel arc were oriented downwards, its nontrivial level cuts would be directed and T would not be strong. Hence distance<=R_n−1. For equality, the exact loss formula forces J=1 and the bracket zero. The potential levels must therefore be exactly the earlier farthest-board geometry. In other words:
+
+**Strong farthest classification.** For n>=5, the strongly connected boards at distance R_n−1 are precisely those obtained by reversing one cross-level arc of one of the all-order farthest two/three-block ordered sums, subject to the resulting board being strongly connected. Conversely any such reversal changes the optimal extremal dual by exactly one, hence attains R_n−1 in the strong class. The known witness obtained by reversing the top-bottom arc of a transitive board is one member of this complete family. At n=3,4 the strong maximum is the degenerate value zero as in the prior result.
+
+More generally if distance>=R_n−r then an exact optimal potential has J<=r and bracket<=r. At odd n, letting o count odd-potential vertices,
+    m(m+1)−A_1 = (o−m)(o−m−1) + [o(n−o)−A_1],
+where both terms are nonnegative. Thus both parity imbalance and missing adjacent-level pairs, and separately long-gap penalty, are bounded by 2r. For even n the same decomposition is
+    m(m−1)−A_1+Σ|π_i|
+     = (o−m)(o−m+1)+[o(n−o)−A_1]+[Σ|π_i|−o].
+Again all terms are nonnegative. This gives a sharp exact loss ledger suitable for further classification near the farthest code layers.

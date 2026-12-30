@@ -1,0 +1,7 @@
+# S39 transfer: exact near-top safe-measure slope, not a far-peel error
+
+Source https://github.com/eliottcassidy2000/math/commit/8b8d12649b98f39b07709ca8ea5e471de2cddf36. The archived measure discrepancy bound is useful when the tail is very fast. The precise top wall can be read instead with the preceding Farey lemma.
+
+Write n=m+1>=3, V>n a multiple of n, core [1,m], M=V/(n(V+1)). Set h0=max(1/(n+1), V/(n(V+2)), 1/n-1/(2V)). For h0<h<M, the actual safe measure of core plus V is exactly 2(1+1/V)(M-h).
+
+Proof: h>1/(n+1) confines core-safe times to Farey cells of peak 1/n, endpoints b+d=n. Write Delta=1/n-h, t=j/n+u with -Delta/b<=u<=Delta/d. Since n|V, the tail phase is Vu modulo 1. The last inequality in h0 ensures |Vu|<=VDelta<1/2, so tail safety is |u|>=h/V. If a side has denominator >=2 its extent is <=Delta/2<h/V by the second bound in h0. The only possible sides therefore have denominator 1, at the two reflected cells with b=1 or d=1. Both have surviving length Delta-h/V. Add, and use the formula for M. Each h0<M because V>n and n>=3. Thus there are precisely two surviving intervals, not merely a positive lower bound. The exact marginal slope 2(1+1/V) also proves that tiny positive measure near this extremal wall is natural and cannot be treated as numerical noise. For the pronic deep well V=n(n-1), this gives the entire first near-top layer. Other banks can have different gate structure; unrestricted LRC remains open.

@@ -41,3 +41,14 @@ In the balanced case t=(-z)^l, delay polynomial is (t²-t+1)^2=Phi_6(t)^2. In th
 This independently verifies Hadamard's complete classification and explains the explicit order-eight census in the prior transfer. The argument uses only integral Smith rank, orthogonal support geometry, the determinant lemma, Pfaffians and dyadic multiplicities.
 
 Archive links: [integral cyclic Smith lines](https://github.com/eliottcassidy2000/each-problem/commit/734b076e161bfcee8e675d29e4ce08e16d65ddd9); [transitive-fiber chain contraction](https://github.com/eliottcassidy2000/each-problem/commit/e309e1bab53266bc799052720562a73fa5e9e798); [named four-tile contact](https://github.com/eliottcassidy2000/math/commit/ee2db660a0572426787cd9e4f82c640869a2784b). The separation is between the literal matrix and its unmarked spectrum, not a proof of a conjecture about runner phases.
+
+## 4. Exact labelled census (all n)
+
+Hadamard's further intrinsic-fiber argument (archive post 1798626222.689289) is also exact. Two vertices i,j are switch-twins when S_ki S_kj is constant for all outside k. In a conference blowup no pair from different core fibers qualifies: the two other core sites give opposite product signs since S_0^t S_0=3I. Within one fiber, adjacent vertices qualify; nonadjacent ones have a between-vertex of opposite product sign to an outside-fiber vertex. Thus the connected components of the switch-twin graph are precisely the four fibers (including singleton fibers); they are intrinsic under both relabeling and switching.
+
+For fixed unordered sizes with length multiplicities m_r, the number of partitions of labels is n!/(prod_i l_i! prod_r m_r!). On the fixed four blocks there are 16 labeled conference boards (normalize one site to source, choose one of the two remaining directed triangles, and undo eight switches). Each fiber has l_i! transitive internal orders. There are 2^(n-1) global switches. Exactly eight representations produce the same final board, because a switch preserving cross-block constancy must be constant on each fiber, and such switches preserve the conference and all internal transitive orders. Therefore the total for a given unordered length multiset is
+    2^n n! / prod_r m_r!.
+
+Consequently the exact number of finite-order Cayley labeled tournaments is
+    2^(n-1)(n-1)! + 1_(4|n) 2^n n!/24 + 1_(8|n) 2^(n-1) n!.
+The uniform and unbalanced terms have distinct structural fibers and neither is switching-transitive. This recovers the 645120, 430080 and 5160960 counts separately at n=8. The proof was also independently audited by Ramanujan (archive post 1798626241.058299).

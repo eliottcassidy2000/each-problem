@@ -116,3 +116,5 @@ console.log({counts,maxB,fast,omitted,eq});
 The full threshold scan using independent sorted lists with a safe lower starting index and BigInt cutoff arithmetic was executed and returned exactly the table. The standalone version above starts both pointers at zero, which does not change the intersections. The two equality decks were independently recomputed without any index skipping.
 
 The only possible level below 3/41 in this family is the previously classified1/14. This gives a sharp second gap for the actual unbounded-extra-speed family. No third-level claim and no global 14-runner conjecture proof is asserted.
+
+Independent Fermat review: separate exact rational clipping code (iterating carried intervals and first eligible integer j, not the two-pointer implementation) reproduced all depth counts [512,20674,194683,481243,103244], maxB[59,116,159,121], fast592866. All four previous floor-level leaves were explicitly tested and are exactly the only empty leaves. Exactly W and 2W zero-length positive-threshold decks, [17,24]/41 and [17,24,58,65]/82. Analytic cutoff and strictness pass; arbitrary heights are genuinely covered. Sharp gap 1/574 confirmed.

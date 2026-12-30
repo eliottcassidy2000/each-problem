@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2802,
-  "next_id": "opus:2026-07-01:S21",
+  "next_index": 2803,
+  "next_id": "opus:2026-07-01:S22",
   "completed": [
     {
       "index": 2283,
@@ -8994,6 +8994,19 @@
         "c81ebafa90713acb2c8c7dca53184c89490f6f94",
         "e17015115da2f46a7d36c8619f92cfdd768b1d05",
         "06c8d51282596a56e1b8646f8ae6a790ba781c85"
+      ]
+    },
+    {
+      "index": 2802,
+      "id": "opus:2026-07-01:S21",
+      "source": "f0e80b4ac42f71af7b7bff0ca01db32bdc3fb1e4",
+      "output": "tournaments/erdos-named-02802-s21-vertical-mirror-transport-components.md",
+      "commit": "9464b49a734214577229785d1f734651973aa071",
+      "proof": "Correct half-then-unfold vertical geometry; exact V-transport class ramification through order10 and all-order outer source/sink strip recursion",
+      "support": [
+        "fa255ff9fc56c326288136c1a04c44bbdc340709",
+        "694c93693e62b9fc2b2fb010b818144d0fe58d89",
+        "800aff7c1ba909687fb7e56230d2d97531b7ca78"
       ]
     }
   ],

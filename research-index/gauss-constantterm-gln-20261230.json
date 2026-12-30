@@ -7616,9 +7616,21 @@
     {
       "i": 35,
       "commit": "6bf1e867737c0ba1cc3d615611edf4fd63e5b0ab"
+    },
+    {
+      "i": 36,
+      "commit": "b948a732ebe666a3b5cc7685ba5e85f43cf74eab"
+    },
+    {
+      "i": 37,
+      "commit": "b948a732ebe666a3b5cc7685ba5e85f43cf74eab"
+    },
+    {
+      "i": 38,
+      "commit": "b948a732ebe666a3b5cc7685ba5e85f43cf74eab"
     }
   ],
-  "nextSection": 36,
+  "nextSection": 39,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7680,7 +7692,11 @@
     "Functoriality/SmallRank/AutomorphicForms/ClozelConjugation/LocalConsequences.lean",
     "Functoriality/SmallRank/AutomorphicForms/Definitions/LocalLanglands.lean",
     "Functoriality/SmallRank/AutomorphicForms/Definitions/FinitePlaces.lean",
-    "Functoriality/Statements/AutomorphicForms/LocalGlobal/Induction.lean"
+    "Functoriality/Statements/AutomorphicForms/LocalGlobal/Induction.lean",
+    "Functoriality/SmallRank/Statements/SymmetricPowerDeduction/SymmetricPowers.lean",
+    "Functoriality/SmallRank/Statements/CMFields/GaloisRepresentations.lean",
+    "Functoriality/SmallRank/Assembly/CMFields/TensorSymmetricPowers.lean",
+    "PadicHodgeTheory/PeriodRings/Defs.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

@@ -13,7 +13,7 @@ If s is the total number of distinct geometric zeros of G, their inverse images 
 #U(F_q) >= q+1 - 2(r-2) sqrt(q) - d - 3
          >= q - d - 2 - 2(d-2) sqrt(q).
 ```
-The lower bound is positive whenever q−d−2>0 and (q−d−2)^2>4(d−2)^2 q. A simple integer cutoff is q≥(2d−2)^2: at its square root the lower bound is 3d−5>0, and it increases thereafter. (At d=3 it already suffices to use q>d+2.)
+The lower bound is positive whenever q−d−2>0 and (q−d−2)^2>4(d−2)^2 q. A simple integer cutoff is q≥(2d−2)^2: at its square root the lower bound is 3d−6>0, and it increases thereafter. (At d=3 it already suffices to use q>d+2.)
 
 This improves a naive cost of three removed points per geometric zero by charging a branch point only once and a nonbranch point by at least three units of polynomial multiplicity. It is uniform in c and every residue extension, and demands no squarefree special fiber.
 

@@ -36,14 +36,18 @@
     "GaussianModel/Foundations/Defs/Code.lean",
     "GaussianModel/Foundations/Orbits/Main.lean",
     "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
-    "GaussianModel/Foundations/RiemannHypothesisAndCodes.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/RiemannHypothesisAndCodes.lean",
     "GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean",
     "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean",
     "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Main.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Digits.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/FrameSums.lean",
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Description.lean",
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -61,7 +65,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/bbc2140af47a95b4f13d837969e8d84721da01bd",
       "finding": "Mixed-cut positive/cancellation energy inequality; order-41 minimal field lift, dependency route to Seed.claim."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean",
+        "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Main.lean",
+        "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Main.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/533e0b83bf60afe143d370d145ea3cba0a9ee949",
+      "finding": "Centered integer residues sharpen tensor and rounds precision; source half-unit contradiction is separate."
     }
   ],
-  "scope": "9/129497 complete files read in this ledger; partial scans of Results and related files not counted. No Lean kernel verification."
+  "scope": "13/129497 complete files read in ledger; partial scans not counted. No kernel replay."
 }

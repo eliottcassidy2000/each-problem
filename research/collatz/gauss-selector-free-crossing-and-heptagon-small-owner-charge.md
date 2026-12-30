@@ -19,7 +19,7 @@ Proof: Fix an initial prefix length j and a list of r words with total valuation
 
 Now (81/100)^7 <1/4 exactly. Put delta=-7 log2(81/100)-2>0. Then q^r <= (k+1)^(-2-delta). Consequently sum_k (M+1)q^r converges. This proves the claimed harmonic summability for all such physical starts, *not just typical landings*.
 
-An equivalent useful sufficient event is: within the first M steps, between two odd checkpoints, the actual debt rises by at least 3r. Reverse the corresponding accelerated exponent segment. Its total debt is at least 3r. Read its first positive crossing; its overshoot is <=3. Remove that chunk and repeat: at each of the first r stages the remaining sum is positive. This yields r reverse first-crossing words in a suffix of the reversed segment, corresponding to a contiguous physical forward block beginning at some allowed offset j. Thus a debt rise of
+An equivalent useful sufficient event is: within the first M steps, between two odd checkpoints, the actual debt rises by at least 3r. Reverse the corresponding accelerated exponent segment. Its total debt is at least 3r. Read its first positive crossing; its overshoot is <=3. Remove that chunk and repeat: at each of the first r stages the remaining sum is positive. This yields r reverse first-crossing words in a prefix of the reversed segment, corresponding to a suffix of the physical forward segment beginning at some allowed offset j. Thus a debt rise of
 ```
 21 ceil(log2(k+1))
 ```

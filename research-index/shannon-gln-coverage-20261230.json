@@ -79,13 +79,17 @@
     "GaussianModel/Foundations/PlanarCrossing/Trees/PlanarNetworks.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlaneNetworks.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/Pieces.lean",
-    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SimpleGraphs.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SimpleGraphs.lean",
     "GaussianModel/Foundations/PlanarCrossing/Trees/PatchesWiringsGrids.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/Ranks.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/EdgeIncidenceWire.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Nested.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Trees/Moves.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PlaneTreesDigits.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Division/Stage.lean",
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SpanningTreeTour.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -250,8 +254,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/7bfbb363e8d35b146c96576857f37b6b6c4541c9",
       "finding": "Sharp Plane bound m^(l−1+3 floor((k−l)/2)), 210 width-budget checks; endpoint-fixed interval cap and physical chord depth; no kernel change."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Trees/PatchesWiringsGrids.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Division/Ranks.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Division/EdgeIncidenceWire.lean",
+        "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Nested.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/d3804a550cd36b6e937103100df0d7e09c9d4be6",
+      "finding": "Direct original patch alphabet 2^n, copied wiring degree 9n not 10n, exact Nested basis beta+b−1. No movable wire replacement or kernel claim."
     }
   ],
-  "scope": "52/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 52
+  "scope": "56/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 56
 }

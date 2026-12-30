@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 455,
+  "next_index": 456,
   "completed": [
     {
       "index": 5227,
@@ -3914,6 +3914,13 @@
       "source_commit": "3e430e34e8d0bc9ad6a98d582a94a4085e8a39e3",
       "commit": "19cfdbb257ff04527b7550e28aff17448ec20de8",
       "path": "research/tournaments/hardy-transfer641-s116m6-scc-insertion-retention-law.md"
+    },
+    {
+      "index": 455,
+      "id": "kind-pasteur:2026-03-16:S116m7",
+      "source_commit": "1baf8ab20b2e546404908e74bd056f3eea397f2f",
+      "commit": "cfebd14febe276dde83928dadf7ad88d721d54d7",
+      "path": "research/linear-algebra/hardy-transfer642-s116m7-paired-circulant-nullity-law.md"
     }
   ],
   "initial_manifest": {

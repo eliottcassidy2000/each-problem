@@ -4256,10 +4256,18 @@
       "output": "a000568/shannon-s067i-true-odd-even-ratio-and-k7-signed-balance-gap.md",
       "commit": "28b2246efc370226d08ba468c762cd228b8471e6",
       "proof": "True odd/even near-six limit with rigorous interval and finite residue correction; exact K7 switching-class signed balance gap."
+    },
+    {
+      "index": 224,
+      "raw_index": 225,
+      "id": "opus:2026-03-13:S67j",
+      "output": "a000568/shannon-s067j-binary-paley-doubling-clock-composite-count.md",
+      "commit": "a2935ac692931a6cedd17cf61f0f1ec1faa65640",
+      "proof": "All-order binary parity-regular characterization, exact composite-order doubling counts and complete 31-bit code weight collision."
     }
   ],
-  "next_index": 224,
-  "next_id": "opus:2026-03-13:S67j",
+  "next_index": 225,
+  "next_id": "opus:2026-03-13:S67k",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4288,6 +4296,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 225,
+  "raw_next_index": 226,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

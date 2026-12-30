@@ -4,17 +4,17 @@ Source [S380 composite denominator disproof attempt](https://github.com/eliottca
 
 ## General scaled ladder law
 
-Let n=2m>=6, r=m-1, and for integer d>=1 define V_d={1} union {d j:1<=j<=n-1,j!=r}; use d>=2 to maintain distinct speeds. Let A be the closed safe set for the n-2 inner speeds j at height 1/n on the x-circle. The [S373 exact chamber law](https://github.com/eliottcassidy2000/each-problem/commit/8f106d33d83f3d7ebc6e9cc820a96bf97642085f) describes A: phi(n) isolated unit witnesses and 2 phi(r) positive chambers, with nonzero total length. The outer speed 1 only restricts t to [1/n,1-1/n], and the inner condition is {dt} in A.
+Let n=2m>=6, r=m-1, and for integer d>=1 define V_d={1} union {d j:1<=j<=n-1,j!=r}; use d>=2 to maintain distinct speeds. Let A be the closed safe set for the n-2 inner speeds j at height 1/n on the x-circle. The [S373 exact chamber law](https://github.com/eliottcassidy2000/each-problem/commit/8f106d33d83f3d7ebc6e9cc820a96bf97642085f) describes A: 2 phi(r) positive chambers and phi(n) unit witnesses, with nonzero total length. Define u(n)=phi(n)-2*1_(r odd), the number of *isolated* unit witnesses. For r even no unit fraction is a chamber endpoint. For r odd exactly two are: the outer boundary equals a unit fraction only at J=r+2, hence 2a=-s mod r, giving a=(r-s)/2 and k=r or r+2. The inner boundary h=1/(2nr) cannot equal a k/n. This is the coincidence guard in S373. The outer speed 1 only restricts t to [1/n,1-1/n], and the inner condition is {dt} in A.
 
 If d is a multiple of n, both outer endpoints are integral in the dt coordinate. Therefore every component of A occurs in exactly d(1-2/n) complete copies. No copy is clipped and no new boundary components arise (0 is not in A). Consequently:
 
 * measure of the safe set = (1-2/n) |A|, independent of d;
 * maximal gap width = maximal width of A divided by d;
 * number of positive chambers = 2 phi(r) d(1-2/n);
-* number of singleton witnesses = phi(n) d(1-2/n);
-* unprotected endpoint count = [4 phi(r)+phi(n)] d(1-2/n).
+* number of singleton witnesses = u(n) d(1-2/n);
+* unprotected endpoint count = [4 phi(r)+u(n)] d(1-2/n).
 
-For n=14 the inner set has four positive chambers and six isolated unit witnesses. By the earlier exact seven-ladder result, |A|=7/858, its maximum width is 5/1848, and its critical height is 2/23 (the latter also follows directly from the S379 center-gap death formula). To verify |A| from the earlier total safe measure 1/143, divide by (1-2/14)=6/7. Thus at d=14z the safe measure is 1/143, largest gap 5/(25872z), and unprotected endpoints 168z. The true critical radius is always 2/23: the inner set caps it, and any maximizing inner phase x can be lifted to a time within 1/(2d) of 1/2, so outer speed 1 has height at least (d-1)/(2d)>2/23. The critical radius stays strictly away from the threshold even as the maximum width tends to zero.
+For n=14 the inner set has four positive chambers and six isolated unit witnesses. By the earlier exact seven-ladder result, |A|=7/858, its maximum width is 5/1848, and its critical height is 2/23 (the latter follows from the S379 anchored maximum 2/23: inner speeds 1,2 cap the inner maximum by 1/3, and at d=7 any inner maximizing phase lifts within 1/14 of 1/2, keeping outer height >=3/7). To verify |A| from the earlier total safe measure 1/143, divide by (1-2/14)=6/7. Thus at d=14z the safe measure is 1/143, largest gap 5/(25872z), and unprotected endpoints 168z. The true critical radius is always 2/23: the inner set caps it, and any maximizing inner phase x can be lifted to a time within 1/(2d) of 1/2, so outer speed 1 has height at least (d-1)/(2d)>2/23. The critical radius stays strictly away from the threshold even as the maximum width tends to zero.
 
 ## Universal finite-bank obstruction
 

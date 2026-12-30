@@ -1,0 +1,12 @@
+# Constant-state endpoint parity for carousel tournaments
+
+In the slot differential transfer, reduce coefficients modulo two. For any ordinary or starred slot, the double-open term has coefficient two, hence vanishes. All unmarked transitions reduce to linear plus constant terms. The initial polynomial is linear x_{*−}, and each reduced derivation preserves the space of polynomials of total degree at most one. In particular the entire unmarked half-word parity can be computed with just a seven-dimensional F₂ state (constant plus six slots). The marked-first-vertex transfer https://github.com/eliottcassidy2000/each-problem/commit/7feb14f91d251597ebc883def95f8e7d11f67432 has the same property: pre-mark starred insertion is only x_{*u} modulo two, while at the mark it is x_{vR}+δ_σ(R). Thus there is never more than one active slot variable in any monomial surviving mod two, even though the exact integer multiplicities require many slots.
+
+Explicitly, with inner signs u,v, the post-mark ordinary linear operator sends
+x_{LR} ↦ x_{Lu}+x_{vR}+1[L=R],    L,R∈{−,+};
+1 ↦0.
+Before the mark the single starred type simply updates to x_{*u}; at the marked step x_{*R} ↦ x_{vR}+1[R=σ]. After any ordinary step no starred states remain. Therefore its endpoint parity depends on a state vector in a 5-dimensional F₂ space after the marked insertion, and on a single right sign before insertion. Time is O(m) independent of the factorial count. Since the ordinary min/max sequence alternates, a fixed two-step matrix over F₂ powers the suffix; repeated matrices can be accelerated by binary exponentiation. This is exact for the fixed-reflection count modulo two and hence for H_{0,j} mod two, not generally for H_{0,j} modulo higher powers.
+
+Proof: the mark's sign is fixed, while at every other insertion leaving both sides open gives precisely two sign choices and cancels modulo two. The derivation representation ensures that all future completions of those two histories agree in their state and hence cancel. Deleting this coefficient does not discard a future-dependent sign because the inner slot requirements depend only on the relative magnitude, not the actual sign of the vertex that was inserted. This is the specific reason the reduced state dimension collapses.
+
+It is useful to distinguish the parity observer from the complete endpoint count; no constant-state integer recurrence is inferred here.

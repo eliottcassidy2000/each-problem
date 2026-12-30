@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 469,
+  "next_index": 470,
   "completed": [
     {
       "index": 5227,
@@ -4009,6 +4009,13 @@
       "id": "kind-pasteur:2026-03-16:S116n5",
       "commit": "9f5710e7255416377bea9b50a0faaf8265408e6a",
       "path": "number-theory/hardy-math-lap-655-s116n5-eisenstein-norm-fiber-cuboid.md"
+    },
+    {
+      "index": 469,
+      "id": "kind-pasteur:2026-03-16:S116n6",
+      "source_commit": "b8219ee04d10377870a22b18246d4d622b8e68c5",
+      "commit": "65fdb9dfcf9365ea415e2a6745ef8c3ee87fe139",
+      "path": "tournaments/hardy-math-lap-656-s116n6-strong-crt-ghost-families.md"
     }
   ],
   "initial_manifest": {

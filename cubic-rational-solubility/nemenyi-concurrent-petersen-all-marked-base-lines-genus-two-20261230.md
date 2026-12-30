@@ -1,0 +1,20 @@
+# Concurrent Petersen: every marked-field base line has a smooth genus-two discriminant
+
+30 Dec 2026. Conditional on the actual transitive concurrent Petersen normal form of [Euclid's three-conic reduction](https://github.com/eliottcassidy2000/each-problem/commit/bdb21b25caf168345e6c5f0132e2c68cdab1e6d2) (including the A4 action on the twelve outside crossing nodes). This refines the specialized-fiber search after [the generic obstruction](https://github.com/eliottcassidy2000/proven-conjectures/commit/8268168d19b1b9d721ddf8ce0bdaddb76117dc04); it is not an obstruction to rational points on the fourfold.
+
+Let E be the marked degree-five field. In split diagonal base coordinates the D sextic is G_0 G_1 G_2 with G_i diagonal nonsingular conics. They are permuted transitively and the twelve pairwise crossings are one orbit under the A4 subgroup of the marked stabilizer. We claim that for EVERY E-rational projective line ℓ in the base P², the double-sextic restriction is a smooth genus-two hyperelliptic curve, with six reduced branch points (no triple- or double-root compression).
+
+1. A line over E containing a crossing point must contain its entire Galois orbit, hence all twelve. In particular it contains eight distinct points on G_0. This contradicts degree-two Bézout since G_0 is smooth irreducible and cannot contain a line. So it contains no crossing.
+2. A line over E tangent to one G_i is tangent to all three by transitivity. In the split dual plane the three dual conics are diagonal, with coefficients the reciprocals of the respective primal coefficients (row scales immaterial). At s=36, ω=6 mod43 in Euclid's exact Q(s,ω) coordinates, the primal coefficient rows can be taken as
+    (22,13,6), (36,3,35), (38,1,18).
+The dual rows are
+    (2,10,36), (6,29,16), (17,1,12).
+Their determinant is 10 mod43. This exact nonzero specialization proves the reciprocal coefficient matrix is invertible in characteristic zero. Therefore the dual conics have no common projective point: their equations force all three squares of dual coordinates to vanish. So no E-line is tangent to even one branch conic.
+3. Each G_i therefore meets ℓ in two distinct transverse points, and the six points are disjoint. The double cover of P¹ branched at all six is geometrically smooth and has genus 2 by Riemann–Hurwitz. Every branch point maps to its unique conic label, and the conic labels form a transitive degree-three Galois set. No branch point can have degree prime to three over E. More precisely their degrees are either 6 or 3+3; each orbit contains equally many points in each of the three two-point banks.
+
+The same assertions hold over ANY quadratic extension E'/E: the degree-three conic action remains transitive, and the marked A4 action on the twelve crossing points remains available. Indeed the image of the absolute Galois group after quadratic base change is a subgroup of index at most two in the marked stabilizer, and A4 has no quotient of order two. Thus even a quadratic-field base-line search cannot reduce the discriminant to a genus-one or rational double cover in this actual chart. More generally the same conclusion holds whenever the extension retains the transitive conic and crossing actions.
+
+This is a search-space restriction only. A genus-two double cover may have rational points; the existence of a suitable E-rational cubic-surface fiber is untouched. One must use a higher-degree base curve, a line over a field which genuinely breaks the action, or a method not based on reducing the branch count.
+
+## Archive connections
+[Ramified Frobenius atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/ramified-frobenius/README.md) distinguishes an actual label orbit from scalar coalescence; [conflict graph C5 obstruction](https://github.com/eliottcassidy2000/math/commit/f3a02a719c899c5d52ea60c684c5944133a95fee) motivates the literal simultaneous incidence test; [double twist strata](https://github.com/eliottcassidy2000/math/commit/0dec96bda7fc8cfbb36b21d076253440f1ef8e96) keeps arithmetic splitting and geometric branching separate.

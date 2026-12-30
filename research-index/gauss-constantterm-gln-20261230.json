@@ -7700,9 +7700,21 @@
     {
       "i": 56,
       "commit": "8fa1e7a8ed97fd849319b548dfd22ab0085fbdb8"
+    },
+    {
+      "i": 57,
+      "commit": "325a2d421b33a959107b7e783ff1d22052746377"
+    },
+    {
+      "i": 58,
+      "commit": "325a2d421b33a959107b7e783ff1d22052746377"
+    },
+    {
+      "i": 59,
+      "commit": "325a2d421b33a959107b7e783ff1d22052746377"
     }
   ],
-  "nextSection": 57,
+  "nextSection": 60,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7779,7 +7791,9 @@
     "PadicHodgeTheory/PeriodRings/FrobeniusEigenbasis.lean",
     "PadicHodgeTheory/PeriodRings/PositiveSlopeSplitting.lean",
     "PadicHodgeTheory/PeriodRings/KummerTower.lean",
-    "PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean"
+    "PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean",
+    "PadicHodgeTheory/PeriodRings/PeriodRingProperties.lean",
+    "Reciprocity/FontaineMazur/Local/Periods/PeriodRing.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

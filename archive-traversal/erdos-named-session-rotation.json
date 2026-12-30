@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2778,
-  "next_id": "mac-mini:2026-07-01:S91",
+  "next_index": 2779,
+  "next_id": "mac-mini:2026-07-01:S92",
   "completed": [
     {
       "index": 2283,
@@ -8726,6 +8726,14 @@
       "output": "tournament-structure/erdos-named-02777-s90c-self-converse-tournament-graph-chart-rare-census.md",
       "commit": "a31a85d4cf508600b0cb7b5e7b2e2bee6050fab5",
       "proof": "Paired SC chart equivalence with tournament/graph/vertex-color data and all-order cycle index; rare SC counts at 8,9 both four, with named modules and Aut histograms. No flip-rank excess equality inferred."
+    },
+    {
+      "index": 2778,
+      "id": "mac-mini:2026-07-01:S91",
+      "source": "dcd6cc516620f3fd06252086727cf51a002a5bc2",
+      "output": "lonely-runner/erdos-named-02778-s91-marked-fourier-robust-speed-decoder.md",
+      "commit": "03910387537970a4cbec99e6a6a35a320eeceebc",
+      "proof": "Marked linear hazard Fourier divisor inversion; uniform half-coefficient noise margin, sharp consecutive cutoff with known count and cap, exact rational-grid local-moment recovery. No LRC implication."
     }
   ],
   "broad_additional": {

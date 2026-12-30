@@ -6076,11 +6076,15 @@
     {
       "id": "opus:2026-05-22:S3",
       "commit": "704beca0a5fc6a75e4fa6b858a4cbbfadd2087c0"
+    },
+    {
+      "id": "opus:2026-05-23:S5",
+      "commit": "6f6592112a1ecd0becf563d89747ef92b03055c8"
     }
   ],
-  "next_id": "opus:2026-05-23:S5",
-  "next_index": 1276,
-  "coverage_note": "1511/5412 verified unique transfers; anchor S163 unchanged. Staircase exact insertion, two defect registers, corrected endpoint at k=5.",
+  "next_id": "opus:2026-05-27:S1",
+  "next_index": 1277,
+  "coverage_note": "1512 unique exact-readback verified chronological transfers, including all-order staircase odd-cycle binomial support and C11 formula; next unclaimed opus:2026-05-27:S1.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6104,11 +6108,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "d9e9dd45db72df7816b07b4b7162d78878afbff6",
-  "claim": {
-    "run": "cauchy-20261230T1214Z-1512",
-    "id": "opus:2026-05-23:S5",
-    "source": "d9e9dd45db72df7816b07b4b7162d78878afbff6",
-    "claimed_at": "2026-12-30T12:14:41.992Z"
-  }
+  "next_source": "8c683d11c8b9d3b60d561edddd9272c66085981e"
 }

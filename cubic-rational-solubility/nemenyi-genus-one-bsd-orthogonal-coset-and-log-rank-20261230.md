@@ -80,3 +80,48 @@ Since v_r≥(2/√r)^r, V≤√U and μ≤Z from the peer's polynomial bounds, o
 For r≥2 the contribution due to the number of forbidden points is O(b^(1/r)), rather than O(b); this rate in b for a fixed lattice is optimal by lattice-point growth. A PR bound independent of unknown r takes the maximum of the corresponding integer-ceiling bound over 1≤r≤R, computing each root by integer bounded search (or using the uniform conservative linear b bound). If a lower rank bound is supplied, restrict that maximum. For the primitive-recursive algorithm, no radius or Voronoi tessellation must actually be computed; U and Z in the cited proof suffice.
 
 Combining this volume count with q=exponent of the isogeny kernel and the native 2/3/4 covering formulas yields polynomial logarithmic height in the numerical target coefficient bound, for fixed degree and prescribed finite deletions. As before, it does not prove fixed-format source-equation existence of a map to an elliptic curve in arbitrary dimension.
+
+## Addendum II: optimized ball-projection radius and sharper exponent
+
+The previous flat-torus proof uses a projected cube. Replacing it with a Euclidean ball and keeping the one-third factor in the duplication telescoping estimate improves the rank exponent and the numerical coefficient exponent simultaneously.
+
+Use the notation K=8X0² and C0=8!K^7 from Section 3. The raw duplication bound is |h(x(2P))−4h(x(P))|≤log C0. Telescoping the actual geometric sequence gives the sharper
+
+    |2 hhat(P)−h(x(P))| ≤ (log C0)/3.
+
+There is no need to round this up to log C0 in the arithmetic count. For an integral Weierstrass equation, the reduced positive denominator of x is a square: whenever v_p(x)<0, the term x³ has strictly smallest valuation in x³+Ax+B, so 2v_p(y)=3v_p(x).
+
+Let Λ be the free Mordell–Weil lattice in rank r≥1 with norm squared hhat, covolume V. Project a closed ball of radius t=√(r/24) onto its torus. Any fiber differences in that ball have norm ≤2t. Thus the multiplicity is bounded by the number of free lattice vectors with hhat≤4t²=r/6. Their x-coordinate heights satisfy log H_x≤r/3+(log C0)/3, i.e. H_x≤L=C0^(1/3) exp(r/3). Counting integer numerators of absolute value≤L and square denominators≤L, with at most two rational points per x, plus zero, gives
+
+    B ≤ 1+2(2L+1)√L ≤ 7 sqrt(C0) exp(r/2).
+
+Let W=v_r t^r be the volume of the projected ball before taking the quotient. Stirling's standard upper bound Γ(z+1)≤sqrt(2πz)(z/e)^z exp(1/(12z)), with z=r/2, gives
+
+    W = π^(r/2)(r/24)^(r/2)/Γ(r/2+1)
+      ≥ (π e/12)^(r/2)/(3√r).
+
+Indeed sqrt(πr)exp(1/(6r))≤3√r for r≥1. So
+
+    B/W ≤21√r sqrt(C0)(12/π)^(r/2) <21√r sqrt(C0)2^r.
+
+The projected ball has torus volume at least W/B. Along a minimizing geodesic to a farthest point, choose centers 2t+1 apart; translated projected balls are disjoint. Exactly as in the short-ball proof,
+
+    V ≥ (W/B) > 1/(21√r sqrt(C0)2^r),
+    μ ≤ (2t+1)(B/W)V ≤42 r sqrt(C0)2^r V.
+
+This keeps the *entire* short-vector multiplicity, avoids raising a gap penalty to the rank, and improves the rank growth over cubes. The radius t is chosen by balancing the exponential short-vector count exp(12t²) against t^r, so t²=r/24 is the exact stationary choice of this upper-bound model.
+
+For completeness the analytic inputs can also be sharpened, using the existing split Mellin formula directly rather than bounding it termwise in u and k separately. On |s−2|≤2,
+
+    |Λ_E(s)| ≤ 2 Σ_(k≥1) k² ∫_0^∞ u³ exp(−2πku/√N) du
+             = N²/(8π²) < N².
+
+Here the extension from 1 to 0 is of the positive comparison integrand, not of the modular integral itself. The Euler lower bound retains N: Λ_E(2)≥N/(4π²e⁴)>N 2^−16. The disk Blaschke factor gives r≤16+log₂ N; thus R=16+bitlength(D) suffices. Cauchy's estimate on the unit circle about 1 gives |L*(E,1)|≤7N^(3/2). With the same period and torsion bounds as the reviewed proof, set
+
+    U=28 D ceil(sqrt(D)) (X0+1)² T0².
+
+These Jensen/Cauchy refinements use the standard numerical BSD premise, not effective rank detection. Then
+
+    μ² ≤1764 R² C0 4^R U,
+
+since V²≤U. The factor 4^R is polynomial in D (2^R≤2^17 D). All constants are explicit integer arithmetic. The elementary torsion bound T0 is sufficient; alternatively Mazur's classical classification gives the universal T0≤16 for an elliptic curve over Q. Combine with the Voronoi coset multiplicity theorem of Addendum I to obtain the target witness bound, with an O(b^(1/r)) avoidance-radius charge and genuine separate fibers. No improvement in the unknown geometric cover-construction step is asserted.

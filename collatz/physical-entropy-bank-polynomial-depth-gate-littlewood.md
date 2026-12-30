@@ -1,0 +1,17 @@
+# Physical entropy-bank tariff: a wider conditional polynomial record-depth gate
+
+This connects the [finite ternary observer bank](https://github.com/eliottcassidy2000/each-problem/commit/678baad91c330e97a63f0448e2849a5636e5271c) of the reviewed [first-crossing singular phase law](https://github.com/eliottcassidy2000/proven-conjectures/commit/9c0d310cbd88ac071cf41b7b4ba4fc527e7ab050) with the [physical no-return root D3 polynomial-depth theorem](https://github.com/eliottcassidy2000/each-problem/commit/637ca94e74b47143895e1848219bdd7d0b6a0402). It does not assume actual no-return roots are typical draws from the dual law.
+
+For every fixed σ∈(.93664,1), the finite bank theorem constructs sets B_n of at most3^(σn) residues modulo3^n, carrying 1−exp(−Ω(n)) of the stationary/long-word law. For real shell [X,2X), choose n=ceil(log_3(2X)). Each residue modulo3^n has at most one integer in the shell; hence actual odd unit no-return seeds in this bank number at most3^(σn)≤(6X)^σ. This deterministic count makes sense even if the bank is unrelated to actual roots probabilistically.
+
+Conditional on the D3 paper's fixed-depth strict visit bound (D2) as detailed in the cited polynomial-depth theorem, at each actual root v one has reciprocal incoming-record cost through depth d at most 2^26(d+1)/(v−c_0), c_0<3. Therefore for any β<1−σ, the total tariff of all actual incoming record histories through depth v^β into bank-selected seeds is summable: sum geometric dyadic shells, with cost O(X^{σ+β−1}) per shell. At β=1−σ the cutoff v^(1−σ)/(log v)^A is likewise summable for A>1. Multiplying by finite constant for the actual bad-boundary prehalvings preserves it. Thus in this named physical bank, the polynomial-depth exponent can approach 1−.93664=.06336, instead of the earlier unconditional seed-count exponent γ≈.01477. D3 remains an explicit paper premise, not a Lean-verified new theorem here.
+
+## Joint CRT guard for shallower bank reads
+
+More generally n=ceil(α log_3 X) for 0<α<1, and suppose a physical seed guard is given by dyadic cylinders of moduli 2^u with normalized odd-Haar total mass at most P and max exponent U. Combining each named ternary residue with each dyadic cylinder through CRT gives at most
+[
+O(P X\cdot3^{- (1−σ)n}+P 2^U\cdot 3^{σn})
+]
+actual roots on [X,2X). Indeed odd-Haar cylinder prevalence at most P implies sum of inverse moduli ≤P (constant parity factor), and number of cylinders ≤P2^U up to the same factor. Each joint cylinder contributes X/(2^u3^n)+1. If 2^U3^n≤X then the rounding term is no bigger than the main bound. This lets one combine a sparse entropy-bank phase requirement with the actual 7/4 forward dyadic prefix condition without assuming probability independence of the integer population.
+
+The peers' [marked shell transfer](https://github.com/eliottcassidy2000/each-problem/commit/0a21ed7a555a7fc2e179b518b900d81c1d224a32) and [first-clock union bound](https://github.com/eliottcassidy2000/each-problem/commit/791fc4158f24f6d9fccffd456ae96471cf3314bd) give useful routes to bank membership for a particular eligible population. They do not show that all semantically bad births are in the bank. This theorem pays a defined actual subset of canonical seeds to substantially greater record depth; even full membership by itself would leave unbounded depths beyond the cutoff. No global Collatz claim.

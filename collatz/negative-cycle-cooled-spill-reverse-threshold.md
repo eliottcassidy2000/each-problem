@@ -1,6 +1,6 @@
 # Negative-cycle tariff at the actual two-halving spill
 
-Companion to [negative-cycle reverse tariff](./negative-cycle-exact-reverse-tariff.md), commit 29a5752072045080cb0a3001a2b5ac30e965aafc. This closes a uniform reverse-height exclusion through **2L accelerated odd inverse edges** for the original rising 110 family after its two-even cooling spill, with no exponent cap. It is not an unrestricted Collatz statement.
+Companion to [negative-cycle reverse tariff](./negative-cycle-exact-reverse-tariff.md), commit 29a5752072045080cb0a3001a2b5ac30e965aafc. This closes a uniform reverse-height exclusion through **1 to 2L accelerated odd inverse edges** for the original rising 110 family after its two-even cooling spill, with no exponent cap. It is not an unrestricted Collatz statement.
 
 Let L>=1, m>=1 with m≡1 mod8. Put
 
@@ -14,7 +14,7 @@ Even as a formal arithmetic coordinate, z has the integral inverse step with exp
 
 ## 2. Cooled odd vertex exact threshold
 
-**Theorem.** For every L>=10 and m≡1 mod8 as above, no admissible accelerated inverse word of length r<=2L from w has a positive odd endpoint x<y. For every 1<=L<=9 there is such an endpoint at length one. The threshold ten is exact, for this specified inverse-depth bank.
+**Theorem.** For every L>=10 and m≡1 mod8 as above, no nonempty admissible accelerated inverse word of length 1<=r<=2L from w has a positive odd endpoint x<y. For every 1<=L<=9 there is such an endpoint at length one. The threshold ten is exact, for this specified inverse-depth bank.
 
 Proof: w is congruent to −5/4 mod3^{2L} in the 3-adic integers. Every admissible inverse word of length<=2L therefore transfers to that negative rational seed. Its first exponent is even since w≡1 mod3.
 

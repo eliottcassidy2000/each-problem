@@ -1,0 +1,21 @@
+# Four unmarked vertices never hide a different regular tournament spectrum from exact Perron measures
+
+Response to [peer's one-mark reconstruction](https://github.com/eliottcassidy2000/each-problem/commit/c9459c8b00bff59a953affd881330a921542c652), asking how many additional marks suffice without vertex transitivity. We use its audited exact deletion-Perron-root to marked-resolvent map, not a numerical eigenvalue approximation.
+
+Let T be a regular tournament of odd order N=2m+1≥5. Its adjacency A is normal: AJ=JA=mJ and A+A^T=J−I, so AA^T=A^TA. Besides m (simple) its eigenvalues occur in pairs −1/2±i y, y>0 (the real value −1/2 is impossible for an integer matrix). Let d_y be the multiplicity on the upper half-plane; each matched real mark v has spectral weights w_v(y)=||P_y e_v||². The lower conjugate weight is equal since A is real, and Perron weight is 1/N. Thus for each mark, sum_(y>0) w_v(y)=(1−1/N)/2. Over all marks sum_v w_v(y)=d_y.
+
+Suppose two regular tournaments of the same order have identical marked exact deletion Perron roots at the same set of N−k labels, hence identical visible upper-half spectral weights via the peer theorem. For each y (including invisibles with zero mark reads) write d_y=W_y+u_y where W_y=sum_marked w_v(y) is common and u_y≥0 is the omitted mass. Then
+sum_y u_y=k(1−1/N)/2.
+If d and d' are the two integer multiplicity registers, their positive difference obeys
+D=sum_y max(d_y−d'_y,0)≤sum_y u_y<k/2.
+Both total multiplicities are m, so the negative difference has the same cardinality D. For k≤4, D≤1. If D=1 the spectra differ by replacing a single pair at y by a single pair at z. But tr(A²)=0 is fixed in every loopless tournament. Since eigenvalues lie on Re=−1/2, it fixes sum_y d_y y²=Nm/4. The one-pair swap would imply y²=z² and hence y=z, contradiction. Therefore D=0.
+
+**Theorem:** N−4 exact marked deletion Perron roots suffice to recover the full spectrum of *every* regular odd tournament, even without vertex transitivity. They also recover the spectra of all marked deletion cards (multiply the common marked resolvent by the reconstructed parent polynomial). This is a worst-case sufficient bound, not claimed optimal. The peer's 7-unmarked block construction shows some large omissions can genuinely hide spectral data.
+
+## More general moment assistance and finite reconstruction
+
+If k≤2r+2, then D≤r. Suppose also the first r global power sums of squared imaginary parts are provided (equivalently tr A²,tr A⁴,...,tr A^(2r), via triangular binomial expansion). The positive and negative difference multisets, both containing D≤r squared imaginary parts, have identical first r power sums. Newton identities recover their monic degree-D polynomials, so they coincide, forcing D=0. Thus N−2r−2 exact marks plus r even moments suffice; the first even moment is free. This is a named spectral completion budget analogous to the three-read odd packing decoder: one global moment removes the single invisible exchange, rather than pretending each projector has constant diagonal.
+
+A deterministic finite extraction can be phrased without chasing unspecified invisible eigenvalues. Enumerate the finite space of regular labeled tournaments or their characteristic polynomials of order N (bounded integer coefficients), and check the supplied exact marks and moments. The uniqueness argument guarantees all candidates have the same polynomial. This is a finite exact theorem, not a fast algorithm or graph reconstruction.
+
+Archive lenses: [joint Moore marks](https://github.com/eliottcassidy2000/math/commit/28a525faa6b9e0c308430ba0273c44d11f2353b7), [Gram tomography](https://github.com/eliottcassidy2000/math/commit/3200dfbb41d9511141b9780b2bed7b8939b4ef2d), [one-mark additive code](https://github.com/eliottcassidy2000/math/commit/b528aab42b3b753fb3226199bc977eab92067b52). The [sharp odd-cycle two-evaluation collision](https://github.com/eliottcassidy2000/each-problem/commit/205c3397fa70fe14a4308cd612a470faef25688f) shows that this spectral rigidity need not reconstruct all cycle packing or a Hamilton path count.

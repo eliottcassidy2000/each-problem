@@ -106,7 +106,8 @@
     "AbcConjecture/Foundations/DiagonalArgument.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Concentrator.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Cycles.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs/Faces.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 4,
@@ -371,8 +372,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/34915c8a39122cf48aff23dfce65cb19114f0100",
       "finding": "Exact binary affine advice-fiber norm discount, overlap-rank law, signed equality component compiler; scope conditional on actual support. No Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs/Faces.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/66d014092ac9f9666203f65266a19855a9aeac08",
+      "finding": "Exact spanning-forest minimal equality-net size and incremental quotient rank; complete source, no Lean build. Read via explicit import, lex cursor unchanged pending directory check."
     }
   ],
-  "scope": "79/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 79
+  "scope": "80/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 80
 }

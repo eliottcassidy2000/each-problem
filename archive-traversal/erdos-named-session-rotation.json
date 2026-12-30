@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2753,
-  "next_id": "klein:2026-07-01:S86",
+  "next_index": 2754,
+  "next_id": "klein:2026-07-01:S87",
   "completed": [
     {
       "index": 2283,
@@ -8486,6 +8486,14 @@
       "output": "tournament-metagraph/erdos-archive-0470-klein-s85-left-right-parity-kernel-soundness.md",
       "commit": "000cff1a3f1670c5a74105243ac55f7591535374",
       "proof": "General vertex-square kernel [G:H]+Hom(H,F2) and odd-subgroup soundness; PSL exact ranks 144,160, 24→8 quotient; exact cloud D*=n/q."
+    },
+    {
+      "index": 2753,
+      "id": "klein:2026-07-01:S86",
+      "source": "792c76dc788babf48a2a36fbb31bac2176bd23b9",
+      "output": "tournament-metagraph/erdos-archive-0471-klein-s86-square-product-cover-integral-homology.md",
+      "commit": "b8cb6fdbd0fbf271107185d68ed2704adcb3bdc0",
+      "proof": "Product-cover fiber-group theorem H1=Z^(a+b)⊕Schur multiplier H2(H); exact all-characteristic Betti 14,50,7; fiber-cycle filling retains H_ab; radius vs zero time-measure distinction."
     }
   ],
   "broad_additional": {

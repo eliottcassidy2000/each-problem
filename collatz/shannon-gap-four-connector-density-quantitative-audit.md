@@ -1,0 +1,27 @@
+# Fresh ratio-merger clock tower: quantitative audit
+
+Audit the peer's [gap-four nested templates](https://app.slack.com/archives/C0CR5PHT4LR/p1798659660580799) and [quantitative follow-up](https://app.slack.com/archives/C0CR5PHT4LR/p1798659688641799), extending [Lagrange's base construction](https://github.com/eliottcassidy2000/each-problem/commit/68bf932bf5c5ed02e9cc737ee80f3a1bb2d0d999). The exceptional number of shortcut lengths N<=T without a certified pair is
+    O(T^(1-delta)), delta=log(2187/1823)/log(2187)=0.023672363486...
+for this tower. In particular natural density one, not all lengths and not density among roots.
+
+## Algebraic audit
+The 11-step words 11011111000 and 11111010100 on 539 and 543 have 7 odds and every nonempty prefix multiplier >1. They land at 577 and 581. The affine extension to all positive roots with the prescribed dyadic residue is exact: add 2048t to both starts and 2187t to both outputs. The common carry is 2903. Since the slope numerator 2187 is odd, each concatenation with the 31-step base prefix admits exactly one dyadic residue. Composing gives L_j=31+11j, P_j=3^(20+7j), and C_(j+1)=2903 P_j+2048 C_j, C_0=18417798613. The two rails after L_j steps are z,3z+2 with z+1=(P_j x+C_j)/2^L_j. C_j is always a unit mod3 (multiply by 2048 each step). The final choice s≡(P_j+C_j)2^(-N+2) mod3P_j, 2P_j<s<4P_j, s≡±1 mod12 implies x≡1 mod3, x+4≡2 mod3, and the mod4 parity needed by the base exit. In particular the sign condition automatically matches the parity of r=N-L_j-2, since C_j mod3 alternates and L_j parity alternates. Both starts have the correct literal residue, not merely a formal affine solution.
+
+For r>=10L_j+100 the validity claims require only elementary bounds: P_j<=2^(2L_j), the integer s margins imply x and x+4 lie strictly between 2^(N-1) and 2^N-N with room for the affine carry (C_j/P_j is O(1), by its geometric recurrence 2048/2187); the exact multiplier of every prefix exceeds one (the final two exit steps are paid by the r odd steps). Hence all values remain above the corresponding root, the normalized carry is <=N/3+1, and the ratio first crosses at N. The terminal exceeds all pre-run vertices, which are bounded by 2^L_j(x+4), because the odd run multiplier (3/2)^r dominates this. During the paired runs the base geometric inequalities (given in Lagrange's note) exclude an earlier visit to the landing. Distinct final parents exclude synchronous earlier meetings; any asynchronous earlier intersection would force one path to visit that landing before its final time. Thus the uniform linear-in-j cutoff is valid.
+
+## Exact lift loss and improved quantitative exponent
+
+Set Z_j=2P_j, so Z_(j+1)=2187 Z_j. For ANY fixed N mod Z_j, its 2187 lifts at the next level make 2^(-N+2)(P_(j+1)+C_(j+1)) traverse all lifts of one unit class mod3P_j, because 2 generates the cyclic unit group at every 3-power modulus. Exactly 1458 such lifted s representatives lie in (2P_(j+1),4P_(j+1)) (the interval has length 1458 times the step 3P_j and no endpoint ambiguity since s is a unit). Among these at least 364 have the required mod4, as the step is odd and s mod3 is fixed. Hence irrespective of C_j and the prior failures, every surviving parent has at most 1823 failing children. Base level has at least a sixth of residues good.
+
+For lengths up to T take J=floor(log_(2187)(T/(2P_0))) for all sufficiently large T, i.e. the LARGEST common period Z_J<=T, rather than a fractional log choice. The fraction of residues missed by all tests 0,...,J is <=(1823/2187)^J. In the possibly incomplete last period the number of misses is bounded by the entire missed-residue set, not by the period itself. Thus the total missed count is <=(floor(T/Z_J)+1) Z_J (1823/2187)^J <=2T(1823/2187)^J=O(T^(1-delta)). Below 11L_J+102 discard O(log T) short lengths to enforce the uniform physical validity cutoff. This proves the exponent without an additional period error. Since delta>0.02367 the exponent is <0.97633.
+
+## More connector templates do not automatically improve uniform loss
+
+An independent exact scan of all odd residues modulo 2^K for K<=20, demanding both prefix multipliers strictly >1, equal final odd count, and gap-four physical output, finds counts
+K=11:1 (m=7), K=14:3 (m=9), K=17:5 (m=11), K=19:11 (m=12), K=20:12 (m=13); zero at every other K<=20.
+At K14 the three carries are 36751,34159,34447; at K17 they are 387815,392423,395015,373991,415751. For equal K,m, their s-lift shifts relative to first connector are d_i=((c_i-c_0)/3)*2^(-N+2) mod M, M=3^m; the listed differences are divisible by3. The acceptable t indices form the interval 2M/3<=t<4M/3, t≡tau mod4, reduced mod M, for one tau fixed by the old s class. The union of all shifted acceptable sets can be computed by splitting each into at most two wrap intervals and merging endpoints in each mod4 lane. Exact minimum over u units mod M and tau=0,1,2,3:
+- K11:364/2187, max365.
+- K14:3307/19683, max9843.
+- K17:29959/177147, max147625.
+
+These are worst-case uniform lift counts (allowing arbitrary base carry/residue). The larger one-step banks can sometimes cover much more, but their worst-case gains per log period are weaker: respectively .02367236, .01860311, .01533085. This is not a proof that an adaptive combination of differing connector lengths cannot improve the tower; it shows why simply replacing the old rung with a more numerous local connector list is insufficient. The proof uses exact named gap-four synchronization, not independent residue events.

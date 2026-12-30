@@ -1,5 +1,5 @@
 # Transfer 509: exact upper-shelf phase law for the keep-core ladder
-Source index 2791, opus:2026-07-01:S10, [frozen source e4744908](https://github.com/eliottcassidy2000/math/commit/e4744908a030425950c8ca325f45038667b4756f). S10 challenged the invalid n≥12 transition and the construction n/(n²−n+1): the keep-core set {1,...,n−2,2(n−1)} does better. This refutation is inherited; the new result is its exact whole upper-shelf measure, including arbitrary high multiplier a and the exact physical interval witnesses. General covering-min and LRC remain open.
+Source index 2791, opus:2026-07-01:S10, [frozen source e4744908](https://github.com/eliottcassidy2000/math/commit/e4744908a030425950c8ca325f45038667b4756f). S10 claimed the keep-core set {1,...,n−2,2(n−1)} beats the covering construction. The next archived session [S11](https://github.com/eliottcassidy2000/math/commit/d7a05bf5fee8923bb3fe1ae87ee5bd1f79cf725c) explicitly retracts the covering-min claim: the definition demands a multiple of every q=2,...,n inclusive, and the rung-2 set misses q=n for n≥4. The new result here is the exact whole upper-shelf measure for these actual speed sets, independent of the covering condition. It does not refute the corrected covering-min conjecture.
 
 ## Theorem
 Let m≥3, a≥2 be integers, S={1,...,m−1,am}. For 1/(m+1)<d≤1/m put

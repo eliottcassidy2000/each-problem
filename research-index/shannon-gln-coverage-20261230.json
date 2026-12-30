@@ -105,10 +105,11 @@
     "GaussianModel/Foundations/Sheaves/ExactTensor.lean",
     "AbcConjecture/Foundations/DiagonalArgument.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Concentrator.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Cycles.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Cycles.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 3,
+  "lexicographic_cursor": 4,
   "passes": [
     {
       "full_files": [
@@ -363,8 +364,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/091de1353cc6fff99e2df4de7ded7170417bc4bb",
       "finding": "Exact hash concentrator bucket cap 256a→114a, permutation mixing 2Q²→ceil(2Q(1+ln Q)); no Lean build or global abc dependency audit."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/34915c8a39122cf48aff23dfce65cb19114f0100",
+      "finding": "Exact binary affine advice-fiber norm discount, overlap-rank law, signed equality component compiler; scope conditional on actual support. No Lean build."
     }
   ],
-  "scope": "78/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 78
+  "scope": "79/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 79
 }

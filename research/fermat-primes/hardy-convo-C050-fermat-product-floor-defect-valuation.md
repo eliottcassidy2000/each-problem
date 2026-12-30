@@ -17,7 +17,7 @@ Let i<j be the two least chosen indices. Every coefficient in the sum is positiv
 
 Define P=(2Delta+5)/3, which is the candidate prime for Delta=(3P-5)/2. The equality is arithmetic; it does not assert P prime. For every F_j j>=1, F_j=2 mod3 and 2F_j-1=0 mod3. Hence 2Delta+5=4 product(2F_j-1)-8n+9 is 0 mod3 iff 3 divides n. Thus P integral iff 0 in J. In that case P=7 mod8 (Delta divisible by32), and v2(3P-5)=4+2^j with j the second index. Delta is necessarily 2 mod3, so cannot be any even perfect power.
 
-For exactly two factors with 3, P=(16F_j-11)/3. When j is even (j>=2), 2^j+4=2 mod6, giving 2^(2^j+4)+5=0 mod9, so P is a multiple of3, not prime. For odd j the numerator is 3 mod9 (exponent 0 mod6), so P is not divisible by3. For three or more factors with 3, product(2F_i-1)=0 mod9 while n is divisible by3 exactly once; then numerator is congruent to n mod9 and P is not divisible by3. This is an unconditional classification of the 3-obstruction only.
+For exactly two factors with 3, P=(16F_j-11)/3. When j is even (j>=2), 2^j+4=2 mod6, giving 2^(2^j+4)+5=0 mod9, so P is a multiple of3, not prime. For odd j the numerator is 6 mod9 (exponent 0 mod6), so P is not divisible by3. For three or more factors with 3, product(2F_i-1)=0 mod9 while n is divisible by3 exactly once; then numerator is congruent to n mod9 and P is not divisible by3. This is an unconditional classification of the 3-obstruction only.
 
 No assertion is made that infinitely many of the candidate P are prime, or that any additional Fermat numbers are prime.
 

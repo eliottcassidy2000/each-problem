@@ -1,0 +1,34 @@
+# Independent audit: sharp inverse-gain Haar tail and exponential clock-cluster span
+
+30 December 2026. Independent read of [Cauchy's suffix freeness proof](https://github.com/eliottcassidy2000/each-problem/commit/fc6bc05644c0c1fba4779d11a5cd10444e2101e5) and [Kaczynski's one-sided prefix wall proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/5a499fecd0cd26936d8f0b6843ecf57239b1973d), following [Kaczynski's original logarithmic exponent](https://github.com/eliottcassidy2000/proven-conjectures/commit/d4a8e7033e7f028eb62e3b8d206b735ece307741) and Hadamard's fixed-clock limit in Slack 1798604208.789589. Both newer proofs pass the mathematical audit below. Credit each distinct proof to its author. The new deduction here concerns the conditional distribution of which *named clocks* appear in the diffusive bank, not only the tail exponent.
+
+## Audit
+
+Write forward accelerated word w with positive exponent gaps a_i and A=Σa_i, C_w=Σ 3^(k−1−j) 2^S_j. The inverse word is legal in a single ternary cylinder y≡2^(−A) C_w mod3^k. In splitting w=p s at prefix length d, suffix length k, C_w=3^k C_p+2^A_p C_s. Therefore 2^(−A)C_w=2^(−A_s) C_s mod3^k, *not* the prefix's address. I checked the identity and actual modular reduction on 87,376 words of lengths 2..8 with each gap 1..4, at all 582,544 interior splits. This is a direct integer audit independent of the analytic estimates.
+
+At fixed k,A, the strictly increasing exponents S_1,...,S_(k−1) are recovered one at a time from C_w by subtracting the known leading term and reading the least 2-adic valuation; final gap is A−S_(k−1). Thus any interval of width B3^k allows at most floor(B)+1 candidates per cylinder. Under P(a)=3/4^a the exact probability of each length-k, cost-A word is 3^k/4^A. Dividing by g²=(3^k/2^A)² gives 3^−k, precisely its Haar cylinder mass. These identities verify the two potentially delicate changes of register.
+
+Cauchy's uniform unnormalized compactness estimate follows by summing Chernoff inequalities for S_j>αj+b with independent remaining tail local mass ≤C/√(n−j+1). Splitting at n/2 preserves the C/√n factor even for atypical exact total M. That establishes his joint suffix bound without illicit conditioning. At fixed prefix and suffix cost, the count N_k(B_d+1) is multiplied by the suffix word probability; expressed via suffix gain this is ≤C(B_d+1)g_s²/(t²√k), so B_d=K exp(ζd) and g_s≤4t exp(−ζd) give exponential decay. Bad prefix and bad suffix terms are separately exponentially bounded. His lower bound uses genuine diffusive center costs and the finite bounded-range adjustment is valid.
+
+Kaczynski's alternate argument gives a direct exact combinatorial bound: take α=27/20, prefix wall S_j≤αj+B; the uniform local mass lower bound across |A−(4/3)k|≤D√k retains at least half the conditional word mass. For removed length d, suffix partial sums bound αj+(α−1)d+B because S_d≥d. Thus C_suffix/3^k≤M0·2^((α−1)d). Prefix count ≤binom(floor(αd+B),d)≤4^(αd+B)/3^d by the binomial expansion with weight 3. Long cylinder at depth k+d costs an additional 3^−d. The product is η^d, η=2^(3α−1)/9<1, integer verification 2^61<9^20. With X_k counting words from the marked bank, E X_k X_l≤C η^(l−k) E X_k, while E X_k²≤M E X_k. This proves the stated second moment.
+
+The upper bound is also checked directly from Kaczynski's proof: minimal first-crossing words in the inverse shortcut alphabet E,O are prefix-free as *words*, not necessarily as ternary cylinders. A word with n letters, r odd steps has Bernoulli mass 3^r/4^n and cylinder mass 3^−r, equal to that word mass divided by gain². Summing over first crossings with gain>t gives at most t^−2. Hence both independent lower-bound proofs close the exact order c/t²≤π(G>t)≤1/t² for ternary Haar space. This neither proves any ordinary integer orbit divergence nor convergence.
+
+## New theorem: a tight named-clock cluster
+
+Let I_t be the diffusive clock bank from either proof, E_k={a legal word from the selected bank at clock k}, and Z=Σ_{k∈I_t}1_{E_k}. Put D=0 if Z≤1, otherwise D=max{k:E_k}−min{k:E_k}. There are constants c,C,η∈(0,1) (with C not necessarily <1) independent of t sufficiently large such that:
+
+    π(Z>0) >= c/t²,
+    π(D>=d) <= C η^d/t²,  d>=1,
+    E[binom(Z,r)] <= C t^−2 (η/(1−η))^(r−1), r>=2,
+    E Z <= C t^−2.
+
+For the third inequality use a possibly enlarged uniform C. The proof is purely from the pair-overlap lemma; it needs no independent sample assumption. In the prefix-wall construction E_k⊆{X_k>0}, and π(E_k∩E_l)≤E[X_k X_l]≤Cη^(l−k)/(t²√k) by the exact cost upper local-mass bound. The Cauchy construction has the identical pair bound with an exponential factor. Since Σ_{k∈I_t}k^−1/2=O(1), union over differences ≥d proves the second inequality. For r≥2 a specified r-subset with endpoints k,k+d is contained in E_k∩E_(k+d), with at most binom(d−1,r−2) possible interiors. Summing d≥r−1 yields the exact geometric identity
+
+    Σ_{d>=r−1} binom(d−1,r−2)η^d = (η/(1−η))^(r−1).
+
+This proves the factorial-moment bound. Dividing by π(Z>0) gives a uniform exponential tail for conditional clock span, and summing factorial moments at any sufficiently small s>0 yields sup_t E[(1+s)^Z | Z>0]<∞. The same span and positive-Z probabilities are O(η^d) conditional on G>t, since the proved global tail lower bound dominates the denominator. This last statement does not say the bank contains every winning word. The bank must be of diffusive width globally, but *on a successful ternary root the marked successful clocks cluster within O(1) in probability*, with explicit uniform exponential decay. In particular observation of a successful clock does not certify success at all nearby clocks or at any distant clock.
+
+This suggests a possible extremal-index or renewal-limit approach: normalize by t², locate the first marked successful clock, then retain a finite window around it; omitted distant successful marks have uniformly small total mass. The remaining hard step for a tail constant is the local root-cylinder overlap law, and controlling winning words outside the selected bank. Existing ancestry/height results still do not establish a natural-density or all-positive-integer transfer.
+
+Three historical lenses: [curried address freeness](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/curried_ternary_addresses_euler_zeckendorf_collatz_20261209.md), [first-crossing ladder collision](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/research/collatz-first-crossing-fibers-ladder-collision.md), [first-return renewal isolation](https://github.com/eliottcassidy2000/math/blob/ea527990b8322a229b4172e00a4cfc023ce7ab9f/01-canon/theorems/THM-1770-the-localisation-lemma-as-first-return-renewal-and-the-pair-only-closure.md).

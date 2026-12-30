@@ -105,3 +105,56 @@ When the complete criterion passes, all primitive α work: interpolate λP to de
 The archive's [PSL2(7) cohomology certificate](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/agents/broadcast/MSG-1550-from-opus-2026-07-01-opus-2026-07-01-s30-built-the.md) separates local cycle checks from a surviving global class; here the multiplicative H is the surviving cycle after all seven triangular reads. The [local-coefficient holonomy replay](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/session62_agent_theme_bridges_20261025/holonomy/check_holonomy.py) retains the named transport rather than its aggregate. The [folded odd-cycle XOR packing](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/chan-pak-folded-odd-cycle-xor-packing-and-mod-sixteen.md) distinguishes paired overlaps; the determinant similarly uses reversal-paired cycles, not just their lengths. Littlewood's [abstract Helly obstruction versus shared arithmetic realization](https://github.com/eliottcassidy2000/proven-conjectures/commit/f89493308e484083a2aaf1ce64355b80384251a8) is a helpful parallel: here the seven-cycle Galois orbit is the concrete origin restricting all possible supports. Parmenides's [quartic directed-zero gate](https://github.com/eliottcassidy2000/each-problem/commit/70d0d6094060a5e94f906104fec882065510d64f) is a distinct sufficient point-conversion result, whereas the present classification concerns universal singularity of the tangent matrix.
 
 This provides a complete recognition test for the universal full-span **degree-seven** tangent gate, not for arbitrary degree-seven point conversion, arbitrary cubic solubility, or the inverse-Laver height conjecture.
+
+## 7. Independent parallel work and a new actual trace-cubic witness census
+
+During publication [Lagrange independently obtained the same full zero-pattern theorem](https://github.com/eliottcassidy2000/each-problem/commit/994a87e473b8cf1019f093122f0a34a6a759f28f), and [Nemenyi independently identified the reciprocal-support holonomy](https://github.com/eliottcassidy2000/each-problem/commit/dbfb89277befa369c49e1a9e4b86752970d3ffa1). The above explicit square evaluation minors (determinants 30,214) and alternate five-cycle proof are independent replays. [Gauss's smooth one-way trace example](https://github.com/eliottcassidy2000/each-problem/commit/c43e3e5a4af95a371e2cd6d9170a614ad1c78927) asks for another carrier when no primitive parameter works; Ramanujan also found the p=29 two-period point independently. Here is a further exact family test, not restricted to that field or that generator.
+
+For a prime p≡1 mod14 take a primitive root g, H=<g^7>, η_j=Σ_(a∈g^j H) ζ_p^a. They lie in the cyclic degree-seven subfield E. Let σ send η_j to η_(j+1). For every generator σ^s and difference z=η_0−η_k, 1≤k≤3 (negative k gives a signed conjugate) there is a finite exact criterion for the cubic F_s(z)=Tr_E/Q(z²σ^s z).
+
+Let a(t)=1_(t∈H)−1_(t∈g^kH) on Z/p, c=a*a the cyclic convolution, and D_j=Σ_(t∈g^jH)c(−t). The group-ring representative of z²σ^s z has total coefficient zero and constant coefficient D_s−D_(s+k). For an H-invariant coefficient vector b, the trace is (p b(0)−Σ_t b(t))/|H|, by summing all cyclotomic automorphisms and dividing by |H|. Consequently
+
+    F_s(η_0−η_k)=p(D_s−D_(s+k))/|H|.
+
+This is an equivalence, with no real-number approximation. z≠0 because a nontrivial signed proper-coset difference is not a multiple of the cyclotomic polynomial 1+T+...+T^(p−1). For p=29, s=1,k=2, the six relevant traces in the cubic expansion are (13,−16,13,13,−16,13), giving 13+16−26+26−16−13=0. The actual witness z has minimal polynomial
+
+    Z^7−29Z^5+232Z^3+29Z²−435Z+29.
+
+For reproducibility the power traces of z through degree seven are (0,58,0,754,−145,11020,−6090); Newton identities give that monic polynomial. z is nonrational (its degree-one trace is zero and it is nonzero), so prime degree gives minimality.
+
+All 28 eligible primes below 1,000, and all 18 (s,k) choices per prime, yield this exact census. 20 fields have some such witness, seven have a witness for the least primitive root g's generator s=1, and eight have none of these witnesses for any generator. None of the 28 fields has witnesses of this shape for all six generators. There are 29 successful pairs total. It is not legitimate to generalize the p=29 sparse construction to every cyclic septic or every σ.
+
+| p | least primitive root g | successful (s,k) |
+|---:|---:|---|
+| 29 | 2 | 6,1; 1,2; 2,2; 2,3 |
+| 43 | 3 | 2,1; 5,3 |
+| 71 | 7 | 3,2; 4,3 |
+| 113 | 3 | 2,1; 6,3 |
+| 127 | 3 | none |
+| 197 | 2 | 1,2 |
+| 211 | 2 | none |
+| 239 | 7 | 3,2 |
+| 281 | 3 | 5,2; 6,3 |
+| 337 | 10 | none |
+| 379 | 2 | 4,1; 5,2 |
+| 421 | 2 | 1,2; 2,2 |
+| 449 | 3 | 6,2 |
+| 463 | 3 | none |
+| 491 | 2 | none |
+| 547 | 2 | 4,1 |
+| 617 | 3 | 3,1 |
+| 631 | 3 | none |
+| 659 | 2 | 1,3 |
+| 673 | 5 | 6,2 |
+| 701 | 2 | 1,2 |
+| 743 | 5 | none |
+| 757 | 2 | 4,2 |
+| 827 | 2 | 2,3 |
+| 883 | 2 | 1,3 |
+| 911 | 17 | 1,2 |
+| 953 | 3 | 6,2 |
+| 967 | 5 | none |
+
+Reproduce by enumerating primes p=29,43,57,...<1000, selecting the least primitive root by testing g^((p−1)/q)≠1 for each prime q|p−1, filling the seven cosets by successive powers of g, and computing the above integer convolution for k=1,2,3 and s=1,...,6. This examines precisely 504 choices. Here the cyclotomic residue bank transfers directly from the archived seven-site marked-convolution theme, not from the scalar determinant. Failure says nothing about a general rational point of the trace cubic.
+
+The previously reviewed quartic conversion and the new adaptive low-span primitive-generator choices remain separate positive descent routes; the counterexample is to the native full-span axial tangent gate only.

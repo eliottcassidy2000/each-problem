@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2794,
-  "next_id": "opus:2026-07-01:S13",
+  "next_index": 2795,
+  "next_id": "opus:2026-07-01:S14",
   "completed": [
     {
       "index": 2283,
@@ -8890,6 +8890,19 @@
       "proof": "Exact combined Boolean moment bound and sharp full pairwise independent sector moment envelope",
       "support": [
         "7aa86d85a019c1b5744e217af7c38e608234b470",
+        "fd574f0227e14942fb98b3ea3bf4b035bd0da609"
+      ]
+    },
+    {
+      "index": 2794,
+      "id": "opus:2026-07-01:S13",
+      "source": "a45e199f6169affa6568564ccd39f8440ef26cfd",
+      "output": "lonely-runner/erdos-named-02794-s13-punctured-root-christoffel-exact-defect.md",
+      "commit": "e6dc94f2833c72b8e149cff34c6b518af16e9db2",
+      "proof": "Exact punctured-root kernel/Gram low-rank decoder, same-gap unbounded kernel separation and standard harmonic signs",
+      "support": [
+        "7aa86d85a019c1b5744e217af7c38e608234b470",
+        "6f45613c38976837b0177edb457e7579e2e0d583",
         "fd574f0227e14942fb98b3ea3bf4b035bd0da609"
       ]
     }

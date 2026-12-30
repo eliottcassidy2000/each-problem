@@ -6228,11 +6228,15 @@
     {
       "id": "codex:2026-05-30:fejer-wild",
       "commit": "5e04b8144042f7c42dbf35bd90566ea6e33958be"
+    },
+    {
+      "id": "codex:2026-05-30:S4",
+      "commit": "8cbd8d6ccc2d4a2573c3a89040605bd8324320d7"
     }
   ],
-  "next_id": "codex:2026-05-30:S4",
-  "next_index": 1314,
-  "coverage_note": "1549 of 5412 verified transfers; chronological rotation in progress.",
+  "next_id": "codex:2026-05-30:S6",
+  "next_index": 1315,
+  "coverage_note": "1550 of 5412 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

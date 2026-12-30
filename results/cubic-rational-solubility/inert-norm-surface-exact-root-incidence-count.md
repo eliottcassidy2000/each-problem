@@ -4,7 +4,7 @@ Continuation of [the minimal-polynomial count](https://github.com/eliottcassidy2
 
     (a−t²)r+t s = −t³−ac.
 
-For each t this is a genuine affine line (t=0 uses a!=0). Any pair of distinct roots t,v yields a unique intersection unless their two normals are proportional. Their determinant is (v−t)(a+tv). Thus exceptional unordered pairs are exactly tv=−a. In the exceptional case, a direct substitution determines whether their lines coincide: for t,v≠0 the proportionality factor v/t gives consistency iff t+v=c. Therefore let B be the number of distinct unordered pairs {t,v} with tv=−a and B0 those also satisfying t+v=c. The sum of pair intersections is binom(q,2)−B+qB0.
+For each t this is a genuine affine line (t=0 uses a!=0). Any pair of distinct roots t,v yields a unique intersection unless their two normals are proportional. Their determinant is (v−t)(a+tv). Thus exceptional unordered pairs are exactly tv=−a. In the exceptional case, a direct substitution determines whether their lines coincide: for t,v≠0 the proportionality factor v/t gives consistency iff t+v=−c. Therefore let B be the number of distinct unordered pairs {t,v} with tv=−a and B0 those also satisfying t+v=c. The sum of pair intersections is binom(q,2)−B+qB0.
 
 A triple of distinct roots corresponds exactly to the scalar relation t v w+a(t+v+w+c)=0 (Vieta with constant +a(r+c)), with one unique monic polynomial. Denote by T the number of such unordered triples. No polynomial has four distinct roots, so exact inclusion-exclusion gives
 

@@ -108,10 +108,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Cycles.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs/Faces.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/AllInstances.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Bins.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 6,
+  "lexicographic_cursor": 8,
   "passes": [
     {
       "full_files": [
@@ -387,8 +389,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/5e4ab73f141f4149b7176608e9cfab8f69168be5",
       "finding": "Geometric successive admissible shrink resource ledger with exact ceiling loss; no global guard or Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/AllInstances.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Bins.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/ba551172827518662586fb8fb857cf908ae8902f",
+      "finding": "Exact scalar activity guard 64→56 (sharp under independent hypotheses), width compression cost and ideal log-log crossover. Complete pinned files, no Lean build."
     }
   ],
-  "scope": "81/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 81
+  "scope": "83/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 83
 }

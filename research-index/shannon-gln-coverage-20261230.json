@@ -110,10 +110,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Defs/Faces.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/AllInstances.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Bins.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Bins.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Sizes.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 8,
+  "lexicographic_cursor": 9,
   "passes": [
     {
       "full_files": [
@@ -397,8 +398,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/ba551172827518662586fb8fb857cf908ae8902f",
       "finding": "Exact scalar activity guard 64→56 (sharp under independent hypotheses), width compression cost and ideal log-log crossover. Complete pinned files, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Sizes.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/712f8221c7cc079342bd0505b21baf4b5ee600e3",
+      "finding": "Explicit logarithmic threshold for exists_x, four-bit smaller width exponent and sharp common book guard reduced by 4E; complete source, no Lean build."
     }
   ],
-  "scope": "83/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 83
+  "scope": "84/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 84
 }

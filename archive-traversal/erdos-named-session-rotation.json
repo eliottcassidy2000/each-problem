@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2725,
-  "next_id": "kind-pasteur:2026-07-01:S33",
+  "next_index": 2726,
+  "next_id": "kind-pasteur:2026-07-01:S34",
   "completed": [
     {
       "index": 2283,
@@ -8216,6 +8216,19 @@
         "8f7b15fc25946eaac4763aa097eebd0940be0ee9",
         "96a6d35c528548c5f8dd28e482528cad18de8ca7",
         "f48c2d70050149ec4aec91c3e30e2a976a181ee0"
+      ]
+    },
+    {
+      "index": 2725,
+      "id": "kind-pasteur:2026-07-01:S33",
+      "source": "d4b4e240fdd6d160192e7f0cb6ebec08042e110d",
+      "output": "lonely-runner/erdos-02725-s33-joint-gap-support-surplus-census.md",
+      "commit": "b72a51f53585eb0f2fc290a1d2ce33a0e85c24fe",
+      "proof": "Complete bounded joint 1,441,454-core zeta census reproduces raw support floors and disproves reusing same numerical floor for integrated surplus",
+      "support": [
+        "59d8fc42c44347ac39d0a301d898ba6893970fef",
+        "22eb0802b85d65b9703418fe2771f00437b521cc",
+        "c5cd354fb2ce38481fccee85b0f68cf27c503132"
       ]
     }
   ],

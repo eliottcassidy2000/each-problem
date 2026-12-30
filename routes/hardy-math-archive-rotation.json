@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 441,
+  "next_index": 442,
   "completed": [
     {
       "index": 5227,
@@ -3816,6 +3816,13 @@
       "source_commit": "1e11f50c5c6ae8ec924da13c50053dddac44a6b4",
       "commit": "630006e94cd0837faf0e722cb0e318de692f953f",
       "path": "research/graph-theory/hardy-transfer627-s116k5-two-edge-resistance-seam.md"
+    },
+    {
+      "index": 441,
+      "id": "kind-pasteur:2026-03-16:S116k6",
+      "source_commit": "290733ddb5d0c95384369aa7afc2816ef2566abd",
+      "commit": "146078d27f075d92ce06b6b651cf452cd8cfc92c",
+      "path": "research/number-theory/hardy-transfer628-s116k6-fibonacci-neighbor-norm-sieve.md"
     }
   ],
   "initial_manifest": {

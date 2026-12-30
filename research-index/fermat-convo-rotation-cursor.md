@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **36/115**. Next **C100**. Continue C100…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **37/115**. Next **C101**. Continue C101…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -75,3 +75,5 @@
 |C098|[Closed twin-switch capacity, seven-face census, blue coordinate bijection, Gaussian local peak family](https://github.com/eliottcassidy2000/each-problem/commit/76b940ab31c27ddcd03f01d3dae703296cedc7f8) (correction: C097 end offset 977542, earlier read included first 4626 units of C098).|
 
 |C099|[Exact erasure-coherent cycle banks, SO input code and atom factorization polynomial](https://github.com/eliottcassidy2000/each-problem/commit/ca0215dc3ffc3b59843f55465e3bc3f3539cb78e) (range [989528,1001488); source and actual new linked paper §§1,5 read).|
+
+|C100|[Root Cartan gluing, exact 8/6 contraction boundary](https://github.com/eliottcassidy2000/each-problem/commit/a8f78c38909f50df7d444b4ab5ef5d30084b514b) ([3600-check replay](https://github.com/eliottcassidy2000/each-problem/commit/30658c044eb641723f56c61a2dba5e170a0e46a0), range [1001488,1013465)).|

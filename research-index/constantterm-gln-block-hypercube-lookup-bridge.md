@@ -1,0 +1,15 @@
+# A block-hypercube bridge for the GLn sorting fan restriction
+
+This extends the near-log hypercube suggestion for Narrow–Pack–Sort, under the same source interfaces and with the deterministic row trace. No compiled patch is asserted.
+
+Let the sorter have H=h+beta address bits, beta=log2(4V)=O(log h) for V=h^B; replacing 4V by 2V merely changes beta by a constant. The source's fan parameter n is at most h. Cut each address into its high h−n node bits and a low block with L=n+beta bits. Run a copy of the same deterministic near-log hypercubic sorter independently in every low block. [Leighton–Plaxton's primary theorem](https://www.cs.utexas.edu/ftp/techreports/tr94-18.pdf#page=37) supplies depth L^(1+o(1)) with shuffle wiring between adjacent-pair layers. Carry bit permutations as coordinate relabelings and restore the final within-block bit permutation. Restoring a swap of two address coordinates needs three parallel conditional bit flips, by the standard XOR-swap identity; hence restoring any coordinate permutation costs O(L) layers. Reverse the low block on alternating blocks, as required by the ordinary Batcher recursion; this is at most L conditional bit flips, all conditioned on a single upper bit.
+
+The controls in these replicated low-block networks ignore the high bits: they depend on at most the low n node bits plus the short slot index. In the [source's IsPar.lookup and IsPar.table](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean), the first dependence is an admissible fixed fan-n table input; the polynomially many slot/stage cases can be indexed as short data (or split into polynomially many fixed-slot tests and selected). The corrective swaps and Batcher tail do not need arbitrary tables on any upper bits: they depend on literal bits. Every data movement is on a single hypercube bit coordinate, just as in RoutingMachine.view_eq. Use the same fixed sorter for both bags so any final shared indexing convention preserves equality.
+
+After low-block sorting, keep only the upper Batcher merge stages. They cost sum_{j=L+1}^H j <= H(h−n) layers. Total depth is therefore
+    L^(1+o(1)) + O(H(h−n) + H).
+The [coordinate-tag word bound](https://github.com/eliottcassidy2000/each-problem/commit/2982af197b10c57288fe67a0d7c090989a58f235) is O_C(h log h), so the resulting width is
+    O_C(V h^(2+o(1)) + V h²(h−n) log h).
+In particular the same eventual integer exponent B+3 as at n=h holds in any sector h−n=O(h^(1−delta)) for fixed delta>0; more generally it holds whenever (h−n)log h=o(h). With the original divided tariff this is 69C+4 for C>=1 in those sectors, and the revised [55 tariff](https://github.com/eliottcassidy2000/each-problem/commit/6a829aaafe7f2e9269a8eea2fcb234e5e6dc65e5) would give 55C+4 under its revised interfaces.
+
+The end product is still a deterministic sorter: there is exactly one sequence of rows for each original witness, with no new multiplicity. This is not a uniform B+3 theorem when n can stay fixed or far below h, nor a new proof of the global claims.

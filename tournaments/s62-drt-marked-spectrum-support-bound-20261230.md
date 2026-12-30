@@ -25,3 +25,30 @@ At the first DRT order N=7, six omissions really can fail. An explicit skew conn
 (Each row has exactly three arcs.) Direct multiplication gives S_B² e_0=1−7e_0, so its marked spectral measure is exactly the DRT measure: e_0−1/7·1 lies in the squared-frequency-seven eigenspace. Yet S_B² is not J−7I (for example its (1,5) entry is 5 rather than 1). A normalized exhaustive row-budget enumeration of 132 regular seven-site boards with vertex 0's outneighbors fixed to {1,2,3} gave 24 boards with this DRT marked column, exactly 12 of them non-DRT. This is a finite example, not needed for the all-order rigidity proof.
 
 The open five-omitted singleton problem must therefore avoid the single-frequency parent sector as well as the simple-spectrum and full-invisible sectors. No uniform bound on the two-slot squared-frequency sum is asserted in the remaining competing multi-frequency case.
+
+## Five-omitted partially invisible exchange: a Pell-type first arithmetic rung
+
+A second consequence of the physical omitted block: if two distinct-spectrum parents with five omitted sites have at least one completely unobserved nonzero frequency EACH (i.e. its spectral projector is zero at every mark), then necessarily N≥1013.
+
+First, the two residual pair registers cannot share a slot: canceling a common slot would leave at most one exchange and the known tr(S²) forces equality. Hence they each have exactly two residual pairs, disjoint as multisets. Removing the greatest common factor of their integral skew characteristic polynomials gives monic integral residual quartics x⁴+a x²+d, x⁴+a x²+d', with the same a. Any completely unobserved frequency is supported on the five omitted vertices and its full Galois orbit also occurs in that induced skew matrix. If its squared frequency is not rational, it occupies both residual slots and the whole four-dimensional hidden space; the previously proved [full-hidden guard](https://github.com/eliottcassidy2000/each-problem/commit/0b400a12f8371e03a25ab800157c4712bf4b9b46) already excludes this. Thus each parent's completely unobserved squared frequency must be a positive integer.
+
+Any five-site skew matrix has characteristic polynomial x(x⁴+10x²+e), where e is the sum of five odd Pfaffian squares (each Pfaffian magnitude 1 or 3). Since its two squared frequencies sum to 10, e≤25, and e≡5 mod8. Thus e∈{5,13,21}; the only integer squared frequencies are 3,7, precisely in the e=21 case. The two competing residual registers cannot both contain 3, nor both 7. Consequently they must be {3,a−3} and {7,a−7} with a>7.
+
+There is a useful general integral refinement of Euler's octal coefficient tests. For any regular tournament S, row degrees imply that the two signed rows of distinct sites differ at an odd number of other sites: after omitting the two own sites, their row sums differ by ±2. Therefore off-diagonal S² entries are congruent to −N mod4, while diagonal entries equal 1−N. In other words S²≡I−NJ mod4. On the integral sum-zero lattice (S²−I)/4 is an integral endomorphism. Every squared frequency t² has (t²+1)/4 an algebraic integer, so integral frequency sums of two slots obey a≡2 mod4.
+
+By the regular odd Pfaffian cofactor identity the residual product ratio
+    7(a−7)/(3(a−3))
+is a rational square. The first a>10 satisfying a≡2 mod4 and this square test is a=2530, where the reduced ratio is 841/361=(29/19)². The earlier a=10 simply exchanges the same {3,7} bank. Exact tiny replay:
+```python
+from math import gcd,isqrt
+def square(n): return isqrt(n)**2==n
+hits=[]
+for a in range(10,2531,4):
+    r,s=7*(a-7),3*(a-3)
+    g=gcd(r,s)
+    if square(r//g) and square(s//g): hits.append((a,r//g,s//g))
+assert hits==[(10,1,1),(2530,841,361)]
+```
+This is a finite first-rung check of a Diophantine necessary condition, not a proof of any realizability at 2530. Finally a is at most the total omitted weighted squared-frequency trace, because each removed slot has missing weight at least one. For five omitted vertices this total is 5(N−1)/2, by the constant diagonal of −S² and conjugate symmetry. Thus 2530≤5(N−1)/2 gives N≥1013.
+
+In particular below order 1013, any hypothetical five-omitted collision must have at least one parent with *no completely invisible frequency at all*, even if some eigenvectors inside visible eigenspaces are invisible. This does not bound a in the wholly or partly visible repeated-mode sector and leaves the unrestricted threshold open.

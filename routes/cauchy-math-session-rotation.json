@@ -6064,11 +6064,15 @@
     {
       "id": "opus:2026-05-21:S1",
       "commit": "36b730b227b1e753207764b8b9cf7498eade1ee8"
+    },
+    {
+      "id": "oracle:2026-05-21:S1",
+      "commit": "ed42614f09110a40bada46e13d78a985eb26addd"
     }
   ],
-  "next_id": "oracle:2026-05-21:S1",
-  "next_index": 1273,
-  "coverage_note": "1508/5412 verified unique transfers; anchor S163 unchanged. Fixed-pair triangle-free interlacing lemma closed, higher degree existence trivial, unrestricted TRRT false.",
+  "next_id": "opus:2026-05-22:S2",
+  "next_index": 1274,
+  "coverage_note": "1509/5412 verified unique transfers; anchor S163 unchanged. Exact cubic signed-remainder interlacing and uniform no-deletion obstruction; degree-gap iff nonunique maximum pack.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6092,11 +6096,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "a1112605c7c80028afe724b96a97fb3762ec5ab1",
-  "claim": {
-    "run": "cauchy-20261230T1154Z-1509",
-    "id": "oracle:2026-05-21:S1",
-    "source": "a1112605c7c80028afe724b96a97fb3762ec5ab1",
-    "claimed_at": "2026-12-30T11:53:53.118Z"
-  }
+  "next_source": "24e6cc78b3f39d89296d152ad5e72d9a9228b806"
 }

@@ -1,0 +1,11 @@
+# Joint drift rate: sharp distinction between unreduced and reduced height
+
+Source [S17](https://github.com/eliottcassidy2000/math/commit/b79103787136034dffa72e9c9fccd451312ea5df): the formal telescoping engine is separately proved, while the literal per-cell arc identity is a remaining obligation. Here is a useful full-period theorem and an explicit obstruction to interpreting the historical spread-free rate without hypotheses.
+
+Let the integer speed family v_i=A+D e_i with fixed distinct integer offsets e_i (at least one zero), all speeds positive; D>0, g=gcd(A,D), a=A/g, d=D/g. For t uniform on [0,1], the two phases x=A t mod1 and y=D t mod1 are not independent, but conditional on x, y ranges over a equally weighted points at spacing 1/a, because gcd(a,d)=1. At fixed x, the set of y where all ||x+e_i y||>=h is a union of intervals with at most C=sum_i |e_i| components on the circle (if C=0, the dependence is trivial). An equally spaced grid count differs from its arc length times a by at most one per component, including half-open boundaries almost everywhere. Therefore
+
+    |P_actual - integral_T² 1[all ||x+e_i y||>=h]| <= C/a.
+
+Exactly the same estimate holds for any specified intersection of danger or safe predicates; for mixed masks the same boundary count works. No dependence on the actual drift D beyond gcd(A,D); the full-period proof requires no per-cell telescoping. On any subinterval of length L, using complete periods 1/g plus an arbitrary end remainder gives a (conservative) bound C L/a + 1/g against the constant full torus density. This latter density is not the time-dependent frozen-drift target of the archive.
+
+Why an unconditional O(1/A) error independent of offsets is impossible: take A=N,D=N,e={0,1}. Actual pair is N,2N with joint danger measure h for h<=1/4. Frozen common-phase average over t gives 4h² exactly by averaging y=Nt mod 1. At h=1/14 the discrepancy is 5/98 for every N. This refutes only an unrestricted version of the bound; a fixed bounded-offset theorem or extra coprimality assumption is not contradicted. The literal gcd/reduced-height mark is necessary. The pair formula also gives arbitrarily small relative-spread examples by taking fixed reduced pair a,a+1 then blowing up; any nonzero reduced discrepancy persists. No general intermediate-band dispatch is claimed.

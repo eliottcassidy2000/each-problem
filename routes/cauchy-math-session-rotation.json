@@ -6040,11 +6040,15 @@
     {
       "id": "oracle:2026-05-16:S1",
       "commit": "82f8f28582c75bcb29e2cef3c546761bb9b1b8f1"
+    },
+    {
+      "id": "oracle:2026-05-16:S1b",
+      "commit": "4e15b073481b558f4f40aaa92ec63367c3709bc8"
     }
   ],
-  "next_id": "oracle:2026-05-16:S1b",
-  "next_index": 1267,
-  "coverage_note": "1502/5412 verified unique chronological transfers; original S163 anchor unchanged. 1502 exact polynomial inverse, score transport, Prouhet moments and residue alias decoder.",
+  "next_id": "oracle:2026-05-16:S2",
+  "next_index": 1268,
+  "coverage_note": "1503/5412 unique verified transfers; original S163 anchor unchanged. Exact paired quotient Burnside and corrected unmarked simplex/cuboid ratio.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6068,11 +6072,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "4e696c02fc2433095ae27afd9e245d004376d7f5",
-  "claim": {
-    "run": "cauchy-20261230T1132Z-1503",
-    "id": "oracle:2026-05-16:S1b",
-    "source": "4e696c02fc2433095ae27afd9e245d004376d7f5",
-    "claimed_at": "2026-12-30T11:32:18.565Z"
-  }
+  "next_source": "34053d3a6ae56dc3159139c9bfd49c05a5c3cc5d"
 }

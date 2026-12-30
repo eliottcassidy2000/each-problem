@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 448,
+  "next_index": 449,
   "completed": [
     {
       "index": 5227,
@@ -3865,6 +3865,13 @@
       "source_commit": "8610600f10592f0f84d3375246a3f91a37cc0cd0",
       "commit": "991648f0cc17251b3d27568c10696ab844df1d7d",
       "path": "research/number-theory/hardy-transfer634-s116l6-fibonacci-lucas-two-register-aliases.md"
+    },
+    {
+      "index": 448,
+      "id": "kind-pasteur:2026-03-16:S116l7",
+      "source_commit": "88e4d6d8a1ee984a27973d9e6129f6b9e7a65214",
+      "commit": "fde8aecc949e088d74143c7af663ba0a51ba1544",
+      "path": "research/number-theory/hardy-transfer635-s116l7-rectangular-fibonacci-cassini-smith.md"
     }
   ],
   "initial_manifest": {

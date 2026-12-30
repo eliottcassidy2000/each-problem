@@ -1,0 +1,17 @@
+# A single shifted minor repairs the Lucas trace, and every universal linear repair is known
+
+Let A=[[1,1],[1,0]], let P(m) be its order modulo m, and index its physical clock by n mod P(m). Use the [two-register alias and trace-kernel analysis](https://github.com/eliottcassidy2000/each-problem/commit/991648f0cc17251b3d27568c10696ab844df1d7d). The named minor
+```
+  det(A^n e_1,e_2) = F_(n+1)
+```
+repairs the single Lucas trace L_n without division, at every modulus. In fact the pair L_n and W_n=u F_n+v F_(n−1), for fixed integers u,v, identifies the physical clock at **every** modulus if and only if |v−2u|=1.
+
+**Sufficiency.** From A^n=F_n A+F_(n−1)I the coefficient matrix of (L_n,W_n) on (F_n,F_(n−1)) is [[1,2],[u,v]]. A unit determinant over Z recovers both coordinates over every ring. For the displayed minor, F_n=2F_(n+1)−L_n and F_(n−1)=L_n−F_(n+1).
+
+**Necessity on the actual orbit.** If p divides v−2u, then W_n=u L_n mod p. Powers A² and A^(-2) are distinct mod p for every prime: otherwise A^4=I, but the bottom-right entry of A^4−I is 1. They have equal trace, since det(A²)=1 and in dimension two the trace of an inverse equals trace divided by determinant. Thus every prime divisor of v−2u is an actual clock collision modulus, not just a singularity in the read on arbitrary matrices. For fixed p, conversely coprimality with the determinant gives injectivity immediately. In particular a linear repair works for all odd moduli iff its nonzero determinant is a signed power of two, and for all dyadic moduli iff it is odd.
+
+For a Fibonacci shift, F_(n+j)=F_(j+1)F_n+F_j F_(n−1), for any integer j, so this determinant is −L_j. Since |L_j|=1 exactly at j=±1, the one-step shifts are the only universal Fibonacci repairs of L_n. The failure at a prime divisor of L_j again has the explicit A²/A^(-2) witness. For two Fibonacci shifts, shift the clock to the first and put d equal to the difference. The determinant on two ordinary Fibonacci state coordinates is F_d up to sign. If p divides F_d the two reads collapse to a scalar F_n after shifting; A and A^(-1) have equal F-coordinate (F_1=F_(-1)=1) but are distinct mod every prime, since A²−I has an off-diagonal entry 1. Thus two shifted Fibonacci reads are universal exactly when |d| is 1 or 2.
+
+Finally, a scalar built solely from shifted Lucas traces cannot repair the genuine mod-five loss. All integer shifts are linear combinations of L_n,L_(n+1) by the reversible recurrence, and those already have the shorter trace period in the stated 5-adic sector. The successful minor is a matrix-coordinate read, not recombination of that trace sequence. These statements concern only the modular Fibonacci clock.
+
+Archive lenses: [last-lift scalar reads](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/project11_rank_cover_scalar_reads_adaptive_fixed.md) separates a full-state read from a restricted carrier; [shifted Mersenne uniqueness](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/kaczynski-shifted-mersenne-saturated-plane-full-uniqueness.md) tests separation by an actual sector witness; [golden-lattice carries](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/collatz_golden_carriers_20261004.md) preserves literal coefficient coordinates under transport. Here the orbit witnesses provide the necessity rather than inferring it from an abstract determinant.

@@ -28,3 +28,31 @@ These follow by direct character expansion of 28 triple monomials (or the incide
 Thus NO Singer-equivariant linear Pfaffian on this particular standard six-character module can equal the universal Fano cubic, even over an algebraic closure. This does not exclude a different Singer module (possibly repeated or trivial characters), a non-equivariant Pfaffian representation, a representation of a special weighted hyperplane slice rather than the parent, or rational lines by other means.
 
 Three convergent ideas: the [rank-six Fano coefficient bank](https://github.com/eliottcassidy2000/each-problem/commit/9b985f9bb2bdbee57e9307d473843848dc0464ac), [literal symmetric determinant deletion](https://github.com/eliottcassidy2000/each-problem/commit/ec850c6c697e2a7d7014e18f192771904e7acd7b), and the [Paley cyclic Fourier spectrum](https://github.com/eliottcassidy2000/each-problem/commit/047b0d59c6fa52c9c9f6c6733636e7e262fbdcd2). The obstruction reads full monomial support rather than pointwise spectral magnitudes.
+
+## All ordinary six-dimensional Singer representations are excluded
+
+In fact the standard module is forced by monomial support. For any six character weights in Z/7, the nonzero coefficient of X_0³ demands a perfect matching whose three weight sums are zero. Thus the multiset consists of three opposite pairs, allowing zero pairs: only C(4+3−1,3)=20 possibilities. If equivariance is formulated with an extra common character on the skew form, shift all character weights by its half mod7 to absorb it.
+
+For each multiset, compute the 15 matching monomial weight triples. All twelve triples in the Fourier support of G must be present. The only surviving multiset is {±1,±2,±3}. This tiny integer replay proves the reduction:
+```python
+from itertools import combinations_with_replacement
+def match(v):
+    if not v:
+        yield ()
+        return
+    for j in range(1,len(v)):
+        for tail in match(v[1:j]+v[j+1:]):
+            yield ((v[0],v[j]),)+tail
+M=list(match(tuple(range(6))))
+S={(i,j,k) for i in range(7) for j in range(i,7) for k in range(j,7)
+   if (i+j+k)%7==0}
+assert len(S)==12
+survivors=[]
+for abc in combinations_with_replacement(range(4),3):
+    w=[b for a in abc for b in (a,-a%7)]
+    support={tuple(sorted((w[i]+w[j])%7 for i,j in m)) for m in M}
+    if S<=support:
+        survivors.append(abc)
+assert survivors==[(1,2,3)]
+```
+The preceding coefficient obstruction therefore excludes all six-dimensional linear Singer-equivariant Pfaffian representations of the seven-coordinate parent, even with repeated weights and over an algebraic closure. It does not exclude a representation without equivariance, or of a single weighted slice where the Singer action is not available.

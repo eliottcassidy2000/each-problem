@@ -111,10 +111,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/AllInstances.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Bins.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Sizes.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/Sizes.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/TwoExpansions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/VanishingTerms.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 9,
+  "lexicographic_cursor": 11,
   "passes": [
     {
       "full_files": [
@@ -405,8 +407,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/712f8221c7cc079342bd0505b21baf4b5ee600e3",
       "finding": "Explicit logarithmic threshold for exists_x, four-bit smaller width exponent and sharp common book guard reduced by 4E; complete source, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/TwoExpansions.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InductiveStep/VanishingTerms.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/9a433536fd7d212bdfbda14735ac70d198d38e13",
+      "finding": "Live-signature width sum, indicator norm bound and two-direction fractional sorting + rounding guarantee. Complete pinned files, no Lean build."
     }
   ],
-  "scope": "84/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 84
+  "scope": "86/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 86
 }

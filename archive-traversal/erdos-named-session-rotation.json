@@ -9027,8 +9027,8 @@
       "id": "opus:2026-07-01:S22b",
       "source": "bba807b286f312f41f7bcc878233b58b81ab55ca",
       "output": "langlands-program/erdos-named-02804-s22b-joint-pfaffian-orientation-sharp-mark-budget.md",
-      "commit": "1c454fc488569edf4e3c49173df1de26765e05ba",
-      "proof": "free action does not obstruct invariant SOS; sharp joint SO(2r) orientation detection with floor(log2(r+1)) actual marks, complete binary bank, 70508 checks",
+      "commit": "7465893055555748c668314d111bb9b6ac63167f",
+      "proof": "free action does not obstruct invariant SOS; sharp joint SO(2r) orientation detection with floor(log2(r+1)) actual marks, complete binary bank, 70508 checks; all-level toral G2 character proof and explicit octonion Fano normalizer 1344, 3+4 bits; classical attribution and DXRG scope audit",
       "support": [
         "25155afa4b2099c7e80367009c7b0e8de3f83a95",
         "2f275a84794e4216b22b74f1a56d6eb4b3357138",

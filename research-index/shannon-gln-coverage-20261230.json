@@ -89,7 +89,8 @@
     "GaussianModel/Foundations/PlanarCrossing/Division/Stage.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SpanningTreeTour.lean",
     "GaussianModel/Foundations/PlanarCrossing/Trees/CrossingHypothesis.lean",
-    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Basic.lean"
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Basic.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Trees/NetworksOnWirings.lean"
   ],
   "priority_next": [
     "GaussianModel/Foundations/PlanarCrossing/Trees/NetworksOnWirings.lean"
@@ -285,8 +286,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/074d5898f2c75ea120da87423224c4dfc9d06826",
       "finding": "Six independent coarse alphabets improve 6r+6 to 6r+2, asymptotic uncross threshold delta<1/[7(t+1)]; exact labeled turn-assignment cycle formula."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Trees/NetworksOnWirings.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/7e10bf747e3310cc257b6fbfcdfb6fe4c7b0e261",
+      "finding": "Exact binary physical-input min-cut flattening rank, tight even with Boolean local factors; complete module read, no Lean kernel replay."
     }
   ],
-  "scope": "62/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 62
+  "scope": "63/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 63
 }

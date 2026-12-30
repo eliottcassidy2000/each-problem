@@ -6,7 +6,7 @@ Let G be the finite joint Galois image in S3 x S3 on the two three-label sets R,
 
 - If both projections of H are trivial, the degree-three actions on both shores have no 3-part. Every matching orbit has cardinality prime to three.
 - If exactly one projection of H is nontrivial, there is no H-equivariant bijection (one set has a transitive 3-cycle and the other trivial).
-- If both projections are nontrivial, then H is either a cyclic graph C3, or all C3 x C3. In the graph case either of the two group isomorphisms of its regular actions gives H-equivariant bijections (three translations of any such choice). In the full product case an element acting trivially on one shore but nontrivially on the other precludes an equivariant matching.
+- If both projections are nontrivial, then H is either a cyclic graph C3, or all C3 x C3. In the graph case its two regular H-actions are isomorphic: choose the image of one label and extend by H, giving exactly three equivariant bijections. In the full product case an element acting trivially on one shore but nontrivially on the other precludes an equivariant matching.
 
 Thus correlated ternary fields with the same actual cubic 3-part admit a matching orbit of degree prime to three; independent C3² clocks do not. In particular identical cubic field labels have an invariant matching after choosing the corresponding label isomorphism, as might occur in a Singer chart. This criterion is about actual labeled fields, not merely equal discriminants.
 

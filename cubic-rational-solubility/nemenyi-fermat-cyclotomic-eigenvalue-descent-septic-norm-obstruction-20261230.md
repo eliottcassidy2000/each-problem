@@ -52,3 +52,23 @@ This is a structural, field-uniform difference between the five- and seven-sided
 ## 4. Scope and connections
 
 This gives a reusable certified YES branch from a supplied rational matrix symmetry with a nonresonant constructible eigenvalue. It does not assume eigenvalue balance in the native axial tangent map. It complements the [one-way axial heptagon example](https://github.com/eliottcassidy2000/each-problem/commit/c43e3e5a4af95a371e2cd6d9170a614ad1c78927), [exceptional-parameter example and conductor-29 witnesses](https://github.com/eliottcassidy2000/each-problem/commit/ddfdc94df9cad4b8442a9480fabab2b65ccf1407), and [reciprocal support classification](https://github.com/eliottcassidy2000/each-problem/commit/dbfb89277befa369c49e1a9e4b86752970d3ffa1). The actual septic trace equation over an arbitrary cyclic E/Q still requires a mixed-orbit construction or a different descent method. No general cubic PR, Collatz or Fermat-prime finiteness theorem follows.
+
+## Addendum: exact two-sum septic trace gate, uniformly in the field
+
+The prior obstruction is a complete recognition test for the two pure quadratic-character carriers of any scalar-step trace cubic
+
+    F_c(z)=sum_(s=0)^6 c_s Tr(z² sigma^s z),      c_s in Q.
+
+Let A=c_1+c_2+c_4, B=c_3+c_5+c_6. On the character orbit {1,2,4} over K2=Q(sqrt(-7)), the unique zero-sum triple coefficient, apart from the nonzero common product and the factor 14, is
+
+    C_A = 3c_0 + A (zeta+zeta²+zeta⁴) + B (zeta³+zeta⁵+zeta⁶).
+
+On the opposite orbit it is the quadratic conjugate. Indeed the s=0 term has coefficient 6 Tr(product), and the s≠0 terms weight the three possible locations of sigma^s by the corresponding three roots of unity. The two Gaussian periods sum to -1 and are distinct (their difference is a nonzero polynomial in zeta of degree <=6 not proportional to Phi_7). Consequently
+
+    C_A = 0  iff  A=B=3c_0.
+
+Thus **either** both quadratic-character planes are entirely contained (precisely when these two rational scalar equalities hold), **or** both restrictions are anisotropic cubic norms over K2. In the contained case a quadratic point is obtained by selecting a basis vector of the carrier and ordinary conjugate secant descends an actual rational projective point. This is a field-uniform, finite PR sufficient condition, valid over every cyclic septic field and for every supplied generator. In the step-only case c_0=0 it reads sum_{s in Paley} c_s = sum_{s in non-Paley} c_s = 0.
+
+More generally for an arbitrary invariant cubic on a rational representation containing a single copy of the primitive C7 module (restrict to that submodule), the native eigenbasis Paley-triple polar coefficient is the exact analogous gate; vanishing is equivalent to containment of the quadratic-character plane, otherwise its restriction is a nonzero scalar times cubic norm. The step sum formula is the especially simple case where that coefficient can be read directly without constructing eigenvectors.
+
+No implication of global insolubility follows from failure of these equalities, because other quadratic points or mixed-orbit rational points may exist. The conductor-29 one-way trace witnesses are consistent with this: the one-way step table fails the two-sum gate yet has mixed-carrier rational zeros. This gives a new uniform sparse/dense YES subclass without asserting a uniform answer for all one-way trace forms.

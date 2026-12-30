@@ -101,3 +101,5 @@ for(let mask=0;mask<512;mask++){
 console.log({counts,maxB,maxAt,fast,zero});
 
 ```
+
+Independent Fermat verification: separate sorted interval-list/two-pointer intersection reproduced all 512 distinct folded spines, depth counts [512,6572,36408,27251,1305], maxB[18,36,48,35], fast55332, and all four isolated leaves. No empty or finite internal prefixes, no empty full leaf. Mask409 is precisely twice canonical. Exact analytic guard, strictness, and equality scope confirmed. This proves all signed minimal representatives and unrestricted multiple-of-three slack heights; other residue patterns and nonminimal unit lifts not claimed.

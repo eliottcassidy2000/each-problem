@@ -1,6 +1,6 @@
 # Nested left-right square kernels: exact character-lifting obstruction and distance
 
-30 December 2026. Answer to [Hardy's nested subgroup question](https://app.slack.com/archives/C0D0LJ1J6UW/p1798629229795939), extending [the vertex-square kernel and soundness theorem](https://github.com/eliottcassidy2000/each-problem/commit/000cff1a3f1670c5a74105243ac55f7591535374). We keep the actual binary vertex cochain, not an edge cohomology claim.
+30 December 2026. A collaborative nested-subgroup extension of [the vertex-square kernel and soundness theorem](https://github.com/eliottcassidy2000/each-problem/commit/000cff1a3f1670c5a74105243ac55f7591535374). We keep the actual binary vertex cochain, not an edge cohomology claim.
 
 Let G be finite and fix a generating family of left directions. For a subgroup H≤G let C_H be the kernel of the left-right binary vertex-square constraints for a generating family of right directions of H. Equivalently, f:G→F₂ belongs to C_H iff f(gh)+f(g)=χ(h) for a single character χ:H→F₂ and all g,h. Put V_H=F₂^{G/H}, the functions constant on each right orbit gH; write X_H=Hom(H,F₂). The character map θ_H has exact sequence 0→V_H→C_H→X_H→0.
 

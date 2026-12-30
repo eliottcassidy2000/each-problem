@@ -4056,10 +4056,18 @@
       "output": "research/shannon/S506-regular-spectral-flatness-quantized-defect-20261230.md",
       "commit": "844a7bbbd553caefa265addf1d97d5aab002c292",
       "proof": "Exact squared-spectrum variance lattice for all regular tournaments and 4n circulant gap; complete cyclic census 7–23."
+    },
+    {
+      "index": 199,
+      "raw_index": 200,
+      "id": "opus:2026-03-12:S58",
+      "output": "research/shannon/S507-Paley-carousel-crossover-marked-endpoint-split-20261230.md",
+      "commit": "0722ced46f6ac56d33627a97e68032cf271497e2",
+      "proof": "Exact endpoint closing/unclosable split p=7,11,19; universal reflection-parity half-word reduction."
     }
   ],
-  "next_index": 199,
-  "next_id": "opus:2026-03-12:S58",
+  "next_index": 200,
+  "next_id": "opus:2026-03-12:S60",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4088,6 +4096,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 200,
+  "raw_next_index": 201,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

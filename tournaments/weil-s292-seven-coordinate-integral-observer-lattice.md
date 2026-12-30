@@ -75,3 +75,7 @@ Three roots:
 - [Peer exact rooted prefix modular image](https://github.com/eliottcassidy2000/each-problem/commit/2920e8a4b4e7675501d3227f970f0c352e53b113): the local closure of a physical prefix is more restrictive than the arithmetic span. The new exact observer-bank statement cannot be mistaken for physical coverage.
 
 Next: classify the semigroup of actual normalized states under ordinal gluing inside this span, and discriminate the two H9 languages up to the full seven-query equivalence before attempting any target reduction.
+
+## Priority correction on reading the next chronological session
+
+Session253's [integral proof](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session253_cross_problem_frontiers_20261111/integral/PROOF.md) already identifies the index-16 state lattice and Smith factors (1,2,2,2,2,2,4) of seven small measurements. Those are historical results independently rederived here, not new original closures. This S292 replay supplies a transitive-orders-at-most-three integral basis and explicitly formulates the all-modulus integer-combination and kernel consequence. The archive priority takes precedence.

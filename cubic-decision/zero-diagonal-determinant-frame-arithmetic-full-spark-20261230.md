@@ -14,7 +14,7 @@ This is a bounded arithmetic congruence, not just descent of the unlabelled rank
 
 ## The transformation matrix is totally nonsingular
 
-In the physical square-coordinate axes write M(X)=Vᵀ Off(q(X)) V after absorbing the uniform scalar. Here Off(q) has q_i in its complementary two off-diagonal slots, zero diagonal. The entries of V are in L; each column v_j is the physical coordinate vector transported to the descended kernel frame. Comparing diagonal entries gives, up to nonzero row scalars,
+In the physical square-coordinate axes write M(X)=κ Vᵀ Off(q(X)) V with κ∈E* the uniform scalar (retained rather than assumed a square). Here Off(q) has q_i in its complementary two off-diagonal slots, zero diagonal. The entries of V are in L; each column v_j is the physical coordinate vector transported to the descended kernel frame. Comparing diagonal entries gives, up to nonzero row scalars,
     X_j = Σ_i D_ij q_i(X),    D_ij = V_kj V_lj  (complementary indices k,l).
 Thus D is invertible because the X_j and q_i are each independent linear bases. Smoothness of q_i(z²) says that every entry of D⁻¹ is nonzero.
 
@@ -25,7 +25,7 @@ where k is the remaining row. Therefore every corresponding 2×2 minor of V is n
 ## Explicit residual arithmetic gate
 
 Write A(a) for the zero-diagonal symmetric matrix with opposite entries a_i, so det A=2N(a). In the normalized dependent chart of Nemenyi/Hadamard c=tr(A M)+det A, where M is quadratic in a but linear in X=a². Expanding the congruence gives
-    c = 2 Tr(q(a²) b(a)) + 2N(a),
+    c = 2κ Tr(q(a²) b(a)) + 2N(a),
 where b(a) is the vector of opposite off-diagonal entries of V A(a) Vᵀ, a literal E-linear map K→K (the permanental cofactor matrix, not the alternating adjugate). This yields an explicit sufficient plane-point gate:
-    x=−2 b(a),   N(2b(a))=2N(a),   a≠0.
+    x=−2κ b(a),   N(2κ b(a))=2N(a),   a≠0.
 Indeed in F=N(x)+Tr(xq)+c the trace cancels exactly. If the norm identity holds identically in a, this supplies an E-plane; if it holds at one nonzero a, it supplies an E-point, still requiring the applicable line or point descent to Q. The ternary norm-ratio equation is not automatically soluble, and no general norm-similarity assertion about the permanental map follows just from the determinant triangle. Thus the arithmetic congruence is complete under the stated Galois guard, but the rational-section problem remains.

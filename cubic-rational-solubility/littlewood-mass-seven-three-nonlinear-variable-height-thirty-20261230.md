@@ -4,7 +4,7 @@
 
 **Theorem.** For integer polynomials of coefficient mass seven, total degree at most three, positive normalized nonzero constant, and three active variables each appearing with exponent at least two somewhere, every soluble form has rational affine witness height at most thirty. This is sharp. There are 1,815,552 normalized signed forms in 51,349 signed-coordinate-permutation orbits. Of these, 1,814,792 are soluble and 760 insoluble in 61 orbits. In the degree-two subbank the sharp height is four.
 
-[Complete finite witness and obstruction replay](https://github.com/eliottcassidy2000/each-problem/blob/8260a9108e357e14a943109769fa1415fc219c94/cubic-rational-solubility/littlewood-mass-seven-three-variable-height-30-replay.js). The replay regenerates the full symmetry bank, the H≤5 census, validates each of the 201 late witness vectors by integer arithmetic, checks all quadratic obstruction certificates, and proves the sharp lower bound by an exact rational-cube hash. The 12 insoluble cubic reductions are given explicitly below.
+[Complete finite witness and obstruction replay](https://github.com/eliottcassidy2000/each-problem/blob/3c529be2bdf3c7336a373061686b82b2e85e21bc/cubic-rational-solubility/littlewood-mass-seven-three-variable-height-30-replay.js). The replay regenerates the full symmetry bank, the H≤5 census, validates each of the 201 late witness vectors by integer arithmetic, checks all quadratic obstruction certificates, and proves the sharp lower bound by an exact rational-cube hash. The 12 insoluble cubic reductions are given explicitly below.
 
 ## 1. Complete coefficient symmetry bank
 

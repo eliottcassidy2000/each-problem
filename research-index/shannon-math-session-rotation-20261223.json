@@ -4328,10 +4328,26 @@
       "output": "chan-pak/shannon-s065-low-hamilton-count-all-order-founder-census.md",
       "commit": "5e32f4b90224157ad5fdde64ae9cf496c6798332",
       "proof": "Elementary strong-subgraph extension and exact H<=21 all-order SCC census, capped direct replay through 9; corrects false coverage inference."
+    },
+    {
+      "index": 233,
+      "raw_index": 234,
+      "id": "kind-pasteur:2026-03-14:S66",
+      "output": "chan-pak/shannon-s066-s066b-all-order-small-odd-cycle-pair-frontier.md",
+      "commit": "5f301993684c6a4d7cd01f22f3836dc908e5a81b",
+      "proof": "Exact all-order two-coordinate frontier for alpha1<=16, finite strong cap through 10 and SCC convolution; resolves contradictory archived alpha1=10 reports."
+    },
+    {
+      "index": 234,
+      "raw_index": 235,
+      "id": "kind-pasteur:2026-03-14:S66b",
+      "output": "chan-pak/shannon-s066-s066b-all-order-small-odd-cycle-pair-frontier.md",
+      "commit": "5f301993684c6a4d7cd01f22f3836dc908e5a81b",
+      "proof": "Exact all-order two-coordinate frontier for alpha1<=16, finite strong cap through 10 and SCC convolution; resolves contradictory archived alpha1=10 reports."
     }
   ],
-  "next_index": 233,
-  "next_id": "kind-pasteur:2026-03-14:S66",
+  "next_index": 235,
+  "next_id": "kind-pasteur:2026-03-14:S67",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4360,6 +4376,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 234,
+  "raw_next_index": 236,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

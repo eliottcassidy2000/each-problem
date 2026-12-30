@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **28/115**. Next **C092**. Continue C092…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **29/115**. Next **C093**. Continue C093…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -59,3 +59,5 @@
 |C090|[Sharp invisible CRT Prüfer trade distance and independent alignment](https://github.com/eliottcassidy2000/each-problem/commit/42ba6c63d78790775150dff7a34ec3e8a1a92b0c)|
 
 |C091|[Cross-rung Fermat prime-power capacity and joint clock](https://github.com/eliottcassidy2000/each-problem/commit/49cf9057cd8bf156029c3c58c9b9f17b73895a7f)|
+
+|C092|[Harmonic qudit cut entropy and exact rootless-size Smith law](https://github.com/eliottcassidy2000/each-problem/commit/4badb2104bf49f9ae21511fd14d62943593596ed)|

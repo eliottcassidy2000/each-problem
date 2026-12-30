@@ -4,6 +4,8 @@ Source [Opus S555](https://github.com/eliottcassidy2000/math/commit/cff22f81a37c
 
 ## 1. Prime-to-unit-pair completion
 
+The existing [doubled consecutive core phase-cover theorem](https://github.com/eliottcassidy2000/each-problem/commit/1737bff9eca0047f30fa3094b628849986ea4857) proves the exact unit-class criterion at d=k+1, including the odd-d fallback. Padding a consecutive core up to d−1 already gives the lower bound for arbitrary d>k. The new contributions here are the no-multiple condition for arbitrary even banks, the optimized sharp six-value table and its attaining completions.
+
 Let E be any set of even speeds, let O be r odd speeds, and let d≥3 be an integer such that no even speed is divisible by 2d. At unit times a/(2d), every even speed has nonzero even residue and hence norm ≥1/d. Every odd speed can forbid at most one antipodal pair of unit numerators at this threshold: its residue must be ±1 to fail. If its residue is not a unit it forbids none. Therefore:
 
 * If r<φ(2d)/2, there is a time at denominator 2d with every speed ≥1/d.

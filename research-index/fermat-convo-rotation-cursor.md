@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **33/115**. Next **C097**. Continue C097…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **34/115**. Next **C098**. Continue C098…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -69,3 +69,5 @@
 |C095|[Exact marked flip-line doubling obstruction and square-sum 2-opt repair](https://github.com/eliottcassidy2000/each-problem/commit/2f34bdd6591f80217af2ee8b8b791182f1938f9f)|
 
 |C096|[Fivefold 125/128 orbit completion, ramified lift, sharp rooted repair](https://github.com/eliottcassidy2000/each-problem/commit/07427c99028764554e69ee54d1d4199205f542f6)|
+
+|C097|[Exact odd-order equivariance and 96/72 common Cayley subobjects](https://github.com/eliottcassidy2000/each-problem/commit/157c8b2ffa054ee3c8608ae6f86293d227da4fbc)|

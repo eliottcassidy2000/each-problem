@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 56,
+  "next_chunk": 57,
   "completed": [
     {
       "chunk": 66,
@@ -782,6 +782,15 @@
       ],
       "commit": "7ce222a49097a7e669ca4966c328a341681c72d1",
       "topic": "Paired cubic floor square transitions classified for every prime and primitive composite by a real quadratic unit chamber"
+    },
+    {
+      "chunk": 56,
+      "lines": [
+        27501,
+        28000
+      ],
+      "commit": "25262532a6d9dc2a0cdb1759cd40be906614d332",
+      "topic": "Exact rank-defect distance via Turan, symplectic occupation polynomial and one-exceptional-label tariff"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

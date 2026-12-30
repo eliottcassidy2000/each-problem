@@ -8,7 +8,7 @@ There exists an edge-consistent family of EXACTLY SEVEN Hamilton orders on five 
 
 Use labels 0,1,2,3,4. The seven paths are
   04321, 10432, 20431, 21043, 31042, 32104, 43210.
-Their union forces all arcs except {0,3} and {1,4}; in lexicographic i<j convention, the positive mask is 8, the negative mask 947. Thus 0→4 is the only required forward arc; every other required arc points from the larger to the smaller label. Enumerating all 120 permutations in the resulting partial digraph gives exactly the seven listed (one can instead recurse on allowed last vertices). Because all seven start labels occur collectively, there is no missing start-site restriction.
+Their union forces all arcs except {0,3} and {1,4}; in lexicographic i<j convention, the positive mask is 8, the negative mask 947. Thus 0→4 is the only required forward arc; every other required arc points from the larger to the smaller label. Enumerating all 120 permutations in the resulting partial digraph gives exactly the seven listed (one can instead recurse on allowed last vertices). Because all five site labels occur collectively as starting labels, there is no missing start-site restriction.
 
 Each of the TWO free arcs forces at least one additional path regardless of its orientation. If 3→0 use 30421; if 0→3 use 42031. If 4→1 use 32041; if 1→4 use 14320. Each proposed path uses exactly its own chosen free arc plus required arcs, and the four candidates are distinct and outside P. Hence every tournament completion has at least nine paths. In fact the four exact counts are 9,11,11,15 (positive masks 8,12,72,76). The minimal completion is exactly 9. This is a literal two-bit obstruction rather than a numerical residue contradiction.
 

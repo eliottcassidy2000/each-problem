@@ -11,7 +11,7 @@ The exact degree-three five-cycle identity is
 ψ(A,B+E)+ψ(D+B,C)−ψ(B,C)−ψ(A+D,E+C)−ψ(A,B)=0.
 Here the group evaluations of f are in γ₃ of the pure subgroup, hence commute modulo γ₄; their degree-three values only depend on the degree-one classes of their arguments. Thus the displayed identity proves the truncated pentagon for every profinite a.
 
-For transparency, the following exact integer certificate reduces the 16 nonzero coefficients of the expression in the 90 formal nested brackets [i,[j,k]], j<k, using only Jacobi and the infinitesimal relations bracketed with a sixth-strand label (one of the six generators). It uses 86 rows (20 Jacobi, 66 bracketed quadratic relations); the row basis has rank80, all pivots ±1, residual zero. Since all operations are integer combinations, this establishes the identity in every Lie ring satisfying the relations, without any rationalization or torsion-free hypothesis.
+For transparency, the following exact integer certificate reduces the 16 nonzero coefficients of the expression in the 90 formal nested brackets [i,[j,k]], j<k, using only Jacobi and the infinitesimal relations bracketed with one of the six generators. It uses 86 rows (20 Jacobi, 66 bracketed quadratic relations); the row basis has rank80, all pivots ±1, residual zero. Since all operations are integer combinations, this establishes the identity in every Lie ring satisfying the relations, without any rationalization or torsion-free hypothesis.
 
 ```js
 const n=6,pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pairs.push([i,j]);

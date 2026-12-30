@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2800,
-  "next_id": "opus:2026-07-01:S19",
+  "next_index": 2801,
+  "next_id": "opus:2026-07-01:S20",
   "completed": [
     {
       "index": 2283,
@@ -8968,6 +8968,19 @@
         "2e223a23ab5df43a0aa2bcc502901e49bf39f16c",
         "01022ece25e20ef50f4065ce0ed2c362882b4345",
         "a7a08288d842df6d2e82f8ea5496307a5ff03906"
+      ]
+    },
+    {
+      "index": 2800,
+      "id": "opus:2026-07-01:S19",
+      "source": "99d513abf2998641bbb030b8c30c8758808858ec",
+      "output": "tournaments/erdos-named-02800-s19-blue-global-flip-metric.md",
+      "commit": "bdee49a6c2bad0e455e197d21f1ce7c34e8e8766",
+      "proof": "Exact n3–8 global blue flip metrics and cycle census; score transport lower bound sharp on balanced SC profiles but gap six at n7",
+      "support": [
+        "f50e47871fca577253088829ca5f23ee558481fb",
+        "b42484de0283ca7cb05b84eb6915548204cc9611",
+        "340f22d8042424aa7eefbe3ad620391836cd842f"
       ]
     }
   ],

@@ -17,9 +17,9 @@ More generally suppose a nonzero integer vector v is supplied at a singular poin
 **Theorem.** Suppose p(0) != 0 and every active variable has individual degree at least 2. Then S>=n+1. At equality S=n+1, there is an exact all-order classification, after multiplying p by -1 if needed to set its constant equal to +1:
 
 * The only insoluble cases are p=1+sum_i x_i^2; the isolated two-variable star 1+y^2+epsilon*x^2*y; and the isolated two-cycle 1+epsilon*x^2*y+delta*y^2*x (epsilon,delta=±1).
-* Every other polynomial in this core has a rational zero of H<=5. All supplied coordinates below are half-integers.
+* Every other polynomial in this core has a rational zero of H<=3. All supplied coordinates below are half-integers.
 
-Consequently the exact proposed strict Laver bound holds on the entire S<=n+1 range (with the earlier sparse decoder removing the linear-variable assumption, and p(0)=0 immediate). This is independent of any explosive Laver growth, conditional only on the indicated q value existing. More importantly, the height-5 algorithm on the minimum hard-core shell is primitive recursive without q.
+Consequently the exact proposed strict Laver bound holds on the entire S<=n+1 range (with the earlier sparse decoder removing the linear-variable assumption, and p(0)=0 immediate). This is independent of any explosive Laver growth, conditional only on the indicated q value existing. More importantly, the height-3 algorithm on the minimum hard-core shell is primitive recursive without q.
 
 ### Counting and graph normal form
 
@@ -33,7 +33,7 @@ Without such a path, components are stars rooted at positive square sinks or iso
 2. Leaves i,k at distinct sinks j,l: set x_j=-epsilon_i,x_l=-2epsilon_k,x_i=2,x_k=1. The positive terms sum to 6 and mixed terms are -4,-2.
 3. A single leaf i→j plus an additional square sink l: set x_j=-epsilon_i,x_i=3/2,x_l=1/2. Positive sum 9/4 cancels -9/4.
 4. A two-cycle i↔j and any square sink: normalize cycle coordinates x_i=epsilon_j u,x_j=epsilon_i v, so its mixed sum is uv(u+v). Set u=v=-1 and sink=1. Total 1-2+1=0.
-5. Two two-cycles: normalize both. Take (u,v)=(-2,-2) and (w,z)=(-4,5/2). Their contributions are -16 and +15. Total 1-16+15=0.
+5. Two two-cycles: normalize both. Take (u,v)=(1/2,-2) and (w,z)=(-1/2,-2). Their contributions are +3/2 and -5/2. Total 1+3/2-5/2=0. This improves that component from height 5 to height 2.
 
 These cases exhaust every graph except all square sinks, a lone two-node star, or a lone two-cycle.
 
@@ -59,7 +59,7 @@ function solve(T,E){const n=T.length,z=Array(n).fill(0),set=(i,x)=>z[i]=x;
  let cyc=[];for(let i=0;i<n;i++){let j=T[i];if(j>i&&T[j]===i)cyc.push([i,j])}
  let sinks=T.map((t,i)=>t===-1?i:-1).filter(i=>i>=0);
  if(cyc.length&&sinks.length){let [i,j]=cyc[0];set(i,-2*E[j]);set(j,-2*E[i]);set(sinks[0],2);return z}
- if(cyc.length>=2){let [i,j]=cyc[0],[k,l]=cyc[1];set(i,-4*E[j]);set(j,-4*E[i]);set(k,-8*E[l]);set(l,5*E[k]);return z}
+ if(cyc.length>=2){let [i,j]=cyc[0],[k,l]=cyc[1];set(i,E[j]);set(j,-4*E[i]);set(k,-E[l]);set(l,-4*E[k]);return z}
  if(cyc.length)return null;
  let edges=T.map((t,i)=>t>=0?i:-1).filter(i=>i>=0);
  for(let i of edges)for(let k of edges)if(i<k&&T[i]===T[k]){set(T[i],-2*E[i]);if(E[i]===E[k]){set(i,2);set(k,2)}else{set(i,3);set(k,1)}return z}
@@ -72,6 +72,8 @@ for(let n=1;n<=5;n++){let T=Array(n),E=Array(n),yes=0,no=0;
  for(let t=-2;t<n;t++)if(t!==i)for(let e of [-1,1]){T[i]=t;E[i]=e;rec(i+1)}}
  rec(0);console.log(n,yes,no)}
 ```
+
+**Sharpness of height 3.** The three-variable core 1+y^2+x^2 y-z^2 y has a height-3 solution by the opposite-sign shared-sink construction. No height-2 solution: if y is nonzero its absolute value t is in {1/2,1,2}, and |x^2-z^2| must equal t+1/t, either 2 or 5/2. At height 2, squares are in {0,1/4,1,4}, whose differences include neither required value. Hence the all-order height-3 bound cannot be lowered.
 
 ## 3. Next target and scope
 

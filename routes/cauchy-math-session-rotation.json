@@ -6028,5 +6028,11 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "a29f06c0e7f50e8f5df4cf6e27dc8cfa4aea5a8f"
+  "next_source": "a29f06c0e7f50e8f5df4cf6e27dc8cfa4aea5a8f",
+  "claim": {
+    "run": "cauchy-20261230T1024Z-1493",
+    "id": "oracle:2026-05-10:S3",
+    "source": "a29f06c0e7f50e8f5df4cf6e27dc8cfa4aea5a8f",
+    "claimed_at": "2026-12-30T10:24:00Z"
+  }
 }

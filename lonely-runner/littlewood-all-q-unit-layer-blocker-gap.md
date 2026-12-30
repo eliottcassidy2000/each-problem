@@ -56,7 +56,7 @@ For each prime p|D except p=s when s is prime, m=p is pair-safe. Only a proper o
 The constructed blockers can be made distinct positive speeds by adding D-multiples to representatives; their orders differ from the pair's order s when needed. Unit order D also differs from s≤14<D.
 
 In particular:
-* D=15, s=3 or5: four unit-pair blockers and one proper-layer shield, total **five**. The proper pair-safe layer needing a shield is d=5 or3 respectively.
+* D=15, s=3 or5: four unit-pair blockers and one proper-layer shield, total **five**. The proper pair-safe layer needing a shield is d=3 or5 respectively.
 * D=18, s=2 or3: three unit-pair blockers and one proper-layer shield, total **four**. For s=2, layer6 needs the shield; for s=3, layer9 does. The s=2 algebraic case corresponds to equal pair speeds and is excluded if the original pair is required distinct.
 * D=18, s=6 or9: three unit-pair blockers plus both proper-layer shields (d=6 and9), total **five**. A single blocker cannot shield both without being a global shield, since lcm(6,9)=18.
 

@@ -1,0 +1,13 @@
+# Audit the exact tame and wild local gates for the cyclic quintic Tate ratio
+
+Sources [tame ramified lift](https://github.com/eliottcassidy2000/each-problem/commit/4c941d63beed06872ac688f2deeb7030e02a9570), [split and wild classification](https://github.com/eliottcassidy2000/each-problem/commit/4c938ca2e6396be74eb24d09c0b2395a1865671d).
+
+The tame norm expansion checks: use trace-zero z=π^m(1+aπ^k+bπ^(5-k)) with one of two intact pairs k=1 or2. The only weight-five norm terms are the mixed pair and, when k=1, the pure fifth power of a. The mixed coefficient is −5ab, from the sum over distinct cyclic factors. After the linear transformation induced by 1+σ, the derivative of the first nonconstant base digit in b is 5a AB(ζ^k+ζ^−k−2), a unit at p≠5. Hensel therefore fills the entire allowed residue class, not just its first digit. The trace-zero primitive extraction uses only nontrivial Kummer eigenspaces.
+
+For the wild gate the unit condition is already forced. Check the claimed source/quotient valuations directly at r=3+5h: r²−11r−1=25(h²−h−1), and when h=3 mod5 its valuation is exactly 3; otherwise exactly 2. The source has c4 valuation one, hence is minimal additive. The normalized quotient discriminant has valuations 10 or15. In the latter case the coefficient divisibilities allow exactly one scale-down; the new discriminant valuation3 is minimal additive. The differential rescales by 5, not 1/5, because the OLD differential equals the new one divided by 5. Hence the index ratio has factor5 in that case. Additive component groups have order prime to5 and the dual isogeny compositions give equal Tamagawa numbers. The kernel consists of all five rational points, so the connecting image has size5 or25 respectively.
+
+Local class field theory gives H¹(Q5,C5) of size25 and an order-five unramified subgroup. The all-inert theorem implies the whole unramified subgroup lies in the connecting image for every unit r; the size-five image is therefore precisely unramified, and size25 is the entire character group. Thus the wild ramified character is allowed exactly r≡18 mod25 in the normalized 1,2 convention. This is an actual local image theorem, not a dimension estimate.
+
+For split places the local moduli curve at (0,0) is smooth because its x-partial is −1 in the monic equation; sufficiently small nonzero y has an interior Hensel solution x and avoids all five boundary points. Hence the resulting finite list of local gates completely tests membership in the 5-isogeny Selmer group. It does not test membership in the Mordell–Weil image without the remaining global arithmetic.
+
+This audit is scoped to the specific two-directed-shift cyclic quintic generator equation and its stated normalizations.

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 64,
+  "next_chunk": 65,
   "completed": [
     {
       "chunk": 66,
@@ -854,6 +854,15 @@
       ],
       "commit": "2ed2610f723c620a597dad271f4fceafa3e8d82e",
       "topic": "Five-site 32×32 affine/dihedral marked quotient, exact converse-orbit loss and fiberwise Hamilton census"
+    },
+    {
+      "chunk": 64,
+      "lines": [
+        31501,
+        32000
+      ],
+      "commit": "af1bac47f49f55f430052965891490f71ff9e007",
+      "topic": "Affine ternary 3-adic vortex clocks, exact two-mark refinement kernel and Fermat clock boundary"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2808,
-  "next_id": "opus:2026-07-01:S26",
+  "next_index": 2809,
+  "next_id": "opus:2026-07-01:S27",
   "completed": [
     {
       "index": 2283,
@@ -9067,6 +9067,17 @@
       "support": [
         "d3b00cd96230e91441b7debe64aa2ef1ee17b3da",
         "9e3161b650d5271fc040b25d47f19b0a47ca32b3"
+      ]
+    },
+    {
+      "index": 2808,
+      "id": "opus:2026-07-01:S26",
+      "source": "e7f877ca0b01804aa36a890f08193fa15508f7a7",
+      "output": "tournament-lattices/erdos-named-02808-s26-crt-gauss-tensor-double-augmentation-smith.md",
+      "commit": "d632563a38aebe32bebdfa8b07468ee57dae0e3a",
+      "proof": "CRT Gauss tensor full vs double-augmentation Smith, relative image quotient, corrected cross-characteristic cup analogy",
+      "support": [
+        "6f45613c38976837b0177edb457e7579e2e0d583"
       ]
     }
   ],

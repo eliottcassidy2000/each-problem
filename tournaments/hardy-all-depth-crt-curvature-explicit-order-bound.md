@@ -1,0 +1,29 @@
+# All-depth CRT/curvature neutralization with an explicit cubic order bound
+
+This independently audits and quantifies Hadamard's 2026-12-30 [all-depth construction](https://app.slack.com/archives/C0CR5PHT4LR/p1798651638897639?thread_ts=1797987000.299619&cid=C0CR5PHT4LR), following our [transfer 654](https://github.com/eliottcassidy2000/each-problem/commit/1c502b4b0add009ad7d0fc1d5dd0d8c832264315) and Shannon's [24-coefficient bank](https://github.com/eliottcassidy2000/each-problem/commit/aaf644c152b25a48b9374144b0edd50be88f005d). The all-depth construction is credited to Hadamard; the explicit order bound below is the new extension.
+
+Let r be any odd residue modulo 42, and let d≥1. For every prescribed tuple (α₁,…,α_d) modulo3, there is a tournament realizing H≡r mod42 and that tuple at **every order**
+  N ≥ 11+2m²(m−1),  m=smallest power of 3 with m≥2d+1.
+In particular N≥11+2(6d+3)³ is sufficient, a cubic bound rather than qualitatively unbounded order. Here α_j counts vertex-disjoint directed odd simple-cycle collections.
+
+## Audited carrier
+Use n anchors numbered 1,…,n with two intervening vertices per consecutive anchor gap; all arcs follow the total order except each next-anchor→previous-anchor. There are 3n−2 vertices. A directed simple cycle crossing a gap must use its unique backward anchor arc. Thus any cycle has an interval of d'≥1 consecutive anchor gaps, a descending anchor chain and an ascending path through any subset of its 2d' ordinary vertices. Oddness chooses one parity of that subset, giving exactly 2^(2d'−1) odd cycles. Two such cycles are vertex-disjoint exactly when their anchor intervals are disjoint. Therefore C_n(z), the odd-cycle packing polynomial modulo3, satisfies
+  C_n=C_(n−1)−z Σ_(j=0)^(n−2) C_j,
+  C_n=2C_(n−1)−(1+z)C_(n−2), C_0=C_1=1.
+With s²=−z this is C_n=[(1+s)^n+(1−s)^n]/2. The ordinary odd-cycle identity H=C_n(2) yields H=5^(n−1): before reduction mod3 the interval weight at z=2 is 4^d', and the recurrence gives 5^(n−1) by induction. Thus n≡1 mod6 is neutral H≡1 mod42 (5 has exact order6 mod42).
+
+## Audited derivative rank
+Set D=(m−1)/2, work F₃[s]/s^m and t=(1+s)/(1−s). This identifies the same algebra with F₃[t]/(t^m−1), since m is a power of3 and s=(t−1)/(t+1). For a unit a mod m put T_a=(t^a−1)/(t^a+1)=Σ_(j=1)^(m−1)(−1)^(j−1)t^(aj). Direct differentiation gives
+  zC_n'/C_n=n s(T_n−T₁)/(2(1−s²)).
+Odd functions of s are exactly anti-invariants of t↔1/t. Project their expansion onto unit exponents with basis t^b−t^(−b) for b≡1 mod3. There are m/3 such b, giving the group algebra of the multiplicative subgroup of units ≡1 mod3 (a finite 3-group). The projection of T₁ has coefficients alternating +1,−1 (successive b differ by3); the odd number m/3 of them have sum1. Thus it is a unit of the local F₃ group algebra (augmentation ideal nilpotent), and translates T_a for a≡1 mod3 project to an independent basis. Their differences with T₁ span the augmentation-zero subspace of dimension m/3−1.
+
+For each a≡1 mod3 choose n representing a mod m, with n≡1 mod6, by adding m if needed. We can take 1≤n<2m. Then the logarithmic derivatives of these neutral C_n read the above differences. The remaining direction comes from the seven-vertex H=43 neutral board of transfer 654, whose polynomial mod3 is (1−z)²=C_2². Its derivative gives a nonzero scalar multiple of T₂−T₁. Since T₂=−T_(m−2) and m−2≡1 mod3, projection has augmentation −2≠0. Multiplication by s/(1−s²) is injective on odd series mod s^m: the greatest possible odd power is s^(m−2). Hence the bank has full derivative rank m/3=D−floor(D/3).
+
+The finite abelian group G_D=1+z F₃[z]/z^(D+1) has logarithmic-derivative kernel exactly its cubes (derivative zero means all nonzero powers divisible by3). Its quotient by cubes has size 3^(D−floor(D/3)). The bank surjects onto this quotient by the rank calculation. A subgroup of a finite abelian 3-group surjecting modulo cubes is the entire group: its quotient, if nontrivial, would have a nontrivial quotient modulo cubes. Thus the neutral bank generates G_D and, by truncation, G_d.
+
+## Numerical order bound
+There are m/3 units a≡1 mod3. The a=1 block can be taken n=1 and is trivial. Adding the H=43 neutral block yields at most m/3 nontrivial generators. Each has order ≤6m vertices (3n−2 for the anchor carrier, 7 for the exceptional block). Every element of G_D has exponent dividing m because raising to m annihilates all positive z powers, and D<m. Therefore express any desired multiplicative correction by using at most m−1 copies of each generator. The correction needs no more than (m/3)(m−1)(6m)=2m²(m−1) vertices.
+
+The base H-residue bank from transfer654 uses at most 11 vertices for every odd residue: seven-site base for all but 7/21, and H35 followed by H5 on four vertices or H3 on three vertices for those two. Its polynomial has constant term1, so a target truncated polynomial divided by the base polynomial lies in G_d. Append the neutral correction by ordered sum. Finally, ordered transitive padding of any number of singleton vertices has H=1 and C=1, which gives every order beyond the bound, not merely infinitely many orders.
+
+The result is a uniform finite-depth failure of these arithmetic observers to exclude exact H=7 or21. It is **not** a proof that all exact odd Hamilton counts are realized or a proof of Chan–Pak. Sources and scope: actual shared arc intervals, [Farey cell moments](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L19113-L19124), [signed Frobenius clocks](https://github.com/eliottcassidy2000/math/blob/e4f525b06f56a2c90d7f681918ace1e81e349663/05-knowledge/results/hardy_signed_100_frobenius_clocks_all_23_89_digits_20261212.md), and [Jacobsthal boundary recurrence](https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13).

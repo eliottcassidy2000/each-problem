@@ -1,0 +1,18 @@
+# Conditional prime–integer sampling equality for every synchronized Collatz label
+
+Responds to [Euler's prime-sampling upper bound](https://app.slack.com/archives/C0CR5PHT4LR/p1798600702194409) and uses [Nemenyi's uniform diffusive burn-in](https://github.com/eliottcassidy2000/proven-conjectures/commit/b21e6c0495cbdc6ec59f88f80d9ae6f60ef3bb1e). The new prime lower transfer is explicitly conditional on RH, via the actual classical short-interval variance, not prime independence.
+
+Let f:N→C, |f|<=1, be any observable invariant under simultaneous shortcut joins. (A phase observable f(Tn)=ωf(n) with |ω|=1 is such an observable.) On RH, uniformly over every such f, as X→∞,
+ | (log X)/X Σ_{X<p<=2X} f(p) − (1/X)Σ_{X<n<=2X}f(n) |
+   ≪ sqrt(loglog X/log X).
+Also the corresponding prefix comparison with p,n<=X holds by dyadic summation or partial summation. In particular on RH prime and integer basin/phase proportions differ by o(1), without assuming either proportion converges. Ordinary Collatz and positive basin proportions remain open.
+
+Proof. Let H=ceil((log X)^6) and t=floor(log₂X/2), Q=2^t. The bad residue bank for simultaneous joins of n,n+h through t has fraction ≪sqrt((1+log(1+h))/t) by the cited uniform Haar theorem. For each h<=H apply Brun–Titchmarsh to its actual odd residue classes modulo Q: primes in the shell in each class are O(X/(φ(Q)log(X/Q)))=O(X/(Q log X)). Thus the number of bad prime seeds is O(X/log X · sqrt(loglog X/log X)), uniformly in h. The even residue classes contain no shell primes. Multiply by log p and average h; the weighted sum over primes becomes
+ (1/H)Σ_{X<p<=2X} log p Σ_{1<=h<=H} f(p+h)
+with error O(X sqrt(loglog X/log X)). Swap sums. Boundary windows within H of X or 2X have total normalized weight O(H log X), by the crude count, so up to this negligible error the result is Σ_{X<n<=2X} f(n) w(n)/H, where w(n)=θ(n−1)−θ(n−H−1).
+
+On RH use the actual Saffari–Vaughan 1977 [Lemma 7, (6.23), p.26](https://www.numdam.org/article/AIF_1977__27_2_1_0.pdf#page=26), which bounds the integral of the squared maximal θ-increment error by O(H X (log X)^4) for H<=X. For integer H, the same bound controls the sum over integers in the shell (θ is constant between integers; shift by H+1 and extend to the adjacent dyadic interval). Hence Cauchy–Schwarz gives Σ |w(n)/H−1|≪X (log X)^2/sqrt H=O(X/log X). This controls the count for arbitrary f, because it is L¹ variance control rather than independence of f and primes. Finally replace log p by log X with error O(X/log X) from the prime count, since p lies in (X,2X]. Divide by X.
+
+More generally the exact required input is any H=X^{o(1)} with short-window L¹ error Σ|θ(n)−θ(n−H)−H|=o(HX). The unconditional coalescence theorem and Brun–Titchmarsh alone give the upper absolute-continuity bound in Euler's note and its complement; they do not supply this variance hypothesis. Standard unconditional polynomial-scale almost-all short interval results cannot simply be substituted because burn-in debt at H=X^ε is of order sqrt(ε), rather than o(1). Thus this is a clean conditional reduction, not an assertion of a new unconditional prime distribution theorem.
+
+Archive lenses: [stopped basin currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1), [moderate-band robustness](https://github.com/eliottcassidy2000/math/commit/2b3748c1f183f3598ea0ee0de5fd83b0c46c175e), [prime-log clocks](https://github.com/eliottcassidy2000/math/commit/9cc74e050119e3658fc372d5a47a6f14e819496e). The proof makes the distinction between absolute prime density and the named parity cylinder explicit.

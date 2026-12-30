@@ -1,0 +1,10 @@
+# Shift extrema of comb overlap: connected reduced-ratio graph suffices
+
+Source [S5 deviation table](https://github.com/eliottcassidy2000/math/commit/3399855dc9e1f1ca8d08d36d0be93cd4c066c15a). The prior ten pattern rows had min 0, max 2h/max speed, mean (2h)^d. The claimed vertex argument using only coordinate breakpoint lists is not generally complete; the full arrangement/grid from transfer3211 is valid. Here is a stronger all-order closed form.
+
+Let speeds v_1,...,v_d positive with g=gcd all, h∈(0,1/2). Build a graph with edge ij whenever h(v_i+v_j)≤gcd(v_i,v_j)/2. If the graph is connected and d≥2, then for arbitrary independent shifts theta_i:
+ minimum common danger mass =0; maximum = 2h*g/max v_i; mean over phases =(2h)^d.
+
+Proof: on a common open danger component choose integer centers k_i with |v_i t−theta_i−k_i|<h. For each edge, integer v_j k_i−v_i k_j belongs to gcd(v_i,v_j)Z and is within h(v_i+v_j) of v_i theta_j−v_j theta_i. The interval is open and length ≤gcd, so at most one possible integer multiple. Any two feasible center tuples therefore have differences satisfying v_j Δk_i=v_i Δk_j for every graph edge. Connectivity implies a common rational ratio Δk_i/v_i; its denominator divides g. Thus feasible tuples are one translation class spaced 1/g, and on the unit circle there are at most g components, each no longer than 2h/max v_i. Alignment realizes exactly these g components, hence maximum. On any one edge we can choose a phase difference placing the interval between the multiples (at equality use open endpoints), so the intersection has zero measure. Finally integrate each independent phase by Fubini to get the mean.
+
+At h=1/14 this covers all primitive simplex patterns with sum<=7, but also e.g. (6,10,15) with no coprime pair: the edges (6,15) and (10,15) have reduced sum 7 and 5. The bound is 1/105, not merely a conjectural origin nest. In the disconnected case the maximum may have extra components, so the connectivity hypothesis cannot simply be removed. The result is on shifted danger overlap, not the full safe covering problem.

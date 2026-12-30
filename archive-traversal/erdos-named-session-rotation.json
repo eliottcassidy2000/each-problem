@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2717,
-  "next_id": "kind-pasteur:2026-07-01:S25",
+  "next_index": 2718,
+  "next_id": "kind-pasteur:2026-07-01:S26",
   "completed": [
     {
       "index": 2283,
@@ -8112,6 +8112,19 @@
         "be630f5abea23a15a40da59770474d9003958c43",
         "15a6ad91ccbc8fce29e18794bc7e8598a545d1df",
         "e9d5fc2cd384ee4b145ab432430a8307c3707fb4"
+      ]
+    },
+    {
+      "index": 2717,
+      "id": "kind-pasteur:2026-07-01:S25",
+      "source": "0bf50a02704402486d638e277ce09a58cd2c9599",
+      "output": "tournament-structure/erdos-02717-s25-fano-left-right-four-query-soundness.md",
+      "commit": "c3b67bbe593f4c4d73fb734ff21187a4b5efdb26",
+      "proof": "explicit distinct-order Fano Cayley banks and general robust four-query square inequality",
+      "support": [
+        "2bf3b505155d6404dd89106d2364a6beffd44413",
+        "7207e482906555e51f7315f95ef5b63c5349bb62",
+        "d50ab44cc4fd9f6efe6352ed1371b86592daceaa"
       ]
     }
   ],

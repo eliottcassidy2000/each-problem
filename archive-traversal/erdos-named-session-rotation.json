@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2728,
-  "next_id": "klein:2026-07-01:S61",
+  "next_index": 2729,
+  "next_id": "klein:2026-07-01:S62",
   "completed": [
     {
       "index": 2283,
@@ -8255,6 +8255,19 @@
         "563c912c1a967808debf59636edfb5ed94c02ac8",
         "3035cf44a01088bf8ed4c0972fc48404437d085b",
         "59e44556d5fa8b86d9496e8eb0a82ea2d460301c"
+      ]
+    },
+    {
+      "index": 2728,
+      "id": "klein:2026-07-01:S61",
+      "source": "692d3e8da73b331f9a0db00af617097f857dd938",
+      "output": "lonely-runner/erdos-02728-klein-s61-lazy-cut-infeasibility-scaled-ap-countercertificate.md",
+      "commit": "87d6fa5e224962ac6cb614c64dc08dca68b82da5",
+      "proof": "Three exact scaled-AP countercertificates to literal missing-primitive ILP; all 91,213 masks pass, status bug isolated",
+      "support": [
+        "607126a8dcd9b0bb5b80ab4b11a147749caf2d67",
+        "6fd1eb52e69341e840ecd4494cea8a3d1e17d0de",
+        "da876aa66bf56ea6f93e4f6b1b1f272104df61d0"
       ]
     }
   ],

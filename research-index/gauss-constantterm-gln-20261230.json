@@ -7532,9 +7532,21 @@
     {
       "i": 14,
       "commit": "405814500653ec6fcc15387ef20e5abb4a775874"
+    },
+    {
+      "i": 15,
+      "commit": "e223ca416b5d1514605188752ac8bcf5ef74cb6b"
+    },
+    {
+      "i": 16,
+      "commit": "e223ca416b5d1514605188752ac8bcf5ef74cb6b"
+    },
+    {
+      "i": 17,
+      "commit": "e223ca416b5d1514605188752ac8bcf5ef74cb6b"
     }
   ],
-  "nextSection": 15,
+  "nextSection": 18,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7563,7 +7575,10 @@
     "GaussianModel/Foundations/PlanarCrossing/Compression/Digits.lean",
     "AutomorphicForms/GeneralLinear/BridgeGalois/GaloisRepresentations.lean",
     "AutomorphicForms/GeneralLinear/BridgeGalois/Statement.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Cut/Tilings.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Tilings.lean",
+    "Functoriality/Statements/LocalFields/WeilDeligneConductor/Defs.lean",
+    "Functoriality/Statements/LocalFields/WeilDeligneConductor/ConductorFunction.lean",
+    "Functoriality/Statements/LocalFields/ArtinConductor/Defs.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

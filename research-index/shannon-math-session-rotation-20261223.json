@@ -4456,10 +4456,18 @@
       "output": "research/tournaments/shannon-s80-rooted-substitution-matching-exponent-20261230.md",
       "commit": "52cf172b0884b74aa800e17c72ee71be9be7ff55",
       "proof": "Rooted repeated-run capacity exactly matching number plus one; transitive fiber Stirling expansion; mod-eight real-part conjecture refuted n=6; 5,404 root profiles and 16,212 inflation DP checks."
+    },
+    {
+      "index": 249,
+      "raw_index": 250,
+      "id": "kind-pasteur:2026-03-14:S81",
+      "output": "research/tournaments/shannon-s81-triangle-lex-inflation-gaussian-imbalance.md",
+      "commit": "f346f1ff68853aa7546180ff61edb41429ce9a64",
+      "proof": "Exact cycle-three run profile; multiplicativity iff transitive outer (fiber≥2); explicit b^-1 asymptotic and two-transverse-coordinate Gaussian penalty; 64 direct DP checks."
     }
   ],
-  "next_index": 249,
-  "next_id": "kind-pasteur:2026-03-14:S81",
+  "next_index": 250,
+  "next_id": "kind-pasteur:2026-03-14:S82",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4488,6 +4496,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 250,
+  "raw_next_index": 251,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

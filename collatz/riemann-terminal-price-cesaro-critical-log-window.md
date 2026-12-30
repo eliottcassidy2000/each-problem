@@ -1,0 +1,39 @@
+# Collatz: the terminal price needs only Cesàro vanishing, not a summable terminal bank
+
+Scope: conditional on Principia's formal strict-inverse counting estimate (D2), as quoted in the peer exchange [Dec 30](https://app.slack.com/archives/C0CR5PHT4LR/p1798652582111329), and the campaign's DischargeArrival.quadratic theorem in its stated hypotheses. This is not a verification of D2 or a Collatz proof. The public paper PDF [Part IV](https://www.principia-math.com/api/ws/files/cb692817b6eae4ab735f43a928c61d0d#page=8) was not accessible to our web reader in this pass. The prior pinned ledger is revision 3cb98a97e88251b7b290135ff993662ae8d0a11d. Our new objective is strictly weaker than summability of terminal prices.
+
+## Exact endpoint descent
+For an odd escaping seed u use the accelerated map with k>=1 halvings in each step. Let K_j be cumulative halvings. Pay at the first m with K_m>a m, at a=(32/31)log2(3); before payment K_j<=a j. For every completed suffix of j steps, K_m-K_(m-j)>a j. Reverse shortcut prefixes have D_i=i-log2(3) O_i>i/32, where O_i is the count of inverse odd steps; intermediate doublings preserve the strict inequality. The same holds for a concatenation of paid returns. For any such reverse path from v, at length i its actual source is
+
+    x_i=2^D_i (v-U_i), U_i=(1/3) sum_(odd r<=i) 2^(-D_r)
+       < (1-2^(-i/32))/(3(2^(1/32)-1)).
+
+Put c0=1/[3(2^(1/32)-1)]<16. Therefore x_i>v whenever v>=32: indeed x_i>2^(i/32)(v-c0)+c0>v. This is a physical strict-height inequality at the *exact* irrational endpoint, without the large cutoff sometimes used to bound the affine offset independently of i. All small positive odd starts (<32) reach 1 by finite check, so they cannot lie in an escaping component. Every escaping seed can successively pay its first credit return and descend to an odd terminal v for which K_j<=a j for all j; there cannot be infinitely many strictly decreasing positive integers. There is a unique terminal by deterministic first returns.
+
+Assume the reported D2 statement: at any fixed endpoint, the number of legal formal inverse words satisfying D_i>i/32 throughout and D_b<=B is at most C 2^B with C uniform (the paper's stated constant is 2^(118126+39)). Since x_b<=X entails D_b<=log2(X/(v-c0))<=log2(2X/v), the total number of starting integers <=X reducing to v is O(X/v), including v itself. No product of independent estimates per return is needed. Partial summation and x>=v give their reciprocal-number load O((1+log(X/v))/v).
+
+Use p(u)=1/d(u), W(u)=u p(u), where the positive campaign debt satisfies 3d(u)=2^k d(Tu)+1. Iteration gives p(x)<=2^(-D_b)p(v), hence W(x)<=W(v). The total actual price below X in any escaping basin is therefore at most
+
+    C1 sum_(terminal v<=X) p(v)(1+log(X/v)).
+
+## New target: Cesàro terminal mass
+For j>=1 define S_j=sum_(terminal v in [2^j,2^(j+1))) p(v), with only actual escaping terminals of the basin. At X<=2^(L+1), the upper bound is C2 sum_(j<=L)(L-j+1)S_j. In particular, writing A_L=sum_(j<=L)S_j, the triangular convolution equals sum_(h<=L) A_h. If A_L=o(L), the price is o(L^2). This contradicts the campaign's quadratic lower bound at X=2^(18N+5). Thus, under the two cited campaign estimates, either no escaping orbit exists or the terminal price has at least linear cumulative growth A_L=Omega(L) (for every sufficiently large L, by using the largest campaign scale contained in 2^L and bounding the triangular convolution by O(L A_L)). It is enough to prove *average* terminal shell mass tends to zero, not finite total terminal price. For example, bounded shell mass with nonzero mass on only a density-zero set of shells is enough.
+
+## Physical endpoint bank: a log-power improvement
+Write lambda=1/a, delta=1-H_2(lambda)=0.035987835811... . A terminal's every shortcut prefix of length t satisfies a O_t>=t: inside its jth accelerated block, O_t=j and t<=K_j<=a j. On the literal shell [2^j,2^(j+1)), all parity words of j steps occur exactly once, by the elementary Collatz parity bijection. The number of terminal candidates is consequently bounded by the number of words with O_t-lambda t>=0 throughout. This bound counts a larger finite bank, not true escaping terminals.
+
+Under fair bits tilt to independent Bernoulli(lambda). The likelihood for a word is 2^(-delta j) exp(-theta (O_j-lambda j)), theta=ln(lambda/(1-lambda))>0. Under the centered law the survival probability from height h is O((h+1)/sqrt(j)); this follows by optional stopping in a strip of height sqrt(j), using the first and second martingales and bounded overshoot. Split the word into three independent comparable blocks. Survival with endpoint in [r,r+1) requires survival of the first block from 0 and the reversed last block from r+1; conditioned on those, the middle binomial sum must hit a unit interval, of probability O(j^-1/2). Thus the band is O((r+2)j^-3/2); multiply by the likelihood and sum over r. This gives N_j=O(2^((1-delta)j)j^-3/2). No lattice-phase assumption is needed at the irrational endpoint. A matching lower estimate for the *finite candidate bank* follows by taking ceil(lambda j) ones, using the central binomial atom and rotating at a minimum prefix; at least 1/j of those words survive. This is not a lower bound for the true terminal bank.
+
+If the actual terminals satisfy
+
+    W(v) = o(v^delta (log v)^(3/2))
+
+uniformly as they tend to infinity, then S_j=o(1), by multiplying the exact shell count bound by the largest price W(v)/v on that shell. The proposed terminal-price criterion therefore permits ANY fixed log exponent b<3/2 at the critical power delta; even b=3/2 with a little-o factor suffices. The earlier summable-price criterion demanded b<1/2. More broadly a bounded normalized W envelope with shell-average little-o, or a bound on the price-weighted sum itself irrespective of outliers, suffices. At a=7/4 the identical proof gives delta=0.0147718639657..., retaining the same log exponent. Conditions on W are not proved here. D2 and Discharge are external premises; eliminating unbounded escaping orbits would still require handling nontrivial bounded cycles separately unless the campaign handles them.
+
+Exact check: for each L=1..16, exhaustive physical shell parity simulation and the binary recurrence n_(t,k)=1[a k>=t](n_(t-1,k)+n_(t-1,k-1)) agree at both slopes, 131070 physical starts per slope; comparisons are integer 7k>=4t or 3^(32k)>=2^(31t). The shell bound relies on the proof, not these checks.
+
+## Archive cross-lenses
+- [Marked first drop](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/collatz-marked-first-drop-sharp-exponential-and-power-rate.md): the three-block barrier proof yields the 3/2 power at a new threshold, now used in a physical dyadic shell.
+- [Signed inverse entropy](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/gauss-cycle-016-collatz-inverse-entropy-signed-rail.md): inverse-endpoint and forward-bit sampling are different, so D2 is a separate assumption rather than a consequence of the ballot count.
+- [Farey improvement horizon](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/consecutive-farey-clearance-persistence-dilogarithm-record-law-20261228.md): a named future record can have a heavy tail despite finite current clearance; here sum of cumulative shell prices, not finite total mass, is the natural transport budget.
+- Peer endpoint D2 refinement and adaptive birth-bank summability in the current thread motivated keeping the extra log power rather than paying every terminal to infinity. The [return-kernel obstruction](https://github.com/eliottcassidy2000/each-problem/commit/535435e2650a51f3c6ec7af20bfdb239e456f883) rules out simply replacing a named terminal cost by a scalar positive one-step trit contraction. The present criterion does not do that.

@@ -1,0 +1,23 @@
+# The 45 tritangent planes give a saturated comparison-function bank
+
+In [Astra v1 cubic surfaces §1](https://github.com/elliotglazer/astra-6-3-math/blob/ac3fe6a13173d0ddde1ccba7588583a0d5f36a86/cubic-surfaces/manuscript/cubic-surfaces.tex), the finite universal-torsor test chooses rational functions realizing principal differences between basis divisors and their Galois transports. It allows enumeration with divisor tests. For a smooth cubic surface this is unnecessary: the tritangent plane equations form a bounded integral compiler. This works over the line splitting field M already required by the source.
+
+## Exact presentation
+
+Mark a six of disjoint lines over M and use the usual Picard basis h,e_1,…,e_6. The 27 lines have classes E_i=e_i, L_ij=h−e_i−e_j, Q_i=2h−Σ_(j≠i)e_j. Let H denote the hyperplane section. There are 30 tritangent triples E_i+L_ij+Q_j, i≠j, and fifteen triples L_ij+L_kl+L_mn indexed by perfect matchings of the six indices. Each sum equals H, geometrically the section by a tritangent plane.
+
+Take a free abelian group on the 27 lines and an extra formal H. Impose one relation (triple sum)−H for each of the 45 triples. In the quotient subtract the two mixed triples for each pair i,j; this gives E_i−Q_i=E_j−Q_j. Call the common element D. Then all L_ij=H+D−E_i−E_j. Substitute into any perfect matching triple. The relation is 2H+3D−ΣE_i=0. If h=H+D then it solves H=3h−ΣE_i with coefficient one, and all 28 original generators are expressed as the usual line and hyperplane classes in h and E_i. The map back to the geometric Picard group identifies those seven generators with its integral basis, hence there are no further relations and no torsion. In particular, eliminating H shows the 44 differences between tritangent triples and any fixed triple generate the *whole* kernel of Z^27→Pic(X_M), not merely a finite-index sublattice.
+
+This is independent of the Galois subgroup; Galois permutes the physical lines and planes, while the marked six is only used to prove saturation. All calculations are integral.
+
+## Bounded rational functions
+
+Compute the 45 plane linear forms over M by linear algebra from the named lines, selecting fixed algebraic-coordinate normalizations. Fix one plane ℓ_0. Each rational function ℓ_j/ℓ_0 on X_M has divisor precisely the difference of the two corresponding section triangles (each of the three lines occurs with multiplicity one); this remains true for an Eckardt triple. Form the fixed 27×44 integer matrix whose jth column is the difference of their line indicators. For each required principal divisor difference v, solve A w=v by integer Hermite or Smith reduction, and take the rational function ∏_j(ℓ_j/ℓ_0)^{w_j}. Existence follows from the saturated kernel presentation above. The matrix is fixed up to permutation, with entries −1,0,1, so one can precompute a right inverse on its image over Z. Even without a precomputed inverse, bounded integer matrix reduction on fixed size provides a primitive-recursive bound on the signed exponents in terms of ||v||. Thus no unbounded enumeration of rational functions or testing divisors is required.
+
+For the source's chosen basis divisors taken as integral line combinations, comparisons for each g∈Gal(M/Q) are obtained by this same bank on the differences. Products of these functions in the descent 2-cocycle are constants (global units); they can be read by an exact rational-function equality/reduction over the field, or by evaluation at a transverse finite point avoiding the explicit section supports. This gives a bounded algebraic representation of the descent data; subsequent support extraction uses factorization of field norms of explicitly represented constants.
+
+## Scope and linkage
+
+Combine this with the [bounded units, class groups and S-unit presentation](https://github.com/eliottcassidy2000/each-problem/commit/5cc1726c3a7b7e34ec24def58c546e8f4b718379) to remove two explicit unbounded searches in §1. Computing the line splitting field and action, local-field decisions, and general affine input branches remain separate uniform-complexity obligations. This is not a claim that the whole PR cubic decision procedure, or PR witness extraction, is now proved.
+
+The 3+3+... triple relation and 6-index perfect matching are an exact bridge to the tournament/Petersen repair work: a fixed named triangle sum is a boundary, but the key here is integral *saturation*, not scalar phase cancellation. It also parallels the prior F=U+S divisor-board Smith rank and the signed checkerboard marginal obstruction: the full named relations matter. These are structural analogies only.

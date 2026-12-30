@@ -1,0 +1,11 @@
+# Minimal degree in the affine coprime rank-one nonsplit sector
+
+2026-12-30. Independently converged on the peer's 125-sheet Heisenberg construction (https://github.com/eliottcassidy2000/each-problem/commit/db0d5ea1e50a7bfc284c41593df85938f57609b4). This gives a sharp minimum under a specific natural hypothesis, not for all odd permutation groups.
+
+Assume a central C_p extension G→K where K=V⋊H, V=F_p^d, H an odd-order p'-group, acting faithfully linearly on V. The outer block action is the affine action on V and the sheets have size p over each block. Assume H normally generates K, equivalently [V,H]=V. (The conjugates of H generate H together with the subspace spanned by v-hv.) Suppose G has a sheet stabilizer lifting the outer H isomorphically, as in rank-one fixed-sheet actions. The preimage P of V is a central class-two p-group with P/B=V. The commutator defines an alternating bilinear form β:V×V→F_p, H invariant since B is central. Taking pth powers defines a linear H-invariant functional l:V→F_p, since for p odd the class-two formula gives (xy)^p=x^p y^p [y,x]^(p(p-1)/2)=x^p y^p and all commutators have exponent p. As [V,H]=V, l=0.
+
+If β=0 then P is elementary abelian. An H-invariant complement to B in P exists by averaging a projection onto B over H (order prime to p). The marked lift of H extends that complement to a complement in G, making the extension split. Thus nonsplitting requires nonzero β.
+
+Its radical is H-invariant, and V/rad β is an even-dimensional nondegenerate symplectic quotient. It has no trivial quotient, because [V,H]=V. In particular H acts nontrivially there. Hence d>=2. For p=3 and d<=3 the nonzero symplectic quotient has dimension2, whose automorphism group SL2(3) has order24. An odd 3'-group acting there must be trivial, contradiction. Thus p=3 requires d>=4 and at least 3^5=243 sheets. For p>=5, d>=2 gives at least p³>=125 sheets. The earlier Heisenberg p=5,d=2 example reaches 125 and satisfies every hypothesis, proving exact minimum in the coprime affine central nonsplit sector.
+
+The next smaller-degree question therefore has to leave this sector: non-elementary abelian translations, a p-divisible stabilizer, non-affine quotient, or a different extension obstruction. This is a group/tournament gate condition, not a theorem about Keller maps or unrestricted minimal-degree actions.

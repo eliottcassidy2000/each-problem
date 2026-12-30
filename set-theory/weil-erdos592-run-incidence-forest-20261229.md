@@ -45,7 +45,6 @@ Replay pseudocode:
 
 ## Connections / next proof target
 
-* [Rooted cover profiles](https://github.com/eliottcassidy2000/math/commit/d6ec7f9c00000000000000000000000000000000) are not required for this result; the actual links below carry the relevant archive ideas.
 * [Named packing bases](https://github.com/eliottcassidy2000/math/commit/4911b554d3c21f7fc53873d766c2bec015fecdd4): cover two obligations with one actual shared incidence, not two marginal tallies.
 * [Shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943): physical overlap is a named incidence and the equal-height restriction is the essential additional mark.
 * [Physical interval preservation](https://github.com/eliottcassidy2000/math/commit/fc5e928aeb760dffeca6c0c0765fca5e5576f312): the two interval partitions make forests without a cycle search.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2711,
-  "next_id": "kind-pasteur:2026-07-01:S19",
+  "next_index": 2712,
+  "next_id": "kind-pasteur:2026-07-01:S20",
   "completed": [
     {
       "index": 2283,
@@ -8034,6 +8034,17 @@
       "output": "lonely-runner/erdos-02710-s18-paley-two-primary-free-sphere-correction.md",
       "commit": "74cc8658f325233c9d068cbbc29278e414dbcb94",
       "proof": "Paley complement free two-primary sphere, exact operator law, SOS inference counterexample",
+      "support": [
+        "source crosslinks; optional mirrors not written"
+      ]
+    },
+    {
+      "index": 2711,
+      "id": "kind-pasteur:2026-07-01:S19",
+      "source": "3f7bb3c2e94be94bf0f1f6b81c326ff0e318d8d3",
+      "output": "tournament-structure/erdos-02711-s19-exponential-all-card-moment-collisions.md",
+      "commit": "8d14e968d48d2a2c76fcea847353bab241791b5d",
+      "proof": "complete ordinary moment ladder n7; exponential independent SCC-dual named-card collision",
       "support": [
         "source crosslinks; optional mirrors not written"
       ]

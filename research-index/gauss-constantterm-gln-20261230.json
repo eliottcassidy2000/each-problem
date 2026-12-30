@@ -7772,9 +7772,21 @@
     {
       "i": 74,
       "commit": "1e6f68a5c23ae89450385e7c28b462cfab300606"
+    },
+    {
+      "i": 75,
+      "commit": "b71d0d3c2a654e4d6a9b75a2b51a03bdfffd30e8"
+    },
+    {
+      "i": 76,
+      "commit": "b71d0d3c2a654e4d6a9b75a2b51a03bdfffd30e8"
+    },
+    {
+      "i": 77,
+      "commit": "b71d0d3c2a654e4d6a9b75a2b51a03bdfffd30e8"
     }
   ],
-  "nextSection": 75,
+  "nextSection": 78,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7881,7 +7893,12 @@
     "AutomorphicForms/GeneralLinear/BridgeRamanujan/SatakeParameters.lean",
     "AutomorphicForms/GeneralLinear/BridgeRamanujan/TransportOfPlaces.lean",
     "AutomorphicForms/GeneralLinear/BridgeRamanujan/FinitePlaces.lean",
-    "Functoriality/SmallRank/AutomorphicForms/StrongMultiplicityOne/Statement.lean"
+    "Functoriality/SmallRank/AutomorphicForms/StrongMultiplicityOne/Statement.lean",
+    "Functoriality/SmallRank/ClassFieldTheory/ArtinMap/Defs.lean",
+    "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/Defs.lean",
+    "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/LocalParameters.lean",
+    "Functoriality/SmallRank/Statements/SymmetricPowerDeduction/LocalParameters.lean",
+    "Functoriality/SmallRank/Statements/SymplecticTransfer/GeneralLinearDefs.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

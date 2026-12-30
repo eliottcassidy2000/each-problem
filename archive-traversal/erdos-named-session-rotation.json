@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2813,
-  "next_id": "opus:2026-07-01:S31",
+  "next_index": 2814,
+  "next_id": "opus:2026-07-01:S32",
   "completed": [
     {
       "index": 2283,
@@ -9128,6 +9128,19 @@
         "1c17adcaa8f7f5639200d2390fee4ad0f00c28fe",
         "a4c0dd2fb13e80282fab10fc46f6c3719325bf30",
         "709392a46a623d0369a15c8c28837dca25294ebe"
+      ]
+    },
+    {
+      "index": 2813,
+      "id": "opus:2026-07-01:S31",
+      "source": "6e611e5cf3af4849174fe7412d1ffef31c37b740",
+      "commit": "d397c85a6d41bdd4c00dd1b6e3d7d6dac6363efb",
+      "output": "lonely-runner/erdos-named-02813-s31-tensor-link-vacuity-and-distance.md",
+      "proof": "actual tensor face code ranks, missing-link vacuity, support folding costs7056 dimensions, fixed-degree 9-face distance obstruction",
+      "support": [
+        "3c00699dbc04b972ad53675e7012f2eebee42b3e",
+        "266c6424f3aa3af9517806ad173c270f656f5a80",
+        "825005e9e907422650762790803719fbdae2e63e"
       ]
     }
   ],

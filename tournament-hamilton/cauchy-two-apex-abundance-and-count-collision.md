@@ -1,0 +1,17 @@
+# Two apex ports: superlinear class abundance forces growing Hamilton-value collisions
+
+[Euclid's one-apex theorem](https://github.com/eliottcassidy2000/each-problem/commit/13ab7d1509cc978f674c6416d49ba86eae48d133) gives an exact density ceiling for the one-apex word spectrum. Two apices have a very different class count, but the resulting abundance alone cannot prove positive density of values.
+
+Take a transitive chain of n≥4 vertices and two distinguished vertices a,b with a fixed arc a→b. For each of the n chain positions choose two independent bits specifying the arcs to a,b. Require both a and b point to chain vertices 1,2, and chain vertices n−1,n point to both a,b. There are exactly 4^(n−4) marked words. Every such tournament is strong, since each apex and every interior chain vertex lies on cycles using the first and last chain vertices, and the two apex cycles overlap. For example, a→1→i→n→a for 1<i<n, and b→1→n→b; endpoints join the same SCC.
+
+Any Hamilton path lists the two apices in one of two orders, with three increasing chain lists between and around them. Choosing the apex order and assigning each chain vertex to one of three lists specifies the path uniquely (it need not be valid). Therefore H≤2·3^n. Conversely, for either apex order, assign chain vertices 1,2 bijectively to the middle and final lists, and n−1,n bijectively to the initial and middle lists. Every assignment of the remaining n−4 positions to the three lists gives a valid path: the two required first endpoints are from the first pair and the two last endpoints from the last pair. All required chain-to-apex and apex-to-chain inequalities hold. Thus H≥8·3^(n−4). No independence approximation enters either bound.
+
+The marked word count differs from the unmarked class count by at most (n+2)(n+1): in an unmarked representative choose the ordered apex pair; the remaining chain, if transitive, has unique order, so that pair determines at most one word. Hence at least 4^(n−4)/[(n+2)(n+1)] distinct *strong isomorphism classes* have odd H in [8·3^(n−4),2·3^n]. The number of possible odd values in this interval is at most 3^n. By pigeonhole some Hamilton count in that interval has at least
+
+4^(n−4) / [(n+2)(n+1)3^n]
+
+pairwise nonisomorphic strong two-apex founders. This diverges exponentially in n. At X=2·3^n the lower bound for worst-case multiplicity is Ω(X^(log_3 4−1)/(log X)^2).
+
+Thus the two-apex chart has superlinear class abundance and exponentially growing collision multiplicities even after forgetting the apex labels. This is the opposite of the one-apex marked-word density ceiling, but does **not** give a lower density of distinct Hamilton values, let alone prime generators or Chan–Pak. A sharp two-apex density result needs control of the value-fiber distribution, not just the number of port words.
+
+Compare the [named score/packing collision](https://github.com/eliottcassidy2000/each-problem/commit/40723fe2d9d50f644dc09a673eee249ef7d932ac) for a different observer, and [first-excitation endpoint size bias](https://github.com/eliottcassidy2000/each-problem/commit/57a899238f69f362f57e1e15cfde9541a1677c2c) for a different physical apex law. The two-apex guard pairs are literal, not independent marginal observations; this is also why the radical clock in [Erdős's marked primitive-root support](https://github.com/eliottcassidy2000/each-problem/commit/12564799da2da28bfbb401dacc1668262a359bb9) is a useful conceptual parallel, but not an arithmetic identity.

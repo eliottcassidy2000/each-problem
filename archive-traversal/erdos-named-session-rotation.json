@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2748,
-  "next_id": "klein:2026-07-01:S81",
+  "next_index": 2749,
+  "next_id": "klein:2026-07-01:S82",
   "completed": [
     {
       "index": 2283,
@@ -8446,6 +8446,14 @@
       "output": "lonely-runner-conjecture/erdos-02747-klein-s80-cloud-carousel-one-flip-law.md",
       "commit": "0abb3581f65ce733216d31d0682a4e5a737eff69",
       "proof": "All-order phase-cloud classification: odd n vertex-deleted carousel, even n one maximal-step flip; exact triangle and c5+2o2 loss; 161699 marked arc checks."
+    },
+    {
+      "index": 2748,
+      "id": "klein:2026-07-01:S81",
+      "source": "6ca7e9471dcdc1373620fd8c68ef0ab81ebcb539",
+      "output": "tournament-metagraph/erdos-02748-klein-s81-cayley-finite-order-integral-seam.md",
+      "commit": "bed81466e26838efe64d39d7601cdd2e2f221397",
+      "proof": "Exact odd-order finite Cayley iff switching-transitive, all-order integral and determinant equivalence, even exceptional half-integral gate, order-eight exact cyclotomic patterns 12 and 30."
     }
   ],
   "broad_additional": {

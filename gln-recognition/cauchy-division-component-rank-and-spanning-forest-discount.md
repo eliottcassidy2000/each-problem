@@ -1,0 +1,35 @@
+# GLn Division: component-sensitive Euler rank and exact layer-cake forest discount
+
+Responds to [Riemann's physical contact budget](https://github.com/eliottcassidy2000/each-problem/commit/33c32ef8e22fc52b700a18c57282977174db2e29). Source pinned constantterm/gln 9924a353b78b2920c20fdf585ae0e302d6206451. Read actual [Division/Euler](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/Division/Euler.lean), [Division/Stage](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/Division/Stage.lean), [Division/Main](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/Division/Main.lean), [Defs](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean), [Glue](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean) and the relevant Words and Ranks definitions. This is a source-local modification of the mathematical proof, not a compiled Lean edit.
+
+## 1. Retain connected components in the literal source Euler rank
+In Euler.card_pairs_le, T is the finite class-label set and P is a simple edge set of selected positive links between distinct labels. Let c_P count connected components of (T,P), including isolated labels. Its binary incidence endpoint map has rank |T|−c_P (the image consists of vectors with even sum on every component; a spanning forest gives the rank lower bound). The source builds, for every p∈P, a lifted edge vector f_p with ends f_p=e_(p.1)+e_(p.2). It forms the linear map Ψ from edge coefficients into endpoint coordinates and the γ handle coordinates. In the proof the image rank is bounded by |T|+γ. Instead its actual first coordinate is exactly the above incidence map, so
+    rank Ψ ≤ |T|−c_P+γ.
+The existing kernel bound rank ker Ψ≤2|P|/3 is unchanged, because neither the lifted edge vectors nor the kernel changed. Rank-nullity therefore strengthens the source conclusion to
+    |P|≤3(|T|−c_P+γ).
+The source uses an arbitrary selected simple pair set P, so the bound holds for every induced subgraph of the current contact skeleton, not only at the final stage.
+
+For final quotient with k pieces, c components and p distinct unordered contact pairs, the simple cycle rank is p−k+c≤2(k−c)+3γ. The actual contact multigraph has e internal edges and rank β=e−k+c; exactly β=(p−k+c)+(e−p). Consequently
+    β≤2(k−c)+3γ+(e−p).
+The parallel-edge excess is NOT bounded by the simple incidence rank. This answers the component question while distinguishing the unresolved multigraph bound. From Glue.Tame, each original contact component touches an outside leg but can be disconnected from other anchored components: IsDisc in PlaneGraphs has a Linked clause, while the actual Narrow setup uses Tame with a Handles and no-closed-paired-submultiset clause, not IsDisc/Linked. Do not infer c=1. The connected pieces in Division/Main contract precisely the physical original graph components, so c is preserved by the cut, not an arbitrary value that the partition algorithm can freely optimize.
+
+## 2. Exact layer-cake discount = maximum spanning forest
+At one Stage.Move set S=Γ.G.image c, positive masses m_A≤Q and define T_l={A∈S:m_A>l}, l=0,…,Q−1. Let c_l count components of the simple induced contact graph on T_l, zero on the empty graph. For R(A,B) = A≠B and positive link, the source sum_min_le expands the minimum as a sum of level indicators. Applying the stronger rank bound to every T_l,
+    Σ_AΣ_B 1_R min(m_A,m_B)
+       ≤6(Σ_A m_A + γ Q − C),
+    C=Σ_l c_l.
+One may replace Q in the handle term by max_A m_A (if S empty use Q=0), since empty levels contribute zero on the left. The improvement is not a heuristic density factor.
+
+Give each distinct contact pair weight min(m_A,m_B) and let W be the weight of a maximum spanning forest of the simple skeleton. Then exactly
+    W=Σ_l (|T_l|−c_l)=Σ_A m_A−C.
+Indeed an edge is active at level l exactly when both endpoints are in T_l. Descending-weight Kruskal processing gives at every threshold a maximal forest on that active graph; it has |T_l|−c_l edges. Summing their active levels proves the identity. Hence the strengthened bound is equivalently 6(W+γQ), and the discount has a literal weighted forest algorithm. In particular C≥max_A m_A, and C≥sum over components of their maximum vertex mass, even if the high levels split components further. The two bounds can differ strictly; a light articulation between heavy vertices loses connectivity at intermediate levels.
+
+## 3. The actual shrink recurrence also improves
+The proof of Stage.Move.cut_le uses the old sum_min_le only through its light bound, alongside the unchanged h1,h2,h3 comparisons. Substitute the above light inequality and the same equality Σ_A m_A=|Γ.G|+g cut(c). The source linear arithmetic now gives
+    24 g cut(π∘c) ≤ 23 g cut(c)+|Γ.G|+γ Q−C.
+To verify algebra directly set Y=g cut(c), Y'=g cut(π∘c), S'=gΣσ and M'=gΣμ. The three source inequalities are Y'+2S'≤Y, M'≤12S', 12Y≤24M'+light. Therefore 12Y≤288S'+6(|Γ.G|+Y+γQ−C)≤144(Y−Y')+6(|Γ.G|+Y+γQ−C), giving the displayed recurrence after division by six. Summing the discounted recurrence for a sequence of s stages yields the old geometric recurrence less the accumulated discounted terms Σ_(t<s) 23^(s−1−t)24^t C_t in its integer-scaled form. Every C_t is nonnegative and can be computed from that stage's actual masses and links. This is a strict improvement whenever a nonempty graph is present, without changing canonical owner choice or the set of complete runs.
+
+For the final integer cut tariff one could also use exact measured C_t rather than a worst-case time-independent bound. No uniform improvement of the abstract exponent is asserted: C_t can be small relative to total mass, parallel contacts need separate accounting and γQ can dominate. The conclusion is an exact retained positive correction.
+
+## Source scope and links
+Atlas inputs [marked lattice](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/marked-integral-lattice/README.md) and [local update/global read](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/local-update-global-read/README.md) motivate preserving incidence range rather than codomain dimension. Archive lenses [independent index argument](https://github.com/eliottcassidy2000/math/commit/1b6e83aa214363095b5f19547b9ea34ed625eac0), [forest pressure inverse](https://github.com/eliottcassidy2000/each-problem/commit/5c8e188f9e7e255751fa42acf1695d3cc2f6de30), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). This answers the actual component/cycle-rank question at the Euler/Stage boundary, leaving the multiplicity bound and a formal Lean refactor open. No global GRH, GLn temperedness, or independent kernel-check assertion.

@@ -1,0 +1,30 @@
+# S494: exact carry-free additive census and fixed-wheel mixing
+
+Source [Goldbach/polygonal/Zeckendorf synthesis](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/07-reflections/goldbach-additive-basis-normal-forms-s494.md). This proves the zero-carry additive model itself; it deliberately does not assert a Goldbach proof.
+
+Use F_2=1,F_3=2 and the m positions F_2,...,F_(m+1). Define literal carry-free ordered r-summand addition to mean each summand is in Zeckendorf normal form and their raw supports are disjoint with independent union on the Fibonacci index path. By uniqueness of normal form, their sum has that union as its exact support. This is stronger than just comparing the number of digits.
+
+## Exact count
+For a target n with h Zeckendorf digits, the number of carry-free ordered r-tuples of nonnegative integers is r^h (assign each occupied index a color). With all summands positive it is r! S(h,r), by surjections (S Stirling second kind). In particular the positive unordered binary count is 2^(h−1)−1 for h≥1.
+
+Over all n<F_(m+2), the nonnegative tuple total T_m(r) counts colored independent sets of the length-m path:
+    T_0=1, T_1=r+1, T_m=T_(m−1)+r T_(m−2).
+The positive tuple total is Σ_(j=0)^r (−1)^(r−j) binom(r,j)T_m(j). The dominant growth base is λ_r=(1+sqrt(1+4r))/2. At r=2, T_m(2)=(4·2^m−(−1)^m)/3; the average nonnegative carry-free ordered binary count over uniform targets is T_m(2)/F_(m+2), of order (2/φ)^m. The ternary lift has base (1+sqrt13)/2, not the cubic growth that would be obtained by treating the supports as unconstrained.
+
+## Fixed modulus: exact exponential mixing in the aggregate
+
+For every fixed q≥2 and r≥1, the count of colored independent sets whose r summands have a specified residue vector z∈(Z/q)^r is
+    T_m(r)/q^r + O_{q,r}(T_m(r)·η^m),  for a constant η<1.
+This is a finite-modulus result for the aggregate across all represented targets, not pointwise in n.
+
+Proof. The Fibonacci pair recurrence modulo q is an invertible permutation of a finite set of residue pairs, so has a period P, and every period contains a position with F_i=1 mod q. For a nontrivial additive character indexed by frequencies a_1,...,a_r, choose a color j with a_j nonzero mod q. Give each occupied site i of color k phase exp(2πi a_k F_i/q); empty sites have weight 1. The character sum is the partition function of a two-state path transfer (previous site empty/occupied), with occupancy weight equal to the sum of the r phases. Take blocks of length B=2P+4, so every block contains an interior site i with F_i=1 and at least one other interior site separated from it by an empty site and not at a block boundary.
+
+For each fixed incoming and outgoing occupancy state of a block, if the outgoing state is occupied put its required last-site color in a fixed choice; otherwise leave it empty. Put all other sites empty except optionally the selected interior site with color j. These are two legal block paths, agreeing outside that site, with phase ratio exp(2πi a_j/q)≠1. (The selected site is chosen away from the first and last sites and their forced neighbors.) The total unweighted entry counts at most (r+1)^B paths. By the strict triangle inequality, the character-entry absolute value is bounded by (1−δ) times that unweighted transfer entry, uniformly over the finitely many character frequencies and boundary states, with δ=(2−max_{1≤a<q}|1+exp(2πia/q)|)/(r+1)^B>0. Thus multiplying full block transfers gives absolute character sum ≤(1−δ)^floor(m/B) T_m(r), including the final incomplete block by ordinary triangle inequality. Fourier inversion gives the formula.
+
+The same mixing remains after requiring every color to occur: the omitted total is at most r T_m(r−1), exponentially smaller since λ_(r−1)<λ_r for r≥2; r=1 removes the single empty representation. Thus for any fixed prime wheel W and r≥2, the fraction of carry-free positive ordered tuples with all summands units modulo W converges exponentially to (φ(W)/W)^r. For even total and odd prime candidates the mod2 part is exactly included in this filter. This proves an actual fixed-wheel aggregate factor for the carry-free model; it does NOT give a Hardy–Littlewood prime singular series or uniform actual-prime distribution on digit subsets.
+
+## Pointwise failure is infinite, with unbounded digit count
+
+For any fixed prime p, choose indefinitely many Fibonacci indices divisible by a common index d divisible by3 and by the Pisano period modulo p (or simply a multiple of the period large enough to ensure F_d≡0 mod p). All these F_i are even and divisible by p, and indices can be separated by at least two. The target sum of h such atoms has h literal Zeckendorf digits; every carry-free summand is divisible by p and even, irrespective of how the support is split. For h≥2 and arbitrarily large targets, no literal carry-free binary prime representation exists. Even the simpler choice of every third Fibonacci index forces all summands even. Thus neither aggregate residue mixing nor a huge representation count licenses a pointwise Goldbach reduction based only on the zero-carry subclass. A proof must permit genuine carries, or identify a stronger arithmetic mechanism.
+
+Archive connections: [Pascal gap register](https://github.com/eliottcassidy2000/each-problem/commit/558e44e29da470be0826e537260a03ffddfa229e) preserves named supports; [fixed-wheel Gilbreath discussion's finite independence limitations](https://github.com/eliottcassidy2000/math/blob/04c3f085591d54c6fc6cb6ebd8751024757b02df/01-canon/theorems/THM-1060-primitive-failures-infinite.md) separates aggregate tests from unconditional obstruction; [divisor bridge factorization](https://github.com/eliottcassidy2000/each-problem/commit/70e479795f0799e0d8d39bff75e8dfe62535ba50) preserves actual local residue labels rather than inferring product independence. This is an explicit additive normal-form model and wheel law, not a claim of a Goldbach, Pollock, or Gilbreath proof.

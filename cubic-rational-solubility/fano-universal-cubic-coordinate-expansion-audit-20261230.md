@@ -1,0 +1,18 @@
+# Fano universal cubic singular-locus audit: coefficient and component bounds
+
+Source [Hadamard's coordinate-hyperplane argument](https://app.slack.com/archives/C0CR5PHT4LR/p1798630437323889).
+
+Label points by nonzero elements of F_2^3, write G=sum y_i y_j y_k over non-Fano triples, and pair 1,6; 2,5; 3,4 (xor with 7). Let X,Y,Z be the pair sums and u,v,w their ordered differences. Direct expansion gives
+
+  4 G|_{y7=0} = Σ_cyc (X²−u²)(Y+Z) + **2** XYZ −2uvw,
+  ∂_7 G = XY+XZ+YZ.
+
+The signs depend on the order within each pair. Exact replay: substitute y_1=(X+u)/2,y_6=(X−u)/2 etc. In 8G the coefficient of XYZ is 4, of uvw is −4, of each X²Y is 2 and of each u²Y is −2, with all other coefficients zero. These are literal coefficients, no division by a potentially zero coordinate.
+
+Let Q=XY+XZ+YZ. At a singular point at y7=0, Q=0 and u(Y+Z)=−vw cyclically. For uvw nonzero, multiplication gives u²=(X+Y)(X+Z)=X², cyclically. In particular X,Y,Z nonzero. The nonzero coordinates occur one per pair. The sign relation u/X times v/Y times w/Z = +1, because Y+Z=−YZ/X. For the selected orders this corresponds to the four Fano triples avoiding 7: {1,2,3},{1,4,5},{2,4,6},{3,5,6}. (Verify signs: choosing all positive is {1,2,3}; choosing two minus gives the other three.) Thus the singular point lies on one of the named conics q_L=0. If exactly one difference is zero the other two cannot both be nonzero by the first equation. If u=v=0,w≠0, then X+Y=0 and Q=−X²=0. The X derivative reduces to Z²−w², so only one coordinate survives. If all three differences are zero, the X derivative is (Y+Z)(2X+Y+Z). If X+Y+Z=S≠0, all X,Y,Z belong to {S,−S}, and their sum equals S only with two plus and one minus. That gives Q=−S²≠0. If S=0, all X²,Y²,Z²=0. Thus no projective point in the final case.
+
+The seven named smooth conics are actual singular components and at every nonvertex point their transverse Hessian has rank five, as proved by the [Klein-four Hessian calculation](https://github.com/eliottcassidy2000/each-problem/commit/1276f752a30da97c353695369cc4e37fb3f92642). Hence their local singular scheme is exactly dimension one, by the Jacobian rank bound. Any component of dimension at least two meets a coordinate hyperplane in dimension≥1 and must therefore contain one such conic, contradiction. A general hyperplane section has no other singularities except intersections with Sing(G): Bertini away from Sing(G), and transversality at general points of reduced curve components. In particular it has isolated singularities.
+
+The generic weighted fourfold already has fourteen named singularities. The [half-open spectral budget](https://github.com/eliottcassidy2000/each-problem/commit/1fef44fa4ec2fe15b4fb7ee5aa0006cea9ef5dbd) bounds the total at 16, so the combined degrees of all additional reduced curve components can be at most two. The simple group GL(3,2) cannot act nontrivially on one or two objects, so each such component would be invariant. A line or integral conic spans a vector subspace of dimension 2 or 3, which is impossible in the characteristic-zero 2-transitive seven-dimensional permutation module = trivial + irreducible six. Thus there are no additional curve components. Isolated parent singularities, if any, are avoided by generic hyperplanes.
+
+This independently verifies existence of a nonempty geometric open set on which every weighted section has exactly fourteen ordinary nodes, and the explicit CRT family of full independent swap kernel is dense in weight space. It does NOT prove a global rational point. The only arithmetic frontier for this exact rank-six chart is a point on its genuinely twisted weighted section; the seven discriminants cannot simply be assumed dependent.

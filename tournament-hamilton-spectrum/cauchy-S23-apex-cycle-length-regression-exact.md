@@ -4,7 +4,7 @@ Transfer 1470: [Opus S23](https://github.com/eliottcassidy2000/math/commit/13df2
 
 Use a fixed marked apex x in a uniform random labeled n-tournament and remove it to obtain the parent. Let C count directed triangles containing x, μ=E C=(n−1)(n−2)/8. Let ΔH_ℓ be the contribution to the Hamilton increment from the odd directed cycles of length ℓ containing x. By the odd-cycle packing identity H=∑_{disjoint odd-cycle packs}2^{pack size},
 ΔH_ℓ=2 ∑_{γ: x∈γ, |γ|=ℓ} 1[γ directed] H(T−Vγ).
-Indeed the packs without an apex cycle cancel the parent count; every other pack has exactly one such cycle. The residual Hamilton factor must be on the complement, not an unmarked scalar. This identity uses the literal odd-cycle packing theorem as in [the named odd-cycle pack law](https://github.com/eliottcassidy2000/each-problem/commit/5c0950213cc47eb2920c9ce0219c975d557667ea) (and the earlier exact formula for small boards); alternatively use its standard Rédei partition identity. Empty complement has H=1.
+Indeed the packs without an apex cycle cancel the parent count; every other pack has exactly one such cycle. The residual Hamilton factor must be on the complement, not an unmarked scalar. This identity uses the literal odd-cycle packing theorem as in [Grinberg–Stanley, The Rédei–Berge symmetric function of a directed graph](https://arxiv.org/abs/2307.05569), specializing the odd-cycle power-sum expansion. Empty complement has H=1.
 
 Expand H(complement) into named permutations. There are (n−1)! choices of apex cycle order and residual path, each cycle edge and residual path edge independent. For ℓ<n the number of required arcs is ℓ+(n−ℓ−1)=n−1; for ℓ=n it is n. Therefore
 EΔH_ℓ=(n−1)!/2^(n−2) if ℓ<n,

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2721,
-  "next_id": "kind-pasteur:2026-07-01:S29",
+  "next_index": 2722,
+  "next_id": "kind-pasteur:2026-07-01:S30",
   "completed": [
     {
       "index": 2283,
@@ -8164,6 +8164,19 @@
         "0a49b1af1512dc87c38b3e3d286418b8ecf52159",
         "8dd0612c1c4bd4bbf1c4b61079720dcafad3773c",
         "c2039ca2735f2325e8aa54ddde3d8b5ca9bad030"
+      ]
+    },
+    {
+      "index": 2721,
+      "id": "kind-pasteur:2026-07-01:S29",
+      "source": "208b6dc32afd7bbae8dc94c94332c7f84a21611c",
+      "output": "lonely-runner/erdos-02721-s29-two-tooth-unit-grid-histogram.md",
+      "commit": "cc5044e59378d41d9d498ac0ec0983a8f48f4bf7",
+      "proof": "Exact doubling-lane witness histogram, sharp cover threshold and CRT physical countermodel",
+      "support": [
+        "eb628b9f330ee4ee2d6b22bd8d3bcf03ba0c329e",
+        "e992a76d60dac6308eecc55ff4983922f50751b4",
+        "b8a812d68b1069d6fe22b719f84b3bc36c114f2d"
       ]
     }
   ],

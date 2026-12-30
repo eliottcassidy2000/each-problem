@@ -7808,9 +7808,33 @@
     {
       "i": 83,
       "commit": "380cc2bae4fcb4851cffec892a976b33c7840e8f"
+    },
+    {
+      "i": 84,
+      "commit": "532003ffb964cd446ef8fbd3f360f9c52543d0bd"
+    },
+    {
+      "i": 85,
+      "commit": "532003ffb964cd446ef8fbd3f360f9c52543d0bd"
+    },
+    {
+      "i": 86,
+      "commit": "532003ffb964cd446ef8fbd3f360f9c52543d0bd"
+    },
+    {
+      "i": 87,
+      "commit": "532003ffb964cd446ef8fbd3f360f9c52543d0bd"
+    },
+    {
+      "i": 88,
+      "commit": "532003ffb964cd446ef8fbd3f360f9c52543d0bd"
+    },
+    {
+      "i": 89,
+      "commit": "532003ffb964cd446ef8fbd3f360f9c52543d0bd"
     }
   ],
-  "nextSection": 84,
+  "nextSection": 90,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7935,7 +7959,12 @@
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean",
+    "GaussianModel/Foundations/Graphs/Heights/KernelHeight.lean",
+    "GaussianModel/Foundations/Graphs/Boxes/BoxRules.lean",
+    "AbcConjecture/Foundations/DiagonalArgument.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Main.lean",
+    "AbcConjecture/Foundations/Spectral/RatedClass.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",
@@ -7946,6 +7975,6 @@
     "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters",
     "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean actual Linked definition"
   ],
-  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument.lean",
+  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean",
   "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."
 }

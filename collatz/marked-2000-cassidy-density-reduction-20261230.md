@@ -70,3 +70,32 @@ run(5,9);run(25,9);run(125,10)
 ```
 
 Conditional future target: the original source's weighted-carry and visit families would need domination on the *actual* residue-marked sources (e.g. at multiples 2000), not merely phase averages. The exact finite route is not a forward descent certificate for these sources, does not settle which sources exist, and does not establish δ=1.
+
+## 5. Collision-free improvement, using the actual source's multiples-of-five coding
+
+The [source's later Prime-transfer-frontier §4](https://github.com/randogelist/attack-on-stokes/blob/main/Local_bin/CollatzDeltaOne/PrimeTransferNotes/Prime-transfer-frontier.md#4-a-quantitative-test-on-the-multiples-of-five) already gives a quantitative injective test on multiples of five, using trailing dyadic valuation to record the number of inverse odd steps. That observation improves the 2000 result. Restrict y to **odd ternary units** in S, with lower density 5s/42. Now route y to odd z divisible by 125 in k≤r inverse odd steps with total exponent E, and choose x=2^(4+r−k)z. Then x is a multiple of 2000, and v2(x)=4+r−k determines k. Remove all powers of two and take exactly k accelerated odd-to-odd steps; since each inverse step started/ended odd, this recovers y uniquely. Thus the routing is injective, not merely bounded-multiplicity.
+
+Optimize 2^(E−k)/3^k instead of 2^E/3^k; the same DP only changes the comparator to subtract k and the comparison candidate's k from the two exponents. The maximum expansion from y to x is K_r=2^(4+r)·max 2^(E−k)/3^k. Exact banks:
+|r|uncovered|worst E|worst k|K_r|density loss (42/5)K_r/2000|
+|--:|--:|--:|--:|--:|--:|
+|1|224|24|1|89478485.33333333|375809.6384|
+|2|288|46|2|125099989649180.44|525419956526.5578|
+|3|0|47|3|83399993099453.62|350279971017.7052|
+|4|0|32|4|848388601.6790123|3563232.1270518517|
+|5|0|31|5|141398100.2798354|593872.0211753087|
+|6|0|29|6|11783175.023319615|49489.335097942385|
+|7|0|24|5|4418690.633744856|18558.500661728398|
+|8|0|22|5|2209345.316872428|9279.250330864199|
+|9|0|31|9|1745655.5590103134|7331.753347843316|
+|10|0|32|10|1163770.3726735422|4887.835565228877|
+At r10 all unit residues are covered; worst E=32,k=10 at residue 866158. Thus K_{10}=2^36/3^10≈1,163,770.37 and the exact factor is (42/5)K_{10}/2000≈4887.835565. The stronger conclusion is **1−δ ≤4888 η_{2000}**, and likewise the relative success density is at least δ/4888. The Cassidy ε threshold improves to ε/4888≈6.262×10^-7. The original shorter-route bound remains valid, but this source-inspired collision-free coding is better.
+
+The same density lower bounds transport the [source's marked ordered-pair criterion](https://github.com/randogelist/attack-on-stokes/blob/9bd5072857da62ddd4be90df4155fc328262c1ff/Local_bin/CollatzDeltaOne/CollatzDeltaOne/PrimeTransfer/Progressions/Agreement.lean#L93-L138) to 2000, with an explicit loss. Let A_{2000}(X,L) count ordered pairs of the first X positive multiples of 2000 whose shortcut trails up to time L are disjoint. Opposite outcome implies disjointness at every L. If failure ≤N forces global deficit≥g_N and both global labels have lower density≥g_N (the source's §3), then for λ=1/4888:
+liminf_X inf_L A_{2000}(X,L)/X² ≥2λg_N(1−λg_N).
+This uses only the marked injection and global density gap. In particular, disjoint-pair fraction tending to zero along arbitrarily large marked samples would imply δ=1, using δ>0 and the positive predecessor implication. It remains to prove this bound on actual samples; this is not a claim that a finite prefix check or an arbitrary clock averages to zero.
+
+## 6. The separate −2000 universality receiver
+
+The [pinned MURHEquivalence definitions](https://github.com/randogelist/attack-on-stokes/blob/91716ef0be65e74ab86e71660d6e0554633f8111/OZDI_asym/OZDI_asym/ODD_ZETA_IRRATIONALITY_DENSITY/M_URH_EQUIVALENCE/main.lean#L7-L32) allow an elementary independent reconstruction of the user screenshot's two-valued receiver. The exact screenshot's named theorem file was not located; this derivation uses the literal definitions. At m=2, support h(j,2)=−A, others zero, A≥0, the accumulated digit is d=floor(A/(200·2^(L+1))) whenever r≥2 and zero otherwise. Finset.range(k²) contains indices 0,1,…,k²−1, so cubicSum=(k²−2)d. For integers k≥2 every comparison cubicSum≤k³ holds iff d≤3: then k³−3(k²−2)=k²(k−3)+6≥0; d=4 fails k3 (28>27) and d≥5 fails k2. Thus the exact minimum amplitude for rejection is A=1600·2^L. A=2000 at L=0 gives d=5 and rejects at k=2, whereas A=2000 at L≥1 passes every such row. There is no intrinsic transcendental scale here.
+
+For computable predicates P(j), put h(j,2)=0 if P(j) and −A otherwise, with amplitude above threshold. The stage indexing 2^(j−1)(2k−3) bijects positive integers by their 2-adic valuation, so row nonhalt iff every P(j) holds. This is a generic Π1 receiver. For a fixed Collatz start n, take P_n(j)=[T^j(n)≠1]; nonhalt captures that single divergence (with the trivial start handled separately). A single Π1 receiver can also express absence of nontrivial finite cycles by enumerating pairs (n,k). Full Collatz termination retains its ∀n∃k structure: this receiver does not collapse the Π2 question. The [actual conditional calibration/coverage requirements](https://github.com/randogelist/attack-on-stokes/blob/91716ef0be65e74ab86e71660d6e0554633f8111/OZDI_asym/OZDI_asym/ODD_ZETA_IRRATIONALITY_DENSITY/M_URH_EQUIVALENCE/main.lean#L33-L60) remain separate. Thus the two appearances of 2000 have demonstrably different roles: arbitrary integer receiver amplitude vs physical modulus 2^4·5^3. Cassidy's ε gives a precise target tolerance in the latter, not a proof of the former's analytic premises.

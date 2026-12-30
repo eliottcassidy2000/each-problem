@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2757,
-  "next_id": "klein:2026-07-01:S90",
+  "next_index": 2758,
+  "next_id": "klein:2026-07-01:S91",
   "completed": [
     {
       "index": 2283,
@@ -8518,6 +8518,14 @@
       "output": "lonely-runner-conjecture/erdos-archive-0474-klein-s89-sharp-covering-overtaking-diameter.md",
       "commit": "104aee8feae8a287f18aa2665c6812f9ca8dfd90",
       "proof": "Sharp least diameter29 and max speed31 of covering negative final-window kink; explicit net −29/31; divisibility-maximal DMNR root-sum merging for 2,3 and prime powers."
+    },
+    {
+      "index": 2757,
+      "id": "klein:2026-07-01:S90",
+      "source": "8f7b15fc25946eaac4763aa097eebd0940be0ee9",
+      "output": "lonely-runner-conjecture/erdos-archive-0475-klein-s90-origin-nest-threshold-multispeed.md",
+      "commit": "9b9c487d9eaeb798f97e17e45f921c9622fb718b",
+      "proof": "All-cardinality exact first non-origin overlap radius via pair-denominator finite bank; connected graph sufficient, 9/10/13 gap 3/19 vs 1/22; named first-knot slopes."
     }
   ],
   "broad_additional": {

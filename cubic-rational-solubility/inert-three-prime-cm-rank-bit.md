@@ -21,7 +21,7 @@ If A is a local cube at 3 and the plane is locally soluble, Selmer dimension is 
 For clarity the three clock patterns are:
 - all u,v,w nonzero: some coefficient triple has all three 3-adic classes equal, yielding Sato's unconditional-under-finite-Sha plane result.
 - exactly two nonzero: no triple has all equal, and exactly two triples have all distinct (the repeated coefficient class occurs twice, and either representative can complete the distinct triple). Those two triples are insoluble locally at 3 and have zero product class; the other two triples has product class nonzero and its exact rank-two gate above applies.
-- exactly one nonzero: all four product class values are nonzero and all four planes have rank-two gates.
+- exactly one nonzero: two coefficient classes are 0 and two are the same nonzero class. Every triple has nonzero product class (u or 2u), so all four planes have rank-two gates.
 
 This is a concrete finite conditional witness test for the diagonal three-matching stratum beyond the two-dissent method. It does not establish joint rank-two positivity across the four distinct CM curves; the counterexample to the fixed polar bank warns that such positivity cannot be assumed in general. The [moving Aronhold family](https://github.com/eliottcassidy2000/each-problem/commit/0f16e316394a44d46b5c0a53ba6148d127d4d8dd) takes a different route by varying plane coordinates.
 

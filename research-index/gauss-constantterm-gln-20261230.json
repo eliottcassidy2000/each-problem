@@ -7640,9 +7640,21 @@
     {
       "i": 41,
       "commit": "c69247f703b0ded2292070f8762ef059f2c2668e"
+    },
+    {
+      "i": 42,
+      "commit": "597cfafd6649660819a7f8becdce2a7bd8fb78ec"
+    },
+    {
+      "i": 43,
+      "commit": "597cfafd6649660819a7f8becdce2a7bd8fb78ec"
+    },
+    {
+      "i": 44,
+      "commit": "597cfafd6649660819a7f8becdce2a7bd8fb78ec"
     }
   ],
-  "nextSection": 42,
+  "nextSection": 45,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7712,7 +7724,9 @@
     "PadicHodgeTheory/PeriodRings/Tilt.lean",
     "PadicHodgeTheory/PeriodRings/TiltValuation.lean",
     "PadicHodgeTheory/DeRham/Global/Statement.lean",
-    "PadicHodgeTheory/DeRham/Global/PeriodRingComparison.lean"
+    "PadicHodgeTheory/DeRham/Global/PeriodRingComparison.lean",
+    "PadicHodgeTheory/PeriodRings/CanonicalTopology.lean",
+    "PadicHodgeTheory/PeriodRings/KummerFaithfulAction.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

@@ -10,7 +10,9 @@ its phase modulo 1 is v/(nb)∈[1/n,1−1/n]. For each good speed v∉D, a↦av/
 
 This holds irrespective of how many short good speeds or divisible speeds there are. It is a sufficient condition for the original runner setup, not a restriction on arbitrary instances. The sign-reflected bank behaves identically under t→−t.
 
-For the doubled case k=2 the entire bank has an exact one-label-per-speed read. The forbidden condition for a good speed is
+For general k≥2 the exact forbidden condition is dist(av+v/(kb),pZ)<1/k. Thus if the distance of v/(kb) to its nearest integer is <1/k, the unique label is the negative of that integer times v^(-1) mod p; otherwise none. When all short good speeds are at least b, they also clear at a=0 since v/(nb)∈[1/n,(k−1)/n], so even p−1 long speeds suffice in that case.
+
+For the doubled case k=2 this specializes to an exact one-label-per-speed read. The forbidden condition for a good speed is
 dist(av+v/(2b), pZ)<1/2.
 If v/(2b) is half-integral, no grid point is forbidden (both closest reach exactly the permitted threshold). Otherwise the unique possible forbidden label is
 a ≡ −round(v/(2b))·v^(-1) (mod p).

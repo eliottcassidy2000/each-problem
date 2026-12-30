@@ -1,0 +1,11 @@
+# Transfer 3238 — density bridge with a named supply of prime denominators
+
+Source [S31](https://github.com/eliottcassidy2000/math/commit/5c2b55105dd29d6e58ac743b90437dd1d3c9356f) supplies rational density from strict clearance. Transfer3236 extends it to logarithmic denominator and many distinct witnesses.
+
+Use its hypotheses and notation. For any Q≥q0, let J be the count of q≤Q outside the signed drift divisor bank (include only q≥q0). The lcm of all q≤Q divides L0 P ∏_{good q}q. Thus
+ J ≥ ((Q−1)log2−log Q−log(L0P))/log Q.
+In particular Q sufficiently large constant times log(L0P) gives Ω(Q/log Q) distinct good denominators, each with ≥1/56 of p/q in the named core interval safe. This does not claim denominators as fractions are reduced.
+
+There is also a prime-denominator version. Elementary lcm lower bound implies θ(Q)=Σ_{p≤Q} log p ≥ (Q−1)log2−log Q−O(√Q log²Q): subtract contributions of prime powers p^j, j≥2 (at most √Q log Q possibilities, each ≤log Q). Therefore θ(Q)≥cQ for sufficiently large Q. Upper bound θ(Y)=O(Y) follows from binom(2n,n) and dyadic summation. Choose a fixed small λ>0 so θ(Q)−θ(λQ)≥cQ/2. Bad primes in (λQ,Q] divide P, hence their log mass ≤log P. For Q≥A log(L0P) with absolute large A (enlarge for q0), at least cQ/(4 log Q) good primes lie in this interval. Their denominator is >q0 and every allowed p not divisible by q is reduced; at most two forbidden p multiples of q occur in a length≤1 window. Consequently for Q large enough compared with 1/L, the safe reduced fractions at prime denominators in (λQ,Q] number Ω_L(Q²/log Q). All are literal distinct rational times modulo one.
+
+When the core itself varies but has max speed V and a strict citation margin from the archive ≤12-active LRC, choose a window of length L≍1/V (or larger using actual arity). Then q0,C=O(V), H absolute, log(L0 P)=O(V log(HU+C)) by elementary lcm upper bound and product degree. Thus whenever far speeds exceed C, up to six tails have witness denominator O(V log U) for U≥V; the constant is independent of the individual core shape. This is a quantitative two-scale density theorem, not merely real-to-rational approximation, and complements S31's measure-API handoff. No general reduction of all speed configurations to these cores or global LRC closure.

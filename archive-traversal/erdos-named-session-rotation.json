@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2743,
-  "next_id": "klein:2026-07-01:S76",
+  "next_index": 2744,
+  "next_id": "klein:2026-07-01:S77",
   "completed": [
     {
       "index": 2283,
@@ -8406,6 +8406,14 @@
       "output": "tournament-metagraph/erdos-02742-klein-s75-pure-blue-loop-obstruction.md",
       "commit": "04f7eb73305338b05eacbafe78982b600e8897e7",
       "proof": "All-order parity checksum, decomposable self-loop exclusion, odd and multiple-of-four pure-blue loop exclusion by forced Hamilton-cycle rotations, exact decomposition recursion and order-seven census."
+    },
+    {
+      "index": 2743,
+      "id": "klein:2026-07-01:S76",
+      "source": "d6ca8d5287b8a7767708b4d6c67a45750ffbb059",
+      "output": "tournament-metagraph/erdos-02743-klein-s76-entrywise-lucas-blue-parity.md",
+      "commit": "b51b4d4107f7f14e48f0347af1231c0832477eef",
+      "proof": "Entrywise pair parity from blue subcube, NS rows vanish, exact quotient leakage Gram identity, independently recomputed per-layer binary rank table through n=7."
     }
   ],
   "broad_additional": {

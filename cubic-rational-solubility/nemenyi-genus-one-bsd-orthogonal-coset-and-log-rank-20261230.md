@@ -1,0 +1,64 @@
+# A sharper BSD coset compiler for finite genus-one covers
+
+This refines the [reviewed full numerical BSD conditional witness algorithm](https://github.com/eliottcassidy2000/proven-conjectures/commit/fe37190320e96d16f8b2e7d6bb386c17cd413e74) in two independent ways: orthogonal covering radii replace triangle-inequality coset bounds, and the analytic rank bound can be logarithmic in the integral discriminant. The source arithmetic assumption remains full numerical BSD for the target elliptic curve over Q.
+
+## 1. Lattice lemma with a marked avoidance budget
+
+Let L be a rank-r Euclidean lattice, e_i independent vectors in L spanning its real vector space (not required to be a lattice basis), with ||e_i||≤M. Let q≥1. Given any coset x+qL and positive integers m_1,…,m_r, it contains at least product m_i distinct vectors in the closed ball of squared radius
+
+    (q²/4) Σ m_i² ||e_i*||² ≤ (q² M²/4) Σ m_i²,
+
+where e_i* are the Gram–Schmidt orthogonalized vectors.
+
+Proof: use nearest-plane reduction starting with the last basis direction. In the e_r* coordinate choose any of the m_r closest integer multiples of q e_r. The resulting residual orthogonal coordinate has absolute size ≤q m_r ||e_r*||/2, since the m closest integers to a real number lie at distance at most m/2 (with arbitrary tie-breaking). Continue with e_(r−1)* and the remaining basis vectors in descending order. Corrections in earlier directions do not change any already-reduced orthogonal coordinate. The product of choices is injective: consider the last coordinate whose integer correction differs, whose orthogonal component differs by a nonzero multiple of q||e_i*||. Every resulting vector is in x+qL. Sum squared orthogonal lengths, not ordinary lengths. This is an existence bound even if none of the spanning vectors has been computed.
+
+In particular, to avoid at most b geometric points, m_1=b+1 and all other m_i=1 give b+1 distinct image values with squared norm at most
+
+    q² M² ((b+1)²+r−1)/4.
+
+More generally choose the m_i to minimize Σm_i² subject to product m_i≥b+1; enumeration with 1≤m_i≤b+1 is primitive recursive. For r≥ceil(log₂(b+1)) one may choose only this many m_i=2, others 1, obtaining squared norm ≤q² M²(r+3 ceil(log₂(b+1)))/4. Thus the avoidance penalty grows only logarithmically in b in that higher-rank regime. Even the uniform unknown-rank one-direction choice replaces the older O(q²(R+b)²M²) bound by O(q²(R+(b+1)²)M²).
+
+## 2. Application to the finite-cover rational witness compiler
+
+Input: a smooth projective geometrically integral genus-one curve X over Q, a **supplied** finite nonconstant morphism π:X→E to an elliptic curve over Q (including equations of its graph, or an explicit algebraic formula with computable graph closure), and a finite deletion subset Z of at most b geometric points. Let d=deg π. If X(Q) is nonempty, choosing a rational origin for the proof identifies X with its Jacobian J and π with a translated isogeny φ:J→E. Its geometric kernel is finite of order d. If q annihilates that kernel, [q]_J factors through φ to a morphism ψ:E→J defined over Q; then φψ=[q]_E by surjectivity of φ. Therefore π(X(Q)) contains with each image value its entire coset modulo qE(Q). One may safely take q=d using the dual isogeny; if an annihilator q of the kernel is given and certified, the smaller q is sufficient. For a canonical n-cover q=n, not n². This proof uses the base point only existentially, not computationally.
+
+Let R be a PR numerical rank cap and M a PR uniform cap for r independent short free Mordell–Weil vectors as in the reviewed proof. In positive rank apply Section 1 to a coset inside the image and use R≥r. The full x-height bound
+
+    B_x = ceil(q² M² ((b+1)²+R−1)/2) + C
+
+suffices, with C the duplication comparison constant in that proof. The resulting b+1 distinct points of E have disjoint fibers, each with a rational point of X. At most b of those fibers can meet the deleted set. Thus enumeration of bounded rational x and exact fiber solving produces a point outside Z. In rank zero every image point is torsion and bounded height already.
+
+For the explicit native genus-one models of degree n=2,3,4 (binary quartic, plane cubic, two quadrics in P³), Fisher–Sills [§3.1–3.4, Theorem 3.8](https://arxiv.org/pdf/1103.4944#page=20) give explicit homogeneous forms F_n,G_n of degree 2n defining x∘π; these have no common zero on a nonsingular model. It is therefore enough to enumerate bounded x in P¹(Q) and solve the actual projective equations X together with the single pencil section F_n−xG_n=0 (using the documented [F_n:G_n] coordinate order, cross-multiply). This avoids constructing the full graph of the covering in these models. Fibers have finite degree 2n²; check all rational roots using elimination, and evaluate the given deletion equations on each candidate. Since the x value may coincide for distinct ± image points, the enumeration may reuse a fiber, but the set of actual candidates still contains the b+1 distinct X-points ensured above. In general supplied graph charts yield the same finite inverse search.
+
+If Z is the intersection of X with a degree m hypersurface not containing X, take b=n m by Bézout in degree-n projective models; more generally a supplied valid finite bound b suffices. If the hypersurface contains X, return no points on the complement, an ordinary exact polynomial-ideal test. This yields a conditional PR witness algorithm for all nonsingular native degree 2/3/4 genus-one models, including arbitrary specified finite avoidance, and for supplied finite isogeny-cover graphs. It still does not produce an appropriate finite cover for arbitrary cubic varieties or general higher-genus curves.
+
+## 3. Replace the very large rank and duplication constants
+
+For the integral short Weierstrass equation y²=x³+Ax+B, put D=|Δ|≥1, X0=2+|A|+|B|. Let L=bitlength(D), so D<2^L. In the reviewed proof the Jensen radius gives
+
+    r ≤3(log(24576 D^7)+16 log 2) <3(31+7L).
+
+Therefore use **R=94+21L**, a PR integer linear in bit length, instead of 3(24576D^7+16)+1. The same Mellin derivative bound is U_L=1792D³(2D)^(R+1); nothing requires computing the analytic rank. In particular the resulting leading-coefficient upper bound is quasi-polynomial in D: exp(O((log(D+2))²)).
+
+There is also an explicit logarithmic duplication constant. For F,G the binary quartic duplication forms from the reviewed proof, put K=8X0². Each coefficient is bounded by K; the 8×8 Sylvester matrix taking pairs of binary cubics to their combination with F,G is invertible. Each adjugate entry is bounded by 7!K^7. Thus there are integer degree-three identities expressing det(Sylvester) U^7 and det(Sylvester) V^7 as combinations of F,G with eight total cofactor terms of size at most 7!K^7.
+
+For a coprime integer pair (u,v) of maximum absolute coordinate H≥1, the raw output is at most 5K H⁴. The two adjugate identities bound it below by |det(Sylvester)| H⁴/(8!K^7). The common divisor of the output divides |det(Sylvester)|, because u and v are coprime and the identities hold for both U^7,V^7. Consequently the **reduced** output maximum is at least H⁴/(8!K^7); the raw resultant cancels, rather than being paid twice. These inequalities hold including x=∞. Choose the integer
+
+    C = 1 + bitlength(8! K^7),
+
+which bounds the absolute logarithmic duplication error. Telescoping gives |2 hhat(P)−h(x(P))|≤C as before.
+
+Use the reviewed proof's Q=(2H0+1)(H0+1)+1, H0=2^(2(C+1)) for the elementary shortest-vector lower bound, its torsion and period upper bound for Reg, and its M=2R^R max(1,U)(2Q)^R. Since C=O(log X0), Q is polynomial in X0; D≤496X0³, R=O(log X0), and U is quasi-polynomial in X0. Therefore
+
+    M = exp(O((log X0)^2)),
+    B_x ≤ q²[(b+1)²+R] exp(O((log X0)^2))+C.
+
+These are bounds on the logarithmic target coordinate height, not a polynomial-time algorithm or a claim about an unbounded witness search. All displayed constants are explicit integer arithmetic.
+
+## 4. Source and structural lenses
+
+- [Minkowski stopping staircase and direction budget](https://github.com/eliottcassidy2000/math/commit/4a34c17dce52c454db97a134cbc6df661332816c) retains orthogonal/directional reserves; here that avoids summing independently paid lattice directions.
+- [Balanced repeated Pascal covering radius](https://github.com/eliottcassidy2000/math/commit/0446195325e1c4ffb19b74d50440d2237b30daf3) separates physical same-syndrome representatives from folded weight; here every nearest-plane branch is an actual representative of a fixed Mordell–Weil coset.
+- [Semiring quotient coset decoder](https://github.com/eliottcassidy2000/math/commit/237942e9455e67d2d17a9817c8845550fbde464a) uses recursive independent choices with retained names; this proof similarly counts distinct representatives by their last differing basis coordinate.
+
+These analogies are not proof dependencies. Full numerical BSD remains the stated premise, and no IΣ₁ formalization, PR construction of arbitrary finite-cover maps or higher-dimensional cubic decision is claimed.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2799,
-  "next_id": "opus:2026-07-01:S18",
+  "next_index": 2800,
+  "next_id": "opus:2026-07-01:S19",
   "completed": [
     {
       "index": 2283,
@@ -8955,6 +8955,19 @@
         "4b0b0c740be0d958e92ea294a367481d6dafac02",
         "0d21784ee4655e6271545acc47e0875486b3796e",
         "afa7d132f552db163e81acc6e78b569dc331f604"
+      ]
+    },
+    {
+      "index": 2799,
+      "id": "opus:2026-07-01:S18",
+      "source": "08ee889d45da7e757c0841986c32275effd75567",
+      "output": "tournaments/erdos-named-02799-s18-reflection-defect-score-gradient.md",
+      "commit": "c13ac68ec8c8039b97f52a76b8cbb8fd620b63fa",
+      "proof": "Exact marked conditional reflection defect and triangle-gradient histogram; score neutrality parity transition at n=6; all-order counts",
+      "support": [
+        "2e223a23ab5df43a0aa2bcc502901e49bf39f16c",
+        "01022ece25e20ef50f4065ce0ed2c362882b4345",
+        "a7a08288d842df6d2e82f8ea5496307a5ff03906"
       ]
     }
   ],

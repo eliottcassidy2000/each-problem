@@ -1,0 +1,71 @@
+# Unbounded canonical nine-unit-spine theorem for fourteen runners (S576)
+
+Source [S576/HYP-2096](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L57337-L57344) checks canonical C=27 unit spine U={1,2,4,5,7,8,10,11,13} plus four distinct multiples of 3 through 42. We remove the height restriction entirely.
+
+**Theorem.** For every four distinct positive integers a<b<c<d, the 13-speed set
+    V=U union {3a,3b,3c,3d}
+has M(V)≥1/14. Equality occurs exactly for (a,b,c,d)=(1,2,3,4) and (1,2,3,8), i.e. the AP and archived V* row. All other choices have a positive-length interval of good times at 1/14 and thus strict M(V)>1/14. This resolves the entire canonical-spine sector, not arbitrary representatives of the nine unit shells or general fourteen-runner LRC.
+
+Proof. Fold time by s=3t mod1; the four slack runners see phases as,bs,cs,ds. The folded spine-good set P for threshold 1/14 is exactly the following union, with the wrapping component unwrapped around zero:
+    [-1/14,1/14],
+    {3/14},
+    [17/70,25/98],
+    [31/98,5/14],
+    [73/154,81/154],
+    [9/14,67/98],
+    [73/98,53/70],
+    {11/14}.
+Compute it by intersecting rational closed intervals [(14j+1)/(14v),(14j+13)/(14v)] for each named v∈U, then multiplying by 3 and reducing. The exact replay below recomputes P, including the two isolated points. For every s∈P at least one lift t makes all nine spine runners good. A slack choice sees t only through s, so its feasibility is exactly intersection of P with their four sets ||us||≥1/14.
+
+**Sharp enough tail guard.** At speed u, the bad indicator is periodic of period 1/u, mean beta=1/7. Its mean-zero primitive has oscillation beta(1−beta)/u=6/(49u): it increases by (1−beta) times the bad-segment length beta/u, then decreases by beta times the complement length. Thus the bad mass on *any* interval of length l is at most l/7+6/(49u). If r≤4 slack runners remain and all have speed > B=floor(6r/(7(7−r)l)), their union of bad sets has measure strictly less than l. An actual positive-length witness set survives the remaining runners. This holds for every future height, not just a finite maximum speed.
+
+Recursively intersect P with the previously fixed small speeds. At each prefix with r remaining, choose its longest positive interval length l. All completions whose next speed exceeds B are immediately certified by the guard (remaining speeds are greater still). For the other completions enumerate next speed from previous+1 through B, then recurse. At r=0 check exact nonempty closed intersection and whether it has positive length. There is no unresolved branch with r>0 and no positive interval. Exact enumeration gives prefix counts 1,8,56,60,46; maximum B at depths 0,1,2,3 is 8,15,24,17, respectively. The max-bound prefixes are empty, (2), (1,6), (1,3,4). There are 92 internal nodes where B≤previous and no further small-child enumeration is required; every internal node also certifies its entire above-B tail. Every one of the 46 full small leaves is nonempty. Exactly two have zero length, (1,2,3,4) and (1,2,3,8). The strict claim follows since any positive-length intersection permits avoiding finitely many equality endpoints, and a strictly good witness at the threshold would require a positive-length projected neighborhood. For the two isolated leaves such a neighborhood does not exist, so no higher threshold is possible. QED.
+
+**Exact reproducible certificate (JavaScript BigInt rationals).** No floating point is used for any threshold, interval or branch.
+
+```js
+function gcd(a,b){return b===0n?(a<0n?-a:a):gcd(b,a%b)}
+function Q(a,b=1){a=BigInt(a);b=BigInt(b);const g=gcd(a,b);return[a/g,b/g]}
+const cmp=(a,b)=>{let n=a[0]*b[1]-b[0]*a[1];return n<0n?-1:n>0n?1:0},
+max=(a,b)=>cmp(a,b)>=0?a:b,min=(a,b)=>cmp(a,b)<=0?a:b;
+const add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),
+neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,n)=>Q(a[0]*BigInt(n),a[1]);
+const floor=a=>Number(a[0]>=0n?a[0]/a[1]:-((-a[0]+a[1]-1n)/a[1]));
+const str=a=>a[0].toString()+"/"+a[1].toString();
+function merge(X){
+ X.sort((a,b)=>cmp(a[0],b[0]));let N=[];
+ for(let z of X){let w=N.at(-1);if(w&&cmp(z[0],w[1])<=0)w[1]=max(w[1],z[1]);else N.push(z.slice())}
+ return N
+}
+function clip(X,v){
+ let N=[];for(let[a,b]of X)for(let j=floor(mul(a,v))-1;j<=floor(mul(b,v));j++){
+  let c=max(a,Q(14*j+1,14*v)),d=min(b,Q(14*j+13,14*v));if(cmp(c,d)<=0)N.push([c,d])
+ }return merge(N)
+}
+let X=[[Q(0),Q(1)]];for(let v of [1,2,4,5,7,8,10,11,13])X=clip(X,v);
+let P=[];for(let[a,b]of X){a=mul(a,3);b=mul(b,3);for(let j=floor(a);j<=floor(b);j++){
+ let c=sub(max(a,Q(j)),Q(j)),d=sub(min(b,Q(j+1)),Q(j));if(cmp(c,d)<=0)P.push([c,d])
+}}
+P=merge(P);if(cmp(P[0][0],Q(0))===0&&cmp(P.at(-1)[1],Q(1))===0){P[0][0]=sub(P.at(-1)[0],Q(1));P.pop()}
+console.log("P",P.map(z=>z.map(str)));
+let counts=[0,0,0,0,0],maxB=[0,0,0,0],fast=0,zero=[];
+function walk(A,last,word){
+ let d=word.length,r=4-d;counts[d]++;
+ if(r===0){
+  if(!A.length)throw Error("empty leaf "+word);
+  if(!A.some(([a,b])=>cmp(a,b)<0))zero.push(word);
+  return;
+ }
+ let l=Q(0);for(let[a,b]of A)l=max(l,sub(b,a));
+ if(l[0]<=0n)throw Error("finite internal "+word);
+ let B=floor(Q(BigInt(r*6)*l[1],BigInt(7*(7-r))*l[0]));
+ maxB[d]=Math.max(maxB[d],B);
+ if(B<=last){fast++;return}
+ for(let v=last+1;v<=B;v++)walk(clip(A,v),v,[...word,v]);
+}
+walk(P,0,[]);console.log({counts,maxB,fast,zero});
+// counts [1,8,56,60,46], maxB [8,15,24,17], fast 92,
+// zero [[1,2,3,4],[1,2,3,8]].
+```
+
+Connections: [S576 canonical spine](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L57337-L57344), [S574 private pivot height limitation](https://github.com/eliottcassidy2000/proven-conjectures/commit/b32ca51d0967a8f563f06a818b635acb548ce6d2), and [S573 capped divisibility pairing](https://github.com/eliottcassidy2000/proven-conjectures/commit/e56c351d001c4ed1d6fbd993f811b282a7e77016). The fixed nine-unit spine serves as the literal ternary sheet, and the remaining four speeds live on its folded phase. A shrinking payment tail turns an infinite height branch into a finite complete proof rather than a density extrapolation. The open step is arbitrary noncanonical unit-shell representatives, including their distinct physical heights.

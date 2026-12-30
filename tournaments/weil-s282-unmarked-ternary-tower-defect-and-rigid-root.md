@@ -30,7 +30,7 @@ This removes both caveats in the source's rigid-root construction. Precisely two
 
 ## Exact n=9 control
 
-Direct permutations preserving pair cyclic-triangle counts have size 81. Reversing any arc yields the unique low/high degree marks. Enumerating the old endpoint stabilizer gives the full defect group sizes 3 for the 27 cross-top arcs and 9 for the 9 bottom arcs. Independently enumerate old permutations with color preservation for every 9-bit tape; the inherited count yields 162 rigid labeled colors, two inequivalent orbits of size81. The regular-parent lemma gives full rigidity, with no other regular deletion, without testing all 10! permutations.
+Direct enumeration of all 362,880 permutations preserving the actual arcs found 81 (pair-triangle counts alone preserve the hierarchy but do not determine cyclic orientation). Reversing any arc yields the unique low/high degree marks. Enumerating the old endpoint stabilizer gives the full defect group sizes 3 for the 27 cross-top arcs and 9 for the 9 bottom arcs. Independently enumerating the old permutations with color preservation for every 9-bit tape gave 162 rigid labeled colors, two inequivalent orbits of size81; all 162 passed a separate twin-candidate check. The regular-parent lemma gives full rigidity, with no other regular deletion, without testing all 10! permutations.
 
 ## Three archive roots and peer connection
 

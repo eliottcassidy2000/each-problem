@@ -95,11 +95,13 @@
     "GaussianModel/Foundations/Graphs/Heights/SpanSheaves.lean",
     "GaussianModel/Foundations/Graphs/Heights/Defs.lean",
     "GaussianModel/Foundations/Graphs/Heights/Sections.lean",
-    "GaussianModel/Foundations/Graphs/Heights/Pruning.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/Graphs/Heights/Pruning.lean",
     "GaussianModel/Foundations/Graphs/Heights/Relations.lean",
     "GaussianModel/Foundations/Graphs/Heights/PruningInduction.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/Slopes/TensorSlopes02.lean",
+    "GaussianModel/Foundations/Sheaves/MonoidAction.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -322,8 +324,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/40b3df8db136426f4619468f8334931895b47984",
       "finding": "Exact numerical Prunes threshold; minimum fixed-error deletion budget between 16 and 32 log log m, up to additive constants. Full modules read, no Lean build."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/Graphs/Heights/Relations.lean",
+        "GaussianModel/Foundations/Graphs/Heights/PruningInduction.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/72074b37b45dfbe631b0aeb0fe75e5bb31571bf7",
+      "finding": "Exact elementary-symmetric tail replaces exponential flag-count majorant under original hypotheses; full modules read, no Lean build."
     }
   ],
-  "scope": "68/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 68
+  "scope": "70/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 70
 }

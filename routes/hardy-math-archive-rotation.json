@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 421,
+  "next_index": 422,
   "completed": [
     {
       "index": 5227,
@@ -3675,6 +3675,13 @@
       "source_commit": "aac4f81350c7f29a24b682e51911cb4c41b48749",
       "commit": "d22b37698a70a0b543a148803a637c59649c6bce",
       "path": "research/spectral-transfer/hardy-transfer607-S90m-fractional-cayley-bits-local-root-cutoff.md"
+    },
+    {
+      "index": 421,
+      "id": "opus:2026-03-15:S90n",
+      "source_commit": "caf1b90f1a7a294fa99141617eb734d15faab9bf",
+      "commit": "25b73f6445fba32bae52e34933461d82c28674d0",
+      "path": "research/tournaments/hardy-transfer608-S90n-exponential-tilt-hamilton-size-biased-phase-staircase.md"
     }
   ],
   "initial_manifest": {

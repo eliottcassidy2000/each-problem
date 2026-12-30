@@ -1,0 +1,20 @@
+# A physical Collatz shell with both an inverse gain and a forward cut
+
+Let T(y) be the shortcut map y/2 or (3y+1)/2. Write
+`mu = log(3) - (4/3) log(2)`, `lambda = log(2) - (1/2) log(3)`, and
+`beta = [log(3)/mu + log(2)/lambda]^-1 = 0.0899471109...`.
+For any fixed epsilon>0, uniformly for 2 <= t <= X^(beta-epsilon), there are
+at least c_epsilon X/t^2 odd y in [X,2X] with a positive odd ancestor
+x < y/(2t) within O(log t) accelerated steps, and with T^m(y) < x
+for a common m=O_epsilon(log t). This is a sufficient range, not an optimality claim.
+
+Take the compact inverse bank from [Cauchy's overlap proof](https://github.com/eliottcassidy2000/each-problem/commit/fc6bc05644c0c1fba4779d11a5cd10444e2101e5).
+Its union E modulo 3^K has density at least c/t^2, K=log(t)/mu+O(sqrt(log t)); each y in it has a word with x=y/g-C/3^k, 2t<=g<4t and 0<C/3^k<=B. The congruence 2^A y=C mod 3^k gives the whole odd integral inverse chain by peeling backward: the last step requires divisibility by 3 and removing it gives the previous congruence at depth k-1. Every inverse numerator is odd, and positivity follows from x>0 and the forward orbit. In particular x> y/(4t)-B. B, K and the density can be taken up to fixed changes for bounded t: for example use a sufficiently long all-ones accelerated word with gain above twice the largest bounded t, and adjust the constants and the factor 16 below if necessary.
+
+Fix a small u>0 with lambda_u = lambda - u log(3)>0. Set m=ceil(log(16t)/lambda_u)+M with a large fixed M. Conditional on y being odd, the m shortcut parities are a fixed first 1 followed by m-1 independent fair bits *as an exact statement on uniform residues mod 2^m*. Inductively the two lifts of a residue modulo 2^j give opposite next parities because T^j on them differs by 3^J, with J the previous odd count. The mask F with J <= (1/2+u)m therefore has relative density q_F >= 1/2 (take M large), and q_F=1-O_u(t^-c_u) as t increases. Each word in F has linear coefficient <= exp(-lambda_u m) <= 1/(16t); its additive remainder is at most m*3^J, by composing the shortcut affine branches. Uniformly in the stated range this is o(X/t): at u=0 the limiting exponent in t is (log 3)/(2 lambda), and beta*(1+(log 3)/(2 lambda)) = beta*log(2)/lambda < 1. Strictness persists for small positive u. Thus T^m(y) <= y/(16t)+o(X/t) < y/(4t)-B < x.
+
+Most importantly, this is not an assumption of orbit independence. The exact set defined by E and F modulo P=3^K 2^m has density (1/2)q_F |E|/3^K by CRT. Every full period contains the same number of successes. For *any* residue set of density d, the error of counting an interval of length X against Xd is O(Pd), not O(P); count full periods and at most one period of remaining sites. The same statement applies to E restricted to odd y. Choose u small depending on epsilon so that P=o(X), using log P <= [log(3)/mu+log(2)/lambda_u]log(t)+O(sqrt(log t)+1). The conditional physical proportion of F among E is therefore q_F+O(P/X). Among roots in this controlled bank, nearly all pass the forward cut when t tends to infinity. Counted ~X/t^2 roots are not least-counterexample candidates, but this makes no claim about remaining roots or ordinary Collatz convergence.
+
+Finite cross-check: for every (m,k) in [1,9] x [1,5], enumerate odd residues in [0,2^m 3^k). For each mod-3^k class collect the actual length-m shortcut parity words. Each collection has exactly 2^(m-1) elements (185,493 odd residues in total).
+
+Related archives: [golden Cartesian direction](https://github.com/eliottcassidy2000/math/commit/6f078dca77fb7e012b245b808b124f9daf7b419e) suggests requiring an exact product, not a heuristic one; [six-phase signature](https://github.com/eliottcassidy2000/math/commit/da2fd2de1bb647b92039846503fc18ab00e44b70) shows how common moment fibers can destroy a nominal product, so use whole CRT periods; [relative deletion complex](https://github.com/eliottcassidy2000/math/commit/f22f76c31092bfbf790d177a1c96917ef4ba75c6) separates parent data from the inclusion map, analogous here to keeping the selected ancestor until the forward endpoint comparison.

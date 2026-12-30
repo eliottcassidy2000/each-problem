@@ -48,7 +48,7 @@ assert Counter(abs(int(D[i,i])) for i in range(32))=={1:1,2:18,4:3,0:10}
 assert len({tuple(M.row(i)) for i in range(32)})==32
 assert len({tuple(M.col(i)) for i in range(32)})==32
 assert sum(M[i,j]==M[j,i] for i in range(32) for j in range(i+1,32))==76
-W=Matrix(32,32,lambda i,j:(-1)**((i&j).bit_count()))
+W=Matrix(32,32,lambda i,j:(-1)**((int(i)&int(j)).bit_count()))
 Q=W*M*W/64
 E=[0,3,5,6,9,10,12,17,18,20,24,15]
 R=[1,2,4,8,16,11,13,21,22,26]
@@ -81,7 +81,7 @@ dirs=[(u,v) for u in range(32) for v in range(32)
 assert len(dirs)==33
 B=Matrix([[M[inv[mul(pp(a,16),u)],inv[mul(pp(a,16),v)]]
            for u,v in dirs] for a in range(1,32)])
-assert B[:,:31].det()%3==1
+assert B[:,:31].det(method='domain-ge')%3==1
 assert len({tuple(B.row(i)) for i in range(31)})==31
 assert len({tuple(B.col(i)) for i in range(33)})==33
 S=smith_normal_form(B,domain=ZZ)

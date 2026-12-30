@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2809,
-  "next_id": "opus:2026-07-01:S27",
+  "next_index": 2810,
+  "next_id": "opus:2026-07-01:S28",
   "completed": [
     {
       "index": 2283,
@@ -9076,6 +9076,17 @@
       "output": "tournament-lattices/erdos-named-02808-s26-crt-gauss-tensor-double-augmentation-smith.md",
       "commit": "d632563a38aebe32bebdfa8b07468ee57dae0e3a",
       "proof": "CRT Gauss tensor full vs double-augmentation Smith, relative image quotient, corrected cross-characteristic cup analogy",
+      "support": [
+        "6f45613c38976837b0177edb457e7579e2e0d583"
+      ]
+    },
+    {
+      "index": 2809,
+      "id": "opus:2026-07-01:S27",
+      "source": "df6d630050bc590b57ca486aecc80780363bfc2d",
+      "output": "lonely-runner/erdos-named-02809-s27-narrow-class-21-cayley-square-obstruction.md",
+      "commit": "042482f8e3ec4eb29be45d2ffc3c5bd6a7a6181c",
+      "proof": "Qsqrt21 actual narrow Hilbert class field and asymmetric primes3/7; no TNC H2 on V4; first eight-site torus/Klein square carriers",
       "support": [
         "6f45613c38976837b0177edb457e7579e2e0d583"
       ]

@@ -1,0 +1,41 @@
+# Sierpiński: finite-period obstruction through 10^8, and marked algebraic boundary registers
+
+## 1. Exact finite-period result (not minimum Sierpiński proof)
+
+The [PrimeGrid project](https://www.primegrid.com/forum_thread.php?id=13913&menu=top) and [PrimePages](https://t5k.org/glossary/page.php?sort=SierpinskiNumber) identify the unresolved smaller candidates 21181, 22699, 24737, 55459, 67607. Selfridge's 78557 remains the smallest *known* example. For it the seven clocks are (p, ord_p(2), exponent residue) = (3,2,0), (5,4,1), (7,3,1), (13,12,11), (19,18,15), (37,36,27), (73,9,3). They cover every residue modulo 36, and each prime is strictly smaller than all the terms.
+
+**Proposition.** For each of the five smaller candidates, no covering by a finite set of fixed prime divisors of k*2^n+1 can have joint multiplicative-order period L at most 100,000,000. The exact minimum joint period of a cover for 78557 is 36.
+
+Proof and certificate: for N_e=k*2^e+1, any covering period L satisfies
+    gcd(N_e, 2^L-1)>1
+for every positive e. Conversely, this condition on one complete residue deck 1 <= e <= L gives a finite prime-divisor cover (each prime p dividing 2^L-1 has ord_p(2)|L); for compositeness, handle the finite possibility N_e=p separately. At a factored N_e the necessary condition is exactly the union of divisibility rays d|L for d=ord_p(2), p|N_e. Intersect these unions by taking pairwise lcm and removing divisibility-redundant generators. Truncating generators greater than B=100000000 is safe since all future lcm's only increase. For large e no factorization is necessary: compute gcd(N_e, pow(2,L,N_e)-1) directly. Thus one may use tiny factored rows to construct a sparse period bank, followed by large unfactored rows as exact eliminators.
+
+The replay contains 26 factored rows (including Selfridge), complete factor/order lists, 147 recursively verified full-order Lucas primality certificates, and exact large-row gcd tests. The factor rows were obtained by factoring e<=47 and then removing redundant rows; the following are the joint candidate counts after the short rows and consecutive selective eliminators:
+- 21181: 4786 -> 0 at e=68.
+- 22699: 399280 -> 0 at e=190.
+- 24737: 155 -> 39 at e=55 -> 0 at e=103.
+- 55459: 25159 -> 107 at e=94 -> 17 at e=58 -> 0 at e=118.
+- 67607: 214 -> 74 at e=91 -> 0 at e=131.
+- 78557: the remaining minimal period below B is 36; seven clocks exhibit it.
+
+The arithmetic was executed in BigInt; [standalone Python replay](https://github.com/eliottcassidy2000/each-problem/commit/edeca65d48a5a805206e8b013be063897a7b369b) uses elementary primality certificates, not a probable-prime oracle. The exponent set is not a set of prime witnesses. Excluding *all* finite covers would still not prove the minimality conjecture without an implication from failure of finite covering to existence of a prime, which is not established. A genuine proof needs a prime witness (e.g. a Proth certificate) for each remaining k, or a theorem implying one.
+
+This is a literal extension of our [covering-dilation antichain](https://github.com/eliottcassidy2000/each-problem/commit/1f21740a4f0bd4a9878132a34b54c06ecd3673e3): now the period rather than the runner dilation is the variable. The same least-common-multiple state machine uses exact order labels instead of an independence heuristic.
+
+## 2. Categorical local Langlands: exact rank of the square-zero test bank
+
+Read the full [PGL2AtTwo.lean](https://github.com/TPColor/categorical-local-langlands-conjecture/blob/a101ce83fad1e895832c267b08b0d7f8a6397c01/PGL2_counterexample/PGL2AtTwo.lean), pinned at a101ce83. It defines the Frobenius-twisted action and cocycle z(g)=ab X+cd Y, constructs cup powers, and detects their non-coboundary property with square-zero variables. The last cone/Ext incompatibility lemmas assume the requisite Ext vanishing and nonvanishing; the geometric counterexample and proposed GL_n proof are not fully checked by this file. This is source-level analysis, not a claim to have verified the PDF theorems.
+
+**Extension (elementary all-prime rank theorem).** In characteristic p, let A_r=k[x_1,...,x_r]/(x_i^p). A linear substitution T:A_r -> A_s is well-defined by freshman's dream. If the underlying s-by-r coefficient matrix M has rank h, the image has graded dimension polynomial (1+t+...+t^(p-1))^h and total dimension p^h. Proof: invertible linear changes of variables descend to algebra automorphisms, and Gaussian reduction makes the map send the first h variables to distinct target variables and the others to zero. The quotient basis consists of exponent vectors in [0,p-1]^h. Consequently a top-degree monomial on s target variables cannot be read through any smaller rank, independent of the number of input symbols or arbitrary polynomial postprocessing.
+
+For a square r-by-r substitution the coefficient of x_1^(p-1)...x_r^(p-1) in the product of the substituted variables each raised to p-1 is exactly det(M)^(p-1), including singular M. On elementary scalings, permutations and shears this follows directly: for a shear the added terms all have a target exponent >=p; permutations leave the product unchanged and sign^(p-1)=1 in characteristic p. Multiplication of substitutions gives the general invertible result; the rank theorem handles singular M. At p=2 the top coefficient is an actual determinant, not a count of paths. The CLL source's square-zero witness is the h<s special case of this exact whole-Hilbert-series bank. This does not assert corresponding nonzero cup classes for every p or group.
+
+Connect to [four-window coupling](https://github.com/eliottcassidy2000/math/blob/c10693a9478f93df9940661cb998d8f290fba791/01-canon/theorems/THM-528-lrc-gp-coupling-four-window-decoupling.md): the degree-support obstruction survives linear mixing, but independent phase weights do not. The binary Rule 90 stencil can be composed as an actual linear register before the determinant test; a missing rank cannot be repaired by adding nonlinear observers of the same register.
+
+## 3. Five-site Fermat–Weber: complete moving axial-site law
+
+Read [median.tex](https://github.com/Asctoneriko/fermat-weber-five-sites/blob/main/paper/median.tex) and [introduction.tex](https://github.com/Asctoneriko/fermat-weber-five-sites/blob/main/paper/introduction.tex). Tang and Li give the degree spectrum 1,2,6,8 and factor classification for reflection-symmetric equal-weight configurations, with a reported Lean comparison pass. Their signed root condition is vital.
+
+A compact extension: allow a positive axial weight w<4 and keep the reflected pair weights 1. Let S(t)=t/sqrt(t²+b²)+(t-k)/sqrt((t-k)²+c²). The unique solutions l,r of S(l)=-w/2 and S(r)=w/2 satisfy l<r. For the moving axial coordinate z, the minimizer is exactly clamp(z,l,r). Proof: S is strictly increasing with limits -2,2. The signed one-sided derivatives at z are 2S(z)±w; away from z the derivative has the corresponding sign. Strict convexity yields the three cases. If w>=4 all z are minimizers of their own objective (t=z unique). For w=1, the endpoints are literally two selected roots of the same octic, independent of z. If b=c, reflection t->k-t sends l to r, so their algebraic degrees agree; moving a rational z across the interval cannot change one nonfocal degree into another. Thus the paper's heights 3 and 7 changing quadratic vs sextic selection really are changes of the *pair geometry*, not just axial position. For other rational w no use of the source's degree classification is justified.
+
+This is the physical-branch counterpart of Fermat's report that the same 2+6 root factorization can select different minimizing degrees, and of our archive's [Mersenne versus Lucas returns](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac), [Toda two-state transfer](https://github.com/eliottcassidy2000/math/commit/b828c0dfed84ee0c215daf221ffff75d62a9f52a), and [zero-loss flip census](https://github.com/eliottcassidy2000/math/commit/c38103dccdb333fe2a03f192ff855a203056cd95): candidate state, signed selection, and actual witness are distinct registers. These are explicit connections, not equivalences of the unresolved conjectures.

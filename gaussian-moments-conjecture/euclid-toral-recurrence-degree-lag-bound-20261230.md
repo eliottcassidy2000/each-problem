@@ -1,6 +1,6 @@
 # Euler-operator recurrence degree/lag tradeoff from the apparent-pole budget
 
-Corollary to [transfer 698's generic Wronskian budget](https://github.com/eliottcassidy2000/each-problem/commit/2afdc60b6a50b84cf32beff75613b8553e5d0712). Under its same simple distinct branch guards, (D=M+N,d=D-1,g=\gcd(M,N)), the toral sequence admits an explicit polynomial-index recurrence of degree at most (D-1) and lag at most (inom D2+2-g). This is a rigorously bounded degree/lag tradeoff, not the archive's claimed minimal low-lag/high-degree relation.
+Corollary to [transfer 698's generic Wronskian budget](https://github.com/eliottcassidy2000/each-problem/commit/2afdc60b6a50b84cf32beff75613b8553e5d0712). Under its same simple distinct branch guards, (D=M+N,d=D-1,g=gcd(M,N)), the toral sequence admits an explicit polynomial-index recurrence of degree at most (D-1) and lag at most (binom(D,2)+2-g). This is a rigorously bounded degree/lag tradeoff, not the archive's claimed minimal low-lag/high-degree relation.
 
 Use the minimal operator in monic Euler basis θ=t d/dt. At t=0 choose the Puiseux basis with distinct leading exponents (within each character use elimination); applying Euler powers preserves those orders and has leading Vandermonde determinant. All Cramer numerator determinants have at least that order, so the rational coefficient functions are bounded, hence regular at zero. At infinity use h=1/t and θ=-h d/dh; the adapted basis has distinct positive integer h-orders and the identical argument proves bounded coefficients there.
 

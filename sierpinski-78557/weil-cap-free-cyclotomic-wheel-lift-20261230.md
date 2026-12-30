@@ -49,4 +49,4 @@ for k in K:
     assert lift(k,5040,S,11)[0]==base(k,55440)
     print(k,[(p,len(lift(k,5040,S,p)[0])) for p in [11,13,17,19,23]])
 ```
-The reverse exponent formula for r>M/2 is valid because 2^M=1 modulo D_M or Φ so multiplying by a power of 2 (a unit) swaps the exponent to its negative. This is the earlier signed-table reflection but on the actual divisibility modulus. The next useful step is a factored or batched half-gcd compiler on much larger periods, or a direct analytic prime existence argument. No prime witness in the five rows was found.
+The reverse exponent formula for r>M/2 is valid because 2^M=1 modulo D_M for the base computation, and 2^(pM)=1 modulo Φ for the powered lift computation. Multiplying by the complementary power of 2 (a unit) swaps the exponent to its negative. This is the earlier signed-table reflection but on the actual divisibility modulus. The next useful step is a factored or batched half-gcd compiler on much larger periods, or a direct analytic prime existence argument. No prime witness in the five rows was found.

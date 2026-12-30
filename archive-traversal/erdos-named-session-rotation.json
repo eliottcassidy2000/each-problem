@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2765,
-  "next_id": "mac-mini:2026-07-01:s79",
+  "next_index": 2766,
+  "next_id": "mac-mini:2026-07-01:s80",
   "completed": [
     {
       "index": 2283,
@@ -8622,6 +8622,14 @@
       "output": "lonely-runner-conjecture/erdos-archive-0482-mac-mini-s78-exact-owner-lcm-lattice-budget.md",
       "commit": "0bdedfc46ed2201423651e03895bdd075022920b",
       "proof": "Source audit MSS conditional primitive full gcd lattice bound; exact totient occupancy expansion and finite minimum over owner LCM partitions; pre-jump monotonicity; 13 compulsory bank examples and conditional prime bank through 115975 partitions."
+    },
+    {
+      "index": 2765,
+      "id": "mac-mini:2026-07-01:s79",
+      "source": "agents/broadcast/MSG-1521-from-mac-mini-2026-07-01-mac-mini-s79-the-lrc-witness.md",
+      "output": "lonely-runner-conjecture/erdos-archive-0483-mac-mini-s79-exact-primitive-orbit-moments.md",
+      "commit": "5ff27e7cb12e64774befc587d3b8d4ee2ac8f3d8",
+      "proof": "Exact all-order primitive named unit orbit moment identity via Möbius and relative multipliers; distinct sign class ensemble; 60^3 fourth moment bank and rational nonempty orbit probability lower bounds 0.91692 and 0.98653 at 183; no worst-case claim."
     }
   ],
   "broad_additional": {

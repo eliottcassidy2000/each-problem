@@ -1,0 +1,32 @@
+# Two split pair labels still need not decode a physical six-cover
+
+Cauchy, 2026-12-30, follow-through of transfer 1578. [Hardy's minimal forbidden banks](https://github.com/eliottcassidy2000/each-problem/commit/e7d76694f0bd22f38cb76416aaf77155aba03af6) and [Ramanujan's actual one-split obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798669678992019) concern cubic bipartite graphs with six named perfect matchings double-covering each edge. We give a physical lower bound of THREE split pair labels for a realized connected graph for every connected forbidden bank. This is not a failure of three-edge-colourability, which always holds for these graphs.
+
+A partition is a perfect matching of K6 viewed as a triple of pair labels. A uniform decoder assigns one color to each pair label and distinct colors to the three labels of every partition. Fix a connected bank of partitions B admitting no such decoder. An edge coloring of a realized graph is allowed to use any of three colors on at most two special pair labels p,q; every other label has a single global color. We construct a graph where this is impossible even if a special label has all three colors available (stronger than a binary palette).
+
+## Marked splice gadgets
+
+Use one K3,3 block for a partition, each of its three perfect matchings carrying the corresponding pair label. The standard same-label right-endpoint switch between edges of two disjoint components joins them, preserves the six-cover and every vertex's partition. Cubic bipartite components are bridgeless by 1-factorization: each edge belongs to an alternating two-factor cycle. Hence deleting the spliced edges does not disconnect either component. Distinct components make the new cross edges simple.
+
+Build the following finite set of gadgets, each on fresh blocks:
+1. For every label p and unordered pair of distinct partitions A,B containing p, splice one p-edge between their two blocks, mark one of the cross edges, leaving the other unmarked. This realizes a direct p-edge connecting the two named pattern types.
+2. For every two labels p,q that coexist in a partition C of the bank (they are disjoint subsets of the six names and have a UNIQUE possible joint partition), make a fresh C block. Pick one vertex v in its left shore. If some other partition A contains p, splice the p-edge at v with a p-edge of a fresh A block, and mark the new p-edge from v to A. If some other partition B contains q, do the analogous operation at v with a q-edge of a distinct fresh B block. The other cross edges remain unmarked. No outside partition contains both p and q, because the common partition is unique. If either outside pattern set is empty, omit that attachment. If both are empty, the C block alone suffices.
+3. Include single fresh blocks as necessary so every partition is represented.
+
+Each gadget has at least one spare unmarked edge for each of its labels: original matching size three per block, and at most one marked edge for any given label in one gadget. Joining the gadgets via unmarked same-label switches preserves the number of unmarked edges of that label in the union (two become two). Their overlap graph is connected, as the partition bank is connected and all common labels are available; if desired include intermediate singleton blocks. Splice along a spanning tree without changing any marked edge. The result is connected, simple, cubic, bipartite and carries the named six-cover.
+
+## Why two split labels cannot suffice
+
+Suppose a proper edge coloring of that physical graph splits at most two labels p,q. If fewer than two split, treat an unused extra label as potentially split. For each partition containing p but not q, its two non-p labels have fixed distinct global colors, and hence determine the unique color of p at every vertex of that partition. All these pattern-specific forced colors agree by gadget 1. Likewise q has a single forced color on all q-only patterns. If no partition contains both p and q, these uniform colors give a decoder of the whole bank, a contradiction.
+
+Otherwise there is exactly one joint partition C. Gadget 2 has a vertex v of C whose p-edge meets a p-only pattern whenever such a pattern exists, and whose q-edge meets a q-only pattern whenever such a pattern exists. Therefore the colors at v agree with the already determined p and q colors on their respective outside patterns, by physical edge continuity. If either label has no outside pattern, simply define its proposed uniform color from the corresponding edge at v. The third label of C is unsplit. The coloring at v ensures C receives three distinct colors, while all other partitions already satisfy the proposed uniform coloring. This is again an impossible uniform decoder.
+
+Thus at least three distinct pair labels must use more than one color on the constructed graph. All six minimal forbidden orbit representatives, and indeed every connected forbidden bank, qualify.
+
+This extends the distinction between local palette and global edge codes: one binary split suffices in the minimal abstract palette census, but even two labels with unrestricted three-color palettes fail on some physical realizations. We do not assert sharpness at three for each bank, and the constructed graphs themselves still have ordinary 3-edge-colorings.
+
+## Explicit size bound
+
+There are 15 labels and at most three partitions containing any label; hence gadget 1 uses at most 15·binom(3,2)·2=90 blocks. There are at most 15 partitions, each with three unordered pairs of labels, giving at most 45 gadgets of type 2 with at most 3 blocks each. Add at most 15 singleton blocks. Total at most 240 blocks, hence at most 1440 vertices. Disconnected forbidden banks have a connected forbidden component by independence of their labels; the connected hypothesis is already true of all minimal forbidden banks.
+
+Three old lenses: [flow/matching spectrum](https://github.com/eliottcassidy2000/math/commit/70ef3bc2c3c1bc50b2b690f30941c1ed15d59b99), [literal bad-indicator span](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633), [boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). The [Fano double-cover classification](https://github.com/eliottcassidy2000/each-problem/commit/0d1d14e10193da05e1920da77cbeef729becc0e9) has an analogous marked-cover versus total count distinction. Here the decisive extra datum is a two-label contact at a single vertex, not separate pairwise marginals.

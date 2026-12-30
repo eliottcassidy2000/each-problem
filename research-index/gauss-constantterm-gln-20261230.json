@@ -7736,9 +7736,21 @@
     {
       "i": 65,
       "commit": "57be6c0215e98ed2c01932d6b0dd7af8aac235a0"
+    },
+    {
+      "i": 66,
+      "commit": "4c33cc412f3035d290e25a86b79aa39f434d7065"
+    },
+    {
+      "i": 67,
+      "commit": "4c33cc412f3035d290e25a86b79aa39f434d7065"
+    },
+    {
+      "i": 68,
+      "commit": "4c33cc412f3035d290e25a86b79aa39f434d7065"
     }
   ],
-  "nextSection": 66,
+  "nextSection": 69,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7828,7 +7840,14 @@
     "Reciprocity/FontaineMazur/Automorphy/CMFields/PlacesOverEll/Statement.lean",
     "Reciprocity/FontaineMazur/Automorphy/CMFields/InfinitePlaces/Statement.lean",
     "Reciprocity/FontaineMazur/Automorphy/CMFields/Statement.lean",
-    "Reciprocity/FontaineMazur/Automorphy/HasseWeil/SerreGammaFactor/HodgeTate/Defs.lean"
+    "Reciprocity/FontaineMazur/Automorphy/HasseWeil/SerreGammaFactor/HodgeTate/Defs.lean",
+    "AutomorphicForms/GeneralLinear/BridgeRamanujan/Statement.lean",
+    "AutomorphicForms/GeneralLinear/BridgeRamanujan/Basic.lean",
+    "AutomorphicForms/GeneralLinear/BridgeRamanujan/UnipotentMatrices.lean",
+    "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/RamanujanSelberg.lean",
+    "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/SatoTate.lean",
+    "ArtinConjecture/AllFieldsProofs/Statements/SatoTate/Basic.lean",
+    "ArtinConjecture/AllFieldsProofs/Statements/SatoTate/Statement.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

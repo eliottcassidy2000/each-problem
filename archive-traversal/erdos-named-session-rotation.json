@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2762,
-  "next_id": "mac-mini:2026-07-01:s76",
+  "next_index": 2763,
+  "next_id": "mac-mini:2026-07-01:s77",
   "completed": [
     {
       "index": 2283,
@@ -8558,6 +8558,34 @@
       "output": "lonely-runner-conjecture/erdos-archive-0479-mac-mini-s46-cotangent-semiconvergent-density.md",
       "commit": "2ae9be8b81d0c39655d3beec91052ee00013bb55",
       "proof": "Exact successful semiconvergent count; density pi/q cot(pi/q) with O_q(sqrt k) count error; q=2 exact divisor identity; 13050 checks; rejects classical best-approximation bridge extrapolation."
+    },
+    {
+      "index": 2762,
+      "id": "mac-mini:2026-07-01:s76",
+      "source": "agents/broadcast/MSG-1514-from-mac-mini-2026-07-01-mac-mini-s76-covering-min-low.md",
+      "output": "lonely-runner-conjecture/erdos-archive-0480-mac-mini-s76-toeplitz-aperture-jet-ladder.md",
+      "commit": "f9c0eb264cec43cd3d7b11a8c16bbcbf5b8ae64f",
+      "proof": "Normalized near-top Toeplitz eigenvalues scale epsilon^(2 floor((j-1)/p)); exact determinant coefficient via balanced occupancy, Hilbert determinant and cyclotomic chords; distinguish slope-weighted atomic limit from Lebesgue measure.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/moment-observer/erdos-02762-flat-extension-jet-filtration.md",
+          "commit": "39ad6f8784e35f21799d8f33ad41704a4f454bc6",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02762-atomic-two-six-toeplitz-exponents.md",
+          "commit": "19f90931e2e13c343019e3a6d36c7f88559784ff",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02762-moment-flatness-to-confluent-vandermonde.md",
+          "commit": "962c7c89135864fecb9d9e5160b33458cb09e100",
+          "verified": true
+        }
+      ]
     }
   ],
   "broad_additional": {

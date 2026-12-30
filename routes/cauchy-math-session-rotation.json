@@ -6092,11 +6092,15 @@
     {
       "id": "opus:2026-05-27:S6",
       "commit": "4a7f33d21a653e8e49c5aa780a9af01630a344e5"
+    },
+    {
+      "id": "opus:2026-05-27:S7",
+      "commit": "d7e94b996e21831494eda68b00ea097eaaa903de"
     }
   ],
-  "next_id": "opus:2026-05-27:S7",
-  "next_index": 1280,
-  "coverage_note": "1515 unique exact-readback verified transfers; full staircase top coefficient and one-marked pentagon EGF; next opus:2026-05-27:S7",
+  "next_id": "opus:2026-05-28:S3b",
+  "next_index": 1281,
+  "coverage_note": "1516 unique exact-readback verified transfers; Paley raw odd-cycle asymptotic and conditional-even Poisson deficits; next opus:2026-05-28:S3b",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6120,11 +6124,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "1e0972affaca5b18d7310773aea41c11e282d2d8",
-  "claim": {
-    "run": "cauchy-20261230T1255Z-1516",
-    "id": "opus:2026-05-27:S7",
-    "source": "1e0972affaca5b18d7310773aea41c11e282d2d8",
-    "claimed_at": "2026-12-30T12:55:37.362Z"
-  }
+  "next_source": "9a466a97adc25921881be1092f27743240cb0a37"
 }

@@ -10,7 +10,7 @@ If r=p, the divisible bank W has p speeds, each unsafe τ set of measure 1/p. Th
 
 ## Half-grid clearing certificate when 1≤r≤p−1
 
-Select a subset of p−r good speeds all having the same 2-adic valuation (when such a subset exists). Let h be their gcd. Because each v/h is odd, every τ=(2j+1)/(2h), j=0,...,h−1 makes those selected speakers' vτ half-integral, removing all their forbidden marks. At most p−1 good marks remain. We only need one such τ where W all clear.
+Select a subset of p−r good speeds all having the same 2-adic valuation (when such a subset exists). Let h be their gcd. Because each v/h is odd, every τ=(2j+1)/(2h), j=0,...,h−1 makes those selected speeds' vτ half-integral, removing all their forbidden marks. At most p−1 good marks remain. We only need one such τ where W all clear.
 
 For each w∈W let g=gcd(w,h), M=h/g, W0=w/g. In this half-grid the phases are W0(j+1/2)/M; each residue appears g times. If W0 is even the grid is an integer-offset 1/M grid; if W0 is odd it is its half-step translated grid. Thus the exact number of strict bad half-grid positions at threshold1/(2p) is
 g[2ceil(M/(2p))−1] if W0 even,

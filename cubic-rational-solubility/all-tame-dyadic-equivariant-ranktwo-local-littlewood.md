@@ -113,3 +113,16 @@ It always has a simple root in k. Indeed Y=u+1 is a root in characteristic two. 
 ## Conclusion
 
 For tame totally ramified cubic extensions in residue characteristic two, every actual equivariant physical rank-two chart satisfying invertibility of V,D has a smooth ambient local point. Together with [the tame odd classification](https://github.com/eliottcassidy2000/each-problem/commit/a2ee4dbd30dd6ed5ad22d319d1328de092987838) and all the unramified theorems, this gives a complete finite local existence decision for unramified and tame totally ramified cubic extensions in the rank-two physical chart. Only wildly ramified cubic extensions at 3, split étale cases, and the global arithmetic/descent problem remain here. The graph norm gate may still be obstructed, and no global rational-point or unrestricted primitive-recursive cubic theorem follows.
+
+## Addendum: explicit graded convention and independent F4/F16 replay
+
+The tame extension uniformizer was chosen with π=ϖ³ exactly (this is an E-uniformizer), so no unspecified unit factor is suppressed in norms or valuations. For any x of valuation b/3, the leading split vector of ϖ^(−b)x is x0 e_b and N(x)/π^b has residue x0³. If W=(V−J)/ϖ^M then applying σ to the equality gives Wbar_(i+1,j+1)=ωbar^M Wbar_ij; hence its Fourier shift is +M, not −M. For the leading inverse, π^(3n) is precisely ϖ^(9n); the adjugate minor has coefficient w at exponent M, and the determinant leading scalar is d0. Thus its exponent of pole is 9n−M, i.e. valuation 3n−m, and coefficient w/d0. Choosing z=ϖ^s, 2s=i, gives leading q phase 2s−(9n−M)≡i+M=j. In m=n the γ phase is −3n≡−M, so the trace-product phase is −M+s+j=0 exactly. These congruences explain why no extra cube-root-of-unity factor enters the critical scalar coefficient.
+
+For d0κ0=1, write explicitly Δ=π^ℓ Δ_unit and 2=π^e·2_unit. Rank-one reduction gives perm(V)/2 unit residue one when ℓ>e. Therefore det D/π^(ℓ−e) has residue Δ_unit/2_unit; κπ^(ℓ−e) has inverse residue. Since Nγ=κ exactly and Norm ϖ=π, γ0³=κ0 with the same scaling; no ambiguous unit cube class is used.
+
+The [independent residue replay](https://github.com/eliottcassidy2000/each-problem/blob/2e343a49c8494bd561d3e1da653458961c754098/cubic-rational-solubility/tame-dyadic-fourier-leading-replay-littlewood.js) constructs twisted W matrices in finite fields from their Fourier coefficients, checks the projected D pivot, leading column-difference coefficient, trace coefficient, norm cube class and critical scalar cubic simple root. It exhausts all allowed Fourier shifts and active entries, all nonzero active coefficients and leading γ0, and all allowable remaining Fourier coefficients in F4 and F16. Counts:
+```
+F4:    120 matrices,    360 coefficient packets
+F16:  8,160 matrices, 122,400 coefficient packets
+```
+All pass. The replay is an independent finite check of the explicit field identities, not a substitute for their characteristic-two algebraic derivation above.

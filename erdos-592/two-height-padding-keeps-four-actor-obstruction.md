@@ -1,0 +1,11 @@
+# Two heights preserve the four-actor obstruction at arbitrary run budgets
+
+In the [four-actor example](https://github.com/eliottcassidy2000/each-problem/commit/7db82e9732de9a12fcbb53931a19d3c315e6fa05), the prescribed first-appearance order is ascending and the six run counts in lexicographic pair order are m=(4,5,3,3,5,2). Every triple is realizable but the full bank is not.
+
+For every k>=0 prescribe on pair ab the alternating actor sequence starting at the smaller name and run caps consisting of 2k copies of 1 followed by m_ab copies of 2. The total run counts are all arbitrarily large, yet the local/global feasibility profile is identical to the original example.
+
+**Projection.** In any realization remove all letters of height less than 2. Pair projection commutes with this deletion. Each cap-1 run disappears, every cap-2 run has a surviving occurrence, and the cap-2 suffix is already alternating; so no two of its runs merge. The projected physical word would realize the old bank. This implication does not require physical separation of the low letters across different pairs.
+
+**Lift.** To each old triple witness, prepend that triple's restriction of (01233210)^k at height 1, and raise the old witness to height 2. For every pair ab with a<b this prefix has 2k+1 runs and ends at a. Its last run merges with the first run of the witness and acquires cap 2. Thus exactly 2k low runs remain before the high suffix. Adjacent identical letters may be contracted with their maximum height without affecting any pair maxima. This applies to every feasible subbank, not merely triples. Direct replay checked 768 pair projections across the four named triple witnesses for k=1,...,64.
+
+**Unequal padding.** The same argument works with any low prefix having the desired first order and ending at the smaller name on each pair. The [Euler skeleton](https://github.com/eliottcassidy2000/each-problem/commit/98ba0b95bf769ee14f32be8c97b871abc8655df2) provides all sufficiently large independent even prefix lengths after accounting for the merged run. Thus the obstruction is not tied to a common run-length parameter. It is a finite scheduling obstruction, not an ordinal classification result.

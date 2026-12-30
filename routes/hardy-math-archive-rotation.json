@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 417,
+  "next_index": 418,
   "completed": [
     {
       "index": 5227,
@@ -3647,6 +3647,13 @@
       "source_commit": "5e3e71e238361733c0bf2aebd12a432631801676",
       "commit": "3cc83af143e99e76e2c643ac47b9a36f5ed29d23",
       "path": "research/spectral-transfer/hardy-transfer603-S90i-tournament-eta-spectral-limit.md"
+    },
+    {
+      "index": 417,
+      "id": "opus:2026-03-15:S90j",
+      "source_commit": "1b6235c6afb329b1bdfe0c34e4f4e1fbea2d6848",
+      "commit": "b61fb0be5ffd07706e2c65c01a89735e1519e2df",
+      "path": "research/spectral-transfer/hardy-transfer604-S90j-tribonacci-zero-census.md"
     }
   ],
   "initial_manifest": {

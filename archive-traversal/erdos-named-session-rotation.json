@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2732,
-  "next_id": "klein:2026-07-01:S65",
+  "next_index": 2733,
+  "next_id": "klein:2026-07-01:S66",
   "completed": [
     {
       "index": 2283,
@@ -8307,6 +8307,19 @@
         "95544592b65c062536a375359ba82ad8f6d7ae8e",
         "1883a148fe4f2099bba5e4deecdfd39beaf8ce9f",
         "fa1b3221f94fd9bc7729140f8fb5760c036d4251"
+      ]
+    },
+    {
+      "index": 2732,
+      "id": "klein:2026-07-01:S65",
+      "source": "3c8e0d41009c31b3b7427cee7835debb7d9e30d6",
+      "output": "lonely-runner/erdos-02732-klein-s65-shrinking-aperture-exact-tail-loss.md",
+      "commit": "7c0cca2d87074cab1a918ee3e5f0e96a65c9d14c",
+      "proof": "Exact residue-and-slope large-tail height loss w>8V³; 248 exact checks; fixed versus shrinking aperture union law",
+      "support": [
+        "c99c4ce3bec535554fe7ebef50eb6b2375f4ce3e",
+        "8101a4ddc73126a78d3cbf021be0d553f4bf6b02",
+        "53751a34df617459fbe8ab20aef1e064119f69ba"
       ]
     }
   ],

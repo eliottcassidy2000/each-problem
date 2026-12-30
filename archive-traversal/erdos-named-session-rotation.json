@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2752,
-  "next_id": "klein:2026-07-01:S85",
+  "next_index": 2753,
+  "next_id": "klein:2026-07-01:S86",
   "completed": [
     {
       "index": 2283,
@@ -8478,6 +8478,14 @@
       "output": "tournament-metagraph/erdos-archive-0469-klein-s84-marked-blue-fibers-order-nine.md",
       "commit": "65340deddd437466f0235d192eae1c1b4264b205",
       "proof": "Complete order-nine high-automorphism census 14 classes, 4 self-converse; exact marked blue-path fibers correct false containment."
+    },
+    {
+      "index": 2752,
+      "id": "klein:2026-07-01:S85",
+      "source": "db8ca7176d2d1600234a69d1135b1ab6d4fec428",
+      "output": "tournament-metagraph/erdos-archive-0470-klein-s85-left-right-parity-kernel-soundness.md",
+      "commit": "000cff1a3f1670c5a74105243ac55f7591535374",
+      "proof": "General vertex-square kernel [G:H]+Hom(H,F2) and odd-subgroup soundness; PSL exact ranks 144,160, 24→8 quotient; exact cloud D*=n/q."
     }
   ],
   "broad_additional": {

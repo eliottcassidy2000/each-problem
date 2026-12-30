@@ -1,0 +1,32 @@
+# G₂ in dimension seven: the exterior-cube jump under normal restriction
+
+**Unconditional representation lemma.** Let Γ act through G₂ over an algebraically closed field of characteristic zero. Assume the standard module V is irreducible. For any finite-index normal H, write G for the actual image of Γ, D for the image of H, and b(H) for dim (Λ³V)^H. Then
+
+* b(Γ)=1. For H the only possibilities are **1, 7, 35**.
+* The value 35 occurs exactly when D=1. A jump to 7 occurs exactly when D is the sign group (C₂)³ acting by its seven distinct nonidentity characters. In that case G/D acts faithfully and transitively on the Fano points, inside GL₃(2). In particular |G|≤1344.
+* If G is infinite, b(H)=1 on **every** finite-index subgroup, even nonnormal ones, and V stays irreducible there.
+* For abelian Γ/H the only jump is 1→7. It occurs exactly for G≅AGL₁(8) of order 56 and H mapping to its additive subgroup of order 8. For that G it suffices that H be in the kernel of the quotient onto C₇, since H contains the derived group.
+
+Thus irreducibility alone controls the initial multiplicity. Zariski density is sufficient but not necessary in this particular [exterior-cube comparison](https://github.com/ProjectDXAI/math/blob/897e3a53fd001b332306ad39259065e3571e6c1a/papers/47_con_ron_31bit_99gb_crown_jewels_tannakian_and_exceptional_langlands/main.tex#L224-L227).
+
+## Proof
+
+The identity Λ³V ≅ V ⊕ Sym²V follows by the usual G₂ decomposition (or check characters on the weights 1,x,y,z,x⁻¹,y⁻¹,z⁻¹ with xyz=1). See the [explicit Fano change of basis](https://github.com/eliottcassidy2000/each-problem/commit/36b8eee3af12ef21be5991f4e01f6236d08a76d6), [Chenevier, §4](https://arxiv.org/pdf/1606.02991#page=28), and [Hundley–Liu, §§1 and 4.2](https://ems.press/content/serial-article-files/32966#page=23). Schur and the invariant metric give 1 on every irreducible restriction.
+
+Choose a minimal nonzero H-submodule. Its Γ-translates are irreducible over H and span V. Thus restriction is semisimple, the isotypic pieces permute transitively and their multiplicities agree. Since 7 is prime, apart from irreducibility the choices are a scalar character seven times or seven distinct lines. A scalar orthogonal matrix of determinant one in odd dimension is identity, giving 35.
+
+For seven distinct lines, inversion permutes their characters and commutes with the transitive action. An involution on seven letters has a fixed point, so transitivity forces every character self-dual. None is trivial. In this binary character group the seven labels span rank ≥3; we show equality.
+
+The transitive permutation group contains a 7-cycle. A nonzero coefficient of the invariant alternating form gives three labels with sum zero. Its seven translates are distinct triples, no two sharing a pair (the third label is forced). These exhaust the 21 pairs. Thus the labels together with zero are closed under addition: they form exactly F₂³. Faithfulness on D gives D≅(C₂)³. Exactly seven wedge coordinates survive, one per line of the Fano plane. Each of those seven coefficients in the G₂ form is nonzero by transitivity of the 7-cycle on that orbit.
+
+The permutation kernel in G is diagonal on the lines. Each line is nondegenerate by self-duality and distinctness, so the entries are signs. Preserving the form forces s(a)s(b)s(a+b)=1 for every pair of distinct nonzero labels. These signs, extended by s(0)=1, are precisely the eight characters of the label space. D already supplies all eight. Hence G/D embeds in GL₃(2). Both reducible cases give finite G. For a nonnormal subgroup of finite index, pass to its finite-index normal core.
+
+A transitive faithful abelian permutation group is regular, giving G/D≅C₇ in the jump case. A Sylow 7-subgroup supplies the complement, acting by a Singer cycle. Identifying the additive group with F₈ gives AGL₁(8). Conversely its commutator subgroup is the additive group (multiplication by a nonidentity field unit minus identity is invertible), and irreducible faithful V restricts there to the seven nontrivial characters. Trivial D cannot occur for abelian quotient because abelian G cannot act irreducibly in dimension seven.
+
+## Literal model and arithmetic use
+
+Use the nonzero F₈ labels in order 1,2,4,3,6,7,5, written in the bit basis for a root of X³+X+1. Orient the seven lines by (i,i+1,i+3) mod 7. Their cyclic alternating sum is the standard octonion form. The diagonal signs from linear forms and the cyclic shift preserve it and the metric; their action is irreducible by distinctness and transitivity. These directed triangles are inside the Paley tournament: the increments are 1,2,4. The order-56 image is **not** the tournament automorphism group. In this model the exterior-cube trace is 35 at identity, 3 on the seven other signs, and 0 on the 48 elements moving the labels by a nontrivial shift. Its mean is 1 on G and 7 on D.
+
+In a number-field application with an absolutely irreducible geometric seven-dimensional G₂ parameter, this determines the Tate multiplicity after each finite Galois extension. In the abelian jump case the seven surviving Fano lines form the regular C₇ module. Equivalently V admits each of the six nontrivial quotient characters as a self-twist: on the seven lines a diagonal geometric progression intertwines a cyclic shift with its twist. Conversely a nonidentity self-twist has order seven by determinant, and makes restriction to its kernel reducible by Schur, so forces exactly this case.
+
+For any family with common characteristic polynomials at almost all places, the trace-vanishing test for such a twist (trace zero off the kernel) transfers by Frobenius density and character rigidity, assuming continuous semisimple representations and a fixed finite character transported between coefficients. This is a conditional transfer, not the assertion of compatibility for every system. The [motivic source](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Weights/Main.lean) has its own scope. Converting the fixed dimensions into pole orders still needs an applicable pole/matching theorem, e.g. the [pure-representation interface](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L24241-L24288) with its arithmetic dictionary checked. The restriction can cease to be cuspidal, so one cannot reapply cuspidal descent blindly. No independent verification of global automorphic occurrence is claimed.

@@ -4200,10 +4200,18 @@
       "output": "a000568/shannon-s069-prime-circulant-spectrum-and-prime-square-alias.md",
       "commit": "047b0d59c6fa52c9c9f6c6733636e7e262fbdcd2",
       "proof": "All prime spectral profile implication by cyclotomic reconstruction, prime-square two-layer test, nonisomorphic cospectral 169 witness; Ω3 ties."
+    },
+    {
+      "index": 217,
+      "raw_index": 218,
+      "id": "kind-pasteur:2026-03-13:S60",
+      "output": "a000568/shannon-s060-prime-spectrum-burnside-two-clock-count.md",
+      "commit": "27a0c7b9953f052ea0f5adc35608b08475ec456d",
+      "proof": "Exact prime spectral Burnside count; fully mixed prime-power and general prime-square two-stage classification; special closed counts."
     }
   ],
-  "next_index": 217,
-  "next_id": "kind-pasteur:2026-03-13:S60",
+  "next_index": 218,
+  "next_id": "kind-pasteur:2026-03-13:S61",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4232,6 +4240,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 218,
+  "raw_next_index": 219,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

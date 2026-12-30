@@ -48,4 +48,14 @@ Finally S_N acts genuinely by relabeling the full switched orientation then maki
 
 ## Relation to S6 and tournament count
 
-The ten-dimensional five-vertex register has this ordinary hidden S6 action, with the additional 1024 converse shears/translations. It is not an implementation of an outer S6 automorphism: the marked rank-two planes are indexed by the complementary pairs of the six vertices, i.e. the usual edge action; the reconstruction identifies the actual vertex stars, not a second arbitrary action. The unavoidable distinction between genuine hidden-anchor changes and all-count preservation remains: the normal converse kernel preserves all H, while reanchoring generally need not. The full H-preserving affine subgroup is a separate question.
+The ten-dimensional five-vertex register has this ordinary hidden S6 action, with the additional 1024 converse shears/translations. It is not an implementation of an outer S6 automorphism: the marked rank-two planes are indexed by the complementary pairs of the six vertices, i.e. the usual edge action; the reconstruction identifies the actual vertex stars, not a second arbitrary action. The unavoidable distinction between genuine hidden-anchor changes and all-count preservation remains: the normal converse kernel preserves all H, while reanchoring generally need not. The full H-preserving affine subgroup can also be classified.
+
+## 5. Exact full Hamilton-count stabilizer
+
+**Corollary.** For n>=4 the full affine stabilizer of the numerical count H is precisely (C_2)^m ⋊ S_n, with S_n the ordinary relabelings fixing infinity. Its order at n=5 is 2^10·5!=122880.
+
+Every converse shear preserves all H (reversing a Hamilton path is a bijection in the converse), as does every ordinary vertex relabeling. Any H-preserver must preserve the set H=1, hence belongs to the group just classified. Its quotient in S_(n+1) contains the point stabilizer S_n, which is maximal: any subgroup containing S_n and moving infinity acts transitively and has size at least (n+1)n!, the whole S_(n+1). It suffices to exhibit one reanchoring not preserving H.
+
+Take the directed triangle 0→1→2→0 followed by a transitive tail t_1→...→t_(n−3), with every triangle vertex dominating every tail vertex. H=3, since all triangle vertices must precede the tail, which has only one Hamilton path. In the full carrier put infinity first. Reanchor at 0 by switching the two incoming vertices {infinity,2}; remove 0. The resulting n-tournament contains the directed Hamilton cycle
+   1→t_1→...→t_(n−3)→infinity→2→1.
+All displayed orientations follow from the two-vertex cut, and its n cyclic rotations are distinct Hamilton paths. Thus H>=n>3. This excludes the larger quotient, completing the exact classification. It also shows the hidden anchor can create strong connectivity from a nonstrong tournament, without any change to the transitive-set stabilizer.

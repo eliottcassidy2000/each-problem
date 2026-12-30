@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2718,
-  "next_id": "kind-pasteur:2026-07-01:S26",
+  "next_index": 2719,
+  "next_id": "kind-pasteur:2026-07-01:S27",
   "completed": [
     {
       "index": 2283,
@@ -8125,6 +8125,19 @@
         "2bf3b505155d6404dd89106d2364a6beffd44413",
         "7207e482906555e51f7315f95ef5b63c5349bb62",
         "d50ab44cc4fd9f6efe6352ed1371b86592daceaa"
+      ]
+    },
+    {
+      "index": 2718,
+      "id": "kind-pasteur:2026-07-01:S26",
+      "source": "b7d5242686668312a65dfe78ef264bdfbf292bae",
+      "output": "lonely-runner/erdos-02718-s26-eleven-core-seven-moment-certificate.md",
+      "commit": "c3906acb91611982ddf512099bd3146224152a1d",
+      "proof": "single degree-seven congestion minorant for entire bounded 11-core height20 bank; moment-order necessity at pentagon",
+      "support": [
+        "26262a50bdf53976393634b462b798e5358ad01f",
+        "80e9cdfd133e07cfa7cc82f8c488394b9325bf5f",
+        "d292082b9c1e839df84e3db92e4cfcab5cd3506c"
       ]
     }
   ],

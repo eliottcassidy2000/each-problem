@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 496,
+  "next_index": 497,
   "completed": [
     {
       "index": 5227,
@@ -4198,6 +4198,13 @@
       "source_commit": "91ba8fcc5ac6609c0af42f92eb82c890cbf38a50",
       "commit": "538311f6f42c62769e220e5d448e545640fd10f2",
       "path": "research/number-theory/hardy-archive-S116n32-von-staudt-global-fixed-point-and-local-convergence.md"
+    },
+    {
+      "index": 496,
+      "id": "opus:2026-03-16:S73",
+      "source_commit": "5aa765325308b3c7d286f775df12cdcf21f9f6ec",
+      "commit": "9475d927eee86e97d41bb51323a96f6058080e7c",
+      "path": "research/number-theory/hardy-archive-S73-egyptian-fraction-residue-kernel-and-four-prime-corners.md"
     }
   ],
   "initial_manifest": {

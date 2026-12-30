@@ -4240,10 +4240,18 @@
       "output": "a000568/shannon-s067g-all-order-coefficientwise-carousel-determinant-extrema.md",
       "commit": "012f23fa1c156d4dca5f5e69c6665229389662ca",
       "proof": "Exact coefficientwise spectral product min/max, unique regular carousel minimizer, four-site Pfaffian gap and product correction."
+    },
+    {
+      "index": 222,
+      "raw_index": 223,
+      "id": "opus:2026-03-13:S67h",
+      "output": "a000568/shannon-s067h-tropical-carousel-residue-correction.md",
+      "commit": "22120da83f98bfea4d1530377a4d28c5839f767b",
+      "proof": "Exact log-singular midpoint correction, prime-residue n^-2 law and weighted tropical 3/2 threshold."
     }
   ],
-  "next_index": 222,
-  "next_id": "opus:2026-03-13:S67h",
+  "next_index": 223,
+  "next_id": "opus:2026-03-13:S67i",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4272,6 +4280,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 223,
+  "raw_next_index": 224,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

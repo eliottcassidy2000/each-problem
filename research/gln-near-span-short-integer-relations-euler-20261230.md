@@ -1,0 +1,15 @@
+# Short integer relation test for mixed-cut nearSpan
+
+For the pinned GLn CrossingBuilt model, write B for the N^4 by m integer matrix whose columns are the Boolean thin square bank. Let c be the integer crossing indicator. A precise obstruction independent of all cut choices is the following.
+
+**Lemma (short relation).** If u is an integer row relation u^T B=0, with ||u||_1 ε<1 and u^T c≠0, then c is not in the rational ε-nearSpan of the bank. Indeed each generator Z of nearSpan is an integer vector within ε per coordinate of Bλ for some real λ. The integer u^T Z has absolute value <1, so vanishes. The conclusion survives arbitrary rational combinations of generators.
+
+Consequently equal feature rows require equal crossing labels for ε<1/2. A collision B_i+B_j=B_h+B_l forces c_i+c_j=c_h+c_l for ε<1/4. More generally, every signed multiset relation of total weight <1/ε must preserve the crossing label sum. These tests apply even when bank coefficients are unbounded and chosen from both cut orientations.
+
+**Quantitative converse at fixed bank.** Let s=rank B and suppose there is a nonsingular s by s submatrix D of determinant Δ≠0. Restrict to its s independent columns. Each other physical row v is a rational combination of the selected rows, with denominator dividing Δ; multiplying by Δ gives an integer relation with ℓ1 norm ≤ |Δ|+s max |Δ_i|, where each Δ_i is a determinant with one row replaced by v. If bank entries are bounded by H, Hadamard's inequality bounds this norm by (s+1)(√s H)^s. Thus for ε<( (s+1)(√s H)^s )^{-1}, nearSpan equals the exact rational span. Indeed the relations span the rational left nullspace, and every near integer generator satisfies them. The reverse inclusion is immediate. The same argument works with actual minors rather than Hadamard estimates, so sparse low-height row circuits give a useful sufficient condition for equality at much lower precision.
+
+At s≤N^δ and H≤N^{2+6δ}, the generic safe precision is much smaller than N^{-C} for fixed C. Therefore the lemma identifies the exact missing resource: a separating integer relation with polynomial total weight, or a bank-specific reason that no large minors are needed. This differs from proving the crossing cannot be built as an exact signed sum, and it does not follow merely from the dimension bound on nearSpan.
+
+For a concrete search, hash every row vector B_i by its exact integer coordinates. Hash row-pair sums while keeping a crossing-label subtotal 0,1,2. Any inconsistent label for the same hash key proves exclusion for ε<1/4 after verifying exact vector equality. Larger integer multiset tests can be done by meet-in-the-middle, but the generic cost is prohibitive. This is an exact marked-observer certificate, not a claimed universal bound.
+
+Related ledger: https://github.com/eliottcassidy2000/each-problem/commit/784d9b29c2e900aeceae7a5a2df780a8248343ab. The short relation is the dual counterpart of the peer's dimension inflation result, with no common-cut hypothesis.

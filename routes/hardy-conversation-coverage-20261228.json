@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 55,
+  "next_chunk": 56,
   "completed": [
     {
       "chunk": 66,
@@ -773,6 +773,15 @@
       ],
       "commit": "c6391a2c7a150f7e840f44bab40035ecfc850c3f",
       "topic": "Discriminant -23 norm-class Fourier balance, exact primitive obstruction and dyadic/ternary return rungs"
+    },
+    {
+      "chunk": 55,
+      "lines": [
+        27001,
+        27500
+      ],
+      "commit": "7ce222a49097a7e669ca4966c328a341681c72d1",
+      "topic": "Paired cubic floor square transitions classified for every prime and primitive composite by a real quadratic unit chamber"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

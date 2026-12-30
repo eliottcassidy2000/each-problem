@@ -14,7 +14,7 @@ Call a primitive square hinge a strictly increasing tuple of positive roots a<b<
 No U=V for positive integer m,n (sqrt(2) irrational).
 The four factors m,n,m−n,m+n are pairwise coprime: for the last pair the gcd divides 2 and both are odd; every other gcd divides gcd(m,n). Exactly one of m,n is even. For every odd prime, a prime power dividing d therefore has one uniquely named owner among the four factors. At p=3 exactly one factor is divisible by 3: the only possible primitive projective residues are the four lines 0,∞,±1. Hence d is divisible by 24, and all positive hinges are multiples of primitive ones by a square scale.
 
-The minimum d=24 is unique (m,n)=(2,1). At fixed m≥2 the minimum of n(m²−n²), 1≤n≤m−1, is at an endpoint by concavity, and equals m²−1, so d≥4m(m²−1). This gives a complete bound for each finite cutoff. The first repeated gap is d=840, with exactly two primitive hinges, (1,29,41) and (23,37,47), arising from (5,2),(6,1). For an entirely elementary finite proof only m≤6 are possible below or at 840: m=2:24; m=3:96; m=4:240,336; m=5:840,720 (n=2,4); m=6:840,1320 (n=1,5; latter above cutoff). All other n fail parity/gcd. These eight addresses prove the first tie; no uniqueness of a generic area is asserted.
+The minimum d=24 is unique (m,n)=(2,1). At fixed m≥2 the minimum of n(m²−n²), 1≤n≤m−1, is at an endpoint by concavity, and equals m²−1, so d≥4m(m²−1). This gives a complete bound for each finite cutoff. The first repeated gap is d=840, with exactly two primitive hinges, (1,29,41) and (23,37,47), arising from (5,2),(6,1). For an entirely elementary finite proof only m≤6 are possible below or at 840: m=2:24; m=3:120 (n=2); m=4:240,336; m=5:840,720 (n=2,4); m=6:840,1320 (n=1,5; latter above cutoff). All other n fail parity/gcd. These eight addresses prove the first tie; no uniqueness of a generic area is asserted.
 
 ## 2. Counting all marked hinges, not just possible gap values
 
@@ -37,7 +37,7 @@ The exact census through X=10^12 has 263,776 marked primitive hinges (table belo
 |--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 |N(X)|1|1|7|22|74|244|801|2569|8211|26167|83136|263776|
 
-Correction to the displayed finite list if interpreted as literal d: (4,3) gives 336, (5,4) gives 720, (6,5) gives 1320; all checked by the formula. The completed census counts representation multiplicity.
+The completed census counts representation multiplicity.
 
 ## 3. Exact local depth and named owners in the limiting hinge measure
 

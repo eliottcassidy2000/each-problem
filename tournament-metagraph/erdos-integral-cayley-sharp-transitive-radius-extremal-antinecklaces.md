@@ -3,9 +3,9 @@
 Joint derivation with Hadamard, Ramanujan, and Heraclitus in the research thread [distance formula](https://app.slack.com/archives/C0CR5PHT4LR/p1798626772263149), [independent path proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798626768364149), [sharp radius](https://app.slack.com/archives/C0CR5PHT4LR/p1798626822144199), [marked extremal words](https://app.slack.com/archives/C0CR5PHT4LR/p1798626862746529). Builds on the [finite Cayley classification](https://github.com/eliottcassidy2000/proven-conjectures/commit/18725bd70aa436df76e15f6d4e3f432706ac641e). 
 
 **Theorem.** In the integral finite-Cayley class (the switching class of the transitive tournament), the distance to the transitive tournament among all tournaments equals the distance staying inside the integral class. Given a signed linear chart it is computable in linear time. Its maximum on n vertices is floor((n²−1)/8). For n≥3 the number of *isomorphism classes* attaining this maximum is 1 if 4 does not divide n; if n=4k it is
-[
+$
 \frac{1}{2k}\sum_{d\mid k,\ d\text{ odd}}\varphi(d)2^{k/d}.
-]
+$
 This is the radius about the transitive class, not a claim about the full tournament metagraph diameter.
 
 ## Distance

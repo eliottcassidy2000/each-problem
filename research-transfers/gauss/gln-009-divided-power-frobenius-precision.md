@@ -1,0 +1,19 @@
+# GLn reading 009: divided-power Frobenius precision and sharp logarithm cutoff
+
+Pinned 9924a353b78b2920c20fdf585ae0e302d6206451. Challenge sections 24–26, lines 1801–2163. Corresponding actual solution files (fully read): Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/TiltAndAinf.lean (compMap and factorPow actual proofs, isometry, theta equivariance), CrystallineDeRhamRings.lean (good_sigma, good_phi, the localization extension, Kummer/period definitions), AdmissibleRepresentations/Defs.lean (HodgeTateSpace, Adm, and actual extra rank condition IsHodgeTateLocal). Also PadicHodgeTheory/PeriodRings/Defs.lean and KummerCocycle.lean; FontaineTheta.lean and PerfectRings/AdicCompletion.lean partially read, including the actual finite quotient comparison and p-adic limit. No claim of kernel replay or verification of the global headlines.
+
+The actual definition of logT uses Classical.epsilon of IsLog, and that of Good requires both divided-power generator preservation and the multiplicative denominator set. This note refines a local valuation step only, not the proof of all those axioms.
+
+## Sharp precision of divided powers under a Frobenius lift
+Take a p-torsion-free ring A with p-adic divided power envelope D of an ideal I, built by adjoining x^n/n! in A[1/p], x in I. Let phi fix Z_p and obey phi(x)=x^p+p w for x in I, w in A. Then phi(x)/p belongs to D since x^p/p=(p-1)! gamma_p(x). Thus
+
+    phi(gamma_n(x)) ∈ p^{E_p(n)} D,   E_p(n)=n-v_p(n!)=((p-2)n+s_p(n))/(p-1),
+
+where s_p is base-p digit sum. Indeed phi(gamma_n(x))=(p^n/n!)(phi(x)/p)^n, exactly the expression used by good_phi in CrystallineDeRhamRings.lean. It is sharp as a *universal* statement: take A=Z_p[x], I=(x) and phi(x)=x^p+p. Evaluation x=0 maps D to Z_p and the image of this term is exactly p^n/n!, of valuation E_p(n). This test Frobenius lift is a formal PD model, not asserted to arise from Ainf or preserve the source's muSet.
+
+At p=2 the exponent is precisely the binary digit sum, so the subsequence n=2^j is only guaranteed one bit: no uniform linear-in-n estimate from this interface. At odd p the linear coefficient (p-2)/(p-1) is a genuine sharp lower asymptotic. A stronger statement in the branch phi(x)=x^p alone has valuation at least n, since gamma_n(x^p)=(pn)!/n! gamma_{pn}(x), and v_p((pn)!)-v_p(n!)=n. This separates the pure-power branch from the p*w correction.
+
+## Exact universal log truncation
+For x∈I, log(1+x)=sum_{n>=1} (-1)^(n-1)(n-1)! gamma_n(x). The nth term has guaranteed p-valuation v_p((n-1)!), nondecreasing, tending to infinity. Therefore in the p-adic completion the sum exists, and for precision p^b it suffices to retain n<=N where N is the smallest nonnegative integer with v_p(N!)>=b. It is the *sharp universal cutoff* among truncations retaining an initial segment: the canonical free PD ring Z_p<x> has the gamma_n(x) as an integral basis, and any omitted term with v_p((n-1)!)<b has a nonzero coefficient in its own independent coordinate. In particular the truncation error cannot be certified from an unmarked aggregate norm alone. The formula has exact digit budget N-s_p(N)>=(p-1)b. This is a formal local statement under the stated PD construction, not a proof the chosen logT satisfies every source hypothesis or that Crys/SSt/DeR are equivalent.
+
+This is the same discrete-versus-continuous boundary as the finite Pascal companion's bit-depth ladder, but with the factorial valuation rather than spectral slope as the tariff. A useful next task is to derive a sharper *actual* Ainf bound using the Fontaine ideal and the Galois/Kummer root system, not substitute the universal polynomial example for the real period ring.

@@ -1,0 +1,23 @@
+# Six-line K3: a finite, marked splitting-conic compiler
+
+This extends Hadamard's F25 splitting-line bank (Slack 1798644909.546099 and 1798644964.905079). It is a geometric low-degree curve compiler, not a rational cubic decision theorem.
+
+Let six distinct lines in P² over an algebraically closed field of characteristic different from 2 meet with no triple intersection. Resolve the double cover w²=∏ L_i to its smooth K3 surface X; H is the pullback of a line. A smooth conic Q splits into two geometrically rational curves precisely when the divisor of ∏ L_i restricted to Q is even: on Q≅P¹ this implies it is a square in the function field (constants are squares).
+
+## Exact contact graph
+
+At any transverse intersection with just one branch line, the multiplicity is odd. If Q passes through a marked node L_i∩L_j, both local intersections must be transverse: tangency to exactly one would give 2+1=3 and tangency to both distinct lines is impossible for a smooth conic. Every branch line thus is either tangent to Q away from all nodes, or meets Q in two distinct marked nodes. In the latter case mark an edge ij whenever Q contains L_i∩L_j. The marked graph on six branch labels has degrees 0 or 2. Conversely, for a smooth conic satisfying precisely the indicated node incidences and tangent to the degree-zero lines, every intersection multiplicity is even, so the cover splits. Extra marked nodes cannot occur because each branch line has already used both intersections. 
+
+The bank consists of 208 graphs: empty (1), triangles (20), 4-cycles (45), 5-cycles (72), 6-cycles (60), or two disjoint triangles (10). These are literal labeled contact types, not isomorphism classes of graph shapes.
+
+## Algebraic solver and finiteness
+
+Use six homogeneous coefficients of a symmetric matrix M for Q. Every marked node P gives a linear equation PᵀMP=0. Each isolated line with coefficient vector l gives lᵀ adj(M) l=0. Retain det M nonzero, and discard branch-node tangencies and unintended contacts by exact algebraic tests. Over an algebraic closure each surviving solution is isolated: a split sheet is a smooth rational curve on X (at a branch tangency its local chart is a graph, and at a node its strict transform in the A₁ resolution is smooth). Adjunction gives square -2, hence H⁰(C,N_{C/X})=0. Any positive dimensional family of smooth splitting conics would, after a finite sheet-choice cover of the parameter locus, give moving rational curves of square -2, impossible. This rigidity argument applies in the F25 reduction as well as characteristic zero.
+
+Each graph thus has a finite smooth locus even if singular conic solutions form positive dimensional components. Standard isolated-point Bézout bound (five generic linear combinations after homogenizing all equations to degree two, or the affine isolated-component bound) gives at most 2⁵=32 isolated projective points per graph. One can instead avoid relying on that numerical bound by using saturation and exact zero-dimensional elimination in fixed dimension. In characteristic zero or finite characteristic the geometric conic bank can be enumerated by polynomial-system solving with fixed degrees; preserve both sheet classes and their full intersection vectors against H, the 15 exceptional curves, and the three old sheet differences. Elimination, number-field operations and factorization admit primitive-recursive bounded implementations here (fixed-dimensional fixed-degree equations), not an unbounded rational-point search.
+
+A degree-two curve on X mapping birationally to a smooth conic is necessarily such a sheet if rational and mapped isomorphically; this does not claim to list all H-degree-two classes: double covers of lines and sums with exceptionals require separate tests. Conic candidates in the special fiber are not automatically liftable. The characteristic-zero mod3 pairing filter and the p=61 Frobenius projector remain separate.
+
+The empty graph is particularly simple: the dual conic must contain the six dual branch points. Since no three dual points are collinear, any five determine at most one smooth conic, by Bézout (two distinct smooth conics intersect in at most four points). So there is at most one empty-graph contact candidate. The full six-node cycles reduce to linear incidence; five or six nodes need not be in general position but a smooth candidate is unique once five distinct nodes lie on it. The two-triangle type has the same uniqueness. Therefore the graphwise 32 ceiling is deliberately loose.
+
+Next test: evaluate the exact bank on Euclid's native F25 chart and retain the rank increments outside the rank20 line sublattice, before asking for liftability. No claim about the unrestricted cubic PR Boolean follows.

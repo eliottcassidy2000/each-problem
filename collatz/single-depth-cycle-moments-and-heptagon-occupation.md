@@ -27,13 +27,13 @@ More generally distinguish two classes of positive measures on [0,1] with mass a
 
 where T_d is the Chebyshev polynomial. For sufficiency integrate P(z)=(1+T_d(2z/a−1))/2. It belongs to [0,1] on the null support and is nonnegative increasing from 1 above a, so the threshold is M.
 
-For necessity interpolate evaluation at b from nodes z_i=a(1+cos(iπ/d))/2, i=0,…,d. The Lagrange coefficients w_i have signs (−1)^i by counting negative denominator factors. Their sum is 1 and their sign-weighted sum is T_d(2b/a−1) by interpolation. Put mass m w_i at each positive node on the null side, and mass m|w_i| at each negative-coefficient node **plus m at b** on the alternative side. The two measures have identical moments through d and both total m(1+T_d(2b/a−1))/2. This proves necessity even against nonlinear postprocessing of the moments. For d=0 a common mass alone never separates the classes. No claim that these interpolating measures arise from integer orbits.
+For necessity interpolate evaluation at b from nodes z_i=a(1+cos(iπ/d))/2, i=0,…,d. The Lagrange coefficients w_i have signs (−1)^i by counting negative denominator factors. Their sum is 1 and their sign-weighted sum is T_d(2b/a−1) by interpolation. Put mass m w_i at each positive-coefficient node on the null side, and mass m|w_i| at each negative-coefficient node **plus m at b** on the alternative side. The two measures have identical moments through d and both total m(1+T_d(2b/a−1))/2. This proves necessity even against nonlinear postprocessing of the moments. For d=0 a common mass alone never separates the classes. No claim that these interpolating measures arise from integer orbits.
 
 In §1 take a=9/29, b=5/8, M=8B, m=1/B. Thus the sharp relaxed test reads
 
-    1+T_d(217/72) > 16B².
+    1+T_d(109/36) > 16B².
 
-In particular d=ceil(log₂ B)+2 suffices: for u=217/72>3, T_d(u)>5^d/2, and for l=ceil(log₂ B)≥2, 25·(5/4)^l>32. Only rational powers and sums are needed for the integral. The point of the higher moment is to amplify one guaranteed heavy atom, not to estimate the undiscounted first moment.
+In particular d=ceil(log₂ B)+2 suffices: for u=109/36>3, T_d(u)>5^d/2, and for l=ceil(log₂ B)≥2, 25·(5/4)^l>32. Only rational powers and sums are needed for the integral. The point of the higher moment is to amplify one guaranteed heavy atom, not to estimate the undiscounted first moment.
 
 ### 3. Shorter horizons on a high floor
 

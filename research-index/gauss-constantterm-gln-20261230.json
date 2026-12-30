@@ -7796,9 +7796,21 @@
     {
       "i": 80,
       "commit": "25f7beefee69a04cad2ca1631f2916f2946b2446"
+    },
+    {
+      "i": 81,
+      "commit": "380cc2bae4fcb4851cffec892a976b33c7840e8f"
+    },
+    {
+      "i": 82,
+      "commit": "380cc2bae4fcb4851cffec892a976b33c7840e8f"
+    },
+    {
+      "i": 83,
+      "commit": "380cc2bae4fcb4851cffec892a976b33c7840e8f"
     }
   ],
-  "nextSection": 81,
+  "nextSection": 84,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7913,7 +7925,10 @@
     "Functoriality/SmallRank/Statements/SymplecticTransfer/GeneralLinearDefs.lean",
     "Functoriality/SmallRank/LocalFields/WeilGroup/Main.lean",
     "Functoriality/SmallRank/ClassFieldTheory/ArtinMap/LocalNorm.lean",
-    "Functoriality/SmallRank/ClassFieldTheory/ArtinMap/TraceNormFormulas.lean"
+    "Functoriality/SmallRank/ClassFieldTheory/ArtinMap/TraceNormFormulas.lean",
+    "Functoriality/SmallRank/LFunctions/EpsilonFactors/UnramifiedTwist.lean",
+    "Functoriality/SmallRank/LFunctions/EpsilonFactors/LocalValuations.lean",
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

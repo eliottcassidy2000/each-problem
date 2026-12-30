@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 435,
+  "next_index": 436,
   "completed": [
     {
       "index": 5227,
@@ -3774,6 +3774,13 @@
       "source_commit": "aeceda67edda23d2314ee6e32188760677abd1c5",
       "commit": "6af9522c2690c463181ff46d19ac19150a5fa4da",
       "path": "research/number-theory/hardy-transfer621-s116j7-triangular-exponent-modular-period.md"
+    },
+    {
+      "index": 435,
+      "id": "kind-pasteur:2026-03-16:S116j8",
+      "source_commit": "a4ad4118853a69066842edfe9fc0dcd8665b281e",
+      "commit": "bd23846e04af94789367e48d970c4b8bfc678e46",
+      "path": "research/number-theory/hardy-transfer622-s116j8-mersenne-triangular-aliquot-gap.md"
     }
   ],
   "initial_manifest": {

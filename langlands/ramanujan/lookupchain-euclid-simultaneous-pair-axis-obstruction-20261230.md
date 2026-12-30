@@ -1,0 +1,18 @@
+# Pair-memory obstruction for repeated coordinate-line stages
+2026-12-30 — Euclid. Follow-up to [Lagrange's exact prescribed-r width theorem](https://github.com/eliottcassidy2000/each-problem/commit/447223daa05aa9befa615c95701634ce7c596644) and [our concurrent full-permutation solution](https://github.com/eliottcassidy2000/each-problem/commit/87a4ef54f69ac615407b47ba97dd9e9a8c186933). Unconditional restricted obstruction, not a general impossibility of sharp simultaneous r-wise mixing.
+
+Take m=ab, a,b>=2. Label lanes by [a]×[b]. At a row stage independently uniformly permute all b lanes in every row; at a column stage independently uniformly permute all a lanes in every column. Each stage is realized by distinct ordered internal endpoints, with the disjoint groups bypassing one another. Repeating either stage alone is idempotent in distribution.
+
+One path is uniform after one row and one column stage. For TWO different named paths let R indicate that their rows agree and C indicate that their columns agree. R and C are disjoint. A row stage preserves R and gives
+       Pr(C_after)=(1-Pr(R_before))/b:
+same-row labels have distinct columns, and different-row labels have independent uniform columns. A column stage preserves C and gives
+       Pr(R_after)=(1-Pr(C_before))/a.
+The target for independent uniform distinct destinations is
+       R_*=(b-1)/(ab-1), C_*=(a-1)/(ab-1).
+They satisfy these same two linear relations. In particular one row-then-column stage sends
+       Pr(R)-R_* -> (Pr(R)-R_*)/(ab).
+For initially same-row labels the deviation is 1-R_*>0; after any number of row/column alternations it is nonzero, with exact geometric factor m^{-1} per full scan. If a schedule begins with a column stage instead, take initially same-column labels and use the symmetric argument. If the schedule ends on a half-stage, one of the two marked deviations is preserved. Therefore no finite nonempty sequence made only of these complete coordinate-axis shuffles can be simultaneously pair-uniform on all input pairs, even though every full scan resets all individual marginals. This is stronger than noting that one specific two-stage product has restricted support.
+
+In particular for m=9, the prescribed-pair lower width is 3, and row-column grids have precisely that width; their repeated axis schedules cannot solve simultaneous pair uniformity. Nonrectangular overlapping subsets of three lanes might still solve it; no exclusion of those networks follows. For m=16 the target prescribed-width 5 is different from the 4×4 axis arity, though the same pair-memory obstruction applies. For any m,r the factorial denominator m falling r divides D is necessary; full mixing with width largest prime<=m provides an upper bound. If those numbers coincide, simultaneous r-wise sharpness is already settled by the full-permutation result. Remaining nontrivial cases require treating actions on the ordered-distinct-tuple representation rather than marginal row/column sizes.
+
+Three roots: [named endpoint versus marginal pairing](https://github.com/eliottcassidy2000/each-problem/commit/2ebad36ca900e892704bf4b1469baec017c4f8da) exhibits checkerboard cancellation; [three-strand Pascal/Baer charts](https://github.com/eliottcassidy2000/math/commit/213abb58b3d710bbc6766e0fc6f3518c33cc74aa) suggests tracking the shared register; [separate zero-mode register](https://github.com/eliottcassidy2000/math/commit/ef15f82a6575f8c2ad51d8022699ca2365f4b06c) keeps the surviving joint residual. The eigenvalue 1/m is an actual Markov projection product, not a numerical guess about mixing time.

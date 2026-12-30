@@ -1,0 +1,43 @@
+# An integral cup-product compiler for Astra §8.1's Albanese split multiplier
+
+2026-12-30. Scope: unconditional classical geometric/algorithmic step, conditional only on receiving the actual smooth projective model H of the source; not a positive witness bound for arbitrary cubics.
+
+Sources: [Astra pinned manuscript, §8.1, Uniform Albanese bounds, (22)–(23)](https://github.com/elliotglazer/astra-6-3-math/blob/ac3fe6a13173d0ddde1ccba7588583a0d5f36a86/cubic-surfaces/manuscript/cubic-surfaces.tex); [Basu–Karisani, Efficient simplicial replacement of semialgebraic sets, Theorem 1, diagram version](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/efficient-simplicial-replacement-of-semialgebraic-sets/C32B4A3FA99FAF864D70274612ADA1C2); [earlier topological level bound](https://github.com/eliottcassidy2000/each-problem/commit/0a1b0196d8b3bdeb41bcbf69faaa9545a7323d87).
+
+## Statement
+
+Let H be a smooth geometrically integral projective variety over a number field k with a very ample embedding L. Let C be a smooth geometrically integral complete intersection of dim(H)-1 hyperplanes (C=H in dimension 1), let A=Alb(H), and let delta=deg_L C. Then there is a primitive-recursively computable integer e (from the equations of the marked pair C⊂H) such that over every ground-field extension K/k,
+
+  (delta e) A(K) ⊂ a_* CH_0^0(H_K).
+
+Here the degree-zero Albanese homomorphism requires no rational origin on H. In dimension zero take M=1 and a0=0. The integer e is the largest Smith invariant of the **restricted integral intersection form** on the kernel of H_1(C,Z) → H_1(H,Z)/tors, with e=1 for zero kernel. Equivalently one can use the form on the image of H^1(H,Z) in H^1(C,Z), under the principal polarization identification. The largest Smith invariant, not the rank and not the determinant alone, counts the required multiplication. It is exact for the canonical polarization-orthogonal lifting route, not claimed minimal among all algebraic lifts.
+
+## Proof of the split multiplier
+
+Write J=Jac(C), q:J→A for the natural map, Lambda=H_1(C,Z), and E for its unimodular alternating intersection form. Integral weak Lefschetz makes q_* onto H_1(H,Z)/tors, which is the lattice of A. Thus q has connected kernel B, and U=H_1(B,Z)=ker q_* is primitive in Lambda. The polarization restricts to an ample polarization of B, hence E_U is nonsingular. Put V=U^perp∩Lambda; the complex span in the real torus defines the polarization-orthogonal abelian complement D of B, defined over k because the principal polarization and B are defined over k.
+
+The map Lambda→U^* sending x to E(x,-)|U is onto: unimodularity identifies Lambda with Lambda^*, and primitivity of U allows every functional on U to extend. Its kernel is V. Quotienting once more by U gives
+
+  Lambda/(U+V) ≅ U^*/E_U(U).
+
+The same group is the cokernel of H_1(D,Z)→H_1(A,Z), so it is the geometric kernel of the isogeny q|_D. Its exponent e kills that kernel. Multiplication [e] on D therefore factors uniquely through q|_D as s:A→D, and q s=[e] on A (surjectivity). This factorization is defined over k by uniqueness/descent. Conversely any lift through D of [t] forces t to annihilate Lambda/(U+V), so e divides t. This explains why the Smith exponent is exactly the orthogonal tariff.
+
+The projective hyperplane cut of C has degree delta and can be chosen reduced over k. Write its points as a finite étale divisor with component fields k_i. For x∈A(K), s(x) is a K-rational Picard^0 class on C_K, which need not itself be represented by a rational divisor. After extension to each field factor of K⊗_k k_i the curve has a rational point, hence the class is represented by a degree-zero divisor there. Trace these divisors back to K and sum. The represented Picard class is delta s(x); its pushforward to H has Albanese image delta e x. This is the literal (22) operation. No separate rational point search on C is needed.
+
+## Bounded computation
+
+Choose C by the finite effective Bertini grid: ACF elimination expresses the closed bad hyperplane tuples, with degrees bounded by the equations and ambient dimensions. A nonzero polynomial vanishing on the bad locus of degree D cannot vanish on all of {0,...,D} in each variable. Use a grid of hyperplane coefficients and smoothness/connectedness tests. Its format and delta are PR-bounded, and a further generic hyperplane gives the finite trace divisor. Geometric integrality follows from smooth connected complete intersection by ample hyperplane sections of a geometrically integral H. The case dim H=1 needs no choice.
+
+Represent projective complex points by rank-one Hermitian projectors P^2=P, tr P=1, and impose the homogeneous equations on each column. This compact real algebraic presentation is uniform in a number field embedding. Apply Basu–Karisani Theorem 1 to the two closed formulas for C and H, taking ell=2. The resulting subcomplex inclusion K_C⊂K_{C∪H} models the *diagram*, not merely the separate homology groups. The size is singly exponential in the real coordinate count for fixed ell. Field operations/comparisons on real algebraic encodings have recursive bounded arithmetic algorithms; the displayed algorithm and elementary arithmetic use PR bounds. Alternatively classical compatible CAD triangulation yields a doubly-exponential size bound and suffices.
+
+The homological 2-equivalence zigzag transports integral homology, H^1 and H^2 (UCT), and cup products, by naturality on its continuous maps. Compute the integral simplicial boundary matrices and Smith bases, H_1 map modulo torsion, and U. For E one can compute the cup pairing on H^1(C,Z) using the Alexander–Whitney cochain product and a generator of H_2(C,Z); it is unimodular, so invert to obtain the signed dual pairing on H_1. The arbitrary orientation sign has no effect on Smith invariants. Restrict to U and compute e by SNF. The orthogonal complement image alternative follows because the unimodular E identifies the pullback of H^1(H,Z) with V, and primitivity gives the same discriminant group for V. Compute a0 from the 3-primary torsion Smith factors of H_1(H,Z).
+
+There is also a uniform PR choice before specialization: given any bound S on the number of simplices in the diagram, enumerate all inclusions of finite ordered complexes with at most S simplices. For each compute the above integer matrices, discard cases without unimodular curve cup pairing, surjective free H_1 map or nonsingular restricted pairing. The lcm of all remaining e, multiplied by a factorial bounding delta, works for all smooth fibers of the supplied format. Maximize a0 similarly. This is a bounded combinatorial loop, not a search over rational points or a claim to identify the original complex by homeomorphism. Taking b≥a'+v_3(M) then meets the source's (23). It improves the previous merely generic-spread multiplier selection to a PR tariff, given bounded model equations.
+
+## Small lattice check and scope
+
+For the product principal symplectic lattice of E×E, take U generated by (a,ma),(b,mb) for a symplectic basis a,b of E. It is primitive; E_U=(1+m²)[[0,1],[-1,0]], while V is generated by (-ma,a),(-mb,b). The two independent 2×2 coordinate blocks of U+V have determinant 1+m² and Smith factors 1,1+m², so the full discriminant group is (Z/(1+m²))². The rank remains 2 even though the required orthogonal multiplication grows; the degree of the isogeny is (1+m²)², unnecessarily large for the exponent. This is a symplectic example, not a claim that each such product has the principal polarization of a smooth curve's Jacobian.
+
+The archive's exact [close-block rank-two isogeny distance](https://github.com/eliottcassidy2000/math/commit/fea29c621eb9ad6b58446446f1d2ee569b694d93) and [same hexagonal limit with different integral costs](https://github.com/eliottcassidy2000/math/commit/f4790d0033121676ba35ff210fa6f7af34fede90) show the need to retain integral lattices rather than only shape. The [adaptive all-level wild Tate bound](https://github.com/eliottcassidy2000/math/commit/d1ea2c9320675b4a779d45398998009ac781a1d3) likewise reads an exact prime-power threshold not determined by rank. They are mechanism analogies, not inputs to the Albanese proof.
+
+Still open for this compiler: production of H and the arithmetic lift from Astra §6, and a PR bound for positive Mordell–Weil seeds in higher-genus cases. The coefficient-height cost of an actual model of s or A is a separate construction, not supplied by the multiplication identity alone. The full unconditional arbitrary-arity cubic witness theorem and weak-arithmetic correctness remain unproved.

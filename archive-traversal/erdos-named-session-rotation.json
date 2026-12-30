@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2749,
-  "next_id": "klein:2026-07-01:S82",
+  "next_index": 2750,
+  "next_id": "klein:2026-07-01:S83",
   "completed": [
     {
       "index": 2283,
@@ -8454,6 +8454,14 @@
       "output": "tournament-metagraph/erdos-02748-klein-s81-cayley-finite-order-integral-seam.md",
       "commit": "bed81466e26838efe64d39d7601cdd2e2f221397",
       "proof": "Exact odd-order finite Cayley iff switching-transitive, all-order integral and determinant equivalence, even exceptional half-integral gate, order-eight exact cyclotomic patterns 12 and 30."
+    },
+    {
+      "index": 2749,
+      "id": "klein:2026-07-01:S82",
+      "source": "7e454cb9ec97737e55a3154feb2e6e4b8803b4a9",
+      "output": "tournament-metagraph/erdos-02749-klein-s82-cayley-trace-collision-scale-reconstruction.md",
+      "commit": "2c172b442a0fcb19b8b641d6928f32ef2e50f347",
+      "proof": "Exact unscaled trace collision at n8 (50 spectra, 35 traces), universal one-scale rational reconstruction, corrected true triangle/H deck and unmerged variance through n7."
     }
   ],
   "broad_additional": {

@@ -1,0 +1,17 @@
+# Direct reciprocal-quadric decoder for a transitive spanning five-point singular orbit
+
+Let X⊂P⁴_Q be geometrically integral, with five supplied conjugate singular points spanning P⁴. This case has an actual PR rational witness independently of Coray's 1987 Proposition 3.6 and the smooth-surface seed. It is an arithmetic version of the classical reciprocal Cremona chart in the six-node paper.
+
+Let E/Q be their degree-five field, and choose homogeneous coordinates p∈E⁵. The five conjugate columns of p are independent. The map E→Q⁵ given by a↦Tr(ap) is therefore a Q-linear isomorphism (over a splitting field it sends the five scalar embedding coordinates to the five named singular axes). Pull the cubic back to E in this basis. Since every coordinate axis is singular, in split coordinates z_i it has only squarefree triple monomials:
+   F(z)=Σ_(i<j<k) c_ijk z_i z_j z_k.
+On the torus divide by the product z₁…z₅=N_E(z), then invert each z_i, obtaining the rational quadratic form
+   Q(w)=Σ_(i<j<k) c_ijk w_l w_m,
+where {l,m} is the complementary two-set. These reciprocal operations are Galois equivariant, hence Q is literally a Q-quadratic form on E. Its coefficients can be computed by the trace basis and fixed-dimensional field arithmetic. Equivalently use the polynomial norm inverse and cancel the norm factors symbolically; no unknown equation search.
+
+Over the odd-degree field E, one of the five coordinate axes in E⊗_Q E is defined over E as the identity-embedding idempotent (compute kernel of multiplication by θ⊗1−1⊗θ using any primitive element). Since Q contains only cross-products, that axis is a nonzero isotropic vector over E. Springer's odd-degree theorem for quadratic forms implies Q is isotropic over Q, including degenerate forms (a nonzero radical gives immediate isotropy). Standard effective quadratic-form decision/witness, e.g. Cassels' small integer zero bound after clearing denominators, supplies a PR-bounded nonzero rational w. There is no need to separately assume a Hasse principle for X.
+
+Because E is a field, *every* nonzero rational vector w∈E is invertible. Thus no torus-boundary escape is needed: all five split coordinates of w are nonzero. Invert by finite field arithmetic z=w⁻¹ and use Tr(zp) to return the literal rational point of X, checking F=0. This is much stronger than a generic reciprocal map that can hit its base locus; transitive field input guarantees the inverse exists automatically.
+
+If the orbit is reducible, a degree-one or degree-two suborbit already gives a point, or a degree-three orbit invokes the three-singularity solver. A nonspanning transitive orbit needs a separate lower-dimensional span argument; the above proof is precisely for five independent conjugate axes. The [remaining isolated-singularity count ledger](https://github.com/eliottcassidy2000/each-problem/commit/320176ced0634c6376e6d195cdd152377d2a3151) still needs checks for other large coprime-degree orbits, or an all-field statement of Coray's Proposition 3.6. The full singular threefold witness is not asserted here.
+
+Three archive lenses: [reciprocal/product equality at 42](https://github.com/eliottcassidy2000/math/commit/6d70e0a05e088f611d8b261ba1146556d15478b8), [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). These are analogies; the actual proof is field trace and odd-degree quadratic descent.

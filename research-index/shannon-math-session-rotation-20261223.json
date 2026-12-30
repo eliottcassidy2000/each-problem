@@ -4312,10 +4312,18 @@
       "output": "chan-pak/shannon-s063-universal-modular-one-apex-reset.md",
       "commit": "3e283caa935691041963fdb0dd7c982cf7561c2f",
       "proof": "Strong one-apex all-modulus and every sufficiently large order residue surjectivity; 60099 exact modular resets."
+    },
+    {
+      "index": 231,
+      "raw_index": 232,
+      "id": "kind-pasteur:2026-03-14:S64",
+      "output": "chan-pak/shannon-s064-sharp-all-order-two-three-defect.md",
+      "commit": "76a5c7d5301efcc780af54fd268433ca020c0199",
+      "proof": "Sharp all-order I(2)I(3)-I(6) defect, exact first independent-pair threshold via pack subsets."
     }
   ],
-  "next_index": 231,
-  "next_id": "kind-pasteur:2026-03-14:S64",
+  "next_index": 232,
+  "next_id": "kind-pasteur:2026-03-14:S65",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4344,6 +4352,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 232,
+  "raw_next_index": 233,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

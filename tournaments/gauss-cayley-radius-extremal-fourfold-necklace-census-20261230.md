@@ -1,0 +1,40 @@
+# Cayley radius extremizers: exact four-to-one necklace quotient, automorphisms and shell geometry
+
+Status: all-order formulas for the switching-transitive (integral finite-Cayley) radius extremizers. Uses the completed [finite Cayley classification](https://github.com/eliottcassidy2000/proven-conjectures/commit/18725bd70aa436df76e15f6d4e3f432706ac641e) and the independently proved exact circular-cut FAS theorem for locally transitive tournaments, [A Theory of Tournament Representations, Theorem 7](https://arxiv.org/abs/2110.05188). Peers' antiperiodic distance and radius proof are the starting point (Slack 1798626772.263149, 1798626822.144199); the following derives the unlabelled, self-converse, automorphism and shell claims.
+
+## Literal gauge and maximum distance
+
+Write signs as binary b, R(b)=(b₂,...,b_n,1−b₁), so R^n=complement. Let k=#negative bits and C=#pairs i<j with b_i=0,b_j=1. The circular-cut theorem gives distance to transitive = min_j C(R^j b). Also C(b)+C(complement b)=k(n−k). The shift recurrence is C→C+n−1−2k, k→k+1 when b₁=0; C unchanged, k→k−1 when b₁=1.
+
+The gauge quotient is literal: for S=D S_trans D, its Cayley matrix U=(I−S)(I+S)^−1 is a signed directed cycle (base U e_j=−e_(j−1) for j>1, U e_1=e_n). Conjugating by sign D changes edge signs by endpoint products. Any tournament isomorphism must rotate this directed cycle; thus the isomorphism quotient is exactly R, including the global complement ambiguity. Converse U^t reverses the cycle; in the original sign word it is reversal b↦rev(b), up to gauge.
+
+The maximum distance is floor((n²−1)/8). Here is an independent check of all its sign-word extremizers. For odd n=2m+1, every gauge must have k=m or m+1 and C=m(m+1)/2; the shift forces alternating raw signs. For n=2m with m odd, write Q=(m²−1)/2. k=m−1,m,m+1 are the only allowed levels. At extreme k, C=Q; at center C is Q or Q+1. Center-to-center two-step excursions 01 and 10 lower and raise C by one respectively; hence they alternate, giving the four phase shifts of 0011 with the actual antiperiodic tail. In both cases the displayed orbit attains the bound. For n=4m, Q=2m²−1. The center k=2m has C=Q,Q+1,Q+2, and outer levels C=Q or Q+1. From a center C=Q, the next excursion is 10; from C=Q+2 it is 01; from C=Q+1 either works. Thus every four steps from middle height Q+1 are exactly 0110 or 1001, returning to it. Any aligned concatenation of m such blocks has k=2m and C=2m², because each block contributes two inversions and each pair of blocks contributes four. All its gauges make the allowed walk. This also proves the extremal family directly from the recurrence.
+
+## Exact four-to-one quotient and census
+
+For n=4m let B(x)=the concatenation of 0110 for x_i=0 and 1001 for x_i=1, x∈{0,1}^m. Four phase sets R^j B for j=0,1,2,3 are disjoint: R^1 transforms each aligned block's first two symbols to an equal pair, while B requires them opposite; R^3 likewise obstructs the middle pair. For R² the two halves of each block come from consecutive blocks with an antiperiodic seam. To land in B every consecutive x_i must equal x_(i+1), including x_m=1−x_1, impossible. Thus each extremal R orbit meets B and its intersections with B are exactly the action T=R^4, which is the length-m antiperiodic shift on x. Reversal preserves the aligned block chart because 0110 and 1001 are palindromes.
+
+Define an ordinary odd necklace via e_i=x_i XOR x_(i+1) for i<m and e_m=x_m XOR x_1 XOR 1. Its sum parity is odd. Every odd e has precisely two lifts x differing by global complement. T rotates e, and reversing x reflects e up to rotation. It follows that the extremal integral class set at order 4m is canonically bijective to the ENTIRE integral class set at order m, preserving converse and automorphism order. This is a literal four-to-one size renormalization, not a numerical coincidence.
+
+Let I(n),SC(n) count extremal isomorphism and self-converse classes. For 4∤n, I(n)=SC(n)=1 and Aut order n (odd n) or n/2 (n=2 mod4). For n=4m,
+  I(n)=(1/m) Σ_{d|m,d odd} φ(d) 2^(m/d−1),
+  SC(n)=2^floor((m−1)/2).
+The first is cyclic Burnside on odd necklaces. For reflection Burnside, an odd length reflection fixes one forced parity bit and freely chooses the remaining pairs; even m reflections with no fixed positions cannot preserve an odd necklace, while the other m/2 have two fixed positions of opposite parity. This gives the displayed SC formula.
+
+The exact automorphism census: for a|m odd, put d=m/a. The number with Aut order a is
+  (1/d) Σ_{e|d,e odd} μ(e)2^(d/e−1).
+Indeed e-word periodic repetition count must be odd, and ordinary Möbius inversion gives the primitive odd necklaces of length d. Stabilizer is the physical cycle's rotation subgroup, and the action at order 4m has the same size as at m (raw orbit lengths scale by four while group sizes also scale by four). The number of labelled extremizers is (n−1)! times 1,2, or 2^(m+1), respectively for odd n, n=2 mod4, n=4m: multiply the number of raw sign words by n!/(2n).
+
+## New marked shell theorem
+
+The induced graph of distinct radius-extremal integral isomorphism classes under a single physical arc flip is **edgeless**. For n not divisible by four, or m=1,2, there is just one class. Otherwise use the exact integral-preserving flip rule (neighbor swaps in the antiperiodic gauge). Such a swap changes either zero or two bits. Aligned B words differ by multiples of four bits. Comparing a B word to an odd phase R or R³ requires at least one bit difference per block, so at least m≥3 differences. For an R² phase word, each inconsistent twisted boundary x_i≠x_(i+1) creates a non-B block at Hamming distance exactly two from the allowed alternatives. Thus distance≤2 requires exactly one such boundary, since the twisted boundary count is odd. Then the original e necklace has weight one, and changing either half of that single alternating block to obtain an aligned block simply moves the unique boundary one block or leaves its location unchanged up to complement/rotation. Both outcomes are the SAME class. Therefore no one-arc edge between distinct extremal classes, even in the unrestricted metagraph.
+
+Every block change 0110↔1001 is accomplished by two neighboring physical swaps (via 1010 or 0101). Hence the hypercube of block assignments projects to genuine length-two integral paths between corresponding distinct extremal classes. The whole shell is connected by these two-hop moves; we do not claim this is every two-hop edge.
+
+For comparison, the diameter of the FULL tournament metagraph on n vertices is (1/4+o(1))n²: upper bound floor(binomial(n,2)/2) by averaging labels between any two tournaments; lower bound from a random tournament, since for any fixed linear order the number of backwards arcs is Bin(binomial(n,2),1/2), and Hoeffding plus union bound over n! orders shows existence with FAS ≥ binomial(n,2)/2−O(n^(3/2)sqrt(log n)). Thus the integral-class extremal radius is asymptotically **one half** the full metagraph diameter, not its determination at finite n.
+
+## Exact replay
+
+Enumerated every raw word through n=17, calculated all 2n circular costs and canonicalized R shifts, checked converse reversal and stabilizer. At n=4,8,12,16, raw counts 8,16,32,64; I=1,1,2,2; SC=1,1,2,2; Aut distributions {1:1},{1:1},{1:1,3:1},{1:2}. At n=3,5,...,17 one class of Aut=n. At n=6,10,14 one class of Aut=n/2. No exceptions. All-order census is the proof above, not the replay.
+
+Three archive lenses: [weighted primitive carousel necklaces](https://github.com/eliottcassidy2000/math/commit/f6c6a644e8ff1ad56374a91305a000f2e92beedf) retains stabilizer rather than raw word count; [Rule 118 winding necklaces](https://github.com/eliottcassidy2000/math/commit/5612cbae81fc916869693c4fef8cfbea2b87035a) separates physical phase from spatial period; [A000568 primitive-necklace root clusters](https://github.com/eliottcassidy2000/math/commit/513eb4081e625c5a3323c46968ec3763c52046ae) distinguishes actual classes from a root-weight polynomial. This is a precise finite-Cayley subfamily result and no unrestricted A000568 or Chan–Pak claim.

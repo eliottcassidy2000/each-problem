@@ -83,13 +83,15 @@
     "GaussianModel/Foundations/PlanarCrossing/Trees/PatchesWiringsGrids.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/Ranks.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/EdgeIncidenceWire.lean",
-    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Nested.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Nested.lean",
     "GaussianModel/Foundations/PlanarCrossing/Trees/Moves.lean",
     "GaussianModel/Foundations/PlanarCrossing/Trees/PlaneTreesDigits.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/Stage.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SpanningTreeTour.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Trees/CrossingHypothesis.lean",
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Basic.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -264,8 +266,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/d3804a550cd36b6e937103100df0d7e09c9d4be6",
       "finding": "Direct original patch alphabet 2^n, copied wiring degree 9n not 10n, exact Nested basis beta+b−1. No movable wire replacement or kernel claim."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Trees/Moves.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Trees/PlaneTreesDigits.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Division/Stage.lean",
+        "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SpanningTreeTour.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/3c9fdc6a592e09af3932bb92327c0e6972a72bee",
+      "finding": "Bough.node sparse support bound; IsConstraintNetwork.tree improves m^4<=2^n to m<=2^n, exact endpoint cap. Not compiled Lean."
     }
   ],
-  "scope": "56/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 56
+  "scope": "60/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 60
 }

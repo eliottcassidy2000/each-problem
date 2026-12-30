@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2745,
-  "next_id": "klein:2026-07-01:S78",
+  "next_index": 2746,
+  "next_id": "klein:2026-07-01:S79",
   "completed": [
     {
       "index": 2283,
@@ -8422,6 +8422,14 @@
       "output": "tournament-metagraph/erdos-02744-klein-s77-blue-cover-parity-separation.md",
       "commit": "5b7b7287fd1963e90cd903d95332fe2ea20f4c7a",
       "proof": "Exact order-seven ordinary SC and NS cover ranks 11 and 10, folded SC rank 7 with three optimum covers; parity-only causal obstruction refuted."
+    },
+    {
+      "index": 2745,
+      "id": "klein:2026-07-01:S78",
+      "source": "d29af70278f7e36179da471a11776ca76d6bef38",
+      "output": "tournament-metagraph/erdos-02745-klein-s78-quarter-hamilton-gap-polynomial.md",
+      "commit": "714ff805f50ecb33171a1f4f64fd2eabae27df91",
+      "proof": "All-order Burnside quarter, H unordered pair instead of scalar, gap parity degree n-2 (n-3 even), exact odd-order endpoint-completion coefficient and 3003 order-seven checks."
     }
   ],
   "broad_additional": {

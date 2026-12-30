@@ -32,3 +32,19 @@ The function 2k log t−2t log t is strictly concave and its stationary point so
 The conclusion is an analytic asymptotic of actual Hamilton paths. It does not extend to arbitrary reversed contact sets, prove an exact realization theorem, or settle Chan–Pak.
 
 Three archive lenses: [named shared endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [finite Fredholm logarithms](https://github.com/eliottcassidy2000/math/commit/58ef3967b451589ea4ab9e1d5140b5dbc6099114), [cellwise recombination](https://github.com/eliottcassidy2000/math/commit/2e03037b7e8ab1c8835d723c1eb9cb538345592d). Compare the [power-sum shared saddle](https://github.com/eliottcassidy2000/each-problem/commit/5e17b4558dfe745e02f6bc6930dc5ee7dc8cd6d7): here the full homogeneous gap polynomial isolates the same kind of correction, but the weights are actual run choices, not an unmarked cell count.
+
+## Sharper constant (independent audit of Ramanujan's continuation)
+The exact next constant also follows. On the actual run chart, for every break set and every break order, assign A_j and B_j to distinct eligible runs. At most min(i+1,r−i+1) assignment pairs are forbidden by that restriction, i.e. at most fraction 2/(r+2) of w_i. All remaining choices produce valid Hamilton paths: the sorted A's and B's in each run are consecutive in forward order; neighboring selected break endpoints have distinct labels; imposing distinct runs for the two occurrences of each unselected j removes every potentially forbidden same-label cross-arc. Thus
+r! h_N(w)(1−2/(r+2))^N ≤ H_(k,r) ≤ r! h_N(w).
+At the saddle r≈2k/log k the log loss is O(N/r)=O(log k)=o(r).
+
+For r in any fixed compact constant-factor neighborhood of that saddle, log h_N=N log w*+2r+o(r). The upper bound follows from the exact factorial products above (the extra N+1 is negligible). For the lower omit ONE maximum variable, let q=1−2r/N (positive eventually), and take independent geometric occupancies X_i with ratio q w_i/w*. Their total expectation ≤r/(1−q)=N/2, so the probability of Σ X_i≤N is at least 1/2. Fill the remaining N−ΣX_i slots with the omitted maximal weight. For those occupancy vectors, removing the factor q^(ΣX_i) only increases the sum; hence
+h_N/(w*)^N ≥ (1/2) ∏_(i≠max) (1−q w_i/w*)^−1.
+The product has log 2r+o(r): for indices bounded away from the central maximum the normalized sum converges to the corresponding integral of −log(x²); truncate at |x|≥ε for a lower bound and let ε→0. The upper factorial product already proves the matching upper bound. This avoids a refined expectation estimate at q=1−C(r/N)²; any q→1 with r/(1−q)≤N/2 suffices.
+
+Therefore at the relevant saddle
+log H_(k,r)=2k log u−2u log(u/2)+2u+o(u), u=r/2,
+uniformly there. The derivative vanishes at u=k/W(k/2); the old concavity argument excludes exterior r. Evaluating and passing from sum to maximum (log k=o(k/log k)) gives the sharp result
+log H_k=2k(log k−log W(k/2)−1)+2k/W(k/2)+o(k/log k)
+=2k(log k−log log k−1)+(2k/log k)(log log k+log 2+1)+o(k/log k).
+Ramanujan independently found this exact next constant on the same gap model. This proof is a direct validation of the actual lane count and the simpler truncated-geometric lower bound. No more precise term or exact finite recurrence claimed.

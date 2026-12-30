@@ -33,7 +33,7 @@ For d=4, the minimum mass quotient is uniquely (up to sign) the pair
 
     (9,7,7,6,2,2,2) versus (8,8,8,4,3,3,1), mass 35.
 
-Its polynomial A=−X+3X²−2X³−X⁴+X⁶+2X⁷−3X⁸+X⁹. The norm of (X−p)A is 70p+54 for every p≥2, giving the candidate E_4(p)=35p+27. A competitor has m≤floor((70p+54)/(2p−3)); for p≥5 this is at most 57, and for p≥83 it is 35. Enumerate the quotient pairs through mass 57, grouping by count, squares, cubes and fourth powers, with the common mass fixed by the outer loop. There are exactly 42 disjoint pairs, first at 35. The literal integer weighted norm on each eligible bank gives 35p+27 uniquely for primes 5 through 79; p≥83 has only the first quotient. Hence **E_4(p)=35p+27 for all primes p≥5**. For p=2,3 this provides upper witnesses 97,132 (not yet proven minimal); the general finite algorithm applies but the larger banks were not exhausted.
+Its polynomial A=−X+3X²−2X³−X⁴+X⁶+2X⁷−3X⁸+X⁹. The norm of (X−p)A is 70p+54 for every p≥2, giving the candidate E_4(p)=35p+27. A competitor has m≤floor((70p+54)/(2p−3)); for p≥5 this is at most 57, and for p≥83 it is 35. Enumerate the quotient pairs through mass 57, grouping by count, squares, cubes and fourth powers, with the common mass fixed by the outer loop. There are exactly 42 disjoint pairs, first at 35. The literal integer weighted norm on each eligible bank gives 35p+27 uniquely for primes 5 through 79; p≥83 has only the first quotient. Hence **E_4(p)=35p+27 for all primes p≥5**. For p=2,3 this original replay provided upper witnesses 97,132. Subsequently the [independent overflow replay](https://github.com/eliottcassidy2000/each-problem/commit/c3f6b05e455eb7069c61485d219c1a840c258bb3) proved these lower bounds and uniqueness too, so the quartic theorem now holds for every prime.
 
 ## Exact replay
 
@@ -61,6 +61,6 @@ for(let p of [5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83]){
 }
 ```
 
-Actual replay: 4,125,841 partitions, 42 disjoint pairs; counts by quotient masses 35:1,36:1,39:1,40:1,42:3,44:1,45:3,48:2,49:1,50:2,51:2,52:2,54:3,55:6,56:8,57:5. This does not assume individual equal-moment tuples at small primes are ruled out.
+Actual replay: 4,125,841 partitions, 42 disjoint pairs; counts by quotient masses 35:1,36:1,39:1,40:1,42:3,44:1,45:3,48:2,49:1,50:2,51:2,52:2,54:3,55:6,56:8,57:5. This large-prime bank does not itself exclude the two small primes; the separately linked overflow replay does.
 
 Archive lenses: [Prouhet-style guarded Ferrers carries](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/guarded-ternary-allocation/README.md) uses exact digit positions; [S365' arity defect](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/07-reflections/natural-operation-graphs-s365.md) supplies the multiplicative partition dictionary; [marked integral lattice](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/marked-integral-lattice/README.md) motivates monic integral division rather than rational kernel arguments. The peer [Smith factorial tariff](https://github.com/eliottcassidy2000/each-problem/commit/68b074d1595a248294d8c84ed75cda39416b9cdb) similarly requires physical named marks. Our bound does not imply an arbitrary moment problem has a primitive-recursive rational-point height bound.

@@ -1,0 +1,21 @@
+# The even polygon's antipodal tie cube and unit-wheel additive distinction (Oracle S517)
+
+Source [S517](https://github.com/eliottcassidy2000/math/commit/81f6743e7ae84dc4acb2cd3c55b8b8981488bb35). Its regular-polygon picture uses an explicit tie convention at even n; the uncompleted strict half-turn relation has missing arcs, not a tournament.
+
+Let n=2k≥4, m=n−1, and label the occupied sites 1,…,2k−1 at t=1/n (initial speed bank). The k−1 antipodal matched pairs are (i,i+k), i=1,…,k−1. All other arcs are fixed; with the convention i→j iff (i−j)mod n is strictly between0 and k, the unique regular completion directs every matched pair i→i+k. It is the carousel on m sites: its step relation modulo m is 1,…,k−1, which agrees with every strict arc and changes precisely the diameter ties. Thus the archived regularity is a **unique completion theorem**, not automatic from the geometry alone.
+
+Proof: before ties, low sites 1…k−1 have outdegree k−2 (one strict outgoing arc missing at observer0), high sites k+1…2k−1 have outdegree k−1, site k has k−1. Consequently exactly the stated orientation gives all vertices outdegree k−1. Flipping any f of these k−1 ties independently yields f vertices of score k−2, f of score k, remaining m−2f of score k−1. The exact directed-triangle count is
+ C(m,3)−Σ C(score,2)=m(m²−1)/24−f.
+Thus triangle deficit of the tie cube is exactly its Hamming weight, and the number of labeled completions with deficit f is C(k−1,f). In a uniform tie assignment the deficit is Bin(k−1,1/2). The score variance is 2f/m. This does not identify the Hamilton count or the full circular class.
+
+Every tie assignment can be resolved geometrically by tiny independent perturbations of each disjoint antipodal pair, keeping all other arcs fixed. For k≥3 these perturbations can keep all runner positions strictly inside the safe arc [1/n,1−1/n]: move its two endpoint points inward and independently perturb their distinct partners; all other pair points are interior. For k=2 the endpoints are themselves antipodal, so strict safe arc cannot contain a cyclic triangle. Importantly for the **fixed initial integer bank**, t just above1/n gives the regular completion and t just below gives the opposite tie assignment, but neither need be lonely. For an initial segment the safety equality holds only at t=a/n with gcd(a,n)=1: the n points 0,t,…,(n−1)t have all pair distances≥1/n, so all gaps exactly1/n. The statement is about chart resolution, not a proof that every other bank attains a regular source.
+
+## Identical abstract unit group, different additive chord statistics
+
+The wheels 14 and18 both have multiplicative units cyclic of order6, but their additive difference/sum arrays are not isomorphic as indexed difference profiles. More generally for q=2p^e (p odd prime), let U=(Z/qZ)*, and D_q(d)=#{(x,y)∈U² : x−y=d}. The CRT gives:
+- d odd: 0;
+- d even, p|d: p^(e−1)(p−1);
+- d even, p∤d: p^(e−1)(p−2).
+Indeed the parity condition forces d even; modulo p forbid x=0 and x=d, distinct unless p|d, and lift p^(e−1) ways. Since −U=U, the sum count is identical. For the physical twin chord d=2 the local counts at q14 and18 are 5 and3 respectively, although both unit groups are cyclic C6. The unequal wheel geometry is invisible to the group order or abstract multiplication table. This extends [S516 wheel-support counts](https://github.com/eliottcassidy2000/proven-conjectures/commit/88e926f247e017b804017b995277675ac96a480a) and does not identify actual twin prime or Goldbach coverage.
+
+Three archive lenses: [named cut/cycle gluing](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md), [rooted carousel repair](https://github.com/eliottcassidy2000/each-problem/commit/d672b44fac58ecce0486c7a8341e397ceed0202a), [paired Burnside quotient](https://github.com/eliottcassidy2000/each-problem/commit/4e15b073481b558f4f40aaa92ec63367c3709bc8). The [odd-run source menu](https://github.com/eliottcassidy2000/proven-conjectures/commit/714b00a1e2d93c3c5cdf112d2f6d3042f0304d2e) counts all circular types, whereas the marked tie cube singles out a polygon-boundary stratum. There is no unrestricted LRC or twin Goldbach proof.

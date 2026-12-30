@@ -48,7 +48,7 @@ Normalize Haar measure over odd q, so the forced first exit has probability 2^{1
 
     (131072+45056+58368)/2^20 = 234496/2^20 = 229/1024
 
-of odd-q addresses. The new low-exit contribution is 101376/2^20=99/1024, separate from the earlier high-exit theorem. This is also an exact fraction on every complete dyadic period large enough to determine these prefixes. It is not the ternary collar measure.
+of odd-q addresses. The new low-exit contribution is 103424/2^20=101/1024, separate from the earlier high-exit theorem. This is also an exact fraction on every complete dyadic period large enough to determine these prefixes. It is not the ternary collar measure.
 
 ## 3. Exact replay of the table
 
@@ -87,7 +87,7 @@ for(let[a,B]of tab){
  low+=M*2**(1-a)*2**(-B.length);
  for(let i=0;i<B.length;i++)low+=M*2**(1-a)*2**(-i-1)*2**(1-B[i]);
 }
-if(low!==101376||M/8+low!==234496)throw Error("mass");
+if(low!==103424||M/8+low!==234496)throw Error("mass");
 console.log(rows.length,low,M/8+low);
 ```
 

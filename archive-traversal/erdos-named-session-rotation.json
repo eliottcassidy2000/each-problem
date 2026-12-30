@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2755,
-  "next_id": "klein:2026-07-01:S88",
+  "next_index": 2756,
+  "next_id": "klein:2026-07-01:S89",
   "completed": [
     {
       "index": 2283,
@@ -8502,6 +8502,14 @@
       "output": "lonely-runner-conjecture/erdos-archive-0472-klein-s87-half-farey-cusp-splitting.md",
       "commit": "1abe25045c5ab1a3249080a27b4e3bce1461a947",
       "proof": "Exact AP/GW profile difference on second Farey layer: two q=5 half-layer contacts at 2/(2n+1), absent iff 5|(n−2); 231 exact comparison replays."
+    },
+    {
+      "index": 2755,
+      "id": "klein:2026-07-01:S88",
+      "source": "da04e8573448e354cf6a8a24e365a403f52178a7",
+      "output": "lonely-runner-conjecture/erdos-archive-0473-klein-s88-overtaking-counterexample-pair-lp-audit.md",
+      "commit": "00467c3dd72c132b4589bb545163b24ec9d411bd",
+      "proof": "Actual 13-speed covering bank has final-window downward jump 29/1170 at 2/29; explicit all-pair LP invalid on source covering set; exact forest repair; midpoint flaw identified."
     }
   ],
   "broad_additional": {

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2785,
-  "next_id": "mac-mini:2026-07-01:S98",
+  "next_index": 2786,
+  "next_id": "mac-mini:2026-07-01:S99",
   "completed": [
     {
       "index": 2283,
@@ -8782,6 +8782,14 @@
       "output": "lonely-runner/erdos-named-02784-s97-free-phase-window-counterexample.md",
       "commit": "ddeb84fd494c0fedf77135efa2abbb42376f9317",
       "proof": "Free-phase interval anti-covering uniform floor fails at seven, explicit eight-comb covering; exact positive five-comb floor 1/55."
+    },
+    {
+      "index": 2785,
+      "id": "mac-mini:2026-07-01:S98",
+      "source": "ec2c94cc71c49a88091a754b50b3bfb1f619a703",
+      "output": "lonely-runner/erdos-named-02785-s98-finite-resonance-free-window-floor.md",
+      "commit": "c05d43dc153e64085d9efa5443afd8107f8be84c",
+      "proof": "Rigorous joint free-phase finite-resonance anti-covering condition for up to 13 runners, explicit 1/20 safe floor, absolutely controlled Fourier tail."
     }
   ],
   "broad_additional": {

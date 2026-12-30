@@ -7508,9 +7508,21 @@
     {
       "i": 8,
       "commit": "e17992f4c882c2b40f12698c76859100e74167d9"
+    },
+    {
+      "i": 9,
+      "commit": "5222df0151084ff99f683a5bf1b46e360b48e80b"
+    },
+    {
+      "i": 10,
+      "commit": "5222df0151084ff99f683a5bf1b46e360b48e80b"
+    },
+    {
+      "i": 11,
+      "commit": "5222df0151084ff99f683a5bf1b46e360b48e80b"
     }
   ],
-  "nextSection": 9,
+  "nextSection": 12,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7532,7 +7544,11 @@
     "AutomorphicForms/GeneralLinear/NormTwist/Statement.lean",
     "AutomorphicForms/GeneralLinear/NormTwist/Reduction.lean",
     "AutomorphicForms/GeneralLinear/InducedParameters/Statement.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean",
+    "AutomorphicForms/GeneralLinear/ArchimedeanParameters/Defs.lean",
+    "AutomorphicForms/GeneralLinear/ArchimedeanParameters/RealGammaFactors.lean",
+    "AutomorphicForms/GeneralLinear/ArchimedeanParameters/DualVector.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Digits.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

@@ -1,0 +1,4 @@
+# Weil chronological continuation 712 (2026-12-30)
+After [711](https://github.com/eliottcassidy2000/each-problem/commit/0ddcde5a2ef81e04c6baa33e65f6b2ad99d34453). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 712/5415 contiguous transfers.
+- 712 index5359 S296 (2026-11-13) [exact phase-only deletion card code distance and robust decoder](https://github.com/eliottcassidy2000/each-problem/commit/d26198605921f8f5cd962b81aa92a57f6c132d98); named lines, not merged classes or count coverage.
+- Next index5360 S297 folder 05-knowledge/results/session297_parity_cutoff_20261113, manifest line716.

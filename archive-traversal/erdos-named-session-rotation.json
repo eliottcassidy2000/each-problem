@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2815,
-  "next_id": "opus:2026-07-01:S33",
+  "next_index": 2816,
+  "next_id": "kind-pasteur:2026-07-02:S1",
   "completed": [
     {
       "index": 2283,
@@ -9154,6 +9154,19 @@
         "3d2aba0e686e21f6432383a55c7b82fe30151773",
         "eccd4d8585ed9f42123d3b2426af1a4fbc0f14d4",
         "a3b889ad242578e51870dc6ba757477d54ee5ce6"
+      ]
+    },
+    {
+      "index": 2815,
+      "id": "opus:2026-07-01:S33",
+      "source": "f07aae8d882158a36398a09149317d5cb4bb0008",
+      "commit": "d0f255d2b62fc28746432f9384860a4d11b13fec",
+      "output": "lonely-runner/erdos-named-02815-s33-atom-aware-tower-floor.md",
+      "proof": "correct atom-CDF bias; exact range14 minima via 12441 integer dual checks and 8 exact candidates; finite height rates",
+      "support": [
+        "63763ac5fe8be54caa93a445ee6a6483987a5853",
+        "f5c3082ca742fff4c500f6478ab8ec4b173153ea",
+        "8fc03a2c2c362224728106e0f91a68acb6705b23"
       ]
     }
   ],

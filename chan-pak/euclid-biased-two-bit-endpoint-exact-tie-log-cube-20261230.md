@@ -20,10 +20,10 @@ For the complement color law use p_i'=1-p_i, p'=P(11), define a',b' in the same 
 ```
 P(W<=u) = Theta(u^min(e,e') (1+log(1/u))^j),
 j = l     if e<e',
-    l'    if e'>?  [read next line: e'<e],
+    l'    if e'<e,
     l+l'+1 if e=e'.
 ```
-Equivalently the middle case is e'<e, j=l'. To justify the general product transfer, take X=-log L and X'=-log L'. Their upper tails are Theta(e^-ex(1+x)^l) and Theta(e^-e'x(1+x)^l'). If rates differ, the faster variable has a finite exponential moment at the slower rate, yielding the slower tail order by conditioning; the lower bound follows from nonnegativity. If rates coincide, partition each nonnegative variable into intervals of a fixed large length A. Upper mass of the j-th bin is O(e^-eAj(1+j)^l). Choose A large enough that the upper tail bound at the next bin is less than half the lower bound at the current bin for all j; then matching lower bin bounds hold. For total threshold x, conditioning over all complete bins through x/A multiplies the common exponential by the finite sum of (1+j)^l(1+x/A−j)^l'. This is Theta((1+x)^(l+l'+1)); far bins contribute smaller order. Thus equal rates really add one power of the logarithm.
+To justify the general product transfer, take X=-log L and X'=-log L'. Their upper tails are Theta(e^-ex(1+x)^l) and Theta(e^-e'x(1+x)^l'). If rates differ, the faster variable has a finite exponential moment at the slower rate, yielding the slower tail order by conditioning; the lower bound follows from nonnegativity. If rates coincide, partition each nonnegative variable into intervals of a fixed large length A. Upper mass of the j-th bin is O(e^-eAj(1+j)^l). Choose A large enough that the upper tail bound at the next bin is less than half the lower bound at the current bin for all j; then matching lower bin bounds hold. For total threshold x, conditioning over all complete bins through x/A multiplies the common exponential by the finite sum of (1+j)^l(1+x/A−j)^l'. This is Theta((1+x)^(l+l'+1)); far bins contribute smaller order. Thus equal rates really add one power of the logarithm.
 
 ## Two explicit ties
 

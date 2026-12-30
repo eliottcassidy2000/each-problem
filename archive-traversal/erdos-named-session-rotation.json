@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2750,
-  "next_id": "klein:2026-07-01:S83",
+  "next_index": 2751,
+  "next_id": "klein:2026-07-01:S84",
   "completed": [
     {
       "index": 2283,
@@ -8462,6 +8462,14 @@
       "output": "tournament-metagraph/erdos-02749-klein-s82-cayley-trace-collision-scale-reconstruction.md",
       "commit": "2c172b442a0fcb19b8b641d6928f32ef2e50f347",
       "proof": "Exact unscaled trace collision at n8 (50 spectra, 35 traces), universal one-scale rational reconstruction, corrected true triangle/H deck and unmerged variance through n7."
+    },
+    {
+      "index": 2750,
+      "id": "klein:2026-07-01:S83",
+      "source": "27b5899cf40e0094a1fb79aad7208fbbdb8043c2",
+      "output": "tournament-metagraph/erdos-02750-klein-s83-super-symmetric-sc-census-and-conjecture-counterexample.md",
+      "commit": "a9b2cadfc0308984e0cebf298f87327e15f3987b",
+      "proof": "Exact four SC automorphism order9 classes at n8; predicted rho17 remains untested. Explicit n23 ordinal-sum counterexample to general raw symmetry-count excess law, 456 classes versus at most 231 available dimensions."
     }
   ],
   "broad_additional": {

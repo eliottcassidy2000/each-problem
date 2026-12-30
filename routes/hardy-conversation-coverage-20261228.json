@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 59,
+  "next_chunk": 60,
   "completed": [
     {
       "chunk": 66,
@@ -809,6 +809,15 @@
       ],
       "commit": "695adc17c727f3781922ae422f251642090adffc",
       "topic": "Parity reversal in named paired square-shell sieve covariance over complete CRT periods and finite triangular scans"
+    },
+    {
+      "chunk": 59,
+      "lines": [
+        29001,
+        29500
+      ],
+      "commit": "bba61aa9b7d0a57ce03340d99dba06cd0e2b1303",
+      "topic": "Primitive Gaussian orientation cube, exact gcd pair-distance and Pythagorean proper-factor observer for Fermat circles"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

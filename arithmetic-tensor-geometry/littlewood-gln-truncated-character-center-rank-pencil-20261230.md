@@ -1,0 +1,47 @@
+# GLn source transfer: bounded-degree Frobenius observers and hidden-center rank pencils
+
+Pinned source 9924a353b78b2920c20fdf585ae0e302d6206451. This is a finite exact representation-theoretic construction motivated by the uniqueness proof, not a counterexample to its actual hypotheses or a verification of the global Lean theorem.
+
+## Source audit receipt
+
+Read [Main](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/Main.lean), [Statement](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/Statement.lean), [Steps](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/Steps.lean), [Splittings](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/Splittings.lean), [CompactFactorIsogeny](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/CompactFactorIsogeny.lean), [Quotient](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/Quotient.lean), [OverRationals](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/OverRationals.lean), [CentralLines](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/CentralLines.lean), [FrobeniusClassesCriterion](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/FrobeniusClassesCriterion.lean) and [MapsToWeilGroup](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/AllFields/LanglandsGroupUniqueness/MapsToWeilGroup.lean), following the top-level assembly and actual theorem bodies. The immediate imports below those files are not all semantically audited.
+
+- St_split constructs the real norm character and identifies its value on infinity via all phase characters and local Frobenius data. CompactFactorIsogeny.trivial_line uses irreducibility, Schur's lemma, determinant one, and crucially divides t by the representation dimension on the real line. A finite central p-group is not divisible, so this particular determinant argument does not transplant automatically.
+- Quotient.exists_iso imports the actual central-isogeny kernel and a quotient-compatible relation. s_quotient builds the product of a faithful representation family, uses isogeny and descent, and gets matching **every** dimension. The source also requires Generic, IsPair, Splits, Abelian G, and the stated kernel inclusion; none is silently thrown away here.
+- CentralLines.central_sum decomposes a unitary character into irreducible pieces, with a scalar per piece on any central element. FrobeniusClassesCriterion converts all-dimensional matching of eigenvalues to traces, uses induced characters to separate marked Galois subgroups, then reads idele-class values via characters. MapsToWeilGroup.core uses the norm line and compact quotient to construct a tied map, using faithfulness and the trace-equals-dimension test to establish surjectivity when compactness/splitting hold.
+- The actual conclusion is compact splitting equivalence, matching/isogeny and the stated tied Weil maps; it is not a claim that a numerical degree histogram determines a group.
+
+## Exact finite observer law
+
+Let p be odd, V and A finite-dimensional F_p-vector spaces, and beta: V x V -> A alternating bilinear, with image spanning A. Form the group E=V x A with multiplication (v,a)(w,b)=(v+w,a+b+beta(v,w)/2). Its commutator is (0,beta(v,w)), so [E,E]=A. Its quotient by A is V. For lambda in A* (identified with additive characters via the fixed primitive pth root zeta), put r(lambda)=rank(lambda composed beta).
+
+In the central character lambda sector, the group algebra is the twisted group algebra of V with alternating multiplier lambda beta. Consequently:
+- irreducible degrees in this sector equal p^(r(lambda)/2);
+- the number of irreducibles there equals p^(dim V-r(lambda));
+- the full eigenvalue and trace observers of degree <=B hide exactly the central subgroup
+    K_B = {a in A : lambda(a)=0 for every lambda with p^(r(lambda)/2)<=B}.
+Proof: apply the abelian twisted-sector proof in [Mackey transfer](https://github.com/eliottcassidy2000/each-problem/commit/90a6963c4efb926cbf7746f99509039309f8a66b). Every unitary representation decomposes into irreducibles; in a lambda constituent, a acts by zeta^lambda(a), so the kernel is its annihilator. The one-dimensional characters of E/A separate all noncentral-coordinate elements v!=0. Thus this is also the intersection of the kernels over all degree <=B representations on E. A trace at the identity detects precisely the kernel as well, since a sum of B unit-modulus numbers equals B iff each equals 1. At first detection the scalar trace discrepancy has absolute magnitude d|1-zeta^lambda(a)|. All determinants on E are ordinary characters and vanish on A (take value 1); even the all-dimensional determinant bank cannot read the central commutator. This is exactly the finite obstruction to the source's real-line divisibility maneuver.
+
+### The 27 -> 125 transition
+For the Heisenberg group over F_q, q=p^s, V=F_q² and A=F_q. Nonzero lambda corresponds to the field trace pairing with a nonzero field element, making lambda beta nondegenerate. Thus all nontrivial central directions first become visible at degree q, simultaneously. There are q² linear and q-1 degree-q irreps. At q=3 and 5, the orders are 27 and 125, degrees first detect at 3 and 5, and total irreducible counts are 11 and 29. These are exact group-theoretic echoes of the user's 27/125 theme, not a Moore or Pollock proof.
+
+## Stronger collision: identical full degree distributions, different cutoff kernels
+
+Use A=F_p³ and its dual projective plane P=PG(2,p). A projective point x is a direction of lambda in A*, and a projective line L is specified by a direction a_L in A with equation lambda(a_L)=0. Choose a set S of p+1 projective points. For each line L use w_L=#(L intersect S) copies of a 2D symplectic block, valued in A along a_L. Let beta be the orthogonal direct sum of these A-valued blocks. There are W=(p+1)|S|=(p+1)² blocks, V dimension 2W, because each point is on p+1 lines. The values a_L for w_L>0 span A: the lines through one S point span its annihilator plane, and those through a different S point span a different plane.
+
+For any nonzero lambda with projective class x, a block contributes two to r(lambda) exactly when x is not on its indexing line. The number of vanishing blocks is
+    sum_{L containing x} |L intersect S| = |S| + p*1[x in S],
+because two distinct projective points determine exactly one line, while x is on p+1 lines.
+Hence
+    r(lambda)/2 = p² if x in S,
+                   p(p+1) otherwise.
+
+Choose S_line to be all p+1 points on a line and S_span to be p points there plus one off that line. Both groups have order p^(2(p+1)²+3), and their complete multisets of irreducible degrees, including multiplicities, match exactly: lambda=0 contributes p^(2W) degree-one irreps; (p-1)(p+1) central characters contribute p^(2W-2p²) degree-p^p² irreps each; (p-1)p² central characters contribute p^(2W-2p(p+1)) degree-p^p(p+1) irreps each.
+
+Yet for p^p² <= B < p^p(p+1), the first group has K_B of order p (the annihilator of the 2D span of S_line), while the second has K_B trivial, since S_span spans A*. This is an exact distinction in the dimension-limited named trace/eigenvalue bank despite equality of the entire degree histogram. At B below p^p² the whole A is hidden; at B at least p^p(p+1) both kernels are trivial. Thus even knowing the full distribution of scalar ranks does not determine the actual central visibility filtration: the *span* of the low-rank locus matters.
+
+For p=3: W=16, order 3^35; projective degree-exponent profile 4 at exponent9 and 9 at exponent12. At cutoff 3^9 the hidden center has order3 versus1. For p=5: W=36, order5^75; profile 6 at exponent25 and25 at exponent30, hidden order5 versus1. Exact projective incidence replay for p=3,5,7,11, both choices: 468 point-rank checks and direct projective annihilator checks; all agree. The algebra proof is uniform in every odd prime.
+
+The construction connects the [Mackey marked restriction](https://github.com/eliottcassidy2000/each-problem/commit/90a6963c4efb926cbf7746f99509039309f8a66b), [weight-monodromy marked Ferrers fibers](https://github.com/eliottcassidy2000/each-problem/commit/7cac54cd750f17107b3f057b315ed289551c2797), and [S431 local gap decomposition](https://github.com/eliottcassidy2000/each-problem/commit/0eb4100667ca68a8e5e3858410d9e3981e0408b1): a scalar rank profile, separate from its named subspace, is not a complete observer. Peer [rank compression](https://github.com/eliottcassidy2000/each-problem/commit/22007441211a868556d39b0cd99a05cf83abff8a) is a different information-budget problem; here rank information itself has a geometric placement that the histogram forgets.
+
+No claim of independent GLn kernel replay, no claim that these finite groups satisfy the source's arithmetic system or compact-isogeny assumptions, and no new proof of global Langlands, RH, Tate, or BSD.

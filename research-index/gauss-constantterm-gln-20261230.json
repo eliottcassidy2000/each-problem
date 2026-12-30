@@ -7568,9 +7568,21 @@
     {
       "i": 23,
       "commit": "4592f52727f6aaf36d59200597352fddfb96dd5a"
+    },
+    {
+      "i": 24,
+      "commit": "059cf9019874d395e024ecec617abc3ab945deed"
+    },
+    {
+      "i": 25,
+      "commit": "059cf9019874d395e024ecec617abc3ab945deed"
+    },
+    {
+      "i": 26,
+      "commit": "059cf9019874d395e024ecec617abc3ab945deed"
     }
   ],
-  "nextSection": 24,
+  "nextSection": 27,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7615,7 +7627,12 @@
     "Functoriality/SmallRank/ClassFieldTheory/CyclicExtensions/KernelIndex.lean",
     "Functoriality/SmallRank/ClassFieldTheory/CyclicExtensions/NormCharacters.lean",
     "Functoriality/SmallRank/Statements/AutomorphicRepresentations/CuspForms.lean",
-    "Functoriality/SmallRank/AutomorphicForms/Definitions/CuspidalRepresentations.lean"
+    "Functoriality/SmallRank/AutomorphicForms/Definitions/CuspidalRepresentations.lean",
+    "Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/TiltAndAinf.lean",
+    "Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean",
+    "Functoriality/SmallRank/PadicHodgeTheory/AdmissibleRepresentations/Defs.lean",
+    "PadicHodgeTheory/PeriodRings/Defs.lean",
+    "PadicHodgeTheory/PeriodRings/KummerCocycle.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

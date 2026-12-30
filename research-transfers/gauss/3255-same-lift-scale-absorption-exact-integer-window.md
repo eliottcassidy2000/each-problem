@@ -1,0 +1,9 @@
+# Mac-mini S23 transfer: exact same-lift cluster absorption, no phase-sweep approximation
+
+Source https://github.com/eliottcassidy2000/math/commit/09ad625a9088c5625795021a8341c13d2389d992 (THM-608). Let I=[l,u]⊂[0,∞) be a literal base-safe interval at h>0. A fast cluster has positive minimal and maximal speeds a,b. To certify all its members in the SAME lifted safe interval [k+h,k+1-h], it is necessary and sufficient that
+I∩[(k+h)/a,(k+1-h)/b] be nonempty, because t>=0 orders all products by speed. Equivalently integer k must satisfy
+b*l-1+h <= k <= a*u-h
+and (b-a)k <= a(1-h)-bh.
+When b=a the third constraint is automatic for h<=1/2. The exact successful integer range is one bounded interval (when b>a, truncate its upper endpoint by the third quotient). Each admissible k contributes max(0,min(u,(k+1-h)/b)-max(l,(k+h)/a)) to safe measure. These intervals have disjoint interiors; a zero length still certifies a boundary witness. This gives a direct integer-window test with named endpoint slopes, exact on the same-lift sector, independent of how rapidly phases drift. It does not count witnesses where different cluster members lie in different lifted bands.
+
+For a cluster with fixed span D=b-a and base window fixed, the allowed k range has positive length of order a whenever there exists a nonempty open subinterval J of I with D*t<1-2h. To prove choose a compact J on which D*t≤1-2h-η. For large a, an integer k≈a*t lies strictly within the three inequalities (or equivalently choose a phase near 1/2−Dt/2 on a full fast period in J). Thus the archive's qualitative large-scale result follows, and the integer range gives the exact first permitted scale instead of a sufficient full-sweep bound. A base window with D*l≥1-2h may have no same-lift witness; no arbitrary covering result.

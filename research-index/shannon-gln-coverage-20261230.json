@@ -49,7 +49,12 @@
     "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Description.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean"
   ],
-  "priority_next": [],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Runs.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Surface/Main.lean",
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/System.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean"
+  ],
   "lexicographic_cursor": 0,
   "passes": [
     {

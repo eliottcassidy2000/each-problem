@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2801,
-  "next_id": "opus:2026-07-01:S20",
+  "next_index": 2802,
+  "next_id": "opus:2026-07-01:S21",
   "completed": [
     {
       "index": 2283,
@@ -8981,6 +8981,19 @@
         "f50e47871fca577253088829ca5f23ee558481fb",
         "b42484de0283ca7cb05b84eb6915548204cc9611",
         "340f22d8042424aa7eefbe3ad620391836cd842f"
+      ]
+    },
+    {
+      "index": 2801,
+      "id": "opus:2026-07-01:S20",
+      "source": "11329b44e84dd72ab75de637badbc0fa9fa3a02e",
+      "output": "tournaments/erdos-named-02801-s20-blue-top-shore-sink-detour.md",
+      "commit": "3310d96ee2703977bc357d3c3d689c098e7a17df",
+      "proof": "All-order sink-chain invariant and exact top-grade two-step blue detour graph through m7; at least two-grade dip necessary",
+      "support": [
+        "c81ebafa90713acb2c8c7dca53184c89490f6f94",
+        "e17015115da2f46a7d36c8619f92cfdd768b1d05",
+        "06c8d51282596a56e1b8646f8ae6a790ba781c85"
       ]
     }
   ],

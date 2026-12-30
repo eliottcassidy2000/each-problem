@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2787,
-  "next_id": "mac-mini:2026-07-01:S100",
+  "next_index": 2788,
+  "next_id": "mac-mini:2026-07-01:S101",
   "completed": [
     {
       "index": 2283,
@@ -8802,6 +8802,19 @@
         "9a5e767caf713de5e2db67d6b960e22cba3ca41f",
         "8f7b15fc25946eaac4763aa097eebd0940be0ee9",
         "f961e4c12006b00228393a610da5ac8bee12717a"
+      ]
+    },
+    {
+      "index": 2787,
+      "id": "mac-mini:2026-07-01:S100",
+      "source": "d342ef34ac1e68ce8b4f543be865c2bf66e0f016",
+      "output": "lonely-runner/erdos-named-02787-s100-exact-pair-extrema-rank-two-obstruction.md",
+      "commit": "f66bf027c32bce705e51fe9fb0003f526eb1c233",
+      "proof": "All-width exact pair extrema and rank-one convolution; physical triple 9,11,17 disproves rank-two short-vector floor.",
+      "support": [
+        "328a59b4dc4608e8e4ae54f934791f238786743e",
+        "68e391308cc9e6b51f7f2872bdfef089e144deff",
+        "3b6eb8d92d41a23cbd9703c136d32d69515411d7"
       ]
     }
   ],

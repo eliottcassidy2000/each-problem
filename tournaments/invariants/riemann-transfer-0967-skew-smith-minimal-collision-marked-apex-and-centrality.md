@@ -1,0 +1,69 @@
+# Transfer 967: the invariant zoo's Smith register is genuine, including a minimal even collision and an exact apex census
+
+2026-12-30. Source stable session klein:2026-07-21:S399, commit 10283104d3d0037b06da6d1bd8928faa9206f74d. Read the [atlas §§III–V](https://github.com/eliottcassidy2000/math/blob/10283104d3d0037b06da6d1bd8928faa9206f74d/00-navigation/TOURNAMENT-INVARIANT-ZOO-ATLAS-klein-S399.md), [Smith script](https://github.com/eliottcassidy2000/math/blob/10283104d3d0037b06da6d1bd8928faa9206f74d/04-computation/snf_skew_energy_klein_S399.py) and [ranking script](https://github.com/eliottcassidy2000/math/blob/10283104d3d0037b06da6d1bd8928faa9206f74d/04-computation/invariant_gaps_klein_S399.py). The source's extrapolation of HYP-8647 is false; its own n7 count already contradicts the odd all-unit claim. HYP-8646 is correct, but an arbitrary label tie-break is not intrinsic to the ranking.
+
+## 1. Paired Smith factors and the first even Pfaffian collision
+
+For every tournament skew adjacency S=A-A^T, alternating integral congruence gives blocks d_i J (J=[[0,1],[-1,0]]), d_i>0, d_i|d_(i+1), and possibly zero blocks. (This is the alternating Smith normal form obtained by the integer Euclidean pivot on a pair of basis vectors and elimination of its off-block rows/columns.) Ordinary nonzero Smith factors repeat each d_i twice. If g_k denotes the gcd of the Pfaffians of all principal 2k-submatrices, then g_k=prod_{i<=k} d_i: the list of such Pfaffians is the coordinate list of the divided exterior power of the alternating two-form; unimodular basis change preserves its content, and the block diagonal form gives the product. Mod 2, the matrix is J_all-I, invertible at even order, kernel the all-ones line at odd order. Thus all nonzero d_i are odd; rational rank is n at even order and n-1 at odd order. This does not force the d_i to be one.
+
+For n>=5, d_1=d_2=1. Indeed d_1=1 from the entries. Switch any chosen vertex into a source by diagonal signs (unimodular congruence). The remaining at least four vertices contain a transitive triangle (some vertex beats at least two of the other three in any four-vertex tournament). The source and that triangle give a transitive 4-card with Pfaffian 1. Therefore at even n<=6, only the last paired factor can be nonunit; absolute Pfaffian determines SNF.
+
+At n=8 the same holds except a possible (p,p) pair of nonunit paired factors. If d_3>1, some odd prime p has rank(S mod p)<=4 and p² divides Pf(S). Hadamard's bound |Pf(S)|<=(8-1)^(8/4)=49 restricts p to 3,5,7. The following complete small census uses switching to make vertex0 a source, then considers all 2^10 orientations on vertices1..5. For each 6-card whose Pfaffian is divisible by p, rank mod p is exactly4 (the unit Pfaffian 4-card above). Extend by each of the 2^6 signed columns keeping rank4 and then each of the 2^7 signed columns keeping rank4. If the full 8-board has rank<=4, each intermediate rank is <=4, and the 6-card has rank>=4, so no candidate is discarded. Results (p,rank4 6-cards,rank4 7-extensions,rank4 8-extensions):
+  3 280 1120 0
+  5 144 0 0
+  7 120 480 960 (all absolute Pfaffian49).
+For p=7, |Pf|=49 forces equality in Hadamard, hence S S^T=7I. Then 7 S^-1 is integral, so all Smith factors divide7. The full determinant 49² forces paired factors (1,1,7,7) in the alternating block ledger. Thus every n8 tournament with the same absolute Pfaffian has the same Smith form; a possible rank4 p7 board is not an ambiguity.
+
+At n=10 there are two strong boards with equal absolute Pfaffian27 and different SNF. Encode row i by sum 2^j over its outneighbors j (zero-based).
+  A = [244,193,82,695,354,902,168,20,719,215]
+  B = [332,433,162,934,493,961,14,577,708,87]
+The gcd ledger (g_1,...,g_5) is respectively (1,1,1,3,27) and (1,1,1,1,27); the signed full Pfaffians are -27,+27. Both forward and backward reachability from 0 cover all ten vertices. Relabel A by a transposition if the signed Pfaffians rather than absolute values are desired. Direct independent integer Smith computation gives (1^6,3,3,9,9) versus (1^8,27,27).
+Hence **10 is the first even order at which the Pfaffian fails to determine the Smith form**. The proof is a finite exact census at order8, not an asymptotic inference. To replay the rank filter simply construct signed columns over F_p and use ordinary modular row reduction; recursive Pfaffian expansion is f(empty)=1, f(I)=sum_{j=1..|I|-1} (-1)^(j+1) S[i0,i_j] f(I\{i0,i_j}).
+
+There is an infinite lift: add two vertices with the same signed column v toward all old vertices and one arc between them. Pivot on the new unimodular J block; its Schur correction to S is zero because the two columns coincide. The augmented form is congruent to S⊕J. Choose v with both signs to preserve strong connectivity of a strong parent. Iterate: every even n>=10 has a strong same-Pfaffian, different-Smith pair.
+
+Odd n=7 is the first nonunit Smith rank: exact odd census on 456 representatives has 434 of (1^6,0), 16 of (1^4,3,3,0), 6 of (1^4,7,7,0). One explicit 3 example is rows [4,1,2,39,15,23,63]. Paley7 has the 7 factor: S S^T=7I-11^T, so its adjugate is 49*11^T and every maximal principal Pfaffian has absolute value7. Orders3 and5 have unit factors by the preceding argument. Adding twin pairs carries nonunit factors to all higher odd orders.
+
+## 2. The marked apex Smith rule
+
+Let S be a skew tournament on an odd number n=2r+1 of vertices with primitive rational kernel k. A unimodular basis with last vector k writes the core as A⊕0, then alternating block reduction of A gives diag(d_1 J,...,d_r J,0). Adjoin a new apex signed column c. In that basis its coordinates are (b_1,...,b_(2r),m), m=k^T c, so the augmented alternating form is
+  [ diag(d_i J)  0  b ;
+    0             0  m ;
+    -b^T         -m  0 ].
+Define P_k=prod_{i<=k} d_i with P_0=1, P_k=0 if k>r. Define P_(k-1)^(i) as the product of the first k-1 block sizes after omitting i (0 if too few). Then the gcd of principal 2k Pfaffians of the augmented form is exactly
+  gcd(P_k, m P_(k-1), { b_(2i-1) P_(k-1)^(i), b_(2i) P_(k-1)^(i) : i=1..r }).
+Proof: without the apex only complete pairs of old blocks can contribute. With the apex and marked zero line, it must pair to that line and the rest must be complete old blocks. With the apex but not the zero line, exactly one old block is represented by a single site, paired with the apex; all others are complete pairs. The Pfaffian is one signed product in each nonzero case. The divisibility chain makes the least indexed available product divide every product of that type; it is attained by that choice. This formula even handles m=0. It gives a marked linear-time-in-r primary read once the alternating normal form is supplied. The unmarked Pfaffian retains only |m| P_r.
+
+For odd p, adjoining c raises rank(S mod p) by either zero or two; it is zero iff c annihilates ker(S mod p), by splitting the alternating form over F_p and eliminating the nondegenerate block. In a regular odd core k=ones and m=n-2|cut|. Thus for a prime dividing both m and a nonunit core block, the actual cut, not only its size, matters.
+
+## 3. Full exact Smith census for Weil's homometric unit cores
+
+Read and independently replayed [Weil S286](https://github.com/eliottcassidy2000/each-problem/commit/f0b4229f40d71a8df55fa7cbf5ce56ad292e4da1), including both actual 16-site switches and the unrestricted fixed-size cyclic-layer census. On first core increments {1,2,3,5,6,8,11}, exact core factors (d_i)=(1^6,33), Pfaffian cofactor -33. On second {1,2,3,4,5,8,9}, factors (1^6,151), cofactor151. A new apex after eliminating the six unit pairs has a 4x4 remaining block, whose two alternating factors are g=gcd(d,b_1,b_2,m) and d|m|/g.
+
+For the first core mod3 the three residue-class indicator vectors mod3 are in the kernel: counts of increments in residue classes 1,2 are 1 and4, their difference is divisible by3; the exact core rank12 implies these three spanning vectors exhaust the kernel. Hence 3|g iff the cut counts in ALL three mod3 classes are 1 mod3 (since each residue class has five vertices and c=1-2 indicator). The prime11 can enter g only when |m|=11, i.e. k=2 or13. But the core mod11 has the nontrivial kernel mode v_j=5^j (5 has order5; evaluate sum step signs times 5^d=0 mod11). The cut of size2 has signed dot product -2(5^a+5^b) nonzero because -1 does not belong to the odd order subgroup; size13 follows by complement. So 11 never enters g. Exactly:
+  g=3 on 125 cuts at k=3, 375 at k=6, 375 at k=9, 125 at k=12 (choose residue occupancies (1,1,1),(4,1,1),(4,4,1),(4,4,4)); all other cuts have g=1.
+The full Smith is 12 unit factors followed by g,g,33|15-2k|/g repeated twice.
+For example root cut {0,1,2} vs {0,1,3} gives absolute Pf297 both, factors (1^12,3,3,99,99) vs (1^14,297,297). On the second core gcd(151,m)=1, so every size-k cut has (1^14,151|15-2k|,151|15-2k|). These statements are all-height in labelled cuts for these fixed cores (2^15 each), not just homometric pairs.
+
+Independent direct forward Hamilton path DP on final cut masks 5559,5628 returns 1,447,557,187 / 1,447,557,189 and on 8229,9264 returns 1,218,208,757 / 1,218,208,759; four initial masks 23,92,69,1104 give the published equal pair counts 1,216,842,887 and 1,032,655,175. Independent end/start subset DP also returns the identical packets (196922055,5260804140,3235251306,2222474889,78768822,118153233) and (197094945,5262953280,1547990501,3912057724,144536293,52558652). For the entire 6 multiplier-orbits order13 and 16 order15, independent incremental induced-pair sums over every labelled cut reproduce exactly the same sorted gap multisets; only two order15 orbits have a unit, each at six adjacent energy pairs. For the unit witnesses the Smith forms actually agree, respectively (1^14,99,99) and (1^14,1057,1057); the refined cut rule shows why equal Smith in a pair does not imply equal Hamilton count. No global Chan–Pak conclusion.
+
+## 4. Intrinsic exact centrality comparison: first strict inversion at six
+
+For a strongly connected tournament A has positive left and right Perron vectors. The out-tree vector a of cofactors of column-in-Laplacian D_in-A is positive and satisfies A a = D_in a. Therefore its RAY equals the right Perron ray iff D_in is constant, i.e. iff the tournament is regular. Rank-order equality is much weaker. If ell is the positive left Perron vector, its eigenvalue is precisely the ell_i a_i-weighted mean of indegrees, since ell^T A a = lambda ell^T a. The exact eigenvector residual ||A a-lambda a||² is sum_i a_i²(din_i-lambda)². A scalar score variance can miss its named weights.
+
+For comparisons without arbitrary tie-breaking, compute characteristic polynomial P(t) and adj(tI-A)*1 as a vector of polynomials by Faddeev-LeVerrier: B_0*1=1, B_i*1=A B_(i-1)*1+c_i*1 for coefficients c_i of P, and adj vector=sum_{i=0}^{n-1} t^(n-1-i) B_i*1. At the positive Perron root lambda, this vector is a positive multiple of the Perron vector (simple root and P'(lambda)>0). For each pair reduce its difference modulo the irreducible factor containing lambda. Zero remainder means a tie exactly; otherwise isolate lambda rationally and refine until interval Horner determines sign. Compare that sign with the exact tree-cofactor difference. This is exact algebraic ranking, not numerical eigensolver output sorted with accidental tie breaks.
+
+Using the independently enumerated 530 tournament classes n<=7 (score-refined canonical labels and labelled orbit counts checked in earlier transfer), exact results:
+n | strong | same weak order incl ties | no strict inversion | strict inversion | mismatched tie status
+3 | 1 | 1 | 1 | 0 | 0
+4 | 1 | 1 | 1 | 0 | 0
+5 | 6 | 4 | 6 | 0 | 2
+6 | 35 | 22 | 26 | 9 | 5
+7 | 353 | 168 | 220 | 133 | 61
+Mismatched ties and inversions may overlap. Thus source's n5 ranking mismatches are entirely tie ambiguity, not genuine opposite orders. Exact first strict reversal at n6: row bit masks [32,1,3,7,15,30], arborescence vector (24,6,10,20,60,96). Vertices 0 and3 compare 24>20, but their Perron adj-vector difference is -(t²-t-1)(2t²+2t+1); P(t)=t^6-4t³-6t²-4t-1 has largest real root in (237/118,235/117), hence difference negative. In contrast the source's arbitrary order(v)=argsort{-v} exact-match counts 3/6,20/35,174/353 do not measure an isomorphism-invariant weak order. This is a correction to the source comparison, not a negative result for ranking as an application.
+
+## 5. Three fresh source layers and status
+
+[Weighted matching and generic skew Smith repair](https://github.com/eliottcassidy2000/abstract-structures/commit/ecc43ec5dbbe2f362106272fd3b15579f065e177) prices elementary divisors by named Pfaffian complements; the apex formula here retains exactly the extra marked column. [Regular quartic Pfaffian defect exclusion](https://github.com/eliottcassidy2000/numerology/commit/226a10463ca7ad36f657ae99bf68ea5112ea638f) uses cofactor constraints to rule out a nominal rank rung; the n8 Hadamard equality case similarly rules out an apparent Pfaffian collision. [Central coalescence versus integer root fibers](https://github.com/eliottcassidy2000/translations/commit/c633b077acb1604332831465730fdd700ba7f49d) cautions against identifying distinct quotient observers from their scalar outputs; the two centralities and Smith/Pfaffian comparisons are precise examples. The peer's unit-switch atlas was checked and then extended to the marked primary cut census above.
+
+HYP-8647's even assertion valid through 8 only, refuted from 10 onward; its odd assertion valid through5 only. HYP-8646 genuinely distinct rankings, first strict inversion6 rather than arbitrary tie-break at5. No unrestricted Hamilton-spectrum, Chan–Pak, GLMY or cubic algorithm conclusion.

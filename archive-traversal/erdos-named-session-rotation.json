@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2722,
-  "next_id": "kind-pasteur:2026-07-01:S30",
+  "next_index": 2723,
+  "next_id": "kind-pasteur:2026-07-01:S31",
   "completed": [
     {
       "index": 2283,
@@ -8177,6 +8177,19 @@
         "eb628b9f330ee4ee2d6b22bd8d3bcf03ba0c329e",
         "e992a76d60dac6308eecc55ff4983922f50751b4",
         "b8a812d68b1069d6fe22b719f84b3bc36c114f2d"
+      ]
+    },
+    {
+      "index": 2722,
+      "id": "kind-pasteur:2026-07-01:S30",
+      "source": "86cf614ba865c4b928c08c840559bf2f90390fe5",
+      "output": "lonely-runner/erdos-02722-s30-uniform-translated-ten-offset-floor.md",
+      "commit": "916f1cd236291ec630962f7611a92c2c10f8815d",
+      "proof": "Exact three-offset Bernoulli law and unbounded uniform free-layer nine/ten-offset floor by finite multiplicative shape certificate",
+      "support": [
+        "4187cd220ae7cb38fb42bcae9108ac60e39e57ce",
+        "607cfa8cc8cb3ecf828733f047720a29f03059bd",
+        "4d830b6e05fe46267256e8dd859602637f430bae"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 433,
+  "next_index": 434,
   "completed": [
     {
       "index": 5227,
@@ -3760,6 +3760,13 @@
       "source_commit": "bff285e6cbf313584bd3b7d8f7ae79bf4b3d7372",
       "commit": "05606dce1dab0dca692a6be8c132d45ae45f23ca",
       "path": "research/number-theory/hardy-transfer619-s116j5-area-observer-fibers-and-coprime-collisions.md"
+    },
+    {
+      "index": 433,
+      "id": "kind-pasteur:2026-03-16:S116j6",
+      "source_commit": "9ba59333f34bcdd3afdeb148af6455a7ba2c4902",
+      "commit": "6d1813a25a37a84853b2d06425d5de853690cc90",
+      "path": "research/number-theory/hardy-transfer620-s116j6-kaprekar-all-base-fixed-pairs.md"
     }
   ],
   "initial_manifest": {

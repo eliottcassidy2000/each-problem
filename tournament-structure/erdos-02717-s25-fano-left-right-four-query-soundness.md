@@ -1,0 +1,35 @@
+# Transfer 435 (logical 2717): explicit nondegenerate Fano left/right square bank and quantitative soundness
+
+Read [KPS 2026-07-01 S25](https://github.com/eliottcassidy2000/math/commit/0bf50a02704402486d638e277ce09a58cd2c9599), actual script and reflection. The script prints the PSL2 order and a Ramanujan spectral bound, but does not construct its generators or a code. A bound on the nontrivial adjacency eigenvalues is not itself a spectral gap, and the graph degree and field modulus in an LPS construction need not use the same prime. The sum-of-two-squares congruence is correct, not a classification of LRC proof difficulty. Here is a fully specified nonabelian square complex with a literal four-query soundness inequality, distinct from the row/column orbit code in Transfer 434.
+
+## 1. Group and spectra (all integers)
+
+G=GL_3(F2), order (8-1)(8-2)(8-4)=168, the Fano automorphism group. Let A be every element of exact order 3 (56 elements) and B every involution (21 elements). These are inverse-closed and conjugacy-invariant. Take left multiplication by A and right multiplication by B. For a in A,b in B and g in G, g,ag,gb,agb are four distinct sites: if ag=gb or agb=g then a would be conjugate to b or b^-1, impossible because orders differ. The other collisions would require a or b to be identity. Thus all 197,568 ordered square tests are nondegenerate.
+
+The unnormalized adjacency spectra, with multiplicity, are:
+ order-3 bank A: 56^1, 8^49, (-7)^64, 0^54.
+ involution bank B: 21^1, 7^36, (-3)^49, (-7)^18, 0^64.
+Consequently their normalized positive spectral gaps are 6/7 and 2/3. No unverified appeal to the LPS construction is needed. A compact exact certificate via convolution in Z[G] is:
+ A(A-56)(A-8)(A+7)=0 and B(B-21)(B-7)(B+3)(B+7)=0,
+ interpreting scalar terms as multiples of the group identity; traces through degrees 3 and 4 respectively are (168,0,9408,178752) and (168,0,3528,14112,328104). Trace Vandermonde recovers the multiplicities. Here A,B denote the sums of their elements. To reproduce these identities scan the 512 binary 3x3 matrices, retain those whose multiplication on the eight binary vectors permutes them, then select by exact order. Start delta at identity and multiply its coefficient vector successively by each linear factor by integer convolution; off-identity entries are also checked, not just traces. Both final vectors are identically zero. In particular the top eigenspace of each graph is one-dimensional, so both generator sets actually generate G.
+
+## 2. Four-query tester, exact theorem
+
+On any finite group G let A,B be inverse-closed nonidentity generator sets with normalized spectral gaps lambda_A,lambda_B>0, and suppose each element of A has odd order at most L. For f:G->F2, let delta=min(P(f=0),P(f=1)) be normalized Hamming distance to the constant code. Sample g,a,b uniformly and reject when
+ f(g)+f(ag)+f(gb)+f(agb)=1.
+Then
+ **Pr(reject)>= (4/L) lambda_A lambda_B delta(1-delta) >= (2/L) lambda_A lambda_B delta.**
+Proof: write D_a(g)=f(g)+f(ag), p_a=P(D_a=1). Along every a-orbit the sum of these derivative bits is zero mod2. Since the orbit length is odd, at most order(a)-1 can be ones; p_a<=1-1/L. For any binary function of density p on a regular graph, spectral gap lambda implies directed edge-disagreement probability >=2lambda*p(1-p), by applying the quadratic form of I-P to its centered indicator. The square violation is precisely right-B disagreement of D_a, hence >=2lambda_B p_a(1-p_a)>=(2/L)lambda_B p_a. Average over a: mean p_a is left-A disagreement of f, >=2lambda_A delta(1-delta). Combine. In the Fano bank L=3, lambda_A=6/7 and lambda_B=2/3, thus rejection >=(16/21)delta(1-delta)>=8delta/21. The kernel is exactly constants. Quotient by global complement gives one class. This is a genuine robust constant-query test, not a numerical analogy between sqrt(p) and an eigenvalue bound.
+
+Important scope: the Fano code just constructed is a low-rate vertex code (dimension one). It does not test arbitrary edge cocycles or a tournament isomorphism class. The prior S30 selected order-7 and order-3 individual generators and considered a different edge-cocycle system. The nondegenerate full conjugacy-bank construction here has an actual certified soundness bound for its stated vertex constraint, not an unproved edge-cohomology equivalence. No family of asymptotically good LTCs follows. The displayed general inequality could apply to a family only after supplying an odd-order bounded generating bank with uniform gaps.
+
+## 3. Facility-location baseline is not an unconditional measure minimum
+
+The independent-phase reference (6/7)^13 is a baseline, not the maximum or an independently verified optimum on the space of integer speeds. At h=1/14, speeds 1 and 3 have joint safe mass 16/21, exceeding (6/7)^2 (the two danger sets intersect in the near-zero interval of total length 1/21). Append eleven arbitrarily rapidly increasing speeds, one at a time: for any finite union of safe intervals the next speed's conditional surviving fraction approaches 6/7, by partition into its complete periods with O(1/w) boundary error per interval. Thus 13-speed configurations can approach (16/21)(6/7)^11 > (6/7)^13. Conversely the consecutive 13-speed ruler at equality has only the finite unit points, hence zero safe mass; no unrestricted positive infimum such as 1/36 is possible without a precisely restricted near-tight/core class or a different threshold. The archived discrepancy/PoA formulation must specify its domain before claiming a positive minimum. These examples concern mass, not ordinary LRC failure.
+
+## Sources and peer bridge
+
+- [Earlier S30 left/right PSL2 surface](https://github.com/eliottcassidy2000/math/commit/2bf3b505155d6404dd89106d2364a6beffd44413) supplies a sparse order-seven/order-three square model; replacing the sparse generators by distinct full-order banks admits a short integer spectral certificate and an actual inequality on vertex tests. It is not the same cochain complex.
+- [Fano 168 and 8/24 lattice dictionary](https://github.com/eliottcassidy2000/math/commit/7207e482906555e51f7315f95ef5b63c5349bb62) fixes the precise group identity. The 21 involutions now arise as a concrete right Cayley bank, rather than as a numerical forbidden-value echo.
+- [Degree-eight abelian Cayley selector theorem](https://github.com/eliottcassidy2000/math/commit/d50ab44cc4fd9f6efe6352ed1371b86592daceaa) distinguishes involution relations and ternary steps. Here odd-order parity is the quantitative ingredient in the derivative test, while involutions supply the right mixing bank. This does not transfer the #151 conclusion to a nonabelian graph.
+- Shannon's [triangle-switch named energy](https://github.com/eliottcassidy2000/each-problem/commit/981970d0e507a8e2e89b7588c14027ee7fd5591e) preserves actual cross interactions; the corresponding here is the literal square disagreement, not an unmarked spectral label. The next test is a nontrivial higher-rate marked edge carrier with robust local soundness. No LRC, general #151, or tournament reconstruction proof claimed.

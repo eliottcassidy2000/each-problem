@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2786,
-  "next_id": "mac-mini:2026-07-01:S99",
+  "next_index": 2787,
+  "next_id": "mac-mini:2026-07-01:S100",
   "completed": [
     {
       "index": 2283,
@@ -8790,6 +8790,19 @@
       "output": "lonely-runner/erdos-named-02785-s98-finite-resonance-free-window-floor.md",
       "commit": "c05d43dc153e64085d9efa5443afd8107f8be84c",
       "proof": "Rigorous joint free-phase finite-resonance anti-covering condition for up to 13 runners, explicit 1/20 safe floor, absolutely controlled Fourier tail."
+    },
+    {
+      "index": 2786,
+      "id": "mac-mini:2026-07-01:S99",
+      "source": "414d625d85c9df2a8f22e953b6575cd1331964ac",
+      "output": "lonely-runner/erdos-named-02786-s99-torus-triple-bernoulli-extrema.md",
+      "commit": "0fb506ffc45fb690b582ab54cd8dffb5b35c2f4c",
+      "proof": "Exact common-center triple Bernoulli formula, universal 25/27 relative lower bound, sharp 2/735 to 1/98 at p=1/7.",
+      "support": [
+        "9a5e767caf713de5e2db67d6b960e22cba3ca41f",
+        "8f7b15fc25946eaac4763aa097eebd0940be0ee9",
+        "f961e4c12006b00228393a610da5ac8bee12717a"
+      ]
     }
   ],
   "broad_additional": {

@@ -1,0 +1,11 @@
+# The pair-pinch reduction does not imply a small-pair witness
+
+Source: [opus S557, HYP-2059](https://github.com/eliottcassidy2000/math/commit/5cc9a3047da64ac422773e91aa5903f12a312815). The pinch formula is valid: at a maximum M<1/2, some pair of distinct speeds a,b binds from opposite sides, giving t=m/(a+b) and M=r/s, s=(a+b)/gcd(a,b). But the proposed N3 small reduced-pair-sum witness is false, not merely unproved.
+
+**Theorem.** Given n≥4, B≥n and ε>0, there are n−1 pairwise coprime positive distinct speeds, all reduced pair sums > B, with 1/2−ε < M < 1/2. Hence even arbitrarily easy strictly lonely instances can have no pair eligible for N3. The stronger threshold B is arbitrary.
+
+Choose even N>B divisible by (n−2)!. Take a_i=Ni+1, 1≤i≤n−2 (odd). A common prime divisor of two a_i and a_j divides i−j (take j a_i−i a_j), hence divides N and cannot divide a_i. Thus the a_i are pairwise coprime. Choose E=2m∏_i a_i+2, with m large enough that max a_i/(2E)<ε and E>max a_i. Since E≡2 mod every a_i, gcd(E,a_i)=1. All pair sums > B. At t=(E+1)/(2E), Et=E/2+1/2 has distance 1/2; each odd a_i has distance 1/2−a_i/(2E). This proves the lower bound. Concurrent 1/2 would force 2a_i t and 2Et to be odd integers, hence in reduced denominator form the same 2-adic valuation for all speeds; odd a_i and even E rule it out. Compactness gives strict M<1/2.
+
+**Corrected tight-denominator condition.** If M=1/n and t=u/q in lowest terms, then for every binding speed a, gcd(a,q)=q/n. In particular n|q, and oppositely binding speeds meet a≡±(q/n)u⁻¹ mod q. The reduced pair sum s is a multiple of n, not necessarily n; nor does s=n imply q=n, since the unreduced pair sum is gcd(a,b)·n. Indeed for s=n, t=m/(gn) and q=gn/gcd(m,gn). N2 therefore gives arithmetic support restrictions, not a proof of the universal tight-witness lattice. One must rule out additional q or certify each eligible q separately. (The immediately preceding S556 doubled-even family admits an independent Farey proof of its lattice.)
+
+Connections: marked phase pair versus unmarked residue histogram, rank-order staircase labels, and dyadic coprimality wheel. The target remains general LRC, not small-pair existence; this obstruction improves the choice of proof strategy rather than claiming an unrestricted result.

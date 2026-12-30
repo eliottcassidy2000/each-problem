@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 431,
+  "next_index": 432,
   "completed": [
     {
       "index": 5227,
@@ -3746,6 +3746,13 @@
       "source_commit": "11b2d8e8b0507f4986ed5ba9d8c67d5a047d2c67",
       "commit": "449d9806611505a5c978e5bb969ad9131afd91c3",
       "path": "research/tournaments/hardy-transfer617-s116j3-hurwitz-paley-switching-atlas.md"
+    },
+    {
+      "index": 431,
+      "id": "kind-pasteur:2026-03-16:S116j4",
+      "source_commit": "6d70e0a05e088f611d8b261ba1146556d15478b8",
+      "commit": "9a2539dbcaab9acdbffe0481d0e2d3dcdcd87035",
+      "path": "research/number-theory/hardy-transfer618-s116j4-signed-unit-deficit-twin-completions.md"
     }
   ],
   "initial_manifest": {

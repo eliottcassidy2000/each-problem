@@ -13,7 +13,7 @@ The inequality is Jensen applied to g² and the last identity is Fourier orthogo
 This example still has a perfectly clean saddle asymptotic on the even subsequence. Write
     x=(sqrt(33)−1)/8,
     ρ=2 sqrt(1−x²)(1+2x), κ=sqrt(33)/(1+2x).
-The extrema of g(t)=2(sin t+sin 2t) have cos t=(-1±sqrt(33))/8; the positive root yields the strictly larger absolute value (substituting both roots gives squared values differing by 33sqrt(33)/8). There are precisely two global maxima of |g|, at ± arccos x, both with nonzero curvature. At the positive maximum −g''/g=κ. Ordinary Laplace expansion of log|g| in disjoint small neighborhoods, with an exponentially smaller compact complement, yields
+The extrema of g(t)=2(sin t+sin 2t) have cos t=(-1±sqrt(33))/8; the positive root yields the strictly larger absolute value (substituting both roots gives squared values differing by 33sqrt(33)/16). There are precisely two global maxima of |g|, at ± arccos x, both with nonzero curvature. At the positive maximum −g''/g=κ. Ordinary Laplace expansion of log|g| in disjoint small neighborhoods, with an exponentially smaller compact complement, yields
     (−1)^m CT f^(2m) ~ ρ^(2m)/sqrt(π m κ).
 Here ρ≈3.5203451861, κ≈2.6277186767. Ratios at m=25,50,100,200,400 are 0.99604699,0.99802257,0.99901106,0.99950548,0.99975272. These are numerical illustrations of the proved asymptotic, not evidence of a single saddle controlling odd moments.
 

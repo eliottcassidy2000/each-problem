@@ -6100,11 +6100,15 @@
     {
       "id": "opus:2026-05-28:S3b",
       "commit": "2a004b5a8106d0a807343e884abe6257761bb187"
+    },
+    {
+      "id": "opus:2026-05-28:S4",
+      "commit": "11ef452b45594cd6e06d8d5a0e932e608ac41da6"
     }
   ],
-  "next_id": "opus:2026-05-28:S4",
-  "next_index": 1282,
-  "coverage_note": "1517 unique exact-readback verified transfers; trivariate SCC renewal, prime residues and fixed-bank impossibility; next opus:2026-05-28:S4",
+  "next_id": "opus:2026-05-28:S5",
+  "next_index": 1283,
+  "coverage_note": "1518 of 5412 verified transfers; latest exact result 11ef452b45594cd6e06d8d5a0e932e608ac41da6; next opus:2026-05-28:S5",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6128,11 +6132,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "436fdd36a5767c41f38937c684444c32c56ccf16",
-  "claim": {
-    "run": "cauchy-20261230T1305Z-1518",
-    "id": "opus:2026-05-28:S4",
-    "source": "436fdd36a5767c41f38937c684444c32c56ccf16",
-    "claimed_at": "2026-12-30T13:03:27.887Z"
-  }
+  "next_source": "7c43cd86fe4cb39674bcd6d8fadd0cf1335a3e9d"
 }

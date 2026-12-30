@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 444,
+  "next_index": 445,
   "completed": [
     {
       "index": 5227,
@@ -3837,6 +3837,13 @@
       "source_commit": "d021f4aa5f1c31caf3bbd40e6ca150ed0203e2dc",
       "commit": "9a8a2f672f378054748b3c0828a4e063c96bce7f",
       "path": "research/number-theory/hardy-transfer630-s116l2-zeckendorf-fixed-weight-residue-mixing.md"
+    },
+    {
+      "index": 444,
+      "id": "kind-pasteur:2026-03-16:S116l3",
+      "source_commit": "501b9006e977b28ce49436218aad46ef26ed77a3",
+      "commit": "a9a81c347b43547dc48bab5ef9e5e4109166d602",
+      "path": "research/number-theory/hardy-transfer631-s116l3-lucas-primitive-product-and-dyadic-fibers.md"
     }
   ],
   "initial_manifest": {

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 434,
+  "next_index": 435,
   "completed": [
     {
       "index": 5227,
@@ -3767,6 +3767,13 @@
       "source_commit": "9ba59333f34bcdd3afdeb148af6455a7ba2c4902",
       "commit": "6d1813a25a37a84853b2d06425d5de853690cc90",
       "path": "research/number-theory/hardy-transfer620-s116j6-kaprekar-all-base-fixed-pairs.md"
+    },
+    {
+      "index": 434,
+      "id": "kind-pasteur:2026-03-16:S116j7",
+      "source_commit": "aeceda67edda23d2314ee6e32188760677abd1c5",
+      "commit": "6af9522c2690c463181ff46d19ac19150a5fa4da",
+      "path": "research/number-theory/hardy-transfer621-s116j7-triangular-exponent-modular-period.md"
     }
   ],
   "initial_manifest": {

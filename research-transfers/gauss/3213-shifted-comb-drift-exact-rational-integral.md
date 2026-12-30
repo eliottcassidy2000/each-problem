@@ -1,0 +1,11 @@
+# Drift-line integrals and the precise covering-locus obstruction
+
+Source [S6 gap-catch](https://github.com/eliottcassidy2000/math/commit/730a24bc094029248e2a6b15d35fd5d74be3fc69). The old min_theta table can be zero on BCS shifted coverings. Replacing it with a drift line is sensible, but the positive value must be proved on the actual line; torus mean alone does not establish it.
+
+Let v integers, h rational, and time shifts s_i(t)=a_i+b_i t (mod 1/v_i) for rational a_i,b_i. Define U(s)=measure of common safe set of the shifted combs. All boundary ordering hyperplanes from transfer3211 are s_i-s_j=c or s_i=c, with c∈(1/D)Z and D=den(h)lcm(v_i). On bounded t∈[L,R], lift to real shifts and include finitely many periodic copies; crossing times are rational solutions of a linear equation. If identically equal, keep the contact permanently and do not divide by zero. Sort the distinct crossing times t_k including L,R. Then the exact average is the trapezoid formula
+
+    1/(R−L) sum_k (t_(k+1)−t_k)[U(s(t_k))+U(s(t_(k+1)))]/2.
+
+Proof: on each interval order of all relevant endpoints is fixed, U is affine, and the closed-cell expressions agree at ties. Every term is nonnegative. Therefore the average vanishes iff *every* named vertex value vanishes, equivalently the whole segment lies in the covering locus. A single positive value implies positive average, with explicit neighboring-cell area contribution. This is a finite rational certificate for an actual rational drift, not a qualitative recurrence on dimension.
+
+Counterexample to unconditional nonzero drift: q equal speeds 1, h=1/(2q), take s_i(t)=t+i/q; all danger arcs tile the circle for all t although drift is nonzero. It is common-translation gauge, and any proposed residual proof must factor it out. More generally partition into independent tiled subfamilies and translate them at different speeds, giving persistent zero overlap with a nontrivial relative drift if the total number of prescribed combs is larger than q. The archived safe floor for j<q still holds by union bound. The critical j=q case must exclude the actual tiling loci rather than assume nonzero drift implies equidistribution. No general LRC conclusion.

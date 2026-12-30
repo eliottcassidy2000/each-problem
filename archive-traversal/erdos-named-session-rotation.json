@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2789,
-  "next_id": "opus:2026-07-01:S8",
+  "next_index": 2790,
+  "next_id": "opus:2026-07-01:S9",
   "completed": [
     {
       "index": 2283,
@@ -8828,6 +8828,19 @@
         "c2fb5b61cd24f9fa9603c3ccc69b10e3d297b741",
         "e4457d55628f9e3d1b4cf3b907ad7b55885cb77b",
         "d9d355f84ba46ed041d94dbb0f580626497075dc"
+      ]
+    },
+    {
+      "index": 2789,
+      "id": "opus:2026-07-01:S8",
+      "source": "22008dcf7115eb3e31d92e533545d1ea83038aa7",
+      "output": "lonely-runner/erdos-named-02789-opus-s8-fixed-rung-dedekind-squareclass-sieve.md",
+      "commit": "82074b9d22bfc7f43b267ac5f7e35359edd4b755",
+      "proof": "Fixed nonconstruction rung one-sum realization has density zero by nonsquare discriminant sieve; actual rung-2 coincidences and two-observer regularization.",
+      "support": [
+        "1b14f2ac6bec40693b51d2244daad99c02313671",
+        "5a28f294ecaab8cb6a6e553e57d080285dfab3b0",
+        "dba7414451e33fb77a9aa922bd63b4148b547964"
       ]
     }
   ],

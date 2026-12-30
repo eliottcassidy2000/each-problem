@@ -7724,9 +7724,21 @@
     {
       "i": 62,
       "commit": "5a9131e2173c66b4202adb5c5d76011a60595a17"
+    },
+    {
+      "i": 63,
+      "commit": "57be6c0215e98ed2c01932d6b0dd7af8aac235a0"
+    },
+    {
+      "i": 64,
+      "commit": "57be6c0215e98ed2c01932d6b0dd7af8aac235a0"
+    },
+    {
+      "i": 65,
+      "commit": "57be6c0215e98ed2c01932d6b0dd7af8aac235a0"
     }
   ],
-  "nextSection": 63,
+  "nextSection": 66,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7809,7 +7821,14 @@
     "Reciprocity/FontaineMazur/Local/Periods/HodgeTateRange/Action.lean",
     "Reciprocity/FontaineMazur/Local/Periods/Invariants.lean",
     "Reciprocity/FontaineMazur/Local/Parameters/AtEll/PeriodRing.lean",
-    "Reciprocity/FontaineMazur/Local/Parameters/AtEll/Operators.lean"
+    "Reciprocity/FontaineMazur/Local/Parameters/AtEll/Operators.lean",
+    "Reciprocity/FontaineMazur/Local/Parameters/AtEll/Statement.lean",
+    "Reciprocity/FontaineMazur/Local/Parameters/AtEll/PeriodSpace.lean",
+    "Reciprocity/FontaineMazur/Local/Parameters/AtEll/Main.lean",
+    "Reciprocity/FontaineMazur/Automorphy/CMFields/PlacesOverEll/Statement.lean",
+    "Reciprocity/FontaineMazur/Automorphy/CMFields/InfinitePlaces/Statement.lean",
+    "Reciprocity/FontaineMazur/Automorphy/CMFields/Statement.lean",
+    "Reciprocity/FontaineMazur/Automorphy/HasseWeil/SerreGammaFactor/HodgeTate/Defs.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

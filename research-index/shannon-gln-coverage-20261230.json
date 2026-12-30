@@ -53,10 +53,12 @@
     "GaussianModel/Foundations/PlanarCrossing/Surface/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/System.lean",
     "GaussianModel/Foundations/PlanarCrossing/Surface/Fillings.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Surface/FillingIncidence.lean"
+    "GaussianModel/Foundations/PlanarCrossing/Surface/FillingIncidence.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Arithmetic.lean"
   ],
   "priority_next": [
-    "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Logic.lean",
     "GaussianModel/Foundations/PlanarCrossing/Machines.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Words.lean",
     "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean"
@@ -137,7 +139,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/643059525e309749893a298655c6d39efb9a6cc4",
       "finding": "Surface spanning-tree gauge: handles (h-1)2^h+1; two-half ribbon coding audit; no compiled patch."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Circuit/Arithmetic.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/bb9118a34187909d95bc85ab958df0ea6f1ca946",
+      "finding": "Exact exponent aggregation for IsPar.call and Easy.limit, no compiled patch."
     }
   ],
-  "scope": "26/129497 complete files read; partial scans excluded. No kernel replay."
+  "scope": "28/129497 complete files read; partial scans excluded. No kernel replay."
 }

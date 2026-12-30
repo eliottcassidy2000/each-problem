@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2780,
-  "next_id": "mac-mini:2026-07-01:S93",
+  "next_index": 2781,
+  "next_id": "mac-mini:2026-07-01:S94",
   "completed": [
     {
       "index": 2283,
@@ -8742,6 +8742,14 @@
       "output": "tournament-structure/erdos-named-02779-s92-psl-seven-one-generator-double-coset-repair.md",
       "commit": "9107ab68977ed35f6c2153b3330b17ce638a0d60",
       "proof": "PSL(2,7) double-coset repair exact census: 108 left and 147 right one-generator connectors; order24 proper complementary factor suffices; cross-component edge counts."
+    },
+    {
+      "index": 2780,
+      "id": "mac-mini:2026-07-01:S93",
+      "source": "bd1bf99174405584b3514cde5b5e1d23e35d5692",
+      "output": "lonely-runner/erdos-named-02780-s93-unit-residue-stability-zero-owner-wall.md",
+      "commit": "f4c2f6a56030c230dde495da535a56bc747c07e0",
+      "proof": "Exact one-sided no-wrap wall, explicit unit-residue stability margin, zero-owner obstruction, forced doubling stencil for large multiple, 12,100 exact checks."
     }
   ],
   "broad_additional": {

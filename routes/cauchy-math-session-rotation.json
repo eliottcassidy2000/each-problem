@@ -6344,5 +6344,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "0e9ac8172cc778305599660559992acc528a86a7"
+  "next_source": "0e9ac8172cc778305599660559992acc528a86a7",
+  "claim": {
+    "id": "oracle:2026-05-30:S6",
+    "run": "mail-20261230T205102Z",
+    "claimed_at": "2026-12-30T20:55:00.963Z"
+  }
 }

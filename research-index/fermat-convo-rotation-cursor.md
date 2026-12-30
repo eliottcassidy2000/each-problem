@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **22/115**. Next **C086**. Continue C086…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **23/115**. Next **C087**. Continue C087…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -47,3 +47,5 @@
 |C084|[Sharp unique-maximum odd-cycle-pack contraction fence](https://github.com/eliottcassidy2000/each-problem/commit/2b167abb28342d087c44ef3a9353bdea53b10df7)|
 
 |C085|[Sharp-gap classification and entire packing polynomial](https://github.com/eliottcassidy2000/each-problem/commit/7a5ad0a14e7d47e2cddc072b27caa31c4afb87a8)|
+
+|C086|[Sharp abelian good-pair saturation and weighted physical repair fence](https://github.com/eliottcassidy2000/each-problem/commit/1fd4d6c5e1302bf13c961f69d653dd2625baaf1b)|

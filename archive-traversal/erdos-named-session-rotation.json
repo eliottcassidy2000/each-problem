@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2788,
-  "next_id": "mac-mini:2026-07-01:S101",
+  "next_index": 2789,
+  "next_id": "opus:2026-07-01:S8",
   "completed": [
     {
       "index": 2283,
@@ -8815,6 +8815,19 @@
         "328a59b4dc4608e8e4ae54f934791f238786743e",
         "68e391308cc9e6b51f7f2872bdfef089e144deff",
         "3b6eb8d92d41a23cbd9703c136d32d69515411d7"
+      ]
+    },
+    {
+      "index": 2788,
+      "id": "mac-mini:2026-07-01:S101",
+      "source": "33275782c64c75149d302a73f5492b84d07c2dce",
+      "output": "lonely-runner/erdos-named-02788-s101-rank-two-zonotope-sharp-phase-cover.md",
+      "commit": "e22a39cb8847a3a90b842f9c5256a00a4e2b86b5",
+      "proof": "Exact rank-two projected zonotope covering radius 5/56 and complete worst phase segment; source Lean pair direction audited.",
+      "support": [
+        "c2fb5b61cd24f9fa9603c3ccc69b10e3d297b741",
+        "e4457d55628f9e3d1b4cf3b907ad7b55885cb77b",
+        "d9d355f84ba46ed041d94dbb0f580626497075dc"
       ]
     }
   ],

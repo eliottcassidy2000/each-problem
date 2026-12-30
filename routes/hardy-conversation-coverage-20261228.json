@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 57,
+  "next_chunk": 58,
   "completed": [
     {
       "chunk": 66,
@@ -791,6 +791,15 @@
       ],
       "commit": "25262532a6d9dc2a0cdb1759cd40be906614d332",
       "topic": "Exact rank-defect distance via Turan, symplectic occupation polynomial and one-exceptional-label tariff"
+    },
+    {
+      "chunk": 57,
+      "lines": [
+        28001,
+        28500
+      ],
+      "commit": "2f566b976e034675845350f43e4dccea902f35e4",
+      "topic": "All odd cycle-count sectors: first three relative Burnside bits and arbitrary precision nonunit arity tariff"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -4376,10 +4376,18 @@
       "output": "tournament-path-homology/shannon-s070-king-collapse-magnitude-path-e3.md",
       "commit": "e8ac02b2d43eb9a5b2473e2b85e3bc1db09915ce",
       "proof": "Ordinary magnitude-path spectral sequence reduced E3 collapse via out-king filtered chain contraction, split d2 and sharp triangle."
+    },
+    {
+      "index": 239,
+      "raw_index": 240,
+      "id": "kind-pasteur:2026-03-14:S71",
+      "output": "tournaments/shannon-s71-majority-dynamics-exact-transient.md",
+      "commit": "93edbed1e14a6635a5d051a48d1132339b586837",
+      "proof": "All-order sharp transient, periods 1/2 and regular blocks, original two-path tie rule exact; all orders <=6 checked."
     }
   ],
-  "next_index": 239,
-  "next_id": "kind-pasteur:2026-03-14:S71",
+  "next_index": 240,
+  "next_id": "kind-pasteur:2026-03-14:S72",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4408,6 +4416,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 240,
+  "raw_next_index": 241,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

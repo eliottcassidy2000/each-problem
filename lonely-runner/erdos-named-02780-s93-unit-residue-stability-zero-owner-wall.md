@@ -58,3 +58,7 @@ console.log(auditWall());
 ```
 
 This complements [Parmenides' three-prime cyclic mask failure](https://github.com/eliottcassidy2000/each-problem/commit/7b74599b405aefdd8b591c5046e45f5357822d8c) and [Ramanujan's exact conditional CRT fibers](https://github.com/eliottcassidy2000/proven-conjectures/commit/5aca7ca049b29b62048ccb034463cc9b2c0c84b6): local residue feasibility and the actual continuous side of a marked time are separate tests. The next task is to enforce all the owner inequalities jointly across unit fractions (with the speed multiplicities retained) rather than treating them as independent per-row constraints.
+
+## 5. A forced doubling stencil near a large zero owner
+
+If M(S)<=1/q and d>V/2, every missing unit u must have a represented fast residue 2u (mod q), with owner v>=d. This is the previous b_i=2 test with a=u^-1. For odd q, doubling permutes the units, so the missing units form an independent set on each doubling cycle: two consecutive missing units are impossible. If lambda=ord_q(2) and h=phi(q)/lambda, their number is at most h floor(lambda/2), and also at most the number of fast nonzero owners (injectivity of u->2u). For q even, each fast doubled residue has at most two unit preimages, and exactly one if q=2 mod 4: adding q/2 toggles parity in the latter case. Hence the missing-unit count is bounded by twice the fast nonzero owner count (or by that count for q=2 mod 4). This is a physical-height version of a signed doubling-cycle cover and does not assume that the local first wall detects every maximizing time.

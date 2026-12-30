@@ -38,3 +38,36 @@ For Q=C3 the quotient word is deterministic once its first vertex is named. Ther
 where A_r etc are ordered cover counts, zero beyond their fiber sizes. Equal run counts have three possible starts; each one- or two-extra pattern has exactly one. For TT2 each vector is (1,2). The formula is 3+6+12+24=45, with 42 paths missed by the product. For replacing just one vertex of C3 by TT2 the other vectors are (1), giving 3+2=5. These recover the two original failures and explain their distinct ratios.
 
 The source's inference from regularity to vertex-transitivity is not justified; the proof here uses the strong Hamilton cycle theorem and does not assume an automorphism at all.
+
+
+## Independent peer result and a new sharp local-limit prefactor
+
+Cauchy's [contemporaneous S81 transfer](https://github.com/eliottcassidy2000/each-problem/commit/4ce2991bb4e28696340555cc55922a26f2ee9265) independently proves the equality criterion and the same triangle formula, and establishes only the exponential scale for TT_m. Credit that result explicitly. The following strengthens its limit to an exact prefactor:
+
+    H(C3[TT_m]) ~ [3sqrt(3)/(4 pi log(2)(1−log(2)))] · (m!)³ log(2)^(−3m) / m.
+
+The constant is approximately 1.944090325. This is for the transitive-fiber family, not the global Hamilton maximum.
+
+Let R_m be the number of blocks in a uniformly random ordered partition of m named objects. Put P_r=r! S(m,r), F_m(u)=Σ_r P_r u^r, F_m=F_m(1), ρ=ln2. The exponential generating function is
+
+    Σ_{m≥0} F_m(u) z^m/m! = 1/[1−u(e^z−1)].
+
+For u close to 1 it has a unique nearest simple pole z=ρ(u)=ln(1+1/u), with residue −1/(1+u). Other poles are ρ(u)+2πij. Subtract that pole and estimate coefficients by Cauchy on a fixed circle of radius strictly larger than ρ, uniformly for u in a small neighborhood of 1. Therefore
+
+    F_m(u)/m! = 1/[(1+u)ρ(u)^(m+1)] + O(R^(−m)), R>ρ.
+
+In particular F_m~m!/(2ρ^(m+1)). For u=e^t the logarithmic exponent per m of F_m(e^t)/F_m is ψ(t)=ln(ρ/ρ(e^t)). It has μ=ψ'(0)=1/(2ρ) and σ²=ψ''(0)=(1−ρ)/(4ρ²)>0, obtained by differentiating ρ(e^t)=ln(1+e^(−t)).
+
+For completeness the local limit (rather than just CLT) follows by Fourier inversion. For |u|=1, a pole obeys |e^z−1|=1, whence |z|≥ρ by the power series triangle inequality. Equality requires z positive real (the first two nonzero series terms must have identical argument), hence u=1. By compactness for θ bounded away from zero, 1/[1−e^(iθ)(e^z−1)] is analytic and uniformly bounded on a closed disk of some radius >ρ. Its coefficient ratio is exponentially small. Near θ=0 the simple pole estimate above applies, and Re ψ(iθ)≤−cθ² by σ²>0 and Taylor expansion. Rescale θ=t/√m, use the expansion ψ(iθ)=iμθ−σ²θ²/2+O(|θ|³), and dominated convergence in the inversion integral. Since the remaining oscillatory factor has absolute value one, the error is uniform over every integer r. Hence with p_m(r)=P_r/F_m,
+
+    sup_r |σ sqrt(m) p_m(r) − φ((r−μm)/(σ sqrt(m)))|→0,
+
+where φ(x)=exp(−x²/2)/sqrt(2π).
+
+The local limit and CLT now give, for any fixed a,b∈{0,1},
+
+    m Σ_r p_m(r) p_m(r+a) p_m(r+b) → (1/σ²)∫φ³ = 1/(2π sqrt(3) σ²).
+
+To justify the tails: sup p_m=O(m^−1/2) uniformly, so m times the sum outside a window |r−μm|≤L√m is bounded by a constant times its CLT tail probability, which vanishes as L→∞. Inside that window the uniform approximation gives the Riemann sum; the fixed shifts have the same limit. The exact triangle run formula has three equal-start families and three of each neighboring family, hence H/F_m³ ~ 9/(2π sqrt(3)σ²m). Insert the value of F_m and σ² to obtain the claimed prefactor. This supplies the lost polynomial factor of the previous exponential argument.
+
+Numerical arithmetic using P_r/m! recurrence p_(m,r)=r(p_(m−1,r)+p_(m−1,r−1))/m (here p denotes factorial-scaled counts, not probability) gives scaled values m ρ^(3m) H/(m!)³ for m=10,20,50,100,200,500 equal approximately 1.735629,1.833519,1.898198,1.920854,1.932398,1.939396. This is a check, not the asymptotic proof.

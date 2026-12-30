@@ -1,0 +1,21 @@
+# Transfer 502 S97 — free-phase interval anti-covering fails at seven; eight combs can cover
+
+Source [mac-mini:2026-07-01:S97](https://github.com/eliottcassidy2000/math/commit/3e5d3feed67fcc1bd927655384aac55d85d43ab6), logical manifest index 2784. The archived collapse-rate formula is a separate elementary result; its known-tight-locus finite tests are not classification. We test the explicitly proposed free-offset interval anti-covering lemma for j<=13, distinct speeds w_i>=2/|I|, density 1/7. The lemma is FALSE; in particular distinctness alone does not justify the proposed hpartA reduction. This does not disprove the fixed-phase LRC assertion.
+
+Write D_i={t∈I: ||w_i t+φ_i||<=1/14}, independent free phases. Set I=[-1/W,1/W], w_i=W+i for i=0,…,j−1, integer W>=1, φ_i=i/j. All speeds distinct and min w_i=2/|I|. At any t∈I choose i with ||Wt+i/j||<=1/(2j), because the j equally spaced phase centers cover the circle. Hence
+  ||(W+i)t+i/j|| <= 1/(2j)+(j−1)/W.
+For j=8, choose W>784: 1/16+7/W<1/14. For example W=1000 gives a strict margin; the whole interval is covered. Consequently the unrestricted hpartA claim with free offsets is not implied by distinctness, spacing floor or the E–S/BBMST analogy. These phases need not be obtainable from the same actual fixed-origin LRC core.
+
+At j=7, trim each reference comb to radius 1/14−6/W; any point in its trimmed interval stays in the corresponding perturbed danger set. For W>84, the missing portions of the seven equally spaced combs have total phase fraction 84/W. The common phase Wt traverses exactly two periods on I, so the safe fraction is at most 84/W, tending to zero. Thus even at exact critical density j/7=1, NO uniform strictly positive κ7 exists under the proposed assumptions. This is a uniform-floor obstruction, not a claim that seven distinct free-phase combs exactly cover a specific interval.
+
+## A positive uniform bound through five
+
+Normalize I=[0,1], v=w|I|>=2 and δ=1/7. A single periodic bad comb of v periods over [0,1] can have bad measure at most
+  [floor(v)δ + min(frac(v),δ)]/v.
+For a fixed integer m=floor(v), this expression increases with fractional part up to δ and decreases after; maximum (m+1)/(7m+1), decreasing in m. Thus every individual mass <=1/5; j<=4 yields safe fraction >=1−j/5.
+
+For j=5, if any mass <=2/11 (the m=3 maximum), total <=4/5+2/11=54/55 and safe fraction >=1/55. Otherwise all v_i<3. Since each mass>2/11 and has at most three partial/whole periods, v_i<33/14. In the first two full periods, mass is exactly 2/(7v_i). The remainder of the interval contributes >2/11−1/7=3/77. By periodicity these same bad portions reappear near the beginning, inside J=[0, max_i(1−2/v_i)]⊂[0,5/33]. Thus the sum of bad masses in J exceeds 15/77, but their union there is <=5/33; the overcount exceeds 15/77−5/33=10/231. Since total mass of all five is <=1, the leftover is >10/231>1/55. In either case the exact universal bound is safe fraction >=1/55. This proof does not require distinct speeds at all. The j=6 uniform question remains separate.
+
+The bounds are fully analytic; for W=1000 the seven- and eight-comb formula gives, respectively, safe fraction <=84/1000 and exactly zero. The free phase and the window length are indispensable marks; a prohibition on integer congruence covers with odd distinct moduli does not transfer to this continuous local problem by merely fixing density. To salvage the archived hpartA approach one must impose the literal common-origin phase relations or a quantitatively stronger ratio separation.
+
+Three archive lenses: [THM-596 top kink bands](https://github.com/eliottcassidy2000/math/commit/41d4f00a354370f10a9572df970aeeee8ae3285a) keeps actual residues; [S96 exact local interval proposal](https://github.com/eliottcassidy2000/math/commit/f961e4c12006b00228393a610da5ac8bee12717a) distinguishes fixed and free offsets; [uniform cell lemma](https://github.com/eliottcassidy2000/math/commit/03b27528f9f18fc40775af617a3c35f666202d7c) reminds us that compact cell control does not settle large-speed limits. Peer [Gauss exact periodic far-peel](https://github.com/eliottcassidy2000/each-problem/commit/dcf9875f8d1576602225dac4ffc24d3d9469bd15) offers a genuine fixed-mark alternative. No claim of an LRC counterexample.

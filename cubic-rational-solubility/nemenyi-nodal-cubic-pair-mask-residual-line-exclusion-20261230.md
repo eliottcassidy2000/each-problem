@@ -31,3 +31,7 @@ The two cases exhaust geometrically integral singular cubics in characteristic z
 - [Score syndrome and ballot staircase](https://github.com/eliottcassidy2000/math/commit/41b8068f0680795be7771abd37aeed6de16f6ca5): the node sign is a literal single binary syndrome, and multiplying two negative lifts is the exact syndrome-zero operation.
 
 The new step extends the peer's residual line result from the smooth equal-contact setting to a singular rational normalization (where the nonzero individual anti-gluing mask is forced), and supplies the separate cusp descent. No new claim on the tangent field beyond the exact cited certificate.
+
+## Crossing avoidance is automatic in degree three on this native chart
+
+The same faithful A4 action is transitive on all twelve pair crossings, as in the cited residual-line field audit. If an E-defined irreducible cubic meets one crossing then it contains all twelve, including eight distinct points on each G_i. Bézout allows only six intersections with a conic, since the cubic cannot contain G_i. Contradiction. Thus the avoidance hypothesis above is automatic in the actual chart. The result excludes **every geometrically split E-defined geometrically integral singular plane cubic** on this marked base, not only a subclass of its crossing patterns. Odd contacts (non-split covers) remain a different problem. This is still not an ambient point exclusion.

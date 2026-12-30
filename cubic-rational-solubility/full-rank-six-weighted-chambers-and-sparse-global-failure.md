@@ -1,0 +1,11 @@
+# All six weighted full-rank chambers occur locally, but a sparse bank can miss a rational point
+
+Complement to the [rank-two obstruction](https://github.com/eliottcassidy2000/each-problem/commit/adb325bbed35c2392d6555ba6ac3788edb2b565c) and the [exact full-rank determinant weight](https://github.com/eliottcassidy2000/each-problem/commit/2dd3d49efe8852042e00e0cf4e32bd5a8de77a48).
+
+Let p≥5, g=Σ p^i u_i x_i³ and h=Σ p^i v_i x_i³ with i=0,1,2, u_i,v_i units. For each complementary pair j,k assume d_i=(u_jv_k+u_kv_j)/2 is a unit. Put F=J_gh+λ det with ℓ=v_p(λ)<2 and λ=p^ℓ L. Give M_ij weight 3v_p(M_ij)+i+j. Then each of the six independent coordinates occurs as the unique least-weight coordinate of an invertible Q_p point of F.
+
+**Off-diagonal M_jk minimal.** Put M_jk=M_kj=1, M_ii=p^(3−i−ℓ)z and all other entries zero. Divide F by p^(3−i). The result is p^(6−3ℓ)u_iv_i z³−Lz−d_i. It reduces to a simple linear equation with unit root. The weighted gap from the off-diagonal minimum to the diagonal is 6−3ℓ>0.
+
+**Diagonal M_ii minimal.** Put M_ii=1. Choose integers a,b with a+b=2i−ℓ, 3a+2j>2i and 3b+2k>2i. The sum of the two least allowed integer exponents is 2i−1 (check i=0,1,2), so this is possible. Put M_jj=p^a, M_kk=p^b z and set the off-diagonals to zero. Divide F by p^(2i). The two other diagonal cubes vanish modulo p, leaving u_iv_i+Lz, again with a simple unit root. This gives diagonal as well as reciprocal off-diagonal minima, not just nonempty local solubility.
+
+**Global limitation even on a positive input.** For the linked p=5 example u=(1,1,1), v=(1,6,11), λ=−7026, take the three projective sparse lines retaining M_ii and M_jk only. Their chart M_jk=1 has twice-equations 2z³+14052z−2125, 300z³+14052z−300, and 13750z³+14052z−35. These have no roots modulo 7,7,13 respectively (test all residues; leading coefficients are units), so none has a rational root. At the chart point at infinity the nonzero diagonal cube excludes membership. Hence the entire three-line bank has no rational point, even though each line has a full-rank Q_5 point and the fourfold contains I. This does not exclude additional rational points off the bank, nor does it suggest the full-rank local criterion is insufficient at its stated place.

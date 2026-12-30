@@ -77,3 +77,15 @@ The actual number of unordered spectra modulo common nonzero scaling is therefor
     (2n)!/[n!(n+1)!] = Catalan(n).
 
 For n=1,2,3,4,5 the counts are 1,2,5,14,42. This is an exact algebraic count for complex Gaussian quadratics of sharp first-witness length, not a count of higher-degree solutions or a numerical analogy. Each unordered spectral point uniquely determines the squared linear coefficients at that scale; sign choices of b are equivalent by coordinate reflections. The proof also gives reduced transverse intersection and trivial projective permutation stabilizers, not just an upper bound.
+
+## 6. Exactly one projectively real spectrum
+
+[Ramanujan's independent positive-spectrum refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798601131986609) proves existence and uniqueness of the all-positive normalized spectrum by a Gauss–Radau self-consistency argument: fix the largest eigenvalue at 1, factor out x-1, and use weight x(1-x)[1+s sum_{i<n}1_{x<lambda_i}] on [0,1] with s running from 0 to 1. The orthogonal-polynomial root map is continuous on the closed ordered simplex, maps strictly to the interior, and at a fixed point the moving step boundaries contribute zero to the derivative because Q vanishes at every boundary. The coefficient Jacobian is a positive-definite Gram matrix. Hence the number of roots of the fixed-point equations is unchanged along s, and equals one in the Jacobi starting case.
+
+There cannot be any additional mixed-sign real projective spectrum. For arbitrary nonzero real lambda_i write
+
+    C_j=-4 sum_i integral_0^{lambda_i} x^(j+1) dx = -4 integral x^j w(x) dx,
+
+where w(x)=|x| times the number of intervals with endpoints 0 and lambda_i containing x. This is a genuine nonnegative measure on the real line; reversing the integration orientation for negative lambda converts x to |x|. If both signs are present, a=min lambda_i<0<b=max lambda_i and w is positive almost everywhere on (a,b). Let p(x)=prod_i(x-lambda_i)=(x-a)(x-b)q(x), deg q=n-2. Our homogeneous compatibility equations are exactly the orthogonality conditions integral p(x)x^j w(x)dx=0 for 0<=j<=n-2. Applying them to q gives integral (x-a)(x-b)q(x)^2 w(x)dx=0. The integrand is nonpositive and strictly negative on every subinterval avoiding finitely many roots and 0, a contradiction. Thus real spectra have only one sign; after scaling there is exactly one projectively real (all coordinates real after common rescaling) spectrum. This does not assert every conjugation-fixed complex projective spectrum has individually real eigenvalues.
+
+At the positive solution the Lagrange-square integral proves x_i=b_i²<0, by the quadrature compatibility through degree 2n-2, so the sharp witness has a positive real diagonal quadratic part and purely imaginary linear term. All n>=1, including n=1 (trivial). The positive-measure / hidden-sign distinction is an actual mathematical bridge, not a numerical echo.

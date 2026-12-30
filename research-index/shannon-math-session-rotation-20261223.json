@@ -4440,10 +4440,18 @@
       "output": "chan-pak/shannon-s078-self-converse-gs-involution-and-half-path-dp.md",
       "commit": "27ff924a29333cb1df8fb4ca225a066f90be3721",
       "proof": "All-order GS iff self-converse, involution-centralizer formula and O(m²2^m) exact half-path DP; 7802 labeled independent audits."
+    },
+    {
+      "index": 247,
+      "raw_index": 248,
+      "id": "kind-pasteur:2026-03-14:S79",
+      "output": "chan-pak/shannon-s079-entropy-rate-size-bias-and-joint-fiber-obstruction.md",
+      "commit": "2f9f764a1e2699908f4d147c0bc50eab8179c09f",
+      "proof": "All-order zero entropy rate, exact Hamilton size bias, asymptotic total variation, explicit 2^floor(n/5) common joint fiber; complete 33,864 labeled boards n3–6."
     }
   ],
-  "next_index": 247,
-  "next_id": "kind-pasteur:2026-03-14:S79",
+  "next_index": 248,
+  "next_id": "kind-pasteur:2026-03-14:S80",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4472,6 +4480,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 248,
+  "raw_next_index": 249,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

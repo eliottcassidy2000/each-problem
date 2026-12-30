@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2761,
-  "next_id": "mac-mini:2026-07-01:S46",
+  "next_index": 2762,
+  "next_id": "mac-mini:2026-07-01:s76",
   "completed": [
     {
       "index": 2283,
@@ -8550,6 +8550,14 @@
       "output": "lonely-runner-conjecture/erdos-archive-0478-klein-s93-helly-determinant-lattice.md",
       "commit": "a7cd650773b87aa2a2482c9c705c5c4b1f77f7b0",
       "proof": "Helly centers biject to primitive rank-two determinant lattice; exact weighted triple measure and first shortest nonzero norm; one-congruence AP summation; 5700 exact tests."
+    },
+    {
+      "index": 2761,
+      "id": "mac-mini:2026-07-01:S46",
+      "source": "b87769d147743d6c21987bb07a4362da728c13f3",
+      "output": "lonely-runner-conjecture/erdos-archive-0479-mac-mini-s46-cotangent-semiconvergent-density.md",
+      "commit": "2ae9be8b81d0c39655d3beec91052ee00013bb55",
+      "proof": "Exact successful semiconvergent count; density pi/q cot(pi/q) with O_q(sqrt k) count error; q=2 exact divisor identity; 13050 checks; rejects classical best-approximation bridge extrapolation."
     }
   ],
   "broad_additional": {

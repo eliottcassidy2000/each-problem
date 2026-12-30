@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 480,
+  "next_index": 481,
   "completed": [
     {
       "index": 5227,
@@ -4086,6 +4086,13 @@
       "source_commit": "45e81f1ea1cfd74f0bc3c9fa96d0f58baaab09a2",
       "commit": "b5e1fb96c3c2de4e98667484708764728dabd854",
       "path": "tournaments/hardy-math-lap-666-s116n16-frozen-arc-indexed-repair.md"
+    },
+    {
+      "index": 480,
+      "id": "kind-pasteur:2026-03-16:S116n17",
+      "source_commit": "78491270f42b93755e63ad6447989b3f32a3af24",
+      "commit": "f3acf195684ddecfe51d5372cdff18e29d4a3e00",
+      "path": "tournaments/hardy-archive-0667-heptagon-catalan-centroid-paley.md"
     }
   ],
   "initial_manifest": {

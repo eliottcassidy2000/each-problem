@@ -2084,3 +2084,7 @@ Next index5116. Scope: exact q=.55816830885... fixed-reset-pattern natural densi
 - **471/5415 contiguous** · index5116 · Oct29 S95 · [Minimum positive averaging menu for zero-product divisor observability](https://github.com/eliottcassidy2000/each-problem/commit/0d5f0842f9b8ba9b64b89c357fc35421445de0c8).
 
 Next index5117. Scope: exact min max(1,#repeated primes) independent iid law menu for recovering arbitrary normalized gcd masses using all mixed continuation words; positive uniform-plus-bias attaining construction and 92 modular generation checks. No bound on shortest observation bank or factorization algorithm.
+
+
+## Durable cursor continuation, 2026-12-30
+The subsequent contiguous transfers were individually recorded in their checked each-problem result files. Previous verified receipt: 646/5415 through chronological index 5293 (Nov10 S242), [cofactor-21 classification](https://github.com/eliottcassidy2000/each-problem/commit/e652e56e025aae3c9ab09d85735325d83bf6d1de). **647/5415 contiguous**, index5294 Nov10 S243, [compact gap occurrence asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/b9beb95222cdd9cafcb162749f9dc3a4c4bdf5bc). Exact physical mass X log(3/2), X log(5/4) with O(sqrt X) errors; unavoidable linear repetitions, not target coverage. Next index5295 (Nov10 S244), [frozen chronological tail manifest](../research-index/weil-chronological-tail-verified-20261227.tsv), line651. Supplemental 592 and GLn audit passes are separate and do not increment the named-archive cursor. Original anchor unchanged.

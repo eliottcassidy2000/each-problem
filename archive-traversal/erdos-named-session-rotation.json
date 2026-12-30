@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2771,
-  "next_id": "mac-mini:2026-07-01:S85",
+  "next_index": 2772,
+  "next_id": "mac-mini:2026-07-01:S86",
   "completed": [
     {
       "index": 2283,
@@ -8670,6 +8670,14 @@
       "output": "tournament-structure/erdos-named-02770-s84-odd-antipodal-twin-involution-even-counterexample.md",
       "commit": "b01719966f5399e9afcf2d7ff4d0834e998bda88",
       "proof": "Explicit fixed-point-free antipodal involution preserving grid-symmetric count at every odd order; order eight histogram refutes even extension"
+    },
+    {
+      "index": 2771,
+      "id": "mac-mini:2026-07-01:S85",
+      "source": "dea5e1b6abc48d7c8eb9d94b96a52b78462d4cee",
+      "output": "tournament-structure/erdos-named-02771-s85-axis-cover-fold-separation-order-seven.md",
+      "commit": "9d05fc61fc8e2fb40a414369069999ea510d327e",
+      "proof": "Five-board lower and 88-class upper certificates establish exact axis-aligned SC dimension 11 at order 7, refuting fold upper bound 9."
     }
   ],
   "broad_additional": {

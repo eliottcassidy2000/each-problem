@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2803,
-  "next_id": "opus:2026-07-01:S22",
+  "next_index": 2804,
+  "next_id": "opus:2026-07-01:S22b",
   "completed": [
     {
       "index": 2283,
@@ -9007,6 +9007,19 @@
         "fa255ff9fc56c326288136c1a04c44bbdc340709",
         "694c93693e62b9fc2b2fb010b818144d0fe58d89",
         "800aff7c1ba909687fb7e56230d2d97531b7ca78"
+      ]
+    },
+    {
+      "index": 2803,
+      "id": "opus:2026-07-01:S22",
+      "source": "619d7526ec4122c565210fccc8ea0752af47d22f",
+      "output": "tournaments/erdos-named-02803-s22-single-flip-cayley-cyclotomic-classification.md",
+      "commit": "5d450915a2e98265c26b7c84c4d0be876f1e627e",
+      "proof": "Exact single-backward-edge Cayley spectrum and finite-order classification, n8 cyclotomic order30 witness and exponential Hamilton ambiguity",
+      "support": [
+        "1e23fbf9e44c1fdd52dcb397265eff9f322d8743",
+        "0643a1ff8dbc62a31834b694db318db9aaa12e4a",
+        "d75decc61a780dc5e26000d6da953051ee5c23ab"
       ]
     }
   ],

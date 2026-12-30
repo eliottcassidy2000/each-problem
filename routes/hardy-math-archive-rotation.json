@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 453,
+  "next_index": 454,
   "completed": [
     {
       "index": 5227,
@@ -3900,6 +3900,13 @@
       "source_commit": "b90021ba71a19266bf0c254b7121a10c96edb4ed",
       "commit": "4c30601724ed6f4b5433fce035611c5a478052fb",
       "path": "research/number-theory/hardy-transfer639-s116m4-phi6-critical-discriminant-prime-birth.md"
+    },
+    {
+      "index": 453,
+      "id": "kind-pasteur:2026-03-16:S116m5",
+      "source_commit": "b11187009830c34ead92c56bd5955f241d42c5ab",
+      "commit": "b7fb1eb849412400c66c9bc4387e4ba5757cb25b",
+      "path": "research/number-theory/hardy-transfer640-s116m5-kaprekar-quadratic-prime-seam.md"
     }
   ],
   "initial_manifest": {

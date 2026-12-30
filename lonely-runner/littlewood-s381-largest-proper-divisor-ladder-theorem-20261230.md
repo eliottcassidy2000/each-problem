@@ -29,3 +29,37 @@ For d>=3 the entire lift x in [0,1] maps to the interval [1/d,2/d], wholly conta
 Taking the minimum over omitted q leaves a positive constant W_min(n) independent of divisor d, so the objective is exactly W_min(n)/d. The largest proper divisor uniquely minimizes it among scales. The finite empirical ordering was thus forced by the outer anchor geometry, not by an arithmetic correlation. Indeed d need not divide n for the scale identity, only 2<=d<n. The proper-divisor restriction is a search constraint; [S380's scaled ladder aliasing](https://github.com/eliottcassidy2000/each-problem/commit/356f800b5bb079eb8eebced933083107e55db3e1) explains what happens when arbitrarily larger scales are allowed.
 
 In particular every such divisor ladder has max gap at least 2/[n³(n-1)], using d<=n/2. This is a proved but deliberately coarse bound and not an unrestricted Lonely Runner result. The optimal omitted q and the exact shape of W_min(n) remain separate questions.
+
+## Independent interval-union replay
+
+557 exact scale identities checked for all proper nonunit divisors and all omissions at composite n=6,...,24. The optimum q need not remain on the 14 pattern: q=20 at n=22, q=10 at n=24. Replay:
+
+```javascript
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+function cmp(a,b){return a[0]*b[1]-b[0]*a[1]}
+function diff(a,b){let x=a[0]*b[1]-b[0]*a[1],y=a[1]*b[1],g=gcd(x,y);return [x/g,y/g]}
+function maxGap(V,n){
+  let T=[];for(let v of V)for(let j=0;j<=v;j++)
+    T.push([[Math.max(0,n*j-1),n*v],[Math.min(n*v,n*j+1),n*v]]);
+  T.sort((a,b)=>cmp(a[0],b[0])||cmp(a[1],b[1]));
+  let end=[0,1],best=[0,1];
+  for(let [a,b] of T){
+    if(cmp(a,end)>0){let d=diff(a,end);if(cmp(d,best)>0)best=d}
+    if(cmp(b,end)>0)end=b
+  }return best
+}
+let count=0,mins=[];
+for(let n=6;n<=24;n++){
+  let ds=[];for(let d=2;d<n;d++)if(n%d===0)ds.push(d);
+  if(!ds.length)continue;let best=[1,1],qs=[];
+  for(let q=1;q<n;q++){
+    let A=Array.from({length:n-1},(_,i)=>i+1).filter(j=>j!==q),w=maxGap(A,n);
+    if(w[0]<=0)throw Error("zero");
+    for(let d of ds){let g=maxGap([1,...A.map(v=>d*v)],n);
+      if(g[0]*w[1]*d!==w[0]*g[1])throw Error(n+"/"+q+"/"+d);count++}
+    let z=cmp(w,best);if(z<0){best=w;qs=[q]}else if(z===0)qs.push(q)
+  }mins.push({n,d:ds.at(-1),qs,w:best})
+}
+console.log({count,mins})
+```
+All integer products within exact Number range. This independent union algorithm does not use the center-gap formula.

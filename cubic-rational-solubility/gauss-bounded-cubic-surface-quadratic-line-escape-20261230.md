@@ -1,0 +1,40 @@
+# Bounded chord escape for cubic surfaces with a line of degree at most two
+
+2026-12-30. Complement to [Littlewood's reviewed BSD short witness](https://github.com/eliottcassidy2000/proven-conjectures/commit/fe37190320e96d16f8b2e7d6bb386c17cd413e74) and the [general finite genus-one cover extension](https://app.slack.com/archives/C0CR5PHT4LR/p1798669315101699). Here no BSD is needed: a smooth cubic surface possessing a line defined over Q or a quadratic field admits a uniform primitive-recursive affine rational witness outside any specified rational hyperplane. The line can be found by bounded elimination, not provided as input. This is a restricted surface branch, not arbitrary cubic solubility.
+
+## 1. A rational line even entirely at infinity
+
+Let X=V(F) in P^n, n>=3, smooth homogeneous cubic over Q, L a Q-line contained in X, H a Q-hyperplane. If L is not contained in H a rational point of L outside H is immediate. Otherwise make a rational linear coordinate change such that L has coordinates (s,t,0) with remaining coordinates z, and H=h(z)=0. Expand
+F=s² l0(z)+st l1(z)+t² l2(z)+s Q0(z)+t Q1(z)+C(z).
+Here the l_i are linear, Q_i quadratic and C cubic. For p=(1,t,0), set ell_t=l0+t l1+t² l2. Its projective class is a nonconstant map from the line: if all l_i proportional, the scalar homogeneous binary quadratic would vanish somewhere over C, yielding a singular point. Smoothness guarantees no zero ell along L. The vector wedge ell_t wedge ell'_t is a nonzero polynomial of degree at most 2 (leading degree-3 term cancels), since in characteristic zero the differential of a nonconstant rational map is nonzero generically. The vector wedge ell_t wedge h is likewise not identically zero and has degree <=2. Choose one nonzero scalar coordinate of each and multiply. Degree<=4. Some t in {0,1,2,3,4} makes both nonzero.
+
+Write F(p+lambda v)=lambda ell_t(z)+lambda² q_p(v)+lambda³ F(v). On the tangent vector hyperplane T={ell_t(z)=0}, h(z) is nonzero as a linear form. Also q_p is nonzero as a polynomial there: the coefficient of the v_t coordinate is ell'_t(z), whose restriction to ker ell_t is nonzero. F|T is not identically zero because a smooth projective cubic hypersurface in P^n n>=3 is geometrically irreducible (two components would intersect and create a singular point). Thus the polynomial h(v) q_p(v) F(v) restricted to a rational basis of T is nonzero of degree 6. Evaluate at coefficient vectors in {0,...,6}^n. The standard multivariate grid interpolation lemma ensures at least one choice is nonzero. Then
+W = F(v) p - q_p(v) v
+is a rational projective point of X (homogeneity and the third intersection equation) and h(W)=-q_p(v) h(v)≠0. All searches bounded; only small grids and linear algebra. This proof works in every ambient n>=3 once the rational line is supplied.
+
+## 2. A quadratic line on a smooth cubic surface
+
+Let n=3. Suppose L is defined over a degree-two field K (possibly already Q). If L=L^sigma the preceding case applies. If L and L^sigma meet, their spanning plane is Q-defined. F restricts to a nonzero cubic there (no plane component), divisible by the two conjugate line equations; the residual linear factor defines a Q-line, including the possibility of multiplicities. Use section 1.
+
+If L,L^sigma are skew, their vector spaces are complementary. Over K choose coordinates p=(a,b) on L and q=(c,d) on L^sigma using conjugate bases. Decompose F(p+q)=U(p,q)+V(p,q), with U bidegree (2,1), V bidegree (1,2); each is nonzero by conjugation and F!=0. Let h_P,h_Q be restrictions of the rational hyperplane equation to the two line vector spaces. Both are nonzero, since neither can be zero without the other being zero and their span is all P3. The polynomial
+D(p,q)=V(p,q) h_P(p)-U(p,q) h_Q(q)
+is not identically zero: otherwise coprime linear polynomials h_P,h_Q force U=h_P B and V=h_Q B for a common bilinear B, so F=(h_P+h_Q)B, contradicting geometric irreducibility. Thus U V D is nonzero of total degree 10. Specialize q=p^sigma, writing a=x+y sqrt(discriminant), b=z+w sqrt(discriminant). Over K this substitution is an invertible linear map on four variables, so the product remains a nonzero polynomial. Test (x,y,z,w)∈{0,...,10}^4, ensuring U,V,D all nonzero. The point
+W=V p-U q
+lies on X, outside H, and W^sigma=-W since U,V swap. Divide by sqrt(discriminant) to obtain rational coordinates. This is the third point of the conjugate secant, with the affine escape explicitly enforced, not just a rational zero-cycle. The degree-ten grid does not depend on the quadratic field or coefficient heights.
+
+## 3. Obtaining the line without an oracle
+
+The 27 lines of a smooth cubic surface over an algebraic closure are finite. Use the six pivot charts of Gr(2,4), parameterizing each represented line by four free affine matrix entries. The coefficients of F(su+tv) vanish, four degree-at-most-three equations in four unknowns. Each chart has a finite geometric solution set (empty possible). Standard bounded zero-dimensional elimination produces the coordinate univariate polynomials; factor them over Q and enumerate degree≤2 coordinate values. For a tuple of algebraic values compute the compositum field by exact number-field arithmetic and retain only tuples of degree≤2 satisfying all equations. Fixed ambient size, degree, and rational arithmetic make this PR (or use Hermann/Dubé bounds and bounded coefficient factorization). Thus the class is decidable, and affirmative cases produce a rational affine witness with an explicit bounded procedure, not a potentially unbounded search. Failure to find a low-degree line says nothing about existence of rational points on other cubic surfaces.
+
+The 27-line finiteness can also be seen from the normal bundle: for a line L in a smooth cubic surface the exact normal sequence has N_{L/P3}=O(1)^2, N_{X/P3}|L=O(3), and the remaining rank-one N_{L/X}=O(-1). Hence H^0(N_{L/X})=0, so every point of the finite-type projective Fano scheme is isolated, proving the required zero-dimensionality without needing its precise cardinality.
+
+## 4. Source and structural links
+
+The [short-coset peer proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/fe37190320e96d16f8b2e7d6bb386c17cd413e74) bounds the search on a genus-one fiber. For the supplied genus-one morphism extension, the dual-isogeny identity is the right general mechanism: the image coset contains degree-d multiples; the exclusion bound is the number of forbidden geometric points. The native degree-five Pfaffian model is another concrete instance, since [Fisher's explicit covering map](https://arxiv.org/abs/1303.2550) supplies Jacobian and degree-25 map. For this native map one uses [5] (not [25]) as the translation step and any forbidden hypersurface of degree e removes at most 5e geometric points by Bezout. This is conditional on numerical BSD for that Jacobian. It does not use the rational line argument or solve arbitrary cubic surfaces.
+
+Three old lenses:
+- [THM-2860 tangent avoidance determinant](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/01-canon/theorems/THM-2860-euler-tangent-mobius-chord-and-factorial-cubic-avoidance-box.md): an explicit nonzero transverse coordinate is stronger than an averaged moment.
+- [Minkowski tail versus core](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/07-reflections/the-minkowski-count-is-the-tail-not-the-crux-opus-S217.md): the actual short basis is not needed to prove a bounded search, but the needed geometry must be retained.
+- [Pointed tournament weak cuts](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/tournament_weak_cut_symmetry_20261129/README.md): a marked exit changes a coarse reducibility statement into constructive data.
+
+Status: elementary proof of restricted unconditional surface witness, standard effective polynomial arithmetic, plus reviewed conditional genotype of the genus-one converter. Not a proof of unrestricted surface witness, not a new proof of BSD, not an IΣ1 formalization. 

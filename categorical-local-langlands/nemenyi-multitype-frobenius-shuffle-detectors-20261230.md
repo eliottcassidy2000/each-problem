@@ -1,0 +1,24 @@
+# A multitype square-zero detector for Frobenius cup classes
+
+Dec 30 2026. Source: https://github.com/TPColor/categorical-local-langlands-conjecture/blob/a101ce83fad1e895832c267b08b0d7f8a6397c01/PGL2_counterexample/PGL2AtTwo.lean . The source verifies algebraic computations and takes final categorical Ext bounds as hypotheses. This note extends the rational-cochain algebra only, not a claim about the categorical local Langlands conjecture.
+
+Let K have characteristic two, G=(SL2)^r and V_i the Frobenius twist of the natural plane of factor i. Let A=Sym(direct sum V_i) with coordinates X_i,Y_i. The cocycle z_i from the source is pulled back along factor i, z_i(g)=a_i b_i X_i+c_i d_i Y_i. The classes generate a polynomial subalgebra K[z_1,...,z_r] of H*(G,A) (graded cup product). In fact their ordered cup monomials are linearly independent in each cohomological degree.
+
+## The marked shuffle detector
+Let m=(m_1,...,m_r), n=sum m_i. Work in the test algebra R=K[u_{i,j}:1<=i<=r,1<=j<=m_i]/(u_{i,j}^2). For each shuffle of the r lists (i,1),...,(i,m_i), preserving **within-type order**, evaluate an arbitrary rational n-cochain on the corresponding sequence of upper unipotents U_i(u_{i,j}) in factor i, identities elsewhere. Take the coefficient of the squarefree product of all n variables, then sum in K over the shuffles. This is an A-valued functional D_m (polynomial coefficient in the formal X,Y variables). It annihilates all boundaries.
+
+Indeed the action on A of every displayed unipotent is trivial because its Frobenius entries square to zero. The first/last faces forget one square-zero variable and vanish in the top coefficient by naturality. Every internal face merges adjacent variables. If they are of the same type, the universal preimage has only a single variable for that merged coordinate, which is square zero. Substitution u+v cannot contribute uv, even though the coefficient ring may contain arbitrary other coordinates; this uses (u+v)^2=0. If they are of different types, the other shuffle interchanging those adjacent entries is allowed, and the merged group element is identical because the factors commute. That face appears twice, cancelling in characteristic two. These arguments work for arbitrary natural cochains, not just polynomial expressions chosen beforehand: evaluate on the universal product of square-zero parameter rings, then use its natural algebra map into R as in the source's top_aeval proof.
+
+On the ordered cup word z_1^a1 ... z_r^ar, with sum a_i=n, each entry is either u_{i,j}X_i if its type agrees, or zero. Exactly one shuffle matches when a=m, and none when a!=m. Thus D_m evaluates to product X_i^m_i in the first case and 0 otherwise. The source proves the individual classes are cocycles, and the cup product of cocycles is a cocycle. This proves injectivity. The point is NOT that all n! permutations work: they would multiply the detector by product m_i!, killing repeated types in characteristic two. It is the *parabolic* shuffle bank that works.
+
+## Exact finite shuffle replay
+The following independently checks cancellation of distinct-type merged faces for all weak compositions of n<=8 into r<=4 slots (710 compositions, 481094 faces). The same-type cancellation is the ring identity already proved.
+```js
+function comps(n,r){if(r===1)return [[n]];let out=[];for(let i=0;i<=n;i++)for(let b of comps(n-i,r-1))out.push([i,...b]);return out}
+function shuffles(m){let out=[],a=[],left=m.slice();function rec(){if(a.length===m.reduce((s,x)=>s+x,0)){out.push(a.slice());return;}for(let i=0;i<m.length;i++)if(left[i]){let j=m[i]-left[i];left[i]--;a.push(i+":"+j);rec();a.pop();left[i]++}}rec();return out}
+let cases=0,faces=0;
+for(let r=1;r<=4;r++)for(let n=1;n<=8;n++)for(let m of comps(n,r)){let M=new Map;for(let w of shuffles(m))for(let j=0;j<n-1;j++){if(w[j][0]===w[j+1][0])continue;let k=[...w.slice(0,j),[w[j],w[j+1]].sort().join("+"),...w.slice(j+2)].join("|");M.set(k,(M.get(k)||0)^1);faces++}if([...M.values()].some(x=>x))throw Error("uncanceled");cases++}
+if(cases!==710||faces!==481094)throw Error("count")
+```
+
+Relation to the marked overlap tradition: the [Rule90 K4 overlap Gram](https://github.com/eliottcassidy2000/math/blob/34fd58028e7c907ebe1fc9dd787577b288a86572/research/rule90-k4-sierpinski-overlap-gram-sharp-energy.md) distinguishes XOR from joint marks; the [base11 fifth-power Tate clock](https://github.com/eliottcassidy2000/math/blob/34fd58028e7c907ebe1fc9dd787577b288a86572/05-knowledge/results/base11_fifth_power_tate_golden_105_20261208.md) separates a Frobenius phase from hidden translation; the [root-local transport](https://github.com/eliottcassidy2000/each-problem/commit/0994a7e2139587e28e7ca69fb02c6e2ab324a6bb) splits forbidden path faces before accounting for endpoint movement. Here the missing data are type and within-type order. No extension of these classes from the product subgroup to a larger simple group is asserted.

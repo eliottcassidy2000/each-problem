@@ -4288,10 +4288,18 @@
       "output": "tournament-path-homology/shannon-s071-paley-seven-integral-rotation-module.md",
       "commit": "eeff97dadd45ca77700d6666cfe4dd42b02d67a6",
       "proof": "Paley7 distinct-vertex integral H4 Z[zeta7], unit pivot replay all degrees and modular Jordan law."
+    },
+    {
+      "index": 228,
+      "raw_index": 229,
+      "id": "opus:2026-03-13:S71b",
+      "output": "tournament-path-homology/shannon-s071b-circulant-first-homology-additive-cover.md",
+      "commit": "49dcf0d98313429b98152fabbfe8a352b3936705",
+      "proof": "Integral H1 kernel of additive covering presentation, exact carousel quotient family, full odd-order<=23 census."
     }
   ],
-  "next_index": 228,
-  "next_id": "opus:2026-03-13:S71b",
+  "next_index": 229,
+  "next_id": "opus:2026-03-13:S71c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4320,6 +4328,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 229,
+  "raw_next_index": 230,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

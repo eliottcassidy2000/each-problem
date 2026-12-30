@@ -7912,9 +7912,25 @@
     {
       "i": 109,
       "commit": "ee54b9e4d8875fdfd59bf30d378d5b9459528937"
+    },
+    {
+      "i": 110,
+      "commit": "9dbee5e95ed01ad7a494603a391f4878d3ee68bb"
+    },
+    {
+      "i": 111,
+      "commit": "9dbee5e95ed01ad7a494603a391f4878d3ee68bb"
+    },
+    {
+      "i": 112,
+      "commit": "9dbee5e95ed01ad7a494603a391f4878d3ee68bb"
+    },
+    {
+      "i": 113,
+      "commit": "9dbee5e95ed01ad7a494603a391f4878d3ee68bb"
     }
   ],
-  "nextSection": 110,
+  "nextSection": 114,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -8054,7 +8070,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rewriting/Pushforward.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/WindowAssignment.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/Control.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/Control.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/ControlSizes.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",
@@ -8065,6 +8082,6 @@
     "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters",
     "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean actual Linked definition"
   ],
-  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/ControlSizes.lean",
+  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/FunctionsOnGoodInputs.lean",
   "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."
 }

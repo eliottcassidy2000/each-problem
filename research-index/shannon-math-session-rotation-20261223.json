@@ -4176,10 +4176,18 @@
       "output": "a000568/shannon-s067d-morgan-voyce-prime-owner-law.md",
       "commit": "1b2e9f0fa08324db6dc621e4465c1e701a57b474",
       "proof": "Exact prime ownership and ramified valuation for integer Morgan-Voyce norm products, correct quadratic field; 443592 checks."
+    },
+    {
+      "index": 214,
+      "raw_index": 215,
+      "id": "opus:2026-03-12:S67e",
+      "output": "a000568/shannon-s067e-regular-fibonacci-amplification-normalization.md",
+      "commit": "f7320d1ffec62c39e3ab1a21a9796f4b4cb7cb6c",
+      "proof": "Uniform superexponential amplification lower bound in every regular tournament; exact multiplier orbit at all odd orders; normalized asymptotic Paley/Interval ratio from Divoux–Wang."
     }
   ],
-  "next_index": 214,
-  "next_id": "opus:2026-03-12:S67e",
+  "next_index": 215,
+  "next_id": "opus:2026-03-12:S68",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4208,6 +4216,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 215,
+  "raw_next_index": 216,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

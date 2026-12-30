@@ -24,7 +24,6 @@ A direct integer replay across all 33,866 labeled tournaments of orders 2 throug
 
 At order 6 take the adjacency rows
 
-011 indexed below as actual full rows:
 (0,0,0,1,1,1),
 (1,0,0,0,0,0),
 (1,1,0,0,0,0),

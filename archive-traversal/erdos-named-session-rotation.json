@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2774,
-  "next_id": "mac-mini:2026-07-01:S88",
+  "next_index": 2775,
+  "next_id": "mac-mini:2026-07-01:S89",
   "completed": [
     {
       "index": 2283,
@@ -8694,6 +8694,14 @@
       "output": "lonely-runner/erdos-named-02773-s87-exact-covering-histogram-gram-spectral-separator.md",
       "commit": "621d600f5fd557ae087a8a4480371b096092bdc9",
       "proof": "Exact four-speed covering-divisor profile, clearance and danger-count histogram twins with Gram square-trace gap 2/225; infinite primitive lift at fixed threshold."
+    },
+    {
+      "index": 2774,
+      "id": "mac-mini:2026-07-01:S88",
+      "source": "30f63f2f5e5eb4075fba3512d163d72ea22e8c24",
+      "output": "lonely-runner/erdos-named-02774-s88-even-odd-danger-fold-gram-separation.md",
+      "commit": "3cfbcc54065efab6dba5967e154c9b8a0f2fd7d7",
+      "proof": "Exact even/odd signed danger Bernoulli profiles, sharp independence gap, equal even Gram and hazard histogram yet distinct odd Gram at r=1/4."
     }
   ],
   "broad_additional": {

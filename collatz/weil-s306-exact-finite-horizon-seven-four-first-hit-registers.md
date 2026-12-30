@@ -67,3 +67,7 @@ for N in range(1,81):
         assert len(set(nxt.values()))==2+max(0,(3*h-j%4+3)//4)
 ```
 The next challenge is to exploit the exact minimum-width live layer to build a *weighted* physical-register compression; scalar first-hit equivalence is not the needed physical equivalence. Neither Collatz nor Chan–Pak is settled.
+
+## 4. Dual forward-positive register (first return)
+
+The complementary first-return convention used in the fifth-moment inverse-return work is D_j>0 at every interior time and crossing at D_j<=0 (start D_0=0, first step required positive for a later return). The viable debt values at time j>=1 are precisely 3j-4l>0, l>=0: put valuations 1 on all but the last letter and place the desired excess l in the last valuation. Each earlier prefix is positive. If j<N, two distinct viable debts D_low<D_high are separated in *one* next step by k=ceil((D_low+7)/4). The low state returns, the high one remains positive because their difference is at least 4. Thus all viable values are distinct; the returned state is separate. The exact width is floor((3j-1)/4)+2 for 1<=j<N, and 2 at the final layer (if only the Boolean output is kept). The forward monitor and its opposite-direction monitor put their linear memory at opposite ends of the horizon. The [physical fifth-moment pressure construction's predecessor](https://github.com/eliottcassidy2000/each-problem/commit/e6a1562de132ed46cce0aafd21847995b1064d6f) requires additional ternary legality marks: these minimal widths for symbolic debt do not settle that stronger problem.

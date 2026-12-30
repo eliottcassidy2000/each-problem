@@ -16,7 +16,7 @@ The upper bound is also checked directly from Kaczynski's proof: minimal first-c
 
 ## New theorem: a tight named-clock cluster
 
-Let I_t be the diffusive clock bank from either proof, E_k={a legal word from the selected bank at clock k}, and Z=Σ_{k∈I_t}1_{E_k}. Put D=0 if Z≤1, otherwise D=max{k:E_k}−min{k:E_k}. There are constants c,C,η∈(0,1) (with C not necessarily <1) independent of t sufficiently large such that:
+Let I_t be the diffusive clock bank from either proof, E_k={a legal word from the selected bank at clock k}, and Z=Σ_{k∈I_t}1_{E_k}. Put D=0 if Z≤1, otherwise D=max{k:E_k}−min{k:E_k}. There are constants c,C>0 and 0<η<1 independent of t sufficiently large such that:
 
     π(Z>0) >= c/t²,
     π(D>=d) <= C η^d/t²,  d>=1,
@@ -27,7 +27,7 @@ For the third inequality use a possibly enlarged uniform C. The proof is purely 
 
     Σ_{d>=r−1} binom(d−1,r−2)η^d = (η/(1−η))^(r−1).
 
-This proves the factorial-moment bound. Dividing by π(Z>0) gives a uniform exponential tail for conditional clock span, and summing factorial moments at any sufficiently small s>0 yields sup_t E[(1+s)^Z | Z>0]<∞. The same span and positive-Z probabilities are O(η^d) conditional on G>t, since the proved global tail lower bound dominates the denominator. This last statement does not say the bank contains every winning word. The bank must be of diffusive width globally, but *on a successful ternary root the marked successful clocks cluster within O(1) in probability*, with explicit uniform exponential decay. In particular observation of a successful clock does not certify success at all nearby clocks or at any distant clock.
+This proves the factorial-moment bound. Dividing by π(Z>0) gives a uniform exponential tail for conditional clock span, and summing factorial moments at any sufficiently small s>0 yields sup_t E[(1+s)^Z | Z>0]<∞. The span bound also holds conditional on G>t: π(D≥d | G>t)≤Cη^d, since the proved global tail lower bound dominates the denominator. The selected bank retains a fixed positive share of {G>t}, by its own lower bound and the global upper bound. This last statement does not say the bank contains every winning word. The bank must be of diffusive width globally, but *on a successful ternary root the marked successful clocks cluster within O(1) in probability*, with explicit uniform exponential decay. In particular observation of a successful clock does not certify success at all nearby clocks or at any distant clock.
 
 This suggests a possible extremal-index or renewal-limit approach: normalize by t², locate the first marked successful clock, then retain a finite window around it; omitted distant successful marks have uniformly small total mass. The remaining hard step for a tail constant is the local root-cylinder overlap law, and controlling winning words outside the selected bank. Existing ancestry/height results still do not establish a natural-density or all-positive-integer transfer.
 

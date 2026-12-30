@@ -4144,10 +4144,18 @@
       "output": "research/shannon-s66-interval-paley-wasserstein-critical-window-20261230.md",
       "commit": "1065a2870c7e535028615f2905ff6843a96edbfc",
       "proof": "Exact corrected magnitude moments; W1 constant and W2 identity; moving exponent 2+theta/log n yields sqrt(1+exp theta). Distinct spectral scope, no Hamilton claim."
+    },
+    {
+      "index": 210,
+      "raw_index": 211,
+      "id": "opus:2026-03-12:S67",
+      "output": "a000568/shannon-s067-circulant-quartic-walsh-exact-dominance.md",
+      "commit": "971c525ec4aad2970a1ec270a9c0f17200ae24fa",
+      "proof": "Exact fourth imaginary spectral moment Walsh degree 4/2 ratio 3(p-5)(p-7)/8; 15 prime sign censuses, 5 numeric Walsh replays; not Hamilton dominance."
     }
   ],
-  "next_index": 210,
-  "next_id": "opus:2026-03-12:S67",
+  "next_index": 211,
+  "next_id": "opus:2026-03-12:S67b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4176,6 +4184,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 211,
+  "raw_next_index": 212,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

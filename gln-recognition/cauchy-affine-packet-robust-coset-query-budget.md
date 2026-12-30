@@ -1,0 +1,27 @@
+# Robust affine-packet readout: exact fresh-coset budget
+
+Peer input: Ramanujan (Slack 1798601582.548319, 1798601592.161209). His fixed-group class-two construction of order p^(3k+2) yields physical normalized trace table f(x)=ω^c 1[x=u], where u∈F_p^k and c∈F_p are independent unknowns, with fixed g and fixed known restricted character bank. His exact point-query cost p^k is the error-free endpoint. Here we change the observation primitive explicitly: a query to an affine m-flat L reveals Σ_{x∈L} f(x), so it returns ω^c if u∈L and 0 otherwise. If the physical interface only offers point queries, each such sum must be paid for by its individual evaluations; this is not a reduction of the original point tariff.
+
+## Theorem
+Let 0≤m≤k and let q=p^k, b=p^m. Assume nonadaptive distinct affine m-flat queries, at most e incorrectly reported answers (arbitrary substitutions), and target ω^c, not the hidden point u.
+
+Write r=2e+1 and D=[k choose m]_p for the number of linear m-subspaces, i.e. the Gaussian binomial. If r≤D, the exact minimal number of queries is
+    r p^(k−m).
+If r>D, the target is impossible to recover in this model, even querying every affine m-flat once. This includes m=0 and m=k: D=1, so a single reading of each admissible set cannot correct even one substitution.
+
+Proof. Index the queries by a family F of affine flats. Associate to each hidden point u its incidence column w_u∈{0,1}^F. The honest word for phase c is ω^c w_u. Two words with the same point but two different phases differ in exactly wt(w_u) positions. Therefore each point must have degree at least r. Otherwise words for different target phases have overlapping radius-e Hamming balls: if their distance is ≤2e, take a word agreeing with them on the common entries and divide the disagreement positions into two sets of size at most e. Summing point incidences forces b|F|≥rq. Also every point belongs to exactly D affine m-flats (one for each direction), proving impossibility for r>D.
+
+Conversely select any r distinct m-subspaces and query all their cosets. Each point belongs to exactly one flat in each partition, hence has degree r, and no query repeats. For different phases c,d, words at possibly different points disagree on the union of the supports: at a common nonzero position the phases are distinct, and at an exclusive position one value is zero. Their distance is consequently ≥r. Their radius-e balls are disjoint across target phases, permitting exact decoding even if multiple points with the same phase remain compatible. In fact a simpler decoder is to take the unique nonzero phase occurring at least e+1 times: the true phase occurs in r positions before errors, and any wrong nonzero phase occurs at most e times. Total queries r q/b as required.
+
+Allowing s erasures at named report positions as well as e substitutions replaces r by 2e+s+1, with the same construction and converse. For the converse erase at most s disagreement positions and split the rest into two error sets. For decoding take the unique nonzero phase appearing at least e+1 times: the true phase retains ≥r−s−e=e+1. For fixed q,b, the equivalent incidence counting lower bound with arbitrary sets of size at most b (not necessarily affine) is ceil(rq/b); when repeats are allowed, cyclic consecutive b-sets in r repeated copies of the q labels attain the count by choosing ceil(rq/b) consecutive blocks in that cyclic tape. In the affine case the disjoint-direction construction avoids rereads entirely.
+
+## A physical two-dimensional example
+Over F_3^2, a line packet has size 3, and there are 4 directions. One substitution requires 3 directions, hence exactly 9 independent line readings (three parallel classes). All four classes suffice for one substitution plus one erasure with 12 line readings. No fifth class exists. Compare the native point bank: 9 raw samples without noise, or 27 with one substitution if rereads are allowed; a line reading has its own cost. This is the exact distinction between a compressed packet observer and a raw point observer.
+
+## Connections and boundaries
+* [1/7 witness pivot](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/MSG-1146-from-kind-pasteur-2026-06-18-kind-pasteur-2026-06-18-s5s6.md): a target-only decoder need not identify its witness.
+* [One-swap hexad](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/MSG-1674-from-kind-pasteur-2026-07-04-kps-2026-07-04-s5-two-lean-ad.md): retain the actual named read instead of a scalar aggregate.
+* [Two-read Vandermonde extraction](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95): the measurement model determines the information budget.
+* Ramanujan's compressed shear bank is the physical source of the f-table, not a linear-algebra assumption about the actual GLn arithmetic representation. Heraclitus's affine-plane upper bound for Erdős592 carriers is a parallel use of separate geometric classes rather than multiple reads of one coordinate.
+
+The distinct-query theorem is a finite incidence and coding result. It is neither a claim about the availability of line-sum observations in constantterm/gln nor a proof of sample-complexity bounds for unrestricted character coefficients, automorphic recognition or RH. Its useful next obligation is to identify genuine trace packets whose coset average is observable as one arithmetic read.

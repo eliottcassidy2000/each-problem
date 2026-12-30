@@ -7832,9 +7832,33 @@
     {
       "i": 89,
       "commit": "532003ffb964cd446ef8fbd3f360f9c52543d0bd"
+    },
+    {
+      "i": 90,
+      "commit": "099c381c92a2de869582f2ceb92fe55ce131c2f0"
+    },
+    {
+      "i": 91,
+      "commit": "099c381c92a2de869582f2ceb92fe55ce131c2f0"
+    },
+    {
+      "i": 92,
+      "commit": "099c381c92a2de869582f2ceb92fe55ce131c2f0"
+    },
+    {
+      "i": 93,
+      "commit": "099c381c92a2de869582f2ceb92fe55ce131c2f0"
+    },
+    {
+      "i": 94,
+      "commit": "099c381c92a2de869582f2ceb92fe55ce131c2f0"
+    },
+    {
+      "i": 95,
+      "commit": "099c381c92a2de869582f2ceb92fe55ce131c2f0"
     }
   ],
-  "nextSection": 90,
+  "nextSection": 96,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7964,7 +7988,10 @@
     "GaussianModel/Foundations/Graphs/Boxes/BoxRules.lean",
     "AbcConjecture/Foundations/DiagonalArgument.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Main.lean",
-    "AbcConjecture/Foundations/Spectral/RatedClass.lean"
+    "AbcConjecture/Foundations/Spectral/RatedClass.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean",
+    "PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean",
+    "PadicHodgeTheory/PeriodRings/Logarithm.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",
@@ -7975,6 +8002,6 @@
     "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters",
     "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean actual Linked definition"
   ],
-  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean",
+  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/CellRewriting.lean",
   "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."
 }

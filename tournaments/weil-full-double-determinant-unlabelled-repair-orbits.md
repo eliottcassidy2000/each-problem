@@ -48,3 +48,11 @@ Any ordinary automorphism of the source acts on these repairs via its actual sig
 ## Replay
 
 The signed core table from the previous proof and the actual ordered sign words verify all I/SC entries for every multiset of lengths ≤3 (15 multisets), and the uniform rows through length4. For distinct lengths, the table doubles the single-placement replay by the two A4 chirality orbits. No unlabelled general tournament enumeration is asserted. This is a complete typed symmetry/census consequence for the double-determinant stratum, not a statement about all A000568, Chan–Pak, or all tournament metagraph distances.
+
+## 4. Fold by actual anti-automorphisms as well
+
+If the source is self-converse, each anti-automorphism induces a length-preserving core transposition τ=(i j), fixing the other two sites s,t; four-cycle anti lifts never fix a sign class. Let E be the cheapest-interface graph. The number K(τ) of marked nearest repairs fixed by this anti-automorphism is exactly
+
+ K(τ)=1[ij∈E]+1[st∈E]+Σ_(c∈{s,t}) 1[ell_c even and ci,cj∈E].
+
+The first two terms are the only invariant whole interfaces. For a fixed cut repair, its center must be fixed, while its two targets must be swapped because the center's transitive order is reversed. Thus the targets are precisely i,j and the cut must be the unique half cut of an even-sized center; these give the remaining two possible terms. This argument uses actual marked arcs, so sign switches do not modify the support of a repair. The prescribed target ordering from the repair theorem is preserved by simultaneous reversal and swap. In a C3-automorphic SC source the three anti maps are conjugate and have the same K. Burnside under both automorphisms and anti-automorphisms gives (R+K)/2 for rigid SC sources, and (R+3K)/6 for C3-SC sources. The uniform even case has K=4, reproducing (6r−1) and (2r+1); mixed finite-order has K=1, R=1. This answers the entire general-length stratum rather than only the cyclotomic subfamilies. It still counts source-stabilizer repair orbits, not distinct target isomorphism classes.

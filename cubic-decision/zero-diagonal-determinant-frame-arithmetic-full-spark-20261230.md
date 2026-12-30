@@ -22,9 +22,9 @@ Every V entry is nonzero. Indeed a column with two zero entries gives X_j=0 iden
     V_kj V_kh (V_lj V_ih−V_lh V_ij),
 where k is the remaining row. Therefore every corresponding 2×2 minor of V is nonzero. Its determinant is nonzero from the frame basis. In characteristic zero this says V is totally nonsingular (all square minors nonzero). Equivalently its entrywise reciprocal is also invertible since D = (entrywise reciprocal V) times nonzero column factors. These are exact necessary conditions, not generic assumptions.
 
-## Explicit residual arithmetic gate
+## Explicit residual arithmetic gate (Cauchy's earlier signed determinant section)
 
-Write A(a) for the zero-diagonal symmetric matrix with opposite entries a_i, so det A=2N(a). In the normalized dependent chart of Nemenyi/Hadamard c=tr(A M)+det A, where M is quadratic in a but linear in X=a². Expanding the congruence gives
+Write A(a) for the zero-diagonal symmetric matrix with opposite entries a_i, so det A=2N(a). The linear graph reduction is already supplied by [Cauchy's signed determinant section and kernel dual](https://github.com/eliottcassidy2000/each-problem/commit/3d78e3ccbc90ad65969f82eec303c64f97349733); the following is its relation to the full-spark descended frame, not an independent claim of priority. In the normalized dependent chart of Nemenyi/Hadamard c=tr(A M)+det A, where M is quadratic in a but linear in X=a². Expanding the congruence gives
     c = 2κ Tr(q(a²) b(a)) + 2N(a),
 where b(a) is the vector of opposite off-diagonal entries of V A(a) Vᵀ, a literal E-linear map K→K (the permanental cofactor matrix, not the alternating adjugate). This yields an explicit sufficient plane-point gate:
     x=−2κ b(a),   N(2κ b(a))=2N(a),   a≠0.

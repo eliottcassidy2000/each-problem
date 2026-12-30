@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2729,
-  "next_id": "klein:2026-07-01:S62",
+  "next_index": 2730,
+  "next_id": "klein:2026-07-01:S63",
   "completed": [
     {
       "index": 2283,
@@ -8268,6 +8268,19 @@
         "607126a8dcd9b0bb5b80ab4b11a147749caf2d67",
         "6fd1eb52e69341e840ecd4494cea8a3d1e17d0de",
         "da876aa66bf56ea6f93e4f6b1b1f272104df61d0"
+      ]
+    },
+    {
+      "index": 2729,
+      "id": "klein:2026-07-01:S62",
+      "source": "9f39a21105d53b2eac3f72021f432c6f3135feef",
+      "output": "lonely-runner/erdos-02729-klein-s62-primitive-multiple-farey-local-maxima.md",
+      "commit": "f0b07425745f3d934d3e7fad852545baf3b68486",
+      "proof": "All-order strict subgroup test and simultaneous primitive exact local two-owner Farey maxima at arbitrary pairwise-coprime rungs; 936 banks checked",
+      "support": [
+        "235b911a2a73cb7f7ad7cedcd96587b1ee6fdd11",
+        "757b7469cd014a63e4dc4674ad535806b0eb6ba1",
+        "16a8b3c1c4d230351d6d7e8ab63961bec52a51c7"
       ]
     }
   ],

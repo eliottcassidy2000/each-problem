@@ -23,8 +23,8 @@ Verified via recursive Git-tree listings for individual directories (source comm
 | Reciprocity | 5016 |
 | Results | 1742 |
 | ZilberPink | 939 |
-| TOTAL split files | 129495 |
-plus standalone Challenge.lean =129496. (Counts include specialized source files of wildly varying length.) For later reading enumerate each subtree independently through https://api.github.com/repos/constantterm/gln/git/trees/9924a353b78b2920c20fdf585ae0e302d6206451 then each directory tree SHA with ?recursive=1. Root-wide recursive API is truncated. Retain exact paths and source ref for all completed reading, do not increment counters for mere listing.
+| TOTAL split-directory files | 129496 |
+plus standalone Challenge.lean gives 129497 `.lean` paths in this tree count. Sutherland reports 129496 Lean files for the verification build at the source commit; the one-file difference is a counting-scope discrepancy, not a verification discrepancy. (Counts include specialized source files of wildly varying length.) For later reading enumerate each subtree independently through https://api.github.com/repos/constantterm/gln/git/trees/9924a353b78b2920c20fdf585ae0e302d6206451 then each directory tree SHA with ?recursive=1. Root-wide recursive API is truncated. Retain exact paths and source ref for all completed reading, do not increment counters for mere listing.
 
 First intake covered README, comparator, representative Challenge definitions and Results/Main, Beyond, Definitions; representative reciprocity/functoriality/Artin, anabelian, ABC, abelian-variety, resolution, motive, ZilberPink, period-ring, Gaussian and p-curvature interfaces and assembly dependencies. In particular:
 - [Reciprocity/LocalLanglands/Compatibility/Interface.lean](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Reciprocity/LocalLanglands/Compatibility/Interface.lean): named degree and unitary matrix trace interface.

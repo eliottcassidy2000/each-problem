@@ -6068,11 +6068,15 @@
     {
       "id": "oracle:2026-05-21:S1",
       "commit": "ed42614f09110a40bada46e13d78a985eb26addd"
+    },
+    {
+      "id": "opus:2026-05-22:S2",
+      "commit": "6a81dad82baabba9a98ca6cb43bec32e5f96dafd"
     }
   ],
-  "next_id": "opus:2026-05-22:S2",
-  "next_index": 1274,
-  "coverage_note": "1509/5412 verified unique transfers; anchor S163 unchanged. Exact cubic signed-remainder interlacing and uniform no-deletion obstruction; degree-gap iff nonunique maximum pack.",
+  "next_id": "opus:2026-05-22:S3",
+  "next_index": 1275,
+  "coverage_note": "1510/5412 verified unique transfers; anchor S163 unchanged. Strong 11-node HYP-1732 arbitrary partner counterexample and literal portal charge.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6096,11 +6100,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "24e6cc78b3f39d89296d152ad5e72d9a9228b806",
-  "claim": {
-    "run": "cauchy-20261230T1157Z-1510",
-    "id": "opus:2026-05-22:S2",
-    "source": "24e6cc78b3f39d89296d152ad5e72d9a9228b806",
-    "claimed_at": "2026-12-30T11:57:42.610Z"
-  }
+  "next_source": "51cba80533a4a510301075293eaadb7d3d40e89e"
 }

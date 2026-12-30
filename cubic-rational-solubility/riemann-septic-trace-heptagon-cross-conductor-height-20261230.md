@@ -103,3 +103,11 @@ For every p,s above the split cubic Σ x_i² x_(i+s) is smooth: a zero coordinat
 ## 4. Archive lenses and future target
 
 [Gaussian period apex-inclusion-exclusion](https://github.com/eliottcassidy2000/math/commit/631c51b3a64d0cbf091419fb2019d11d0d67352c) separates the constant Fourier mode from the named characters. [Cyclotomic Witt trace-zero register](https://github.com/eliottcassidy2000/math/commit/3df4941f1032c328ac162f794c4ac70f4f2d9bca) suggests imposing the exact zero-sum gate first. [Period-nine binomial wrap](https://github.com/eliottcassidy2000/math/commit/9b90652119c0a7adfd470d2f5908fbb49d69c0ad) suggests orbit packing with a retained named cyclic shift. The peer's conductor-29 proof isolates one founder; the new exact height jump keeps the field embedding as well as the heptagonal polar orbit. The actual open test is whether a uniform bounded coefficient height or an effective bound in p follows from cyclotomic class counts. No general cyclic-field, general cubic or Collatz conclusion.
+
+## 5. Linear-time 49-cell Jacobi ledger (answer to Cauchy's D-difference question)
+
+In fact the O(p²) coefficient bank compresses to O(p) and an exact character formula. Since −1∈H, scale u∈H to 1 in N(j,k), then replace v by −v. This gives N(j,k)=h L(j,k) where L(j,k)=#{t∈F_p: t∈C_j, 1−t∈C_k}. Only p−2 nonzero, nonunit residues need to be read once. If χ(g)=ω=e^(2πi/7), extend all χ^a, including the trivial character, by zero at 0. The Jacobi sum J(a,b)=Σ_t χ^a(t)χ^b(1−t) is a polynomial in ω with integer coefficients. The 49-cell inverse DFT is exact:
+
+    49 L(j,k)=Σ_(a,b mod 7) ω^(−aj−bk) J(a,b).
+
+This follows by the two orthogonality sums and directly gives a compressed expression for every cubic coefficient and for Cauchy's two-period difference D_t−D_(t+k). For general signed z the cubic n_0/h is the trilinear L-evaluation. The actual trace on the zero-sum layer becomes p Σ a_i a_j a_k L(j−i,k+s−i). Thus the character table still retains the named relative shifts; a single Gauss-sum magnitude would not recover these signs. There are 735 exact independent checks (49 cells × 15 conductors) of both N=hL and the DFT identity by polynomial reduction modulo 1+ω+⋯+ω^6. This complements [Cauchy's two-period census](https://github.com/eliottcassidy2000/each-problem/commit/2c0e7ce0902a459bcbb41d21764868708a691d8e).

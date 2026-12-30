@@ -75,13 +75,17 @@
     "GaussianModel/Foundations/PlanarCrossing/Trees/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/Main.lean",
-    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Soundness.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Soundness.lean",
     "GaussianModel/Foundations/PlanarCrossing/Trees/PlanarNetworks.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlaneNetworks.lean",
     "GaussianModel/Foundations/PlanarCrossing/Division/Pieces.lean",
     "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SimpleGraphs.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PatchesWiringsGrids.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Division/Ranks.lean",
+    "GaussianModel/Foundations/PlanarCrossing/Division/EdgeIncidenceWire.lean",
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Nested.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -236,8 +240,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/adb3f778e02221aebf846510f744313aa1d345af",
       "finding": "Literal labelled certificate bank exponent C=32 instead of 76; tree digit carry 3s->2s with one spare K rung; HasseWeil comparator statement inspected, not proof body."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Trees/PlanarNetworks.lean",
+        "GaussianModel/Foundations/PlanarCrossing/PlaneNetworks.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Division/Pieces.lean",
+        "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SimpleGraphs.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/7bfbb363e8d35b146c96576857f37b6b6c4541c9",
+      "finding": "Sharp Plane bound m^(l−1+3 floor((k−l)/2)), 210 width-budget checks; endpoint-fixed interval cap and physical chord depth; no kernel change."
     }
   ],
-  "scope": "48/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 48
+  "scope": "52/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 52
 }

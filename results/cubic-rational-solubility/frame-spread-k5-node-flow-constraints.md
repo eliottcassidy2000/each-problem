@@ -1,0 +1,7 @@
+# The frame spread: physical node constraints in K5 circulation coordinates
+
+This note records a **necessary** condition in the frame branch of [the five-cone trichotomy](https://github.com/eliottcassidy2000/each-problem/commit/82cba99766e655f62e0a424d62d96a8f59367c8c). The collinear branch is geometrically impossible by the [elementary F4 obstruction](https://github.com/eliottcassidy2000/each-problem/commit/03f0fb0ec7cc8a3fbee3fd926e25803c771f056b). No claim of excluding the frame branch yet.
+
+If a physical sum of normal spaces has dimension six and the common lines are a frame, their oriented incidence chart is the circulation space of K5. Let f_{ij}=-f_{ji} be the oriented covectors with sum_j f_{ij}=0. Every basis of U_i contains four frame points with the sole relation sum_j f_{ij}=0. A physical contact node in spread block k has all three physical-coordinate evaluations nonzero in U_k, but exactly one in every other U_i. By the full support of common lines, f_{ij}(p) != 0 for every edge: at least one of i,j is not k.
+
+At a fixed node p in block k the four other rows therefore belong to one of three fixed projective outgoing-flow directions, each direction used by exactly one of the three nodes in block k. For any pair i,j != k the binary disjoint-line evaluation forces the pair of chosen directions to be a Latin matching across those three nodes. This is an exact finite system of equations in the ten nonzero oriented flow values. It is stronger than treating arbitrary K5 flows as nodes. 

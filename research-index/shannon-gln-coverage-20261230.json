@@ -117,10 +117,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/BitCounts.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/CutBound.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Defs.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Defs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/FirstExpansion.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 15,
+  "lexicographic_cursor": 16,
   "passes": [
     {
       "full_files": [
@@ -429,8 +430,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/0daff9742acad040a387323c43b46df8d17aa275",
       "finding": "Exact paired active-mask generating polynomial; support-only auxiliary/share count; sharp half-axis cardinality and tighter internal size bracket. Static read, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/FirstExpansion.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/2a58dcb4f8147df91b2b272290cea862fbd4cc8e",
+      "finding": "Exact named first jet decodes independent normalized pair-state factor assignments, even repeated factors; full source read, no kernel replay."
     }
   ],
-  "scope": "90/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 90
+  "scope": "91/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 91
 }

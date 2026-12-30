@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 50,
+  "next_chunk": 51,
   "completed": [
     {
       "chunk": 66,
@@ -728,6 +728,15 @@
       ],
       "commit": "8a85efbc03d2a26046cf042a29b8721adbdf43c1",
       "topic": "Pell-Heron rational-area consecutive triangles exclude constructible polygons on both odd shores"
+    },
+    {
+      "chunk": 50,
+      "lines": [
+        24501,
+        25000
+      ],
+      "commit": "ca77efabbb5119b1848d6250afe2d4156de226e3",
+      "topic": "Fermat product floor-defect valuations, exact power-of-two classification, fourth-power two-factor sector"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

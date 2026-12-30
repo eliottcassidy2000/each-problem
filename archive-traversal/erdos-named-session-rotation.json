@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2702,
-  "next_id": "kind-pasteur:2026-07-01:S10",
+  "next_index": 2703,
+  "next_id": "kind-pasteur:2026-07-01:S11",
   "completed": [
     {
       "index": 2283,
@@ -7941,6 +7941,16 @@
       "proof": "exact Paley arithmetic inversion arc count, optimal switched-converse repair, projective switching lift",
       "support": [],
       "support_status": "Cross-link publication in supporting repositories not completed; exact proof and source links are present in each-problem."
+    },
+    {
+      "index": 2702,
+      "id": "kind-pasteur:2026-07-01:S10",
+      "source": "d9fe2f8de3fe846112fd905e30155804f685cf56",
+      "output": "tournament-structure/erdos-02702-feedback-depth-affine-orbit-congruence.md",
+      "commit": "b49d1900424242b3e331df9f967fd5ebf751d921",
+      "proof": "regular balanced-shore feedback polynomial, affine AP order congruence modulo p², Paley optimal-order census p=7,11,19",
+      "support": [],
+      "support_status": "Supporting-repo writes blocked by review; exact archive lenses retained in each-problem."
     }
   ],
   "broad_additional": {

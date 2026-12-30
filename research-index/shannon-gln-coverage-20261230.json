@@ -68,11 +68,12 @@
     "GaussianModel/Foundations/PlanarCrossing/Packing/Line.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/Main.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/Value.lean",
-    "GaussianModel/Foundations/PlanarCrossing/Packing/RoutingMachine.lean"
-  ],
-  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Packing/RoutingMachine.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/Bounds.lean",
     "GaussianModel/Foundations/PlanarCrossing/Packing/Words.lean"
+  ],
+  "priority_next": [
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Encoding.lean"
   ],
   "lexicographic_cursor": 0,
   "passes": [
@@ -195,8 +196,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/86e18b6405f71417c9fcf3cfccad155c9545599f",
       "finding": "Sharp key-capacity occupancy polynomial and generic absolute weighted tail cutoff; 116108 occupancy checks."
+    },
+    {
+      "full_files": [
+        "GaussianModel/Foundations/PlanarCrossing/Packing/Bounds.lean",
+        "GaussianModel/Foundations/PlanarCrossing/Packing/Words.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/2494f7f061408d69324f736004249a36130a89b2",
+      "finding": "Exact polarity-separated collision debt in spread multisets; 66429 checks; no compiled patch."
     }
   ],
-  "scope": "34/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 41
+  "scope": "43/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 43
 }

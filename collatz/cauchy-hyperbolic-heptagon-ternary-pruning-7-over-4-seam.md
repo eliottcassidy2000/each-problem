@@ -53,3 +53,14 @@ Related direct prior work:
 - Standard triangle-group background: [Lubotzky's hyperbolic triangle group notes](https://dipmat2.unisa.it/ischiagrouptheory/IGT2014/talks_2014/Lubotzky.pdf). The matrices and index-eight fixed-point calculation above give the explicit bridge.
 
 Independent arithmetic replay: checked all 2,100 positive odd y≤6,300 coprime to 3, all canonical inverse banks, their dead-tip counts and repeated mod7 marks. Checked the two unit orders modulo 7,49,343,2401: (3,2),(21,14),(147,98),(1029,686). Exact proofs above, not extrapolations from these checks.
+
+## 6. Joint ternary/heptagon information: exactly one shared trit
+
+There is a finer consequence of the sibling map. For one fixed y (not averaged across roots), write x_0=P_0(y), x_j=R^j(x_0), and w=v_7(y). The identity 3x_j+1=4^j(3x_0+1) gives
+
+- modulo 3^a, a≥1, the orbit has period exactly 3^a and visits every residue, since v_3(4^j−1)=1+v_3(j) and 3x_0+1 is a unit;
+- modulo 7^b, b≥1, it is constant for b≤w, and otherwise has period 3·7^(b−w−1), by v_7(4³−1)=1 and the order-three root mod7.
+
+Thus if b>w the joint (mod3^a,mod7^b) orbit has exactly 3^a·7^(b−w−1) states, *one third* of the product of the two marginal orbit sizes. They share precisely the phase j mod3. Indeed every named heptagonal orbit point fixes j mod3 and hence x_j mod3=x_0+j mod3. Condition on that phase: let j=r+3h. The ternary suffix h mod3^(a−1) and the finer heptagonal suffix h mod7^(b−w−1) are independent by CRT. In particular one of the three heptagonal phase families is exactly the dead-tip family and the other two are live; finer heptagonal information supplies no additional ternary lift after conditioning on that one trit. At b≤w the heptagon is collapsed and even this common trit disappears.
+
+The arithmetic is particularly useful for assembling an actual reverse-tree filter: charge one shared trit once, not once per observer. But when roots change, CRT allows any placement of the dead tip, as in section 2; do not use an unmarked heptagon phase globally. This resolves the joint sibling-clock question at every prime-power depth, not the global first-descent criterion.

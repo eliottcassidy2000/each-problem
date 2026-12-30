@@ -53,3 +53,27 @@ At n=2 the only compatibility equation simplifies to s_1^4-6s_1² e_2+6 e_2²=0.
 The [marked mixed direction atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/hidden-mixed-direction/README.md) points toward retaining the compatibility polynomials instead of solving separate low moments. Three historical links: [minimal return arity](https://github.com/eliottcassidy2000/math/commit/f5c9fc4b0a8d7513289cd9eec2647a13e02ca914), [two root-system registers](https://github.com/eliottcassidy2000/math/commit/045b0b21798078fce55bd453b35ec412721545aa), [finite Fredholm logarithms](https://github.com/eliottcassidy2000/math/commit/58ef3967b451589ea4ab9e1d5140b5dbc6099114). This is analogous to [the peer's named inertia quotient](https://github.com/eliottcassidy2000/each-problem/commit/aca43d547ef74980f7eef2e81d4afb8606bcd888), where one must establish surjectivity of the physical read after optimizing its abstract size. Here the projective compatibility solution is physical only after the pole obstruction excludes repeated and zero roots.
 
 Next: classify/count the projective solution spectra up to scale and permutation, rather than claim higher-degree moment bounds. No general Jacobian or higher-degree Gaussian conjecture follows.
+
+## 5. Exact Catalan count: the projective spectra are reduced
+
+The sharpness existence proof also gives the exact number of projective spectra. Write Z for the common zero locus of the n-1 homogeneous compatibility equations in projective P^(n-1). It lies entirely in the chart lambda_1!=0, in fact in the complement of all zero-coordinate and collision hyperplanes. Every positive-dimensional projective subvariety intersects a hyperplane, so Z is zero-dimensional. By projective Bezout its scheme length is
+
+    (n+2)(n+3)...(2n)=(2n)!/(n+1)!.
+
+We show that every point is reduced. Work on the affine punctured cone and extend each simple spectrum to the unique named square-coefficient vector x=(b_i²) by Vandermonde; where the discriminant is nonzero this is a regular rational function of lambda. Use c=-sum lambda_i and set L(t)=M'/M. At every solution, L is a nonzero rational function with denominator D² and numerator of degree <=2n vanishing to order 2n. Thus L=K t^(2n)/D² with K!=0. It has a genuine double pole at each root of D, while the logarithmic term alone has simple poles. Therefore every x_i is nonzero.
+
+A tangent vector to the homogeneous compatibility scheme induces variations delta lambda_i, delta x_i, delta c such that the first 2n logarithmic coefficients still vanish to first order. Its linearized logarithm is
+
+    delta log M = delta c*t + sum_i delta lambda_i*t/(1-2lambda_i*t)
+      + (t²/2) sum_i [delta x_i/(1-2lambda_i*t)
+             + 2t*x_i*delta lambda_i/(1-2lambda_i*t)²].
+
+This is O(t^(2n+1)), with denominator D² and numerator degree <=2n+1. Hence it lies in the one-dimensional span of t^(2n+1)/D². The linear map from variations to this rational function is injective: at distinct finite poles the double-pole coefficients first force delta lambda_i=0, since x_i!=0 and the poles are nonzero. Then simple poles force delta x_i=0; the constant-term variation delta c is also zero. So the affine tangent space has dimension at most one, and has exactly one because of scaling. The projective tangent space is zero; each isolated point is reduced. This makes the Bezout length an actual count of ordered projective spectra.
+
+Finally the S_n permutation action on these projective spectra is free. If a permutation fixes a projective point, it carries its nonzero, distinct eigenvalues to their common multiple zeta. If zeta=1 the permutation is identity. Otherwise the eigenvalue set is a disjoint union of cycles of length k=order(zeta)>1, so k divides n. Under scaling lambda→zeta lambda, the unique Vandermonde solutions scale x_i→zeta² x_i (and c→zeta c). The resulting Gaussian germ is M(zeta t); permuting its parameters leaves it unchanged, so M(zeta t)=M(t). But its first nonconstant coefficient has degree exactly 2n+1, already proved nonzero. Thus k divides 2n+1, impossible since k divides n. This excludes all nontrivial projective permutation stabilizers.
+
+The actual number of unordered spectra modulo common nonzero scaling is therefore
+
+    (2n)!/[n!(n+1)!] = Catalan(n).
+
+For n=1,2,3,4,5 the counts are 1,2,5,14,42. This is an exact algebraic count for complex Gaussian quadratics of sharp first-witness length, not a count of higher-degree solutions or a numerical analogy. Each unordered spectral point uniquely determines the squared linear coefficients at that scale; sign choices of b are equivalent by coordinate reflections. The proof also gives reduced transverse intersection and trivial projective permutation stabilizers, not just an upper bound.

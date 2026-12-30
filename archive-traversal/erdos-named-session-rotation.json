@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2810,
-  "next_id": "opus:2026-07-01:S28",
+  "next_index": 2811,
+  "next_id": "opus:2026-07-01:S29",
   "completed": [
     {
       "index": 2283,
@@ -9089,6 +9089,19 @@
       "proof": "Qsqrt21 actual narrow Hilbert class field and asymmetric primes3/7; no TNC H2 on V4; first eight-site torus/Klein square carriers",
       "support": [
         "6f45613c38976837b0177edb457e7579e2e0d583"
+      ]
+    },
+    {
+      "index": 2810,
+      "id": "opus:2026-07-01:S28",
+      "source": "14a2f1134f788d0c82db18ca22ef0d6e7cf9e079",
+      "output": "lonely-runner/erdos-named-02810-s28-heptagon-cup-carrier.md",
+      "commit": "0bb1a22489e58154262796cecabcc4ab74b8b1df",
+      "proof": "PSL2(7) explicit 9-square mixed cup, non-pullback under flat labels; support multiplicity and reflection correction",
+      "support": [
+        "11ed6b960f7cd23b9a659cec6d3b2a4896420135",
+        "351e463cb4dca7d1b7f9b06036a67528f738e7a9",
+        "650790272e790d23d5cf5530718edfffc69fae2f"
       ]
     }
   ],

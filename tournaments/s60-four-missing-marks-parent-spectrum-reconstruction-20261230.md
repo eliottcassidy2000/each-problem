@@ -1,0 +1,19 @@
+# Transfer S60 (201): four missing singleton marks still recover the regular spectrum
+
+2026-12-30, transfer 490. Extends [Euler's exact Perron-to-marked-measure reconstruction](https://github.com/eliottcassidy2000/each-problem/commit/c9459c8b00bff59a953affd881330a921542c652) using the spectral moment constraints read in [archived opus S60](https://github.com/eliottcassidy2000/math/commit/54e6499a5c227472eef2f25e704b5096d0cb7397). This is an exact observation budget without vertex-transitivity, not a Hamilton-path extremum theorem.
+
+**Theorem.** For a regular tournament on odd N=2m+1≥5, the exact Perron roots of the vertex-deletion cards at ANY N−4 named vertices determine the full parent characteristic polynomial and the full card characteristic polynomials of the named vertices. It suffices to know the exact deletion-root marked spectral measures from Euler's result. More generally, known orbit representatives of an automorphism partition with known orbit sizes can be counted with those weights: at most four unaccounted vertices suffice.
+
+Proof. Use skew adjacency S=A−Aᵀ, so S1=0, and on the zero-sum space A=(S−I)/2. Every even principal skew matrix has determinant the square of its Pfaffian, which is odd since each perfect matching contributes ±1 and the number of matchings is odd. Thus rank S=N−1 and the only real eigenvalue of A is its simple Perron eigenvalue m. All other eigenvalues occur in conjugate pairs −1/2±it/2, t>0, each pair having common positive integral multiplicity r_t.
+
+For each marked vertex v the reconstructed spectral measure gives λ_t(v)≥0, the diagonal weight of the spectral projector at the positive imaginary eigenvalue. Conjugate weights are equal and the Perron weight is exactly 1/N, so
+    Σ_t λ_t(v)=(1−1/N)/2.
+These diagonal weights sum over ALL vertices to r_t. On the named set W count a_t=Σ_(v∈W) λ_t(v), including only t with a_t>0. Every actual multiplicity r_t≥ceil(a_t); define the minimal multiplicity bank b_t=ceil(a_t) for visible t, zero otherwise. If k=N−|W| vertices are unobserved, the unassigned pair multiplicity budget is
+    D=m−Σ_t b_t ≤ m−Σ_t a_t = k(1−1/N)/2.
+D is a nonnegative integer. For k≤4 this is strictly below 2, so D∈{0,1}. In the zero case the entire spectrum is already recovered. In the one case the missing conjugate pair (possibly incrementing a visible eigenvalue's multiplicity) has a uniquely determined squared skew frequency:
+    t_*² = N(N−1)/2 − Σ_t b_t t²,
+because tr(S²)=−N(N−1) for any tournament and the nonzero skew eigenvalues occur in ±it pairs. It is positive in a physical input. Insert that pair, with multiplicity one, into the bank. This recovers the full parent polynomial, and multiplying it by each marked resolvent recovers every named card polynomial. Exact ceilings and algebraic frequencies are well-defined, including at equality. QED.
+
+This argument also gives a precise general residual budget: with k missing vertices one needs at most floor(k(1−1/N)/2) additional pair slots; if beyond four missing vertices the even trace moments tr(S^(2j)) for j=1,...,D are supplied independently, the residual squared frequencies follow by Newton identities (subtract the minimal visible bank first).
+
+**Limitation.** Euler's 21-vertex cyclic three-block witness actually preserves the marked resolvent at ALL fourteen vertices outside the modified seven-block, yet changes the parent spectrum. Thus N−7 marks do not universally suffice. The sharp arbitrary-singleton threshold lies between N−6 and N−4 (in terms of number needed), not necessarily N−4. This theorem does not claim those intermediate cases are impossible or that unmarked card spectra have been recovered. The archived S60 spectral flatness/Hamilton inference remains a distinct problem; marked measures can recover spectra without encoding named injective motifs.

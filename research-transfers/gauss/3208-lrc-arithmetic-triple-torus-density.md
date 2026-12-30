@@ -1,0 +1,9 @@
+# Third-order exact torus credit for a common-phase arithmetic triple
+
+Source [S19 trapezoid](https://github.com/eliottcassidy2000/math/commit/f7f8b4387caa45baba41b8b462dbde214fd03615): pair area 4h² independent of drift. With x,y uniform on the two-torus, take three phases x,x+y,x+2y. Any two are jointly uniform (surjective integer torus homomorphism with constant finite covering degree). But all three dangers are not independent. Their exact intersection mass for 0<=h<=1/2 is
+
+    T(h)=2h²+(max(4h−1,0))²/2.
+
+Proof: condition on the two endpoints x,z=x+2y in [-h,h]. The middle phase has two equally likely choices: (x+z)/2 and that value plus 1/2. The first is always bad; the second is bad exactly for |x+z|>=1−2h. On the endpoint square, those are two corner triangles, each of leg max(4h−1,0). The first half contributes (2h)^2/2, the second half contributes half the combined triangle area. Boundary sets of measure zero do not affect equality.
+
+By inclusion-exclusion the common good density is 1−6h+12h²−T(h). At h=1/14, triple danger is 1/98 rather than the independent 1/343, and safe mass is 61/98 (independent mass 216/343 is larger). Thus pair area conservation does not justify the third-order product. For actual arithmetic triple (A,A+D,A+2D) the conditional grid argument in transfer 3206 gives absolute discrepancy <=3 gcd(A,D)/A over a full period. This is a uniform quantitative bridge to the literal phase register, rather than a conjectural independent-product replacement. It concerns full-cycle density and not the normalized [0,1/14] phase fence. No global LRC14 proof follows.

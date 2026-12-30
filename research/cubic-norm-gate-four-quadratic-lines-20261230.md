@@ -1,6 +1,6 @@
-# All four triples active: order 3^16 with no protected zero triple
+# Why the first all-four-active extensions fail
 
-Extend the [order-3^14 construction](https://github.com/eliottcassidy2000/each-problem/commit/13538bfaf09dab02eff396c1a811ebf02c4da5ca) by using the dual projective line in the *constant* kernel and an irreducible pencil in the *moved sums*.
+Attempt to extend the [order-3^14 construction](https://github.com/eliottcassidy2000/each-problem/commit/13538bfaf09dab02eff396c1a811ebf02c4da5ca) by using the dual projective line in the *constant* kernel and an irreducible pencil in the *moved sums*.
 
 Let W act on four triples as before, and P=F3² be a subspace of U with J²=−I. Choose output lines R_1,R_2,R_3,R_4 exhausting the projective lines of P. The four linear quadratic coefficients are
 

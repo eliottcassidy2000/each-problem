@@ -52,3 +52,5 @@ for n in [4,6]:
 ```
 
 This extends the archive's parity-pure skew spectrum, not its unqualified walk-trace or Euler-characteristic extrapolations. The named matching ledger is a concrete analogue of the metagraph tilings and knot skein signature. It does not determine Hamilton counts or solve Chan–Pak.
+
+**Archive normalization correction.** The S44 source defines F(T,x) over all n! permutations, not just directed Hamilton paths. Under that definition S69's claim that F(T,-1) is odd is false for every n>=2: each summand is ±1, so their sum has the parity of n!, and at even n reversal cancels the two signs exactly. At odd n reversal pairs equal signs. If the sum instead ranges only over genuinely directed Hamilton paths, the sign is constant and oddness is merely Rédei's ordinary parity theorem. These are two different statistics. See [S44's explicit definition](https://github.com/eliottcassidy2000/math/commit/2cc5574f2534af84577e5dad83189a2a6fb68f38).

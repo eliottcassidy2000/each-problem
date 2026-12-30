@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2751,
-  "next_id": "klein:2026-07-01:S84",
+  "next_index": 2752,
+  "next_id": "klein:2026-07-01:S85",
   "completed": [
     {
       "index": 2283,
@@ -8470,6 +8470,14 @@
       "output": "tournament-metagraph/erdos-02750-klein-s83-super-symmetric-sc-census-and-conjecture-counterexample.md",
       "commit": "a9b2cadfc0308984e0cebf298f87327e15f3987b",
       "proof": "Exact four SC automorphism order9 classes at n8; predicted rho17 remains untested. Explicit n23 ordinal-sum counterexample to general raw symmetry-count excess law, 456 classes versus at most 231 available dimensions."
+    },
+    {
+      "index": 2751,
+      "id": "klein:2026-07-01:S84",
+      "source": "70ae217f68d46cd5c7c2ff2fd474952ca17432f4",
+      "output": "tournament-metagraph/erdos-archive-0469-klein-s84-marked-blue-fibers-order-nine.md",
+      "commit": "65340deddd437466f0235d192eae1c1b4264b205",
+      "proof": "Complete order-nine high-automorphism census 14 classes, 4 self-converse; exact marked blue-path fibers correct false containment."
     }
   ],
   "broad_additional": {

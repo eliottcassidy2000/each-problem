@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2744,
-  "next_id": "klein:2026-07-01:S77",
+  "next_index": 2745,
+  "next_id": "klein:2026-07-01:S78",
   "completed": [
     {
       "index": 2283,
@@ -8414,6 +8414,14 @@
       "output": "tournament-metagraph/erdos-02743-klein-s76-entrywise-lucas-blue-parity.md",
       "commit": "b51b4d4107f7f14e48f0347af1231c0832477eef",
       "proof": "Entrywise pair parity from blue subcube, NS rows vanish, exact quotient leakage Gram identity, independently recomputed per-layer binary rank table through n=7."
+    },
+    {
+      "index": 2744,
+      "id": "klein:2026-07-01:S77",
+      "source": "fc7d2208b270af14c28682a668254b52ea2bbf4f",
+      "output": "tournament-metagraph/erdos-02744-klein-s77-blue-cover-parity-separation.md",
+      "commit": "5b7b7287fd1963e90cd903d95332fe2ea20f4c7a",
+      "proof": "Exact order-seven ordinary SC and NS cover ranks 11 and 10, folded SC rank 7 with three optimum covers; parity-only causal obstruction refuted."
     }
   ],
   "broad_additional": {

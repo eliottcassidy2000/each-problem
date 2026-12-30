@@ -7580,9 +7580,21 @@
     {
       "i": 26,
       "commit": "059cf9019874d395e024ecec617abc3ab945deed"
+    },
+    {
+      "i": 27,
+      "commit": "e6eb2cc2f14850d3ed6d4578340f8b3959afea62"
+    },
+    {
+      "i": 28,
+      "commit": "e6eb2cc2f14850d3ed6d4578340f8b3959afea62"
+    },
+    {
+      "i": 29,
+      "commit": "e6eb2cc2f14850d3ed6d4578340f8b3959afea62"
     }
   ],
-  "nextSection": 27,
+  "nextSection": 30,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -7632,7 +7644,14 @@
     "Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean",
     "Functoriality/SmallRank/PadicHodgeTheory/AdmissibleRepresentations/Defs.lean",
     "PadicHodgeTheory/PeriodRings/Defs.lean",
-    "PadicHodgeTheory/PeriodRings/KummerCocycle.lean"
+    "PadicHodgeTheory/PeriodRings/KummerCocycle.lean",
+    "Functoriality/SmallRank/AutomorphicForms/SymmetricPowerDeduction/GaloisBrauerInduction.lean",
+    "Functoriality/SmallRank/PadicHodgeTheory/AdmissibleRepresentations/TransportToPlaces.lean",
+    "Functoriality/SmallRank/AutomorphicForms/Definitions/AttachedGaloisRepresentations.lean",
+    "Functoriality/SmallRank/GaloisRepresentations/Automorphy/PadicHodgeProperties.lean",
+    "Functoriality/SmallRank/GaloisRepresentations/Automorphy/GaloisModel.lean",
+    "Functoriality/SmallRank/GaloisRepresentations/AutomorphyLifting/Defs.lean",
+    "Functoriality/SmallRank/Statements/SymmetricPowerDeduction/FieldAndLocalHypotheses.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",

@@ -34,3 +34,19 @@ This produces a full extra ballot factor in the **logarithmic** tariff compared 
 
 ## 4. Scope: why this is not yet the joint reduction needed for Collatz
 A is a universal input reduction under descending restarts; B** is a universal output reduction under the bounded record compiler. Neither theorem says that the same integer is simultaneously in both. A hypothetical cycle may have its A mark at its minimum and its B** mark at a very different maximum. The present bound is unconditional for the literal intersection, and precisely identifies a stronger sparsity that would be available if a simultaneous representative were found. It does not prove every orbit meets A∩B**, does not force a smaller B** representative, and does not prove convergence.
+
+## 5. Multiple marked local minima: stronger even with unknown cut locations (new)
+Ramanujan independently reported the same two-bank log-cubed result in [the simultaneous Slack calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1798659349174199). A further extension is to allow arbitrarily positioned but comparably spaced local-minimum resets in the forward cap, without assuming a predetermined cut list.
+
+Fix b as above, L=floor(b log₂X), m=floor((1−b)log₃X). Say a root y∈[X,2X) is r-reset marked if the L actual shortcuts admit a decomposition into r nonempty consecutive blocks of lengths l_i with Σl_i=L and l_i>=L/(2r), and throughout each block all values remain at least its own starting value. Thus the block-start heights are nondecreasing and always >=X. In particular any such forward prefix lies in the original no-drop cap; the additional mark means there are sufficiently many physical suffix-minimum cuts within it.
+
+For a prescribed decomposition, each block has the same constant forward guard a j−t≥−1 relative to its block start, because the product of additive correction terms is at most exp(L/(3X)). Its length-l_i word admits O(2^(σl_i)l_i^(−3/2)) possibilities by part 2. The complete parity word is the ordered concatenation, so the entire prescribed-reset bank has at most
+C^r 2^(σL)(2r/L)^(3r/2)
+words (the C is uniform in all block lengths; small lengths are handled by enlarging it). If the cuts are NOT specified, the number of decompositions is at most binom(L−1,r−1)≤(2eL/r)^r for 1<=r<=L. Thus all r-reset marked parity prefixes are bounded by
+2^(σL) (C_1 sqrt(r/L))^r.
+The CRT pairing with the incoming residue bank R_m is still literal and its product modulus still fits the shell, so
+#(B**∩[X,2X) with an r-reset mark) ≤ C_b X^σ m^(−3/2) (C_1 sqrt(r/L))^r.
+
+For each fixed r≥2 this is O_{b,r}(X^σ/(log X)^((3+r)/2)), despite allowing the cuts to vary. If the cut locations are specified in advance, replace the factor by C^r(2r/L)^(3r/2), giving the stronger fixed-r exponent (3+3r)/2. In particular taking r=floor(log log X) in the unknown comparable-cut version gives an additional exp(−(1/2+o(1))(log log X)^2) penalty beyond X^σ/(log X)^(3/2). This is a rigorous stronger tariff for a genuinely marked subclass, even with no independent-trajectory assumption: all counts concern possible parity words and use CRT only where the product fits physical height.
+
+The price for not naming reset locations is roughly one log factor per cut, leaving half of the extra ballot exponent. No guarantee is made that an arbitrary A member has these comparable local minima. A long strictly rising segment followed by a drop, or a singleton deep minimum, may have no such cuts. A proof forcing suitable physical reset positions on all actual birth-selected residual arms would be new; this result supplies the count once the marks exist.

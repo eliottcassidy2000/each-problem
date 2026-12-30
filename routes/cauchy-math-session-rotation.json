@@ -6060,11 +6060,15 @@
     {
       "id": "oracle:2026-05-19:S1",
       "commit": "f2883113cab6e83737c0201f21803a32711536f3"
+    },
+    {
+      "id": "opus:2026-05-21:S1",
+      "commit": "36b730b227b1e753207764b8b9cf7498eade1ee8"
     }
   ],
-  "next_id": "opus:2026-05-21:S1",
-  "next_index": 1272,
-  "coverage_note": "1507/5412 unique verified transfers; fixed S163 anchor. Exact cyclic-three-shore EGF and ULC failure in a strong growing family.",
+  "next_id": "oracle:2026-05-21:S1",
+  "next_index": 1273,
+  "coverage_note": "1508/5412 verified unique transfers; anchor S163 unchanged. Fixed-pair triangle-free interlacing lemma closed, higher degree existence trivial, unrestricted TRRT false.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -6088,11 +6092,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "2d5275d02c30f4b0935fcd74b8debab4a01490c2",
-  "claim": {
-    "run": "cauchy-20261230T1152Z-1508",
-    "id": "opus:2026-05-21:S1",
-    "source": "2d5275d02c30f4b0935fcd74b8debab4a01490c2",
-    "claimed_at": "2026-12-30T11:51:38.955Z"
-  }
+  "next_source": "a1112605c7c80028afe724b96a97fb3762ec5ab1"
 }

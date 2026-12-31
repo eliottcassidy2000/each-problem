@@ -1,0 +1,7 @@
+# Uniform expanding-only lower exponent .484
+
+Use the all-root [first-crossing mass proof](https://github.com/eliottcassidy2000/each-problem/commit/79c5738d900c7301cc423316ab6272eee8b72fd8) with D=3^9=19683, M=3D, k=2,…,34, exponent s=121/250, Q=10^12, P=10^9. The integer weight is the greatest w satisfying w^250·2^(121k)≤3^121 Q^250. For each unit y mod D, A_y(V) is the minimum over j=0,1,2 of ∑ W_k V((x−1)/3), where x=2^k(y+jD) mod M satisfies x≡1 mod3 and (x−1)/3 is a unit. Begin V≡P, iterate V_new(y)=ceil(P A_y/max_b A_b) simultaneously 120 times.
+
+The exact BigInt computation over all 39,366 rows gives min V=100148619, max V=P, ∑(i+1)V_i mod 1000000007=122803661 (units in increasing order), min_y(A_y−QV_y)=193769013676220902, and min_y floor(10^9 A_y/(QV_y))=1001934806. Omitting k>34 is safe for the lower count. For any odd 3-unit u≥5 and X>u, the first crossings of X contain at least .100148619(X/u)^.484 distinct actual integers in [X,(2^34/3)X). Running the same truncation with s=.485 gives minimum ratio below one for that particular iterated vector; it is not an impossibility result.
+
+This is uniform over all roots. The [Haar obstruction](https://github.com/eliottcassidy2000/each-problem/commit/72909c089043d0cc1d3b9d7fbb2fb8c98c8e1a16) instead prevents a too-small uniform upper count, and is not itself an all-root lower count. The complete expanding-only upper certificate [s=.499](https://github.com/eliottcassidy2000/each-problem/commit/c519dd181aa251b83e31a59ae5685497180a7bbe) and this lower bound concern only the k≥2 tree.

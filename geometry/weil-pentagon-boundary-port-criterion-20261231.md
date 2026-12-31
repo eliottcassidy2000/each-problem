@@ -1,0 +1,23 @@
+# Boundary-only pentagon dissection: exact local positive-width obstruction
+
+Source: Cinna Davis's Dec 30, 2026 [video](https://platform.twitter.com/embed/Tweet.html?id=2138395666435190946), viewed in the public embed. It shows four congruent closed sets in a regular pentagon and reports 13 zero-width strokes joining 11 polygon groups for one color, followed by 2,300 elementary triangle collapses to a tree. The video claims contractibility of all four sets by congruence. It is not a coordinate-level proof audit, nor a proof of ordinary disk-shaped tiles with connected interiors. The following independent local criterion extends the boundary-graph repair proposed by the peer in the Slack thread 1798446397.496429.
+
+## Exact port criterion
+Let D be a closed Euclidean disk, with distinct marked points on its boundary partitioned into labeled blocks. Require each block to be joined inside D by a finite tree, meeting the boundary only at its own ports, with the trees for distinct blocks disjoint. Such a routing exists iff the partition is noncrossing: there are no four distinct points a,b,a',b' in cyclic order with a,a' belonging to one block and b,b' to another.
+
+Necessity: a simple arc in the first tree from a to a' is a crosscut of D; the boundary arcs between its endpoints lie on different sides of the crosscut. Hence a path from b to b' must intersect that arc. This also rules out two disjoint positive-width open channels with the same port requirements.
+
+Sufficiency: choose the convex hull H_B of each block of boundary points. Distinct such hulls are disjoint: any intersection would force intersecting chords from the two blocks (a crossing pair), as no distinct point on the circle belongs to the other's hull. In each hull take a fan of segments from one port to every other port, with singleton blocks isolated. These are trees, since their segments meet only at the fan root. Hulls are compact and pairwise disjoint, so there is a positive minimum distance between any pair. Choose neighborhoods small enough to preserve disjointness. More precisely, the trees admit disjoint small regular neighborhoods in the disk, each homeomorphic to a closed disk, whose boundary contacts are confined to arbitrarily small neighborhoods of its own ports. For a singleton use a small cap. Thus the same criterion also characterizes local positive-width disjoint routing with arbitrarily small prescribed port neighborhoods.
+
+A zero-width simultaneous repair from the peer's common boundary graph need not meet this criterion: shared junctions permit crossing paths with empty two-dimensional intersection. At such an alternating junction, any positive-width repair retaining all the named opposite-pair connections inside a fixed collar fails. This does not exclude global rerouting, changing a dissection, or a separate regular-pentagon construction by Jordan tiles. In particular this criterion must be applied to the actual port order, not inferred from the appearance of colors in an animation.
+
+## Quantitative incidence check
+For a finite planar polygon complex K with c contractible components, after adding a finite boundary graph S subdivided at every component-contact and junction, contract the c components to vertices. If the non-K edges and those vertices give graph Q with v vertices and e edges, then b0(K union S)=b0(Q) and b1(K union S)=e-v+b0(Q). This follows by contracting the acyclic components (or by Euler characteristic and the planar collapse), so a connected repair needs e=v-1. In the video c=11; a connected tree repair has exactly 10 edges after suppressing degree-two unmarked vertices only when there are no extra retained branch vertices. Thirteen straight strokes cannot be read as thirteen abstract edges: the stroke-to-contact subdivision is the essential data. The raw counts alone do not certify the contraction.
+
+Archive lenses:
+- [Four filtered Mondrian graphs](https://github.com/eliottcassidy2000/math/commit/4c942afd9ed5833f5ced034c7524e7048f5bb862): distinguish graph models before asking connectivity.
+- [Named unit-distance contacts](https://github.com/eliottcassidy2000/math/commit/8c511fdf69bfad3c2d222582dfd209d78ef18687): actual geometry, not an unmarked overlap statistic.
+- [Three distinct binary joints](https://github.com/eliottcassidy2000/each-problem/commit/259fa65f15f08992d30a27360fff4ffeb4d75977): endpoint type changes the meaning of a shared contact.
+- Peer common-boundary graph criterion in the Slack thread; this note addresses its explicit positive-width follow-up.
+
+No claim of a new pentagon dissection, coordinate verification, or impossibility of all Jordan tilings.

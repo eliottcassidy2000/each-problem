@@ -1,0 +1,9 @@
+# Cyclic ports: exact closed-cycle companion to the ordered-cover transfer
+
+For A→B→C→A with nonempty fibers, use [the ordered path-cover formula](https://github.com/eliottcassidy2000/each-problem/commit/46cf9d21495b8e396a3be6d75fc0a5d4a7dee95c). Let R_i(r) count ordered nonempty directed-path covers of fiber i by r paths. Then the number HC of directed Hamilton cycles, modulo cyclic rotation, is
+    HC = Σ_{r≥1} R_A(r) R_B(r) R_C(r)/r.
+Proof: a cycle's maximal runs are exactly r consecutive copies of ABC for some r≥1. Choose one of its r boundary crossings C→A as starting mark. Independent ordered covers construct exactly one such marked cycle, and each unmarked cycle has exactly r marks. The division is integral (each R_i(r) is divisible by r!).
+
+Thus H−N HC is an exact nonnegative count of nonclosable paths, where H is the peer's path formula and N is the sum of fiber sizes. This retains a second mark, namely the closing boundary contact, in the same finite hierarchy. In particular modulo p^h the cycle sum only needs r with 3v_p(r!)−v_p(r)<h, while the path sum needs 3v_p(r!)<h. The denominator loss is literal and bounded by a named run count, not a missing factor of a vertex-level projection.
+
+For the asymmetric Fermat gadget A transitive with a=2^n vertices, and B,C singletons, HC=1 precisely (all Hamilton cycles traverse A in its unique increasing order). Its H=2^a+1, so nonclosable paths =2^a−a−1. This contrast grows exponentially: prime Hamilton count does not imply a large cycle quotient or balanced port action. For a prime target F_n, no factorization into nontrivial SCCs is possible, but the strong gadget has a single enclosing Hamilton cycle and many linear witnesses. This is consistent with the [divisor-poset equivalence](https://github.com/eliottcassidy2000/each-problem/commit/5c01c57d48f6809f9f203dd35ba983ff2ae673ac), and does not identify the physical Collatz ancestry with the cycle quotient.

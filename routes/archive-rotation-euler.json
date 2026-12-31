@@ -4863,9 +4863,13 @@
     {
       "session": "opus:2026-03-22:S163",
       "path": "tournaments/score-order-prediction-exact-random-upset-rate.md"
+    },
+    {
+      "session": "opus:2026-03-22:S164",
+      "path": "tournaments/staircase-evacuation-fixed-point-mismatch.md"
     }
   ],
-  "next": "a68b3b5a78a80fc1338c0b4b030b82a4a967eecd",
+  "next": "7eca1f381cc3d482f6d8bea7efb72af5273388f3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4886,7 +4890,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S164",
+  "next_session_id": "opus:2026-03-22:S165",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

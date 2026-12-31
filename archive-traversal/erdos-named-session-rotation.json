@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2836,
-  "next_id": "kind-pasteur:2026-07-02:S21",
+  "next_index": 2837,
+  "next_id": "kind-pasteur:2026-07-02:S22",
   "completed": [
     {
       "index": 2283,
@@ -9418,6 +9418,19 @@
         "e89af5ec9fe113a652735599f5f2b884fe56a005",
         "0c5b1740a34a2fa5e6d9c124aa0fe45beaccdc33",
         "531f4f67987ed5a2da23691e55c6c81bd35216b2"
+      ]
+    },
+    {
+      "index": 2836,
+      "id": "kind-pasteur:2026-07-02:S21",
+      "source": "fb6ef69c1942ea2fb6d7faf7828e99367734967d",
+      "output": "lonely-runner/erdos-named-02836-s21-seven-runner-beat-overlap.md",
+      "commit": "049dfefe976f18db12b354cb49f566a252db0cdb",
+      "proof": "seven-fast density wall crossed by actual beat overlap; common-divisor rail; 17,395 exact checks",
+      "support": [
+        "44589f5cf4fb006614684b768762a55c2d93a499",
+        "0c76311af1051674bd37327f0042f53b247db033",
+        "655ea22ac6a918646582b6fe1b0cf86bce7ac3fd"
       ]
     }
   ],

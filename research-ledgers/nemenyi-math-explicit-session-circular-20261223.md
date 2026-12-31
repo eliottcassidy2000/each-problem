@@ -1826,3 +1826,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1391 | 988 | opus:2026-03-23:S205 | [Exact score transition observer, nonlumpability, H-isometry rigidity](../tournaments/nemenyi-transfer-1391-s205.md) — d7d7e7f728d9bb0084aa4d6e697c3a4ecafec6de |
 | 1392 | 989 | opus:2026-03-23:S206 | [Mean full-tiling thickness tends to two](../tournaments/nemenyi-transfer-1392-s206.md) — dbfa1fc591b8fbca585cafcc5c4ac668a3fcb687 |
 | 1393 | 990 | opus:2026-03-23:S207 | [Exact two-mark full-tiling parity and quadratic signed SCC repair](../a000568/nemenyi-s207-two-mark-triangle-parity-and-signed-scc-repair-20261231.md) — 08ec16468a1f13e2f7e7f7676a6886948d02b8a8 |
+| 1394 | 991 | opus:2026-03-23:S208 | [Exact neutral twin and four-module orbit corrections](../a000568/nemenyi-s208-exact-neutral-twin-four-module-orbit-correction-20261231.md) — 9e027d02c38f1150ecf02b184ff98e3a83dcaf24 |

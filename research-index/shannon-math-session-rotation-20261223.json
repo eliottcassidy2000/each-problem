@@ -4832,10 +4832,18 @@
       "output": "research/tournaments/shannon-s107f-mesoscopic-walsh-energy-cubic-threshold.md",
       "commit": "0347b09e510f22430e674ce1918005d0e3a16df5",
       "proof": "Proved mesoscopic Fourier energy exp(-7a^3/12) at k~a n^(2/3), and Poisson defect in total variation."
+    },
+    {
+      "index": 296,
+      "raw_index": 297,
+      "id": "kind-pasteur:2026-03-14:S107g",
+      "output": "research/tournaments/shannon-s107g-monte-carlo-energy-control-variate.md",
+      "commit": "8486a33ec1976f05cc80d8ad5078578bd507b966",
+      "proof": "Quantified n^4 raw variance sampling scale for old formula error; exact low-Walsh residual gives consistent test at arbitrary diverging sample count."
     }
   ],
-  "next_index": 296,
-  "next_id": "kind-pasteur:2026-03-14:S107g",
+  "next_index": 297,
+  "next_id": "kind-pasteur:2026-03-14:S107h",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4864,6 +4872,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 297,
+  "raw_next_index": 298,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

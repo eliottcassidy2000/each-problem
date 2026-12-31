@@ -171,10 +171,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/Bins.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/Classes.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/PermutedElements.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions/AcrossCopies.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions/ClosStages.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions/Levels.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/Iteration.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 36,
+  "lexicographic_cursor": 41,
   "passes": [
     {
       "full_files": [
@@ -735,8 +740,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/31bd9aa14b6b5bd1bca8daca122f327d75eb55d9",
       "finding": "Joint weighted class capacity <3N, sharp asymptotically, exact histogram constraints and ceiling bin count. Routing/circuit gain remains separate; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions/AcrossCopies.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions/ClosStages.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions/Levels.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/Iteration.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/8c0e828e9eb27ceac6b945413d21232df712d432",
+      "finding": "Exact iterate resource charge from geometric actual volumes (c/x)^j, depth-free resource factor for x>c; epoch count still linear. Scope conditional, no Lean replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 144
+  "completed_full_count": 149
 }

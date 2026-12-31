@@ -1973,3 +1973,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1525 | 1122 | opus:2026-03-24:S333 | [Meta-compressor oracle envelope regret and actual source audit](../tournament-compression/nemenyi-s333-meta-compressor-oracle-envelope-regret.md) — b4c315b10d09ceaf27e4136f29a752f814d8a533 |
 
 | 1526 | 1123 | opus:2026-03-24:S334 | [Circular two-stride Smith tariff and TD01 audit](../tournament-compression/nemenyi-s334-circular-two-stride-smith-tariff.md) — 62085ad4b5d6fd5b44cbc383cccbec11707ba856 |
+
+| 1527 | 1124 | opus:2026-03-24:S335 | [Hilbert signed directions and exact minimax variation](../tournament-compression/nemenyi-s335-hilbert-direction-minimax-variation.md) — b0f51894a6773fd9cf44d7ea357995fc7808ac88 |

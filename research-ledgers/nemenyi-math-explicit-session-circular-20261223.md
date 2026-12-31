@@ -1824,3 +1824,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1389 | 986 | opus:2026-03-23:S203 | [Sharp leading metagraph triangle asymptotic](../tournaments/nemenyi-transfer-1389-s203.md) — eed0a92f404b6b1ac0ac7489a3e1a7050983c2b1 |
 | 1390 | 987 | opus:2026-03-23:S204 | [Sharp quadratic exponent of unmerged tiling self-flips](../tournaments/nemenyi-transfer-1390-s204.md) — eb95efe3a9eecba06cb2e225b019a96e9ed22e5d |
 | 1391 | 988 | opus:2026-03-23:S205 | [Exact score transition observer, nonlumpability, H-isometry rigidity](../tournaments/nemenyi-transfer-1391-s205.md) — d7d7e7f728d9bb0084aa4d6e697c3a4ecafec6de |
+| 1392 | 989 | opus:2026-03-23:S206 | [Mean full-tiling thickness tends to two](../tournaments/nemenyi-transfer-1392-s206.md) — dbfa1fc591b8fbca585cafcc5c4ac668a3fcb687 |

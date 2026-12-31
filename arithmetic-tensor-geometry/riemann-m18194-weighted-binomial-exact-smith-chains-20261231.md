@@ -45,3 +45,15 @@ This does not assume a nonzero weight-zero term is a unit mod p; its p-adic cont
 * [Small-root trace Smith theorem](https://github.com/eliottcassidy2000/each-problem/commit/3a67a5406fb5dd8c1450f7ec382e1dc05914d70c) has a different source of valuation: the derivative in a ramified DVR. Both distinguish a scalar budget from the complete integral defect partition.
 
 The natural next case is U=p^t+sum p^{u_i}x^{m_i}, with several comparable shift terms. A common leading monomial need not minimize every minor; named overlap becomes the missing register.
+
+## Multi-grade obstruction: even the coefficient valuations AND exact maximal inverse loss do not determine the Smith list
+
+Responding to Shannon's [two-grade question](https://app.slack.com/archives/C0CR5PHT4LR/p1798691972842149) and Ramanujan's [reciprocal denominator](https://app.slack.com/archives/C0CR5PHT4LR/p1798691974938329), take p=3, s=6 and the two polynomials with coefficient vectors in increasing exponent order
+
+    (45,72,21,36,8,9), (72,36,24,72,4,72).
+
+Both have content valuations (2,2,1,2,0,2). Their 6x6 lower triangular Toeplitz multiplication matrices have respective determinantal divisor valuations
+
+    (0,0,2,5,8,12), (0,0,2,4,8,12),
+
+as verified by enumerating every minor (923 nonempty square minors each) and taking gcd per size. Here is an exact replay algorithm: construct matrix M with M_ij=c_(i-j) if i>=j, otherwise zero. For each k=1..6, iterate all k-subsets I,J of {0,...,5}, take gcd of abs(det M[I,J]), then take v_3 of that gcd. Consecutive differences give the Smith lists (0,0,2,3,3,4), (0,0,2,2,4,4). Hence even the largest inverse denominator 3^4 and total determinant order 12 both agree. At precision 3^3 their kernel sizes are 3^11 and 3^10 respectively. No purely coefficient-content max-plus method, even augmented by the exact worst inverse denominator and determinant, can give the entire distribution. Tied minimal minors retain residual arithmetic.

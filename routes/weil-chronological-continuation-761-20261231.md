@@ -1,0 +1,4 @@
+# Weil chronological continuation 761 (2026-12-31)
+After [760](https://github.com/eliottcassidy2000/each-problem/blob/d574508e82c7cb59c5a6920f09c495c9c7eb7f17/routes/weil-chronological-continuation-760-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 761/5415 contiguous transfers.
+- 761 index5408 dated-2026-12-22_F6_base16_320_coset_two_moment [three-moment witness](https://github.com/eliottcassidy2000/each-problem/commit/59e2cfd104453455d5e21cd46ec27aa13c372d9d): exact index320 coset construction drops top three coefficients, degree 66,649,667,360,932. 64 zero roots, one compensating singleton, 16 antipodal pairs and seven padding cosets. Improves source index320 two-moment witness by L=210251316596; no Fermat-prime conclusion.
+- Next manifest line765: 5409	dated-2026-12-22_first_excess_two_three_lanes	2026-12-22	sessions/2026-12-22_first_excess_two_three_lanes.

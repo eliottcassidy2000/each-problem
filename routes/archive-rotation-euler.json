@@ -4951,9 +4951,13 @@
     {
       "session": "opus:2026-03-22:S185",
       "path": "tournaments/marked-arc-orbit-correction-formula-s185-20261231.md"
+    },
+    {
+      "session": "opus:2026-03-22:S186",
+      "path": "tournaments/within-score-edge-asymptotic-s186-20261231.md"
     }
   ],
-  "next": "340f22d8042424aa7eefbe3ad620391836cd842f",
+  "next": "9d3b95a4f04ff384e030926877fa1314b01b5a53",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4974,7 +4978,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S186",
+  "next_session_id": "opus:2026-03-22:S187",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

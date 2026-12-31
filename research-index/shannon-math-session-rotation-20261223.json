@@ -4872,10 +4872,18 @@
       "output": "research/tournaments/shannon-s108-succession-gibbs-phase-transition.md",
       "commit": "7ca7cbb457f2551a9fc1e614686d3bf4288aebad",
       "proof": "Exact ascending-block/descending-singleton decomposition, linear fugacity phase transition Gaussian/Rayleigh/finite defect laws."
+    },
+    {
+      "index": 301,
+      "raw_index": 302,
+      "id": "kind-pasteur:2026-03-14:S108b",
+      "output": "research/tournaments/shannon-s108b-corrected-global-walsh-fraction-minimum.md",
+      "commit": "f988d8afce5bc5deded6a1b273ea6b346d2e8d1a",
+      "proof": "Exact corrected degree-two variance fraction global minimum 120/131 at n7 and n8 via 61 rational tests plus analytic tail."
     }
   ],
-  "next_index": 301,
-  "next_id": "kind-pasteur:2026-03-14:S108b",
+  "next_index": 302,
+  "next_id": "kind-pasteur:2026-03-14:S108c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4904,6 +4912,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 302,
+  "raw_next_index": 303,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

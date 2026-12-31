@@ -1927,3 +1927,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1492 | 1089 | opus:2026-03-24:S301 | [Common Hamilton spine for optimal matching disagreements](../a000568/nemenyi-s301-common-spine-optimal-matching-disagreement.md) — 3a8d508453274de47733dd740ba094f17faefe1c |
 | 1493 | 1090 | opus:2026-03-24:S302 | [Five-class negative-type obstruction and all-order kernel failure](../a000568/nemenyi-s302-quotient-metric-gaussian-kernel-obstruction.md) — 7fa65d90e5a90b4d7d66e41da851c6d0b024cb9f |
 | 1494 | 1091 | opus:2026-03-24:S303 | [Order-eight distance parity imbalance and eventual nonpalindromicity](../a000568/nemenyi-s303-distance-profile-imbalance-and-nonpalindromicity.md) — 05859c159ea273f1e6e45da975d9de0530bc2392 |
+| 1495 | 1092 | opus:2026-03-24:S304 | [Quadratic metric dimension despite rank-one distance matrix](../a000568/nemenyi-s304-metric-dimension-packing-and-rank-one-trap.md) — 21a5871882b2359d884233a534d2269c2c8c4280 |

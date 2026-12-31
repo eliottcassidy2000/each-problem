@@ -5056,10 +5056,18 @@
       "output": "chan-pak/shannon-s111d-exact-failure-classification-birthday-walsh-correction.md",
       "commit": "3ef761469ef8ad14cc2135c20147f585615d7671",
       "proof": "Exact all-k,g match and sign classification of obsolete birthday-style Walsh correction"
+    },
+    {
+      "index": 324,
+      "raw_index": 325,
+      "id": "opus:2026-03-14:S68",
+      "output": "chan-pak/shannon-opus-s68-hereditary-pfaffian-interpolation.md",
+      "commit": "0b06882b42250d6a7cfcf56eb25d5640c8df7612",
+      "proof": "Hereditary Bernoulli deformation, exact joint packing union-size deficit"
     }
   ],
-  "next_index": 324,
-  "next_id": "opus:2026-03-14:S68",
+  "next_index": 325,
+  "next_id": "opus:2026-03-14:S71d",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5088,6 +5096,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 325,
+  "raw_next_index": 326,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

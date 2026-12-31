@@ -4496,10 +4496,18 @@
       "output": "research/tournaments/shannon-s85-full-conflict-forest-rigidity.md",
       "commit": "0334d4625cf3b739669a61837d134d4f1fe1adfd",
       "proof": "K4-free iff full conflict forest iff all SCCs <=4, Hamilton counts 3^a5^b. Jacobsthal full path cuts off after P2."
+    },
+    {
+      "index": 254,
+      "raw_index": 255,
+      "id": "kind-pasteur:2026-03-14:S86",
+      "output": "research/tournaments/shannon-s86-cyclic-writhe-cut-cycle-projection.md",
+      "commit": "8c253efa338ea9602c3da936c973f485cef286e7",
+      "proof": "Exact conditional projection by cyclic order and cut/cycle writhe variance; sharp real-weight linear read budget; 1098 all-board checks."
     }
   ],
-  "next_index": 254,
-  "next_id": "kind-pasteur:2026-03-14:S86",
+  "next_index": 255,
+  "next_id": "kind-pasteur:2026-03-14:S87",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4528,6 +4536,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 255,
+  "raw_next_index": 256,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

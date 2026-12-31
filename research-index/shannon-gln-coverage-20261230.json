@@ -258,7 +258,7 @@
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/ButterflySum.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 133,
+  "lexicographic_cursor": 134,
   "passes": [
     {
       "full_files": [
@@ -1042,6 +1042,13 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/3d6246d2d372694be4ac9acbd6a8cf9b35b6ee45",
       "finding": "Saturated nonnegative addition quotient reduces budget butterfly width to log2(sigma+2) rather than 2T+1."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/24735057eece47f3c9eb38e1756f5d2e139497d4",
+      "finding": "Exact 13-bit independent local signed ternary advice capacity; practical 16-bit forced mux circuit replacing onehot 24."
     }
   ],
   "scope": "228/129497 complete files read; partial scans excluded. No kernel replay.",

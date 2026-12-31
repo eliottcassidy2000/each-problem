@@ -4911,9 +4911,13 @@
     {
       "session": "opus:2026-03-22:S175",
       "path": "tournaments/score-neutral-flip-variance-and-adjacent-port-asymptotic.md"
+    },
+    {
+      "session": "opus:2026-03-22:S176",
+      "path": "tournaments/global-score-hamilton-translation-symmetry-groups.md"
     }
   ],
-  "next": "bbf953fb21378a22384bcf2c3a706c4ddb482e36",
+  "next": "8391737ca96e0211ef6cb74f803c3c4e3f252ce6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4934,7 +4938,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S176",
+  "next_session_id": "opus:2026-03-22:S177",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

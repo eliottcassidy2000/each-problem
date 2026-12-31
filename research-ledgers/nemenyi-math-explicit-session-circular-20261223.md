@@ -1867,3 +1867,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1432 | 1029 | opus:2026-03-23:S247 | [Literal apex wrap and exact first two Hamilton minima](../a000568/nemenyi-s247-literal-apex-wrap-path-count.md) — 4c40ef6d7d6769be915cc6dc92a89dc187d3715a |
 | 1433 | 1030 | opus:2026-03-23:S248 | [Literal modular three-mark tetrahedral action](../a000568/nemenyi-s248-modular-three-mark-tetrahedral-action.md) — ce32980a6175cb411ffdd9f462be001268218fca |
 | 1434 | 1031 | opus:2026-03-23:S249 | [Neutral-arc sequence through eleven and ten-cycle carrier](../a000568/nemenyi-s249-neutral-sequence-and-ten-cycle-carrier.md) — 5b3db6306a80043b79047bc00eac9545f2bb3f9b |
+| 1435 | 1032 | opus:2026-03-23:S250 | [Exact triangle packing covariance and uniform score projection](../a000568/nemenyi-s250-triangle-packing-covariance-and-score-projection.md) — c240764328db0df92dc985e7c9f926340033091f |

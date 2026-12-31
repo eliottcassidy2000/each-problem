@@ -1977,3 +1977,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1527 | 1124 | opus:2026-03-24:S335 | [Hilbert signed directions and exact minimax variation](../tournament-compression/nemenyi-s335-hilbert-direction-minimax-variation.md) — b0f51894a6773fd9cf44d7ea357995fc7808ac88 |
 
 | 1528 | 1125 | opus:2026-03-24:S336 | [Clipped gradient and exact modular wrap tariff](../tournament-compression/nemenyi-s336-clipped-gradient-wrap-tariff.md) — f32b43d4fd0fb498d2049b269fd775b59456da8a |
+
+| 1529 | 1126 | opus:2026-03-24:S337 | [Actual temporal residual blend collision and finite alpha register](../tournament-compression/nemenyi-s337-actual-temporal-blend-exponential-collision.md) — 8135d3db2bdba1e00c7f383536b9c6b0d7aaab6c |

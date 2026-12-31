@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2925,
-  "next_id": "mac-mini:2026-07-03:S21",
+  "next_index": 2926,
+  "next_id": "mac-mini:2026-07-03:S22",
   "completed": [
     {
       "index": 2283,
@@ -10491,6 +10491,14 @@
       "output": "lonely-runner/erdos-named-02924-macmini-s20-weighted-euclid-local-pair-overlap.md",
       "commit": "4700b753c16920e552f941951fda0a56134defc1",
       "proof": "Weighted Euclidean floor moment recursion and exact local two-comb overlap without tooth enumeration; 52440 moment and 8100 pair checks."
+    },
+    {
+      "index": 2925,
+      "id": "mac-mini:2026-07-03:S21",
+      "source": "04aecb17f19675d4dcad7762941213d520d3d949",
+      "output": "lonely-runner/erdos-named-02925-macmini-s21-two-consecutive-blocks-equality.md",
+      "commit": "a351986114ecb7a7987f66f2140f315e8c723c48",
+      "proof": "All-height two balanced consecutive blocks [1,m] and [M,M+m] have clearance >=1/(2m+2), equality only contiguous AP; 40000 weak and 39920 strict rational controls."
     }
   ],
   "broad_additional": {

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2833,
-  "next_id": "kind-pasteur:2026-07-02:S18",
+  "next_index": 2834,
+  "next_id": "kind-pasteur:2026-07-02:S19",
   "completed": [
     {
       "index": 2283,
@@ -9379,6 +9379,19 @@
         "c16515be4172d88e30e5e5c71b05fb211cd99392",
         "4f4d578ac7bcbf1e34582b5c3bb443c8033d605d",
         "9a1c52567ce2017c7150b8415f97b96614188469"
+      ]
+    },
+    {
+      "index": 2833,
+      "id": "kind-pasteur:2026-07-02:S18",
+      "source": "08cdd51a95f46af829015c1b2ad48820364bdd48",
+      "output": "lonely-runner/erdos-named-02833-s18-sharp-interval-ratio-cluster-compression.md",
+      "commit": "d6dd4037d646b1fbe4b356bd88543fb593e1b72a",
+      "proof": "sharp interval ratio 13 instead of 91; multiplicative ladder and harmonic cluster tariff, explicit unbounded primitive compressed counterfamily",
+      "support": [
+        "d8ace6c299aeb23b843a4f7efbddc2855edafdcf",
+        "a60fb3a4a8eac995ecd21067fc1db2d9edcf14d8",
+        "c3ef60389b07e992e976ae947b721132aaa40752"
       ]
     }
   ],

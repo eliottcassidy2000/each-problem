@@ -4536,10 +4536,18 @@
       "output": "research/tournaments/shannon-s90-vertex-triangle-divisor-clock.md",
       "commit": "abae238705b2ebe38bbbae76ae551974c541caa3",
       "proof": "Exact period-36 normalized gcd, full Fibonacci and triangular same-index divisibility, elliptic triangular-value reduction with 200000 exact checks."
+    },
+    {
+      "index": 259,
+      "raw_index": 260,
+      "id": "kind-pasteur:2026-03-14:S91",
+      "output": "research/tournaments/shannon-s91-self-converse-mersenne-inverse.md",
+      "commit": "477b3603b46362dc37bb05b10ba0131cb9094c57",
+      "proof": "Unique-apex exception, exact two-candidate inverse for self-converse strong feedback-one path counts, sparse sqrt growth, finite Mersenne audit through exponent 1001."
     }
   ],
-  "next_index": 259,
-  "next_id": "kind-pasteur:2026-03-14:S91",
+  "next_index": 260,
+  "next_id": "kind-pasteur:2026-03-14:S92",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4568,6 +4576,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 260,
+  "raw_next_index": 261,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

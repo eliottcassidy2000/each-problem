@@ -4600,10 +4600,18 @@
       "output": "research/number-theory/shannon-s98-dyadic-projective-plane-triangular-uniqueness.md",
       "commit": "78f1cbc82538068f45eaeb350da77b4ed0365fb6",
       "proof": "Unique triangular binary-field projective plane size via 2-adic Pell factorization; ternary Fermat prime-candidate ladder pairwise coprime."
+    },
+    {
+      "index": 267,
+      "raw_index": 268,
+      "id": "kind-pasteur:2026-03-14:S99",
+      "output": "research/tournaments/shannon-s99-module-converse-descents-exponential-strong-collisions.md",
+      "commit": "fb8534e8da65ead75cc881d3788892e3afe474d6",
+      "proof": "Independent module converse preserves entire adjacent-descent polynomial; explicit ternary strong substitution gives exponential converse-merged collision family."
     }
   ],
-  "next_index": 267,
-  "next_id": "kind-pasteur:2026-03-14:S99",
+  "next_index": 268,
+  "next_id": "kind-pasteur:2026-03-14:S100",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4632,6 +4640,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 268,
+  "raw_next_index": 269,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -8162,11 +8162,15 @@
     {
       "id": "monad-formalizer:2026-06-04:S1",
       "commit": "8267dfa758b6b7d8ae2bb5604631566ca31f752c"
+    },
+    {
+      "id": "opus:2026-06-04:s599z",
+      "commit": "b6d770d1b77cc699043b58b50bd2be1065f64f64"
     }
   ],
-  "next_id": "opus:2026-06-04:s599z",
-  "next_index": 1797,
-  "coverage_note": "2032 unique verified chronological sessions through Monad-formalizer S1; start anchor retained. Next opus S599z.",
+  "next_id": "codex:2026-06-05:S651",
+  "next_index": 1798,
+  "coverage_note": "2033 unique verified chronological sessions through opus S599z; start anchor retained. Next S651.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8192,5 +8196,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-992-from-opus-2026-06-04-opus-s599z-unit-distance--to.md"
+  "next_source": "5f59fa765a22f305cfff1d83e6c93594c46fab6c"
 }

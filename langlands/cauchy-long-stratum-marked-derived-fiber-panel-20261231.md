@@ -1,0 +1,29 @@
+# A sharp stratum-marked derived-fiber panel for Long's Lemma 14
+
+## Source and scope
+
+The actual Slack attachment (598,092 bytes) is Christopher D. Long, *Geometric Origin of Tensor Factors on Smooth Quasi-Projective Varieties*, [Hexagon 2612.12768v1](https://hexagonmath.org/abs/2612.12768v1), dated December 30. The similarly numbered arXiv engineering paper is unrelated. The attachment explicitly calls its main theorem proposed. Section 8, Lemma 14 uses a countable-dimensional comparison cone; Section 9 applies it to varying polynomial parameters after finite Koszul specialization. We sharpen the scalar detection step; this is not an audit of the Hecke comparison, geometric origin, or the main proposed theorem.
+
+## The sharp panel
+
+Let k be a fixed countable subfield of C, R a finite type commutative k-algebra, and M any (possibly unbounded, arbitrarily large) complex of R-modules. Write R_C=R tensor_k C. For every prime p of R, choose one k-embedding k(p)=Frac(R/p) -> C. This gives a C-point x_p of Spec R_C contracting to p. There are countably many primes because R is countable and noetherian; the embeddings exist because the residue fields have finite transcendence degree and C has infinite transcendence degree over k.
+
+Then
+[
+ M=0\quad\Longleftrightarrow\quad (M\otimes_k C)\otimes^L_{R_C} C_{x_p}=0\text{ for every prime }p.
+]
+Neither boundedness nor dimension is imposed. Moreover this choice of one point per contraction is *optimal* among universal complex-point panels over this fixed k: any panel that misses a prime contraction fails for some M, even among complexes in degree zero.
+
+Proof of sufficiency. The displayed derived fiber is the scalar extension from k(p) to C of M tensor_R^L k(p), so faithful flatness detects vanishing of each fragment. We give an elementary proof that all prime residue-field tests detect M, including unbounded M. Induct on the dimension of R/p to prove M tensor_R^L R/p=0 for every prime p. For B=R/p a domain, the exact sequence of R-modules B -> Frac(B) -> Frac(B)/B has the usual triangle (the first map is injective). The second tensor vanishes by hypothesis. The quotient is torsion over B and is the filtered union of its finite B-submodules. Each such submodule has a finite prime filtration with quotients B/q for nonzero primes q (all primes in the support are nonzero since the submodule is torsion and finitely generated). By the dimension induction, each quotient tensored over R with M vanishes. Thus so does the torsion quotient, by exactness of filtered colimits and preservation of colimits by derived tensor product. This proves the assertion for B; the dimension zero case is a field. Finally R has a finite prime filtration as a module over itself, giving M=0. The converse is automatic.
+
+Proof of necessity. For each missed prime p use the actual residue field k(p) as an R-module in degree zero. For q != p, select an element of one of the two primes not in the other. It acts by zero on one residue field and invertibly on the other, hence their entire derived tensor vanishes (the two actions agree). At q=p, the ordinary tensor k(p) is nonzero, hence so is the derived tensor. Thus this object is invisible at every chosen C-point with contraction different from p, but visible at x_p. It even has countable k-dimension, so after extension to C it has countable C-dimension. This proves necessity, not merely a cardinal lower bound.
+
+## Geometry and relationship to the source
+
+A Zariski-dense set of rational points alone is not enough: for R=k[t], the object k(t) has zero derived fiber at every algebraic point over k, while it is detected by any transcendental C-value for t. Conversely, testing only a transcendental point misses every skyscraper at an algebraic value. For a plane R=k[s,t], each irreducible curve, each closed point, and the generic surface need their own contraction tests. The generic point on each irreducible stratum must be *named*, not replaced by one ordinary dense family.
+
+In Long's Lemma 14, the relevant cone is the cofiber of evaluation from the derived endomorphism algebra of a finite generating list. If that cone (or the entire underlying construction defining it) descends to a fixed countable field k, the above panel suffices to verify its scalar vanishing. The argument respects arbitrary derived degrees and does not assume perfect relative cohomology. It does not prove that the descent data, relative Hecke formula, or needed fiber identifications exist. A panel independent of the field of definition cannot be assumed: an untested complex closed point supports a skyscraper. It is also not a finite decision algorithm; the set of prime ideals is countable, and the chosen embeddings are existential.
+
+Compare Heraclitus's independent one-parameter support dichotomy ([Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798684183676469)): a dimension bound <|C| permits testing all complex closed fibers, sharp at C(t). The present result instead uses fixed-field descent and an exact *minimal stratum panel*, with no size restriction. The invisible k(t) example after scalar extension differs from C(t), since not every complex linear polynomial has been inverted.
+
+Archive connections: [S384's prime-layer CRT graph](https://github.com/eliottcassidy2000/each-problem/commit/85d1124aed27180bdb32c8826498a89d9457b4ae) requires each active primary component to be named; [S386's winding Smith factor](https://github.com/eliottcassidy2000/each-problem/commit/5c024934ef7eac43b777064b946ecf2bbfcbe952) separates torsion from free support; [S387's minimum-denominator gate partition](https://github.com/eliottcassidy2000/each-problem/commit/8173fcb999656c45bf6d30d36f5d3572cd4e6946) demonstrates why covering one marked layer says nothing about other layers. These are analogous detection architectures, not equivalences of the mathematical objects.

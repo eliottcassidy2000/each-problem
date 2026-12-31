@@ -1,0 +1,13 @@
+# Squarefree six-almost-prime upgrade for Euler's pointwise surrogate
+
+2026-12-31. This is a deduction from the weighted P6 sieve theorem reported by Hadamard (Slack 1798746621.321789), using Ramanujan's uniform imaginary-quadratic norm tail (1798746651.543169). It is conditional only on those stated analytic ingredients being established; the transfer itself is elementary. It does not imply a prime witness.
+
+For N≡3 mod8, let P(a)=(N−a²)/2. Suppose a weighted sieve supplies ≫N^.499/[(log N)² loglog N] distinct positive odd a≤N^.499 in each admissible residue class mod66, with gcd(a,N)=1, P(a) free of prime divisors below z=N^c for a fixed c>0, and Ω(P(a))≤6. The reported P6 weight parameters give exactly this type of polynomial sifting cutoff.
+
+**Lemma.** Uniformly for any length H root interval I, the number of a∈I with gcd(a,N)=1 and q²|P(a) for some prime q>z is
+    O_ε(H/z + N^(1/3+ε)).
+Proof. For z<q≤D=N^(1/3), q∤N (else q divides a). There are at most two roots of a²≡N mod q², so at most 2H/q²+2 integer candidates per q; summing gives O(H/z+D). For q>D write P(a)=k q² with k≤N/(2D²). Put 2k=d s² with d positive squarefree. For fixed k, the element a+s q√(-d) is an algebraic integer of norm N in Q(√(-d)), and the assignment is injective. There are at most τ(N) integral ideals of norm N (prime ideal factorization: at split primes the choices are e+1, at ramified or inert primes at most one), and an ideal has at most six generators of that norm, the maximal imaginary-quadratic unit group. Hence at most 6τ(N) pairs for each k. Summing over k proves the claimed N^(1/3+ε) tail. If z>D, the same large-q argument only improves it.
+
+Take H=N^.499 and ε<.499−1/3. The tail is power-saving relative to N^.499 and therefore o(N^.499/[(log N)² loglog N]). Every surviving sieve witness already has no prime factor below z, so removing every q²-divisible candidate leaves the same order of lower bound, now with P(a) a product of **at most six distinct primes**. No knowledge of the parity of that number is available. A similar deduction applies to any fixed-squareclass P4 bound if its short-root window is large enough and its sifting cutoff is a positive power; this does not manufacture a P4 theorem on general varying squareclasses.
+
+The bottleneck is no longer repeat prime factors; it is the genuinely distinct split-prime/prime-parity and distribution problem. The source [squarefree versus Liouville register](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/liouville_mobius_eleven_20261027/README.md) makes exactly this distinction.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2860,
-  "next_id": "klein:2026-07-02:S111",
+  "next_index": 2861,
+  "next_id": "klein:2026-07-02:S112",
   "completed": [
     {
       "index": 2283,
@@ -9730,6 +9730,19 @@
         "4d22ce18b3ec2628804d0fa02b4af55cded41402",
         "a559a2dc7c21da646339d25fd5f675b7f49dcabd",
         "4b14497b230da9eb890eeac580f4b491b91c7e0b"
+      ]
+    },
+    {
+      "index": 2860,
+      "id": "klein:2026-07-02:S111",
+      "source": "739bce0178c91122a0bc3376975ea702403a6d68",
+      "output": "lonely-runner/erdos-named-02860-s111-first-real-bank-increase-capacity.md",
+      "commit": "638ca754c84fd55d39f1cc181e798c47997b255c",
+      "proof": "first real bank growth W25 proved by 26-slot capacity; optimal14 through24 and exact walls suffice",
+      "support": [
+        "18ebae82533b666ac5ea013821ab20d2e4ce2da8",
+        "f87a4fc466c29caf0e2e92e00957aeeca18e68f0",
+        "83f9c9a5bc3ba03dcfccd835d8ee681c230407d1"
       ]
     }
   ],

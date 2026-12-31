@@ -1848,3 +1848,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1413 | 1010 | opus:2026-03-23:S233 | [Sharp tiling-weighted edge correlation and loop correction](../research/archive-2026-03-23-s233-tiling-edge-correlation.md) — b5f349fc37b5bcaadb0b5a6e091b8a7e2c1c751e |
 | 1414 | 1011 | opus:2026-03-23:S234 | [Critical-arc jump factorization across ordinal cuts](../a000568/nemenyi-s234-critical-arc-ordinal-cut-factorization-20261231.md) — 26ac35ed2bcffc88e57b4c3a742448ca39584592 |
 | 1415 | 1012 | opus:2026-03-23:S235 | [Standard three-color radial polynomials and root squares](../a000568/nemenyi-s235-standard-color-shell-polynomials-20261231.md) — 78407483fc54d33660fc089883289ebc82b64532 |
+| 1416 | 1013 | opus:2026-03-23:S235b | [Logarithmic-to-squared-logarithmic balanced cut bounds](../a000568/nemenyi-s235b-balanced-cut-kk-l-induced-certificate-20261231.md) — c5b3a5c99366364da35262d10d7b85b06659b6c0 |

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2851,
-  "next_id": "klein:2026-07-02:S103",
+  "next_index": 2852,
+  "next_id": "klein:2026-07-02:S104",
   "completed": [
     {
       "index": 2283,
@@ -9613,6 +9613,19 @@
         "663085370e15e2ecd5ce0288e44f17169a6a2284",
         "6fa73d479ab8b11dcb561be1ec3d574737b0a103",
         "05dd496b2c16f276965fd2e27682caabd5555a88"
+      ]
+    },
+    {
+      "index": 2851,
+      "id": "klein:2026-07-02:S103",
+      "source": "46bbfb5341dd3f3cc9e3db7e48067e1be2ee0fbd",
+      "output": "lonely-runner/erdos-named-02851-s103-two-comb-residual-phase-law.md",
+      "commit": "a2d6404cddf83d0fd2c6d057a4369805e1c62280",
+      "proof": "arbitrary-width two-comb exact residual phase law, plateau distribution; 41405 checks",
+      "support": [
+        "c8e0a19148a84415d9d50ce98e638b14b9a1e108",
+        "426f9978feb99681c5d7f45d3d57e8efbae0311d",
+        "c2039ca2735f2325e8aa54ddde3d8b5ca9bad030"
       ]
     }
   ],

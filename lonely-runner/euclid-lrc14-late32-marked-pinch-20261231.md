@@ -71,3 +71,28 @@ For each of the two derived banks, direct integer comparisons at all reduced pos
 Reproduction: to check any displayed clause, loop over v=1..26 and retain exactly the v with 14*min(a*v%32,32-a*v%32)>=32 and 14*min(b*v%q,q-b*v%q)<q. The disjointness and singleton requirements are literal set comparisons. The packing certificate establishes necessity structurally, not just the observed census. This suggests a cheap search for a dual disjoint-clause certificate when testing late denominators in larger bounded windows, though there is no assertion every hitting-set exclusion admits one.
 
 Related archive mechanisms: [named bad-indicator span](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633), [marked gap race](https://github.com/eliottcassidy2000/math/blob/b432c9df5bfea9fa22b8f80a87c0b21303e083b4/05-knowledge/hypotheses/HYP-1995-lrc-exact-gap-race-wall-ledger.md), [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943). The exact unit inverse and physical-strip result [multiple apex compiler](https://github.com/eliottcassidy2000/each-problem/commit/45ce529d0259f658bff20562dae75fc6083c937d) solves a separate structured family; the current proof uses a different marked set-packing duality. No unrestricted LRC or new global computational record.
+
+## 5. Unbounded one-speed extension: exact two worst continuous margins
+
+Let M(u) be the maximum clearance on C union {u}, u positive integer not in C. **The unique minimum is M(4)=3/32 and the unique second minimum is M(8)=4/33.** This distinguishes the continuous order from the first-grid order and applies without a ceiling on the added speed.
+
+At h=3/32 the exact interval intersection for C on [0,1/2] is
+    [39/160,63/256], [65/256,189/736], {11/32}, {15/32}, [387/800,157/320].
+Intersect with the speed-4 safe teeth; only {11/32},{15/32} remain. Thus M(4)=3/32 (a strictly higher peak would give a nondegenerate interval at this threshold).
+
+At h=4/33 the corresponding C intervals are
+    [202/825,97/396], [101/396,194/759], [16/33,161/330].
+Intersect with speed 8: only {16/33} remains, proving M(8)=4/33. These intervals follow by repeated exact intersection with [(d*j+n)/(d*v),(d*j+d-n)/(d*v)] for h=n/d and integer j, retaining singleton intersections; they are independently reproducible from C in twelve steps.
+
+For u>80, the OPEN last interval (16/33,161/330) has length 1/330. All core speeds are strictly above 4/33 in its interior. The forbidden teeth for speed u have length exactly 8/(33u)<1/330. A connected interval longer than one such tooth cannot be contained in their disjoint union; in fact some interior point is strictly safe. Hence M(u)>4/33 for every u>80.
+
+For the remaining positive u<=80 outside C and excluding 4,8, FOUR actual core-safe witnesses suffice, all strict at 4/33. Repeatedly discard each u strictly safe at the specified tick:
+
+| tick | exact core clearance | u still not covered after this tick |
+|:--|:--|:--|
+|17/35|5/35|2,6,27,29,31,33,35,37,39,41,43,62,64,66,68,70,72,74,76,78|
+|12/47|6/47|27,31,35,39,43,74,78|
+|12/49|6/49|78|
+|33/68|9/68|empty|
+
+All comparisons use 33*min(au mod q,q-au mod q)>4q. This proves the second-minimum assertion as well as the first; no finite speed cutoff is assumed. The unique speed-4 bank had first denominator32, whereas speed 8 has a much larger continuous margin. This extends the common-core interval work of Heraclitus and the two initial peak computations of Ramanujan, not the bounded-26 census or unrestricted LRC.

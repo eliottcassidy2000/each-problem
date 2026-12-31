@@ -41,7 +41,18 @@ For example at n=14 the strict bank alone covers 548,354,040 possible 12-site co
 The implementation uses BigInt masks and exact integer comparisons. For n≤30 the breakpoint denominator is at most nB≤2040; midpoint denominators are at most 2(nB)^2, and cross-products and modular numerators stay well below 2^53. Floors of the bounded rational quotients are exact: at nonintegral input the distance to the nearest integer is at least the reciprocal of the denominator (≤n²B); the binary64 error at these small magnitudes is far below that. No floating window tolerance is used.
 
 ```js
-undefined
+function pop(x){let c=0;while(x){let y=Number(x&0xffffffffn)>>>0;y-=y>>>1&0x55555555;y=(y&0x33333333)+(y>>>2&0x33333333);c+=((y+(y>>>4)&0x0f0f0f0f)*0x01010101>>>24);x>>=32n}return c}
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+function prepare(n,B){const V=Array.from({length:B},(_,i)=>i+1).filter(v=>v%n!==0),P=new Map();for(const u of V)for(let j=0;j<u;j++)for(let s of [1,-1]){let a=(j*n+s+n*u)%(n*u),b=n*u,g=gcd(a,b);a/=g;b/=g;if(2*a<=b)P.set(a+"/"+b,[a,b])}P.set("0/1",[0,1]);P.set("1/2",[1,2]);const pts=[...P.values()].sort((a,b)=>a[0]*b[1]-b[0]*a[1]);let cells=[];const read=(a,b)=>{let m=0n;for(let i=0;i<V.length;i++){let r=(V[i]*a)%b;if(n*Math.min(r,b-r)<b)m|=1n<<BigInt(i)}return m};for(let i=0;i<pts.length;i++){let [a,b]=pts[i];cells.push({m:read(a,b),a,b,c:a,d:b,point:true});if(i+1<pts.length){let [c,d]=pts[i+1];cells.push({m:read(a*d+c*b,2*b*d),a,b,c,d,point:false})}}return {V,cells}}
+function bank(n,data,w,strictOnly=false){const v=n*w,masks=new Set();for(const {m,a,b,c,d,point} of data.cells){if(strictOnly){if(!point)masks.add(m);continue}
+ const ceil=(x,y)=>-Math.floor(-x/y),fl=(x,y)=>Math.floor(x/y);
+ if(ceil(v*n*a-(n-1)*b,n*b)<=fl(v*n*c-d,n*d))masks.add(m);
+ }let arr=[...masks].sort((a,b)=>pop(a)-pop(b)),bs=[];for(let x of arr)if(!bs.some(y=>(x&y)===y))bs.push(x);return bs}
+function hit(V,bs,k,cap){if(bs.some(x=>x===0n))return {nodes:0,counter:null};let nodes=0,mem=new Map(),bits=V.map((_,i)=>1n<<BigInt(i)),full=(1n<<BigInt(bs.length))-1n,cover=bits.map(b=>bs.reduce((m,x,i)=>m|((x&b)?1n<<BigInt(i):0n),0n)),cands=bs.map(x=>bits.map((b,i)=>x&b?i:-1).filter(i=>i>=0));
+ function rec(U,k){nodes++;if(nodes>cap)throw Error("cap");if(!U)return [];if(!k)return null;let old=mem.get(U);if(old!==undefined&&old>=k)return null;let f=cover.map(x=>pop(x&U)),max=Math.max(...f);if(pop(U)>max*k){mem.set(U,k);return null}let j0=(U&-U).toString(2).length-1,opts=[...cands[j0]].sort((a,b)=>f[b]-f[a]);let used=0n,l=0;for(let h=U;h;){let bit=h&-h,j=bit.toString(2).length-1;h-=bit;if(!(used&bs[j])){used|=bs[j];if(++l>k){mem.set(U,k);return null}}}
+ for(let i of opts){let a=rec(U&~cover[i],k-1);if(a)return [V[i],...a]}mem.set(U,k);return null;}
+ try{return {counter:rec(full,k),nodes}}catch(e){return {nodes,error:e.message}}
+}
 function check(n){
  const B=2*n+8,data=prepare(n,B),base=bank(n,data,0,true),strict=hit(data.V,base,n-2,3000000);
  if(strict.error||strict.counter)throw Error("strict-core bank failed");

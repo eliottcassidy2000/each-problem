@@ -34,3 +34,32 @@ Using direct subset Hamilton-path DP on all four arc orientations, and separatel
 The first test deliberately omitting B failed at n=5: in the lex-upper-triangle board mask 8, H,H^e,H^g,H^{eg}=9,5,9,9, so |M|=4; 2H(U)+A gives 3. The broken seam adds exactly one. This is why actual outsider Hamilton paths alone are not a complete transport register.
 
 This theorem sharpens the sharing-arc branch of the archived arc interaction graph, but does not establish that its realized disjoint-arc cancellations are orientation-free. Those four quotient charts have opposite mixed signs and can cancel.
+
+Replay (JS):
+```js
+function hp(n,a,mask){
+ if(!mask)return 1;
+ let memo=new Map();
+ function f(v,S){if(!S)return 1;let key=S*n+v;if(memo.has(key))return memo.get(key);
+  let b=a[v]&S,r=0;while(b){let q=b&-b;b-=q;r+=f(Math.log2(q),S^q)}memo.set(key,r);return r}
+ let s=0;for(let v=0;v<n;v++)if(mask>>v&1)s+=f(v,mask^1<<v);return s
+}
+for(let n=3;n<=6;n++){
+ let E=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)E.push([i,j]);let hist={};
+ for(let m=0;m<2**E.length;m++){
+  let a=Array(n).fill(0);E.forEach(([i,j],k)=>{if(m>>k&1)a[i]|=1<<j;else a[j]|=1<<i});
+  let full=(1<<n)-1;const flip=(i,j)=>{a[i]^=1<<j;a[j]^=1<<i};
+  let h=hp(n,a,full);flip(0,1);let he=hp(n,a,full);flip(1,2);let heg=hp(n,a,full);flip(0,1);let hg=hp(n,a,full);flip(1,2);
+  let sum=0;
+  function f(v,S,ac,broken){if(!S){sum+=broken?ac:2+ac;return}
+   for(let bits=S;bits;bits&=bits-1){let q=bits&-bits,w=Math.log2(q);
+    if(a[v]&q){let z=Number(!(a[v]&1)&&Boolean(a[w]&4))+Number(!(a[v]&4)&&Boolean(a[w]&1));f(w,S^q,broken?ac:ac+z,broken)}
+    else if(!broken){let z=Number(Boolean(a[v]&1)&&!(a[w]&4))+Number(Boolean(a[v]&4)&&!(a[w]&1));f(w,S^q,z,true)}
+   }
+  }
+  let out=full&~7;if(!out)sum=2;else for(let v=3;v<n;v++)f(v,out^1<<v,0,false);
+  if(Math.abs(h-he-hg+heg)!==sum)throw Error([n,m,h,he,hg,heg,sum]);hist[sum]=(hist[sum]||0)+1;
+ }
+ console.log(n,hist);
+}
+```

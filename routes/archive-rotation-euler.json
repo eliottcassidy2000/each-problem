@@ -4551,9 +4551,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20az",
       "path": "tournaments/score-classes/march22-s20az-score-only-arc-accuracy-scale.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20az-final",
+      "path": "probability/march22-s20az-final-involution-versus-return-law.md"
     }
   ],
-  "next": "4771aa3b3e226bd1428ed129e8570d6c44db4bc2",
+  "next": "ba208291aa21d04d9cf490d9ea4d5354b9b63506",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4574,7 +4578,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20az-final",
+  "next_session_id": "kind-pasteur:2026-03-22:S20b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

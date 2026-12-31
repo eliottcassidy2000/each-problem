@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2871,
-  "next_id": "mac-mini:2026-07-02:S4",
+  "next_index": 2872,
+  "next_id": "mac-mini:2026-07-02:S5",
   "completed": [
     {
       "index": 2283,
@@ -9873,6 +9873,19 @@
         "27ddf8a06184ba7dc531bae19b7a26f35a59d8d8",
         "5eed83fa42eeb276591e9cbc3af1e71e45a7b4fd",
         "e3c800c04a8adbfe20128bd57c26f4a645b8decb"
+      ]
+    },
+    {
+      "index": 2871,
+      "id": "mac-mini:2026-07-02:S4",
+      "source": "36af1c1e5f40d1cc3826493eee7964c7b5e2540f",
+      "output": "lonely-runner/erdos-named-02871-s4-rank-seven-affine-bridge-repair.md",
+      "commit": "1755d00e62aea97f56173e7ccd493591642664ee",
+      "proof": "rank-seven affine Haar floor with mixed dependency gain and sharp repeated-direction obstruction",
+      "support": [
+        "43a93fe74d3ace490f6269fb8c4e08a91801ed6d",
+        "b01dd16e92e0953c8363628ba4082b7d0681c249",
+        "c38103dccdb333fe2a03f192ff855a203056cd95"
       ]
     }
   ],

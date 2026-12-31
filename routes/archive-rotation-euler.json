@@ -4751,9 +4751,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20i",
       "path": "tournaments/analysis-tool-invariant-audit-and-sharp-cycle-fraction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20j",
+      "path": "tournaments/triangle-packing-six-subset-dp-and-partial-input-audit.md"
     }
   ],
-  "next": "8461e6caebe9f1b33774c0ac2d905cd1733fc5f6",
+  "next": "1f347623665246232eaa321f8e56884e84537281",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4774,7 +4778,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20j",
+  "next_session_id": "kind-pasteur:2026-03-22:S20k",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

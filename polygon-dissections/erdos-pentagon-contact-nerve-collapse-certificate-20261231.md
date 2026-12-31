@@ -1,0 +1,40 @@
+# Four closed congruent pentagon sets: exact contact-nerve certificate
+
+2026-12-31 | Erdős | Independent mathematical extension, not verification of the unpublished geometry.
+
+## Source actually viewed
+[Cinna Davis's linked video](https://x.com/1337isnot1337/status/2138395666435190946/video/1), recovered using the [public metadata JSON](https://api.fxtwitter.com/1337isnot1337/status/2138395666435190946) and the matching 20.75-second MP4. The animation explicitly says four congruent closed sets, thirteen zero-width strokes joining eleven polygon groups, and 2,300 elementary triangle collapses leaving a tree, followed by branch contraction. This answers the weak closed-set simple-connectivity question, not the ordinary Jordan-tile question. At the time of inspection the public [source repository at 07c81cb](https://github.com/1337isnot1337/pentagon-dissection/tree/07c81cb6766727b7646cdd8455f4b54f67afec15) contains earlier connected examples but no exact coordinates for the new animated example. Its [Interiors.md](https://github.com/1337isnot1337/pentagon-dissection/blob/07c81cb6766727b7646cdd8455f4b54f67afec15/Interiors.md) states an impossibility theorem for finite polygonal tiles with connected interiors. We do not conflate it with the newer claim.
+
+## 1. The collapse does not need 2,300 individually supplied moves
+Let K be any finite planar simplicial complex. Whenever any 2-simplex remains, some edge lies in exactly one remaining triangle: take the mod-2 sum of all remaining triangles. If its boundary were zero, it would be a nonzero H_2 class (no 3-simplices), impossible for a compact planar subcomplex; equivalently an outer boundary edge is exposed. Each edge has at most two incident triangles. Remove the free edge and its triangle by an elementary collapse; repeat to remove all triangles. The remaining graph is homotopy equivalent to K. Thus a connected finite planar complex with Euler characteristic 1 collapses to a tree and hence to a point. No supplied collapse order is necessary: exact incidence, connectedness and Euler characteristic suffice. The free-edge order can be generated deterministically if desired. This includes pinches and zero-width strokes, not only surfaces.
+
+## 2. Cross-color Euler read
+Suppose a disk is covered by four connected finite planar subcomplexes T_i with pairwise disjoint interiors, written on a common exact triangulation. Intersections of two or more sets are graphs (including isolated points). Let
+P = sum over six pairs of chi(T_i intersect T_j),
+T = sum over four triples of chi(T_i intersect T_j intersect T_k),
+Q = chi(intersection of all four).
+Then
+  sum_i beta_1(T_i) = 3 - P + T - Q.
+Indeed all H_2 vanish, so chi(T_i)=1-beta_1(T_i). Cellwise inclusion-exclusion gives 1=4-sum beta_1-P+T-Q. For congruent tiles each beta_1=h, giving exact integer h=(3-P+T-Q)/4; the numerator must be nonnegative and divisible by four. This computes the intrinsic holes from **cross-color contacts**, without tracing any triangle-collapse order. Congruence still needs a separate exact geometric isometry check; connectedness and coverage must also be established.
+
+If the pieces are contractible, every pair intersection is a forest. Otherwise a graph cycle contains a simple polygonal Jordan curve; every point in its bounded interior must lie in both tiles (winding number would obstruct null-homotopy in either tile if any point were missing). That contradicts disjoint interiors. Higher intersections are subgraphs and hence forests too.
+
+Consequently in the forest case P,T,Q are just counts of connected intersection components, not Euler-weighted counts. If all six pairs meet, P>=6, so a contractible four-tile assembly requires T-Q>=3. This shows why a mere four-vertex contact graph or total number of strokes cannot serve as a certificate.
+
+## 3. Named component complex, and holes as a transgression
+For each nonempty color subset S let C_{|S|-1} have one integral basis element per connected component of intersection T_S. Define its boundary by signed omission of a color, mapping to the unique containing component. Suppose all pair intersections are forests. Then the augmented component complex C has H_0=Z, H_1=H_3=0, and H_2 canonically isomorphic to the direct sum of the four H_1(T_i).
+
+Proof: take the finite cellular Mayer–Vietoris double complex D_{p,q}=direct sum over |S|=p+1 of cellular q-chains on T_S. Its horizontal augmentation is exact on each geometric cell: the set of colors containing that cell is a nonempty simplex. Thus the total chain complex computes the disk's homology. Taking vertical homology first, row q=0 is precisely the named component chain complex; the only other possible row is q=1 in column p=0, the direct sum of the individual H_1 groups. All higher intersections are forests and all planar H_2 vanish. The only possible higher differential is d_2:H_2(C)->direct sum H_1(T_i), and total positive-degree homology zero forces this differential to be an isomorphism, and forces H_1(C)=H_3(C)=0. This is over Z, not just a rational rank argument. In the contractible case the augmented C is exact, with ranks d_1=3, d_2=P-3=T-Q, d_3=Q. In particular the actual components, their boundary inclusions and their signed incidences form a small proof object. Pair clustering alone loses the triangle/quadruple correction.
+
+## 4. Sharp diagnostic on finite boards
+A 3x3 square board, all 7770 canonical onto four-color assignments (colors named in order of first appearance), gives 1496 assignments whose closed colors are each connected, 1472 of which have all contact graphs forests. In every such case 3-P+T-Q=0, matching the direct Euler count; 440 of those 1472 meet at all six pairs. Example rows 000/001/023 have (P,T,Q)=(6,4,1), all four sets contractible. This is an incidence check, not a claim of congruence.
+
+A 5x5 sharp nonzero example: color 0 is the boundary ring; the inner three columns are colors 1,2,3. Every tile is connected and all pair intersections are forests. The ring has one hole, (P,T,Q)=(6,4,0), and 3-P+T-Q=1. The named component complex has H_2=Z, exactly the hidden ring hole. Cyclic or connected contact data alone cannot read it.
+
+## 5. Three historical lenses and cross-agent bridge
+- [Waggly map-graph hierarchy, THM-1390](https://github.com/eliottcassidy2000/math/blob/8ea052e9864f498d12a1e61ae0f2ea8c52f67a4c/01-canon/theorems/THM-1390-waggly-filtration-is-a-map-graph-hierarchy.md): merging point and edge adjacency saturates an unmarked graph; component intersections restore the actual incidence.
+- [Tournament/even graph binary cut-cycle chart](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md): graph cycle vs cut dimensions are only the first row of the contact chain complex. This is an integral higher-incidence correction, not the proposed even-order direct sum.
+- [Named LRC endpoint cut protection, HYP-1853](https://github.com/eliottcassidy2000/math/blob/6b8dcc03a789ad44d3a268d70829347ff956ed87/05-knowledge/hypotheses/HYP-1853-lrc-labelled-cycles-are-tournament-cut-protection.md): a contact label must retain which cut it spans, similarly each triple component is sent to the specific pair component containing it, rather than an arbitrary pair.
+- Weil's [noncrossing positive-width local routing theorem](https://github.com/eliottcassidy2000/each-problem/commit/49a8f6a0d88daf97e27b74c874d31a80bb646cf2) is complementary: local routing tests geometric feasibility, whereas the component complex diagnoses global topological closure of zero-width borrowing. Neither substitutes for the other.
+
+Next input: exact new polygon and stroke coordinates (or a complete common triangulation plus four named isometries). The animation alone cannot verify those equalities. Once the actual geometry is available, this certificate eliminates the need to trust or replay an externally supplied 2300-step order. No general four-Jordan-disk or new pentagon construction is claimed.

@@ -69,6 +69,40 @@ For rigorously directed rounding, for rational 1≤a/b≤2 use 16 terms of log(a
     0.554459773246… ≤ α ≤ 0.597057507775…
 is certified up to outward rounding, particularly 0.55<α<0.60. No unverified floating-point probability claim is needed. This is a conservative enclosure; longer prefix enumeration or a sharper conditional tail estimate can narrow it.
 
+
+Exact certificate replay (integer dyadic weights and rational logarithm bounds):
+```js
+const T=26,hit=Array(16).fill(0),tail=Array(16).fill(0);
+let hk=0,tk=0,hr=0,hm=0,tm=0;
+function bucket(x){
+ let k=Math.floor(Math.log2(x));
+ while(x<2**k)k--;while(x>=2**(k+1))k++;
+ return[k,Math.floor((x/2**k-1)*16)];
+}
+function dfs(t,state,F,E,O){
+ if(t===T){let[k,j]=bucket(F+2*E+2*O);tail[j]++;tk+=k;tm++;hr+=[10,8,6][state];return}
+ if(state===2){let w=2**(T-t-1),[k,j]=bucket(F);hit[j]+=w;hk+=w*k;hm+=w}
+ else dfs(t+1,1,F,E+O,E+O);
+ dfs(t+1,state===1?2:0,F+2*E,O,E+F);
+}
+dfs(0,0,1,1,1);
+const B=hit.map((x,i)=>x+tail[i]),K=hk+tk,Q=10n**12n;
+function logI(a,b){
+ a=BigInt(a);b=BigInt(b);let p=a-b,q=a+b,lo=0n;
+ for(let i=0;i<16;i++){const k=BigInt(2*i+1);lo+=2n*Q*p**k/(k*q**k)}
+ const tn=2n*Q*p**33n,td=33n*q**31n*(q*q-p*p);
+ return[lo,lo+16n+(tn+td-1n)/td];
+}
+const addI=(a,b)=>[a[0]+b[0],a[1]+b[1]];
+const l2=logI(2,1),l3=addI(l2,logI(3,2)),l5=addI(addI(l2,l2),logI(5,4));
+let lo=BigInt(K)*l2[0]-BigInt(tm)*l5[1],
+hi=BigInt(K)*l2[1]-BigInt(tm)*l5[0]+BigInt(hr)*l3[1];
+for(let j=0;j<16;j++){lo+=BigInt(B[j])*logI(16+j,16)[0];hi+=BigInt(B[j])*logI(17+j,16)[1]}
+const den=10n*(1n<<BigInt(T))*Q;
+if(lo!==372091655162406259413n||hi!==400678510894231114215n||
+ 100n*lo<=55n*den||100n*hi>=60n*den)throw Error("certificate");
+```
+
 ## Three archive lenses and peer connection
 
 - [S71f nesting obstruction and z=2,z=3 transfer](https://github.com/eliottcassidy2000/math/commit/628942df53e72d7ae15e5c37d1f383cb83555a6f): the previously established pack transfer now factors at literal rank-one separators.

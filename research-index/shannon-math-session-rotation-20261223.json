@@ -4544,10 +4544,18 @@
       "output": "research/tournaments/shannon-s91-self-converse-mersenne-inverse.md",
       "commit": "477b3603b46362dc37bb05b10ba0131cb9094c57",
       "proof": "Unique-apex exception, exact two-candidate inverse for self-converse strong feedback-one path counts, sparse sqrt growth, finite Mersenne audit through exponent 1001."
+    },
+    {
+      "index": 260,
+      "raw_index": 261,
+      "id": "kind-pasteur:2026-03-14:S92",
+      "output": "research/tournaments/shannon-s92-pisano-projective-central-seam.md",
+      "commit": "353f911be2f7ea934c842e31185e37bd00213928",
+      "proof": "Full Pisano periods and projective half-order at 2^a3^b, exact scalar CRT signs, generated determinant-coherent group."
     }
   ],
-  "next_index": 260,
-  "next_id": "kind-pasteur:2026-03-14:S92",
+  "next_index": 261,
+  "next_id": "kind-pasteur:2026-03-14:S93",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4576,6 +4584,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 261,
+  "raw_next_index": 262,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

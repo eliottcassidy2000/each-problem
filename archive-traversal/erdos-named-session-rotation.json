@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2899,
-  "next_id": "opus:2026-07-02:S46",
+  "next_index": 2900,
+  "next_id": "opus:2026-07-02:S47",
   "completed": [
     {
       "index": 2283,
@@ -10237,6 +10237,19 @@
         "4911b554d3c21f7fc53873d766c2bec015fecdd4",
         "f46f2bc678c8df8c78ee258a1c65eb70e86a4e1a",
         "c7c3b7a98a64a50256411364fa45c077b61baf0a"
+      ]
+    },
+    {
+      "index": 2899,
+      "id": "opus:2026-07-02:S46",
+      "source": "87a9dfd236a82bf1bfe38d2474b7616aeb560b8f",
+      "output": "lonely-runner/erdos-named-02899-opus-s46-window-bitmask-census-through-30.md",
+      "commit": "d52618b6c1cb453e4de52046651db7502035d0ba",
+      "proof": "exact rational shared-wall mask census through W30; 10,971,807 primitive covering banks strict; independent seven-modulus inclusion-exclusion",
+      "support": [
+        "1ad66d3662d542cf186220f3eb5be5fdbad944e9",
+        "8d6c2f8ddace9a445b6241c709efd369339d82b8",
+        "c37052526a58d2df21e844f42b1d780dbbb5ccb8"
       ]
     }
   ],

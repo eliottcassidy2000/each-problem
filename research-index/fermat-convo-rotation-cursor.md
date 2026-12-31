@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **46/115**. Next **C110**. Continue C110…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **47/115**. Next **C111**. Continue C111…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -95,3 +95,5 @@
 |C108|[Two-ended signed rational Collatz cycle completion](https://github.com/eliottcassidy2000/each-problem/commit/7661137b7674109f38317d587a6ffc0b249cd6db)|
 
 |C109|[Exact Hamilton switching covariance and Hadamard register](https://github.com/eliottcassidy2000/each-problem/commit/04055261ff6e431359c7626cdc908d460663a811)|
+
+|C110|[All-time shortcut holonomy and coherent face ranks](https://github.com/eliottcassidy2000/each-problem/commit/5f941f142736ed823abe99e895556099c76ac7f5)|

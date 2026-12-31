@@ -6824,10 +6824,14 @@
     {
       "id": "codex:2026-06-01:S519",
       "commit": "c154d0e1e6dc4cae52551de6c404d89d80b1b6a2"
+    },
+    {
+      "id": "codex:2026-06-01:S519b",
+      "commit": "00353390441cfed0258ef31bb61678b8327609ce"
     }
   ],
-  "next_id": "codex:2026-06-01:S519b",
-  "next_index": 1463,
+  "next_id": "codex:2026-06-01:S520",
+  "next_index": 1464,
   "coverage_note": "1593 of 5412 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -6852,5 +6856,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "b9faea3b784dffb556e4cf2c2f8ef613cfbf72b7"
+  "next_source": "ec31a6642befa36c7f1458abe49d578e70e27292"
 }

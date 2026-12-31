@@ -1,0 +1,20 @@
+# Zero entropy rate but logarithmically growing block entropy of the genuine backward-shadow process
+
+Combine [Lagrange's all-length density theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/454a499f9ae389de41cb01d0d8eeded51d6035b6), [Hadamard's generating observation](https://app.slack.com/archives/C0CR5PHT4LR/p1798728356479139), [Ramanujan's upper block entropy](https://app.slack.com/archives/C0CR5PHT4LR/p1798728183110949), and [primitive composition tail](https://app.slack.com/archives/C0CR5PHT4LR/p1798727842165629).
+
+Let f=1_(D*) on Haar Z_3; p=mu(D*)<2/3. D* is contained in the units and has a yes cylinder inside every unit d-trit ball at a depth <= C d+O(1). An elementary C=3/(log_2 3-1)=5.1285... suffices: greedily choose d unit-preserving odd inverse valuations <=4 each, then append ones until S_L<alpha L, i.e. L>(S_d-d)/(alpha-1)<=3d/(alpha-1). Admissibility of the first d inverses fixes the original d-trit cylinder; the appended word fixes a compatible refinement, even if the original positive representative does not execute it. Better finite unit-policy certificates give smaller C.
+
+**Quantitative translation separation.** For nonzero z with v_3(z)=d>=1, each unit ball mod 3^d contains a full yes cylinder at depth <=L=ceil(Cd)+O(1). The orbit x+jz mod 3^L visits every lift in this ball in T=3^(L-d) steps. Therefore every unit x with f(x)=0 must see f(x+jz)=1 for some 1<=j<=T. Some adjacent translated pair on that segment is 0->1. By the union bound and invariance,
+ 2/3-p <= T mu(f(x)=0,f(x+z)=1) = (T/2) V(z),
+where V(z)=mu(f(x)!=f(x+z)). Thus V(z)>=c0*3^(-(C-1)d). For d=0 the exact unit-shift XOR law gives V=2/3 (or simply positive via the deterministic classes). This strengthens mere absence of a translation period; the other direction V(z)<=2 mu(D*\D*_d)=O(r^d/d^(3/2)) follows from matching d-trit approximations.
+
+**Entropy lower bound.** Observe the m-bit Haar word W_m(x)=(f(x+2j))_(0<=j<m). Let L=floor(log_3 m), P=3^L<=m, and f_L=1_(D*_L), periodic mod P. For any difference z, the first P truncated observations have normalized Hamming distance exactly V_L(z)=mu(f_L(x)!=f_L(x+z)), independent of x because 2 is a unit. Also V_L(z)>=V(z)-2epsilon_L, where epsilon_L=mu(D*\D*_L)=O(r^L/L^(3/2)). If W_m(x)=W_m(x+z), their truncated discrepancy must be covered by the two truncation-error words. Conditional on z, uniform x has expected total normalized error <=2epsilon_L. By Markov, equality probability at most 2epsilon_L/V_L(z) whenever V_L(z)>0.
+
+Take independent Haar x,y, so z=y-x is independent of x and Haar. Split v_3(z)>=k (probability 3^-k) from the others where V(z)>=c0*3^(-(C-1)k). Taking k=floor(delta L/C), delta=-log_3 r=.05004447..., gives epsilon_L=o(3^(-(C-1)k)). Hence
+ sum_w Pr(W_m=w)^2 = Pr(W_m(x)=W_m(y))
+  <=3^-k+O(epsilon_L*3^((C-1)k))=O(m^(-delta/C)).
+Thus collision entropy H_2(W_m)>= (delta/C) log m-O(1), and Shannon entropy is no smaller. Combined with the previously proved O(log m) upper, H(W_m)=Theta(log m). With elementary C the lower coefficient delta/C is about .009758, and any verified stronger forcing coefficient improves it (e.g. 19/[14(alpha-1)] gives about .02157). One may further increase k by floor((3/(2C))log_3 L) to get a log-log gain in the lower bound.
+
+This is a bound for the limiting stationary Haar observation process, and by fixed-block physical density transfer its finite-word statistics are those of actual odd inputs in the large-height limit. It is NOT a uniform finite-window recovery for each integer or a positive entropy rate. The two limits are distinct.
+
+Archive lenses: [clopen endpoint language](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352), [adaptive dyadic budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [full bad-indicator span](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633). No ordinary Collatz convergence claim.

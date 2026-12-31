@@ -1,0 +1,5 @@
+# Bivariate odd-step capacity for short Collatz rail repairs
+
+In the [mod-nine block argument](https://github.com/eliottcassidy2000/each-problem/commit/63c22f3b9ba374e72125633d8bb7a5bf9ff6a9c0), mark each odd inverse by u in (0,1). The repeating block mass is at most u(z+z^3)/(1-z^6), the final odd block costs at most uz/(1-z^2), and the trailing even string costs 1/(1-z). Whenever the repeating mass is strictly below one, summation gives an absolute weighted bound (depending only on z and u) per endpoint. A path of length at most L and odd count at most h has weight at least z^L u^h. Multiplying by the endpoint count gives O((1+log(X+1)+L) z^(-L)u^(-h)) attainable classes for a fixed prefix and seed bank at physical height X. No padding of paths is used.
+
+Take z=4/5 and u=14/25: the direct exact comparison is (14/25)((4/5)+(4/5)^3) < 1-(4/5)^6. For X polynomial in Q and L≤(2.006+o(1))log2 Q, a positive fixed coverage fraction requires liminf h/log2 Q ≥ (1−2.006 log2(5/4))/log2(25/14) = 0.423444955… . This is a bound on simultaneous length and odd budget, not an estimate of unrestricted orbit behavior.

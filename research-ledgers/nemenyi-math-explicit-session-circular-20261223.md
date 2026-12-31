@@ -1943,3 +1943,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1508 | 1105 | opus:2026-03-24:S316 | [Exact Hoffman counterexamples and joint Delsarte Gram](../a000568/nemenyi-s316-hoffman-counterexamples-joint-delsarte-gram.md) — 5059cd382144aeb39e3b846d6a4629b0b4f4c9d7 |
 | 1509 | 1106 | opus:2026-03-24:S317 | [Graded orientation character and unique top-edge even graph](../a000568/nemenyi-s317-graded-dark-graph-orientation-character.md) — 8c02b544b9c4b5977c88dff06caea13a7dac58cf |
 | 1510 | 1107 | opus:2026-03-24:S318 | [Dark-count two-term asymptotic and typical adjacent-twin graph](../a000568/nemenyi-s318-dark-graph-count-two-term-and-twin-typicality.md) — b5c0af1bae2bec0d11486f912537b796c7348549 |
+| 1511 | 1108 | opus:2026-03-24:S319 | [Marked path bijection and sharp Eulerian chart coverage](../a000568/nemenyi-s319-parity-alternating-hamilton-chart-coverage.md) — f81b2854aa9c9faeba818d31e66b99c019caa3c3 |

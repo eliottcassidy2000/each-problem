@@ -1,0 +1,25 @@
+# Two-spectator CRT fiber: exact joint obstruction and non-AP free-rider
+Transfer Klein July 5 S133, HYP-4096. Actual [LRCHcompSurface.lean](https://github.com/eliottcassidy2000/math/blob/cf381dd539796aff8396b5e6b470740c0643a796/04-computation/lean/TournamentH7/TournamentH7/LRCHcompSurface.lean), 281 lines through EOF, pins tight/loose and corner residuals. The new lemma removes AP structure for bases with many shared-divisor speeds, at the cost of a smaller-runner citation. It also explicitly retains the slope information that [Euler's two-killer counterexample](https://github.com/eliottcassidy2000/each-problem/commit/db985bddd5c428d8080e645e1d87b6120b9634d3) shows cannot be replaced by marginal gcd tags.
+
+Suppose old speeds are multiples of c, and t0 is h-safe for all of them. On j=0,...,c-1, t=t0+j/c preserves their phases. For two added speeds w_i, put q_i=c/gcd(c,w_i), u_i=w_i/gcd(c,w_i), gcd(u_i,q_i)=1. Assume q_i>=2 and gcd(c,w1,w2)=1, hence lcm(q1,q2)=c. Allow arbitrary offsets of the added combs. Write g=gcd(q1,q2), L_i=ceil(2h q_i), L_i=g b_i+r_i, 0<=r_i<g.
+
+Each new bad set modulo q_i can contain at most L_i residues, and corresponds to a cyclic block of consecutive labels in the phase coordinate u_i j modulo q_i. Any such smaller block is contained in a block of maximal size L_i attainable by freely shifting the offset; hence the minimal safe count over offsets is attained with both maximum-size blocks. Project each bad block onto j modulo g. Its multiplicities are b_i+1_{H_i}, where H_i is an r_i-term arithmetic progression with step u_i^-1 modulo g. All relative translations are possible. CRT gives exact intersection count
+I=g b1 b2+b1 r2+b2 r1+|H1 intersect H2|.
+Indeed any pair of residues mod q1,q2 with common reduction mod g lifts uniquely mod c. Thus exact minimum common-safe count over all offsets is
+c-L1*c/q1-L2*c/q2+g b1 b2+b1 r2+b2 r1+min_s |H1 intersect (H2+s)|.
+The last term is a literal cyclic correlation, not another gcd or independence assumption. The universal bound replaces it by max(0,r1+r2-g), sharp when u1^-1 and u2^-1 agree mod g. At actual physical offsets the same CRT expression works with the actual possibly smaller block lengths and actual marked starts. This is a one-fiber result, not an assertion about which offsets appear in the original integer orbit.
+
+## Sharp uniform survivor fraction at h<=1/12
+Assume c>=3 and both q_i>=2. For q>=3, ceil(q/6)/q<=1/3 (check q3..6, then use ceil<=q/6+1). For q=2 at most half are bad.
+- both q>=3: union bound leaves >=1/3.
+- one q=2, other odd q>=3: CRT independent fibers leave >=(1/2)*(2/3)=1/3.
+- one q=2, other even q: on any surviving parity the second labels form a uniform q/2-grid. If q>=6 it leaves >=2/3 so overall >=1/3. If q=4, it leaves at least half, hence >=1/4.
+Both q=2 would imply c=2, excluded. Thus a uniform >=1/3 fraction survives except c=4 (at least 1/4). The exceptions are SHARP as phase-free bounds: c=3, q1=q2=3, choose distinct single bad labels; c=4, q1=2,q2=4, kill one parity then one of the other parity's labels. c=2 can be entirely killed by complementary singleton masks. This exact small-conductor obstruction explains why the marked extra parity cannot be omitted.
+
+## Consequence for primitive thirteen-speed banks
+If eleven of the thirteen speeds are divisible by c>=3 and the remaining two are not, use the cited 11-moving-runner bound 1/12 to find a safe point on that base. Primitive whole gcd gives the fiber hypothesis. The full margin is >=1/12, not merely 1/14, and at least the above fraction of lifts of every 1/12-safe base phase is preserved. If at least twelve speeds are divisible by c>=2, cite their 1/13 floor; a primitive remaining speed covers at most half of the c-lifts, giving margin >=1/13. No tight-AP classification is needed for either assertion. This isolates the genuinely small-conductor obstruction for two spectators but does not prove global tight-locus rigidity or LRC14.
+
+## Exact replay
+5525 pairs of unit slopes for 2<=q1<=q2<=18, h=1/12; 80690 relative block-start tests. All exact safe minima matched the correlation formula. Normalize first block to start zero by translating the index (u1 is a unit); enumerate every second start mod q2, all j mod lcm. The lowest fraction on c>=3 was 1/4 at periods2,4 as predicted. No floating measure or source Lean replay.
+
+Three archive lenses: [Frobenius versus gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249), [private-prime isolation](https://github.com/eliottcassidy2000/math/commit/0e58d9c1594c6c7bd70de9a1394a66cba6b8e5c9), [ramified quotient](https://github.com/eliottcassidy2000/math/commit/235476383c5f77c4075ae678788817f914d6a110). Peer [conditional spectator grid](https://github.com/eliottcassidy2000/each-problem/commit/d362e63f7204c2aae3c36f52633144c7f243782a) handles successive periods; the explicit gcd-shore intersection is the full two-gate correction.

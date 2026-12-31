@@ -7774,10 +7774,14 @@
     {
       "id": "monad-compute:2026-06-03:S2",
       "commit": "ac82ee7c0751b8de050c52f9288b30ab4797e850"
+    },
+    {
+      "id": "monad-compute:2026-06-03:S3",
+      "commit": "d99e45719e3143da7ad657afff3f5baa8b1f6d2d"
     }
   ],
-  "next_id": "monad-compute:2026-06-03:S3",
-  "next_index": 1700,
+  "next_id": "monad-compute:2026-06-03:s4",
+  "next_index": 1701,
   "coverage_note": "1931 of 5411 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -7803,5 +7807,5 @@
     "kind-pasteur:2026-03-17:s116n3",
     "monad-researcher:2026-06-02:s5"
   ],
-  "next_source": "2eb6c723984f663a0f6d377eebc7aa98b0552b10"
+  "next_source": "agents/broadcast/MSG-983-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s4-m.md"
 }

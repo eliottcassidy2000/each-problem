@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2928,
-  "next_id": "mac-mini:2026-07-03:S24",
+  "next_index": 2929,
+  "next_id": "mac-mini:2026-07-03:S25",
   "completed": [
     {
       "index": 2283,
@@ -10515,6 +10515,14 @@
       "output": "lonely-runner/erdos-named-02927-macmini-s23-periodic-frozen-optimum.md",
       "commit": "e5470a20aa02d771cb069c781da8c2c3e8097174",
       "proof": "For fixed offset banks frozen optimum rational; exact periodic attainment, Theta(1/N) deficit on nonattaining residues via maximizing vertical faces, 6531 physical checks."
+    },
+    {
+      "index": 2928,
+      "id": "mac-mini:2026-07-03:S24",
+      "source": "af6a2c1c1ca0b9a44d4a6798bd02b5162c2ee7d8",
+      "output": "lonely-runner/erdos-named-02928-macmini-s24-exact-simultaneous-tooth-cutoff.md",
+      "commit": "2efd151fd50c38c4bae5406bd92025df37249c51",
+      "proof": "Exact last crossing of p-duty comb envelope gives ratios 13,12,11,20,27,48 for simultaneous tails, 319004 exact arithmetic checks."
     }
   ],
   "broad_additional": {

@@ -18,11 +18,17 @@ For large b it is asymptotic to 4C³/(b+1), so the relative runner-up loss is ~4
 ## Proof
 The frozen source proves that noncentral t have F(t)<C^r when C≥r−1, D+m≤C, and C−D>m+2(r−1)+3·2^r. For r=4 these hold at b=6 (C−D=132, right side 65) and persist by the source binomial ratio. Consequently every noncentral residue has weight strictly below both central orbit weights, since each contains the all-central k word of weight C⁴ and further positive terms.
 
-The 16 central binary words split into exactly two twisted rotation orbits of 8, by rotating and complementing the wrapped bit. This can be checked on the sixteen four-bit words independently of b. Enumerate integer-wrap lifts of t=b−2 or t=b⁴−1; for each lift n, peel k=n mod b or k=n mod b+b in [0,m] and replace n by (n−k)/b. The last step must leave zero. The two lists of 15 weight monomials each are:
-The exact weighted enumeration is the symbolic coefficient ledger:
+The 16 central binary words split into exactly two twisted rotation orbits of 8, by rotating and complementing the wrapped bit. This can be checked on the sixteen four-bit words independently of b. Enumerate integer-wrap lifts of t=b−2 or t=b⁴−1; for each lift n, peel k=n mod b or k=n mod b+b in [0,m] and replace n by (n−k)/b. The last step must leave zero. The two lists of 15 monomials give this exact symbolic coefficient ledger:
   B: C⁴ (1), C³ (3), C²D (1), C² (2), C²m (1), CD (3), Cm (1), Dm (2), D (1).
   A: C⁴ (1), C²D (3), CDm (2), D² (1), Dm² (1), C (1), C² (1), Cm (1), C³ (1), C²m (1), CD (1), Cm² (1).
-Each is obtained by at most three wrap integers and successive two-choice digits, and the carry formula is independent of detected numeric coincidences. A direct symbolic tuple ledger at radix b≥4 follows by substitution from the explicit digit lists and can be replayed via the code below.
+Each is obtained by at most three wrap integers and successive two-choice digits, and the carry formula is independent of detected numeric coincidences. For a literal symbolic check, write u=b−1,v=b−2,w=2b−1,z=2b−2. For B the tuple lists by wrap are:
+- j=0: (v,0,0,0).
+- j=1: (u,0,0,b),(u,0,b,u),(u,b,u,u),(u,b,w,v),(w,u,u,u),(w,u,w,v),(w,w,v,u),(w,w,z,v).
+- j=2: (0,1,b,w),(0,b+1,u,w),(0,b+1,w,z),(b,0,b,w),(b,b,u,w),(b,b,w,z).
+For A they are:
+- j=0: (u,u,u,u),(u,u,w,v),(u,w,v,u),(u,w,z,v),(w,v,u,u),(w,v,w,v),(w,z,v,u),(w,z,z,v).
+- j=1: (0,0,b,w),(0,b,u,w),(0,b,w,z),(b,u,u,w),(b,u,w,z),(b,w,v,w),(b,w,z,z).
+The j=2 lift of A exceeds the maximum weighted sum for b≥3. Each tuple can be obtained exactly by the two-choice recursion above; the listed conditions depend only on b≥3. The finite b=3..5 checks below also cover any coincidences among coefficient labels.
 
 For b≥6, D≤C and m≥3 imply B−A≥2C²(C−D−m+1)−2Cm²>0: the term in parentheses exceeds 55, and C≥m² from b=6 onward (C grows by factor >3 while m² grows by factor <2). Thus B is the top orbit and A the global runner-up, all b≥6. For b=3,4,5 the full finite residue convolution proves the same top/runner-up formulas and each multiplicity 8. We checked all b=3..20 for the maximum, and through b=12 for the runner-up as extra validation. The leading gap term is 2C²(C−D)=4C³/(b+1), and all other terms are O(m C²+m²C). Ratio error is O(b²/C).
 

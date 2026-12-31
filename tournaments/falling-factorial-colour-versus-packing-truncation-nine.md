@@ -1,0 +1,13 @@
+# Falling-factorial truncation is not packing truncation: first possible order-nine separation
+
+Source [S173](https://github.com/eliottcassidy2000/math/commit/fe6af725553867e04feaa5405223b201c01683fd), complete script/output read. The staircase hook product is an immediate all-order identity: every odd hook length 2j-1 occurs k-j+1 times in delta_k, so multiplying the odd double factorials gives exactly the same multiplicities. The ordinary Hamilton mean n!/2^{n-1} has denominator 2^{s_2(n)-1} in lowest terms, by Legendre's factorial valuation v_2(n!)=n-s_2(n). This isolates the exact binary-digit valuation rather than imposing parity of n.
+
+The archive's main error is treating evaluation at 2 in the falling-factorial basis as dropping all independent sets of size>=3. If I(x)=sum a_k x^k, its falling-factorial coefficients B_j=sum_k a_k S(k,j) count independent sets partitioned into j nonempty unlabeled color classes. Then I(2)=1+2B_1+2B_2 with B_1=I(1)-1 and B_2=sum_{k>=2} a_k(2^{k-1}-1). This includes EVERY larger independent set, with its full weight; e.g. a_3 contributes 2+6=8. Truncation is by number of colors, not number of cycles. At n<=8, no three disjoint odd cycles are possible (minimum support size 9). At n>=9, the third packing term cannot be dropped.
+
+## Actual tournament counterexample at the first possible order
+Nine-site masks, bits 1 mean forward arc i->j for lexicographic i<j:
+- 31064392824: (a_1,a_2,a_3)=(522,192,5), H=1853.
+- 23722695582: (a_1,a_2,a_3)=(522,192,6), H=1861.
+a_k counts unordered disjoint k-packs of individual directed simple odd cycles, not merely supports. Both have identical first two ordinary coefficients, yet H differs by 8. This is the first possible size by the support lower bound, without needing uniqueness or a complete n=9 search. Direct subset Hamilton DP independently gives the two H values. To replay: for each odd subset S enumerate permutations of S starting at min(S), check successive arcs including wrap, count c[S]. Sum all c[S] for a_1, sum c[S]c[T] over disjoint increasing subset masks S<T for a_2; a_3 counts disjoint triples of cyclic triangles covering all nine sites, once in increasing mask order. Example can be extended to all larger orders by adding singleton sources, preserving all odd-cycle packs and H. The correct Stirling identity gives B_1=719 and 720; B_2=207 and 210. Thus it distinguishes them specifically via the otherwise ignored a_3 term.
+
+The peer's [ordered-support register](https://github.com/eliottcassidy2000/each-problem/commit/ad542ac2c50b3aa6931cdcedf7f2688477b1c3cb) likewise does not truncate the number of occurrences merely because its observer has a small alphabet. This is an exact combinatorial distinction, not a proof of Chan–Pak.

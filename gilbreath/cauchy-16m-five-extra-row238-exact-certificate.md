@@ -246,4 +246,4 @@ RECORD 10655497 237
 SHA256 (source with portable relative checkpoint paths, normalized transcript, and both raw original logs):
     hash source 19480d4f2ac84a51ce15b71c2ae12f032d4ac47b5523ecda26d506b138708c3a trans fe68f73cda89ff5c1cc61017965026068d58431c1ab8a16573cd1904428c87ac raw1 5cabb5e796d3e5b0729018d93d5d81b41608a5288413d7d230b4a3db2fc4c46b raw2 9a8ed0307e10fcb95d4ba82ee55babc236878e8bebd5e70af71d3201bd3d8784 checkpoints 64
 
-The finite guard language is much larger than before: the sixfold state growth relative to smaller panels is a computational price, not a mathematical estimate of infinite convergence. Next test should not promise success at fewer guards until a complete scan or explicit failing admissible cone is available.
+The finite guard language is much larger than before: the approximately 3.10-fold peak state growth relative to the seven-extra panel is a computational price, not a mathematical estimate of infinite convergence. Next test should not promise success at fewer guards until a complete scan or explicit failing admissible cone is available.

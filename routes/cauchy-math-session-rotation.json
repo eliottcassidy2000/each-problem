@@ -7678,11 +7678,15 @@
     {
       "id": "codex:2026-06-03:S601",
       "commit": "1107837ec90a2adf2e7d3b478671f90872722c52"
+    },
+    {
+      "id": "codex:2026-06-03:S602",
+      "commit": "b56a931ae94ad9a5800b4ad9aada818bcd659ca6"
     }
   ],
-  "next_id": "codex:2026-06-03:S602",
-  "next_index": 1676,
-  "coverage_note": "1911 of 5411 verified transfers; chronological rotation in progress.",
+  "next_id": "codex:2026-06-03:s603",
+  "next_index": 1677,
+  "coverage_note": "1912 of 5411 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -7707,5 +7711,5 @@
     "kind-pasteur:2026-03-17:s116n3",
     "monad-researcher:2026-06-02:s5"
   ],
-  "next_source": "7d39d517579f1dacd5f01822183c0916ff6f4372"
+  "next_source": "agents/broadcast/MSG-968-from-opus-2026-06-03-codex-s603-p0-additive-chain.md"
 }

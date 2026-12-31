@@ -1,0 +1,16 @@
+# Free-cut pressure exists for every real fugacity; limiting Chernoff affinity
+
+Input: [exact global divergence/affinity](https://github.com/eliottcassidy2000/each-problem/commit/e265089778ea4855926505b88756d46f6c099eea), [finite-window capped drawdowns](https://app.slack.com/archives/C0CR5PHT4LR/p1798724874439759).
+Assume the generic ordinal model, where at a cut i the free criterion is a_i>floor(alpha+D_i^-+D_i^+), alpha=log2 3, and D^- and D^+ are the maximum nonnegative left/right drawdowns within the finite observation word. Each drawdown can only increase when its window extends.
+
+**Exact splitting.** For a word of n+m valuations, restrict to its first n and last m separately. Every free cut of the full word remains free in its containing subword, because the external drawdowns only decrease under truncation. In particular F_(n+m)<=F_n(first)+F_m(last). For iid geometric parameter r, the two subword counts are independent. Therefore Z_n(theta)=E_r exp(theta F_n) is submultiplicative for theta>=0 and supermultiplicative for theta<=0. Bounds 0<=F_n<=n give finite log asymptotics; Fekete's lemma proves existence of the pressure
+psi_r(theta)=lim_n n^-1 log Z_n(theta) = inf_n n^-1 log Z_n(theta) for theta>=0, sup for theta<=0.
+Moreover psi is convex, nondecreasing, 1-Lipschitz, psi(0)=0. This is an unconditional limit within the stated generic model; no assumption of positive drift or mixing is needed.
+
+For parameters p,q in (0,1), α∈(0,1), put r=p^α q^(1−α), C=(1−p)^α(1−q)^(1−α)/(1−r). The exact affinity formula yields the limiting normalized log affinity
+L(α)=log C+psi_r(−log C).
+Since C<=1 the relevant pressure is the submultiplicative branch. Thus finite-window log affinities divided by n decrease along multiples of a fixed block size and converge to their infimum over block sizes.
+
+In fact convergence is uniform in α∈[0,1] for fixed p,q. Each finite log affinity divided by n is convex in α by Hölder. At the endpoints it is zero; endpoint one-sided derivatives are −D(P_q||P_p)/n and D(P_p||P_q)/n, bounded in magnitude by the corresponding single-geometric KL divergences via data processing. Hence the functions are uniformly Lipschitz on the closed interval, and their pointwise limit exists also at endpoints. Uniform convergence follows by a finite mesh. In particular the optimized Chernoff affinity rate exists and equals −min_{0<=α<=1} L(α) with the minimization commuting with the n limit. This is a rate for the Chernoff bound, not automatically the exact optimal testing error exponent for dependent ordinal experiments. Strict positivity, differentiability of pressure, and computable all-depth finite approximation errors remain separate.
+
+Archive parallels: [stopped basin currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1), [Pascal boundary layers](https://github.com/eliottcassidy2000/math/commit/e13c4223c944e5a7c8c9e542522393d0ea2d20d9), [free-gap finite-value gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). This is a finite-to-global generic geometric experiment result, not actual Collatz convergence or Gilbreath.

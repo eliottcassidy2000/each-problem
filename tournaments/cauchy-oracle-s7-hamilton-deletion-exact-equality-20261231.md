@@ -7,15 +7,15 @@ Let P=(p1,...,pm) be a directed Hamilton path of T-v, and set b_i=1 if v->p_i, z
 ```
 b1 + (1-b_m) + #01 = 1 + #10.
 ```
-Every resulting path is distinct and deleting v recovers its underlying P, so exactly
+Every resulting path is distinct and deleting v recovers its underlying P. These are precisely the Hamilton paths for which deleting v leaves a Hamilton path. There are also paths whose shortcut over an internal v is forbidden. Let B_v count the latter (a->v->b appears consecutively but b->a). Then exactly
 ```
 H(T)-H(T-v) =
- sum_{P Hamilton path of T-v} # adjacent directed triangles v->p_i->p_(i+1)->v.
+ sum_{P Hamilton path of T-v} # adjacent directed triangles v->p_i->p_(i+1)->v + B_v.
 ```
-In particular every path has at least one extension, and H is monotone under induced-subtournament inclusion (the empty path has one extension).
+The omitted-shortcut term is nonnegative and vanishes when v is on no directed triangle. It can be nonzero: in C3 all three paths are Hamilton, two are insertions into the remaining directed edge, and one has a forbidden shortcut. In particular every path has at least one extension, and H is monotone under induced-subtournament inclusion (the empty path has one extension).
 
 ## Equality holds exactly at singleton SCCs
-If v lies in no directed triangle its insertion increment is zero. Conversely if v->a->b->v is a directed triangle, extend the directed path (a,b) to a Hamilton path in T-v by repeated insertion of all other vertices, always retaining the relative order of existing vertices. The sign at a is 1 and the sign at b is 0, so along the intervening path at least one adjacent 10 occurs; the exact increment is positive.
+If v lies in no directed triangle both terms are zero. Conversely if v->a->b->v is a directed triangle, extend the directed path (a,b) to a Hamilton path in T-v by repeated insertion of all other vertices, always retaining the relative order of existing vertices. The sign at a is 1 and the sign at b is 0, so along the intervening path at least one adjacent 10 occurs; the exact increment is positive.
 
 Every vertex of a nontrivial strong component lies in a directed triangle: otherwise its in-shore dominates its out-shore and no path can get from it to its in-shore. Thus
 ```
@@ -33,7 +33,7 @@ Also H=3 iff the only nontrivial SCC is a directed triangle. A triangle supplies
 An additional product inequality: partition the vertex set into disjoint named subsets S_i. Any two directed paths can be merged preserving both internal orders: choose the head which beats the other current head; both possible next heads are then beaten by the chosen head. Repeatedly merge pairs of paths. Restriction recovers all inputs, so H(T)>=product H(T[S_i]) even without a uniform join. The corresponding SCC product is equality because of the fixed linear component order.
 
 ## Replay
-For all labeled tournaments of order 2..6, compute Hamilton path counts for every subset by terminal-vertex DP. For each vertex compare the full count to its deletion and independently check whether any directed triangle contains it. All 202,012 named deletion checks agree, with 19,262 equalities. This checks the direct insertion criterion in a finite bank; the proof is all-order.
+For all labeled tournaments of order 2..6, compute Hamilton path counts for every subset by terminal-vertex DP. For each vertex compare the full count to its deletion and independently check whether any directed triangle contains it. All 202,012 named deletion checks agree, with 19,262 equalities. This checks the deletion equality criterion in a finite bank; the proof is all-order.
 
 ## Crosswalk
 - [Previous S1 physical overlap SCC theorem](https://github.com/eliottcassidy2000/each-problem/commit/06fbf611f6c6c47a05ad5343ee792693fff3f711) reconstructs cyclic SCCs from actual odd-cycle overlap components; here the marked H-drop recovers their vertex union directly.

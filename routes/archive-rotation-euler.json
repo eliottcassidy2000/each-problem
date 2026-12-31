@@ -4939,9 +4939,13 @@
     {
       "session": "opus:2026-03-22:S182",
       "path": "tournaments/size-biased-tiling-automorphism-asymptotic-s182-20261231.md"
+    },
+    {
+      "session": "opus:2026-03-22:S183",
+      "path": "tournaments/blue-degree-self-converse-mass-s183-20261231.md"
     }
   ],
-  "next": "6b4e23170f7a6de6fe439a9da410205e91b7aeaf",
+  "next": "81f9d14c7ee79472cddcf10466c4bc6130b5a38f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4962,7 +4966,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S183",
+  "next_session_id": "opus:2026-03-22:S184",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

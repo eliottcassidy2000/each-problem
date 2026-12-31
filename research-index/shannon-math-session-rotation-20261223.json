@@ -4800,10 +4800,18 @@
       "output": "research/tournaments/shannon-s107b-log-hamilton-variance-second-order.md",
       "commit": "58eb56a47e4cf24179ec3d42488d941621dab588",
       "proof": "All fixed-p Walsh tails and log CLT/moment convergence; exact signed wedge cube; log mean and variance second-order expansions."
+    },
+    {
+      "index": 292,
+      "raw_index": 293,
+      "id": "kind-pasteur:2026-03-14:S107c",
+      "output": "research/tournaments/shannon-s107c-transitive-apex-exact-extremal-words.md",
+      "commit": "3fc009ed341742685e237db34352e72954e30f84",
+      "proof": "One-apex binary inversion formula, exact strong trimmed core extrema and 7/13/21 nonattainment within class; 1022 exhaustive DP checks."
     }
   ],
-  "next_index": 292,
-  "next_id": "kind-pasteur:2026-03-14:S107c",
+  "next_index": 293,
+  "next_id": "kind-pasteur:2026-03-14:S107d",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4832,6 +4840,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 293,
+  "raw_next_index": 294,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

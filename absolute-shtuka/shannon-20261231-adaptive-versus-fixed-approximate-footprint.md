@@ -1,0 +1,21 @@
+# Fixed coordinate footprint versus adaptive reading: exact address separation
+
+Source: read complete Deicyde/alpoge-dec14 pinned 0cb509cce46cf3c52b5514417d83a031936988ce, Arithmetic/project-01/src/Q/M72748.lean. The definition w153461 means there exists one fixed coordinate subset of size <=A on which the function depends. Its v224196 uses set union for binary composition; there is no adaptive query in that definition. Peer Heraclitus [1798753396.329849](https://app.slack.com/archives/C0CR5PHT4LR/p1798753396329849) extends it to approximate fixed supports by Walsh energy.
+
+Fix m>=1, independent uniform binary address A=(A_1,...,A_m) and independent fair signs D_j for all j in {0,1}^m. Let f(A,D)=D_A (mean zero, squared norm 1).
+
+## Fixed chart: exact best squared accuracy
+
+If a named fixed chart contains a address bits and b data bits, its conditional expectation is sum over selected D_j consistent with the observed address, divided by 2^(m-a). Cross terms vanish after averaging the independent data. Each selected j is consistent with probability 2^-a. Hence
+
+|| E[f | chart] ||_2^2 = b 2^(a-2m).
+
+The best static chart of size k therefore has retained energy max_{0<=a<=m, 0<=b<=2^m,a+b<=k} b 2^(a-2m). This is exact for arbitrary chart output, since the conditional expectation is the orthogonal projection. For 1<=k<=m+1 the maximum is 2^(k-1-2m): b*2^-b<=1/2 for all b>=1, with equality b=1 or 2, and a=k-1,b=1 feasible. For k>=m+1 the maximum is min(k-m,2^m)/2^m: increasing the address count by one and trading one data bit does not decrease b*2^a when b>=2, and saturation is harmless. (At k=m+1 both formulas coincide.) In particular with m+1 fixed coordinates the retained energy is 2^-m. The exact fixed support is all m+2^m coordinates: flipping each data digit with address fixed changes f, and flipping each address bit can change the output by assigning opposite signs to the two destination data locations.
+
+## Adaptive decision tree: exact best retained energy at every depth
+
+For any deterministic adaptive binary query tree of depth <=k, condition on a leaf. Its transcript imposes only the named coordinate values on that path; all other coordinates remain independent fair bits. Say a address bits and b data bits were queried (discard repeated queries). Therefore the conditional expectation is again the sum of the known consistent data signs divided by 2^(m-a), so its absolute value is at most min(1,b*2^(a-m))<=min(1,2^(k-1-m)) for k>=1. This bound also holds when the sequence of queried variables depends on both address and data answers. Consequently the maximum squared retained energy is exactly min(1,2^(2(k-1-m))) for k>=1, and zero for k=0: if k<=m+1, read k-1 fixed address bits, then query the data digit of one completion of the partial address. Every leaf's conditional expectation has the maximal absolute value. At k>=m+1 read the complete address and the addressed digit. Randomized query trees cannot improve this bound, by conditioning on their independent internal randomness. The optimal binary classification success probability is likewise (1+min(1,2^(k-1-m)))/2, because the optimal leaf decision is the sign of the posterior mean.
+
+Thus at the same budget m+1 the fixed-support model retains only 2^-m of the variance, while the adaptive model is exact. At every smaller positive depth k the squared-energy ratio is 2^(k-1). Nonadaptive exact support and adaptive depth are genuinely different registers by an exponential gap; the approximate distinction survives even if we allow arbitrary real-valued output on observed data. This is a finite model result, not a claim that the obfuscated source's field or index axioms implement an adaptive decision tree or a global shtuka.
+
+Three archive connectors: [clopen endpoint language](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352), [adaptive dyadic prefix budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [full indicator span](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633). The fixed chart source bound can be sharpened by actual overlap, but it cannot count adaptive depth unless a separate query model is introduced.

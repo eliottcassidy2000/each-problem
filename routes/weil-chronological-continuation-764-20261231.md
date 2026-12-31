@@ -1,0 +1,4 @@
+# Weil chronological continuation 764 (2026-12-31)
+After [763](https://github.com/eliottcassidy2000/each-problem/blob/8462860c0c8f3796b15fe05a134545073f63f0b6/routes/weil-chronological-continuation-763-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 764/5415 contiguous transfers.
+- 764 index5411 dated-2026-12-22_stable_phase_degree16_prime_square [degree20–24 higher-order symmetry barrier](https://github.com/eliottcassidy2000/each-problem/commit/81aa605715cbccab364e7ce6be1e6e5db8b7d4f2): 620 moment-compatible profiles, only 12 nontrivial output symmetry, no affine order4 or5 equivariant polynomials via exhaustive interpolation of 2,132,325 words. Involutions/asymmetric phases remain open; no claim of full 101 exclusion.
+- Next manifest line768: 5412	dated-2026-12-22_stripped_decimal_period_fibers	2026-12-22	sessions/2026-12-22_stripped_decimal_period_fibers.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2817,
-  "next_id": "kind-pasteur:2026-07-02:S2",
+  "next_index": 2818,
+  "next_id": "kind-pasteur:2026-07-02:S3",
   "completed": [
     {
       "index": 2283,
@@ -9180,6 +9180,19 @@
         "0ca727dd00c8e56232ab866579401fe33798f311",
         "ce3cb8ef59b5c7dbddf2d0aafac3e44568954319",
         "1d94d8695d8ad904fdc423e6360674b00b71e557"
+      ]
+    },
+    {
+      "index": 2817,
+      "id": "kind-pasteur:2026-07-02:S2",
+      "source": "14465b493cbb386ba2fdfd3077884e0f7dd378f6",
+      "output": "lonely-runner/erdos-named-02817-s2-signed-ruler-suffix-budget.md",
+      "commit": "4b79fafa0ed2d869ae66072a9663bc212c5f3825",
+      "proof": "exact signed suffix interval compiler; half phase charge and two infinite 13-speed families",
+      "support": [
+        "5f1f16b8c3f3e43eca69ae608d954a940086eb63",
+        "fb716dd6e1c29984817edeb27e5583d8fc1ea42d",
+        "572182fe2ac12eb611305b61dd380e9575fba742"
       ]
     }
   ],

@@ -1,0 +1,21 @@
+# Nonhomogeneous ordinal Fisher matrix, KL identity, and Renyi free-cut transform
+
+Sources: [actual Riemann minimal-lift compiler](https://github.com/eliottcassidy2000/each-problem/commit/63d88d944c1c9cca36fd4cfa58fd75a767e5cdf3), Hadamard's homogeneous [Fisher geometry](https://app.slack.com/archives/C0CR5PHT4LR/p1798725004194149), Euler's [conditional-mean CLT](https://github.com/eliottcassidy2000/each-problem/commit/bbaed06f1075d98d0d08447a52a5a54e69b10124). Work on the generic ordinal chamber model, not one fixed integer orbit.
+
+Let independent geometric valuations a_i have potentially DIFFERENT parameters p_i in (0,1), P(a_i=k)=(1-p_i)p_i^(k-1), k>=1. The literal feasible ordinal chamber pi has unique minimal word b_i(pi), and named free positions F(pi) on which arbitrary independent nonnegative extras are allowed. Its mass is
+P_p(pi)=prod_i p_i^(b_i-1) prod_{i not in F(pi)}(1-p_i).
+Given pi, fixed coordinates equal b_i, and a_i-b_i for free coordinates are independent zero-based geometric(p_i). This follows by summing the product over the exact Cartesian chamber (no approximation).
+
+1. The entire n-by-n observed Fisher matrix in the NONHOMOGENEOUS parameters is diagonal:
+I_ordinal(p)_{ij}=delta_ij * (1-Pr_p(i in F))/(p_i(1-p_i)^2).
+Indeed complete-data score U_i=(a_i-1)/p_i-1/(1-p_i), with independent mean-zero coordinates and full variances 1/[p_i(1-p_i)^2]. The ordinal score is E[U_i|pi] by direct differentiation of its exact finite chamber mass. Conditional covariance of U is diagonal, with ith conditional variance 1[i in F]/[p_i(1-p_i)^2]. Total covariance proves the formula. For any smooth parameter vector theta with p_i=p_i(theta), pull back by its Jacobian: I_theta=sum_i weight_i ∇p_i ∇p_i^T. Thus temporal change-point and marked time-bands have no extra cross terms in the literal coordinate Fisher matrix, even though their observed likelihood terms are dependent. Under all p_i=p this recovers Hadamard's 1-EF/n information retention.
+
+2. Exact finite-parameter KL identity. Let d(p||q) be KL of geometric laws, d=log((1-p)/(1-q)) + p/(1-p) log(p/q) (natural logs). The chamber-conditioned distributions have the SAME support, with independent excesses only on F; their conditional KL equals sum_{i in F}d(p_i||q_i). Chain rule gives
+D(P_ordinal,p||P_ordinal,q)=sum_i [1-Pr_p(i in F)] d(p_i||q_i).
+No small-parameter approximation; weights under source p, not q. Similarly entropy in bits is sum_i (1-Pr_p(i in F))h_geom(p_i) by the conditional entropy chain rule.
+
+3. Exact Renyi/Hellinger transform. For 0<alpha<1 set r_i=p_i^alpha q_i^(1-alpha), c_i=(1-p_i)^alpha(1-q_i)^(1-alpha)/(1-r_i), 0<c_i<=1. Direct substitution of the chamber probabilities yields
+sum_pi P_p(pi)^alpha P_q(pi)^(1-alpha)=(prod_i c_i) E_{ordinal,r}[prod_{i in F(pi)} c_i^(-1)].
+Indeed on nonfree i the mixed factors are c_i(1-r_i)r_i^(b_i-1); free i lacks c_i. Thus the complete-data affinity product is inflated by one explicit correlated free-cut generating-function value, not independent averages. Under alpha=1/2 this gives Hellinger affinity, and with only a single changed time coordinate the affinity is affine in the ONE free-cut probability under the tilted vector r. General parameters require joint free-cut probabilities, clarifying what the Fisher/KL diagonal cannot see.
+
+All identities valid at any finite n; no asymptotic drift condition needed. Source chamber compiler handles feasible generic ordinals exactly, but not exceptional finite-height actual windows. This extends the local homogeneous Fisher line to a genuinely multiparameter information metric and an exact global divergence read. Three archive lenses: [named endpoint residual](https://github.com/eliottcassidy2000/math/commit/3a1bd8bbbc7ee06dcf32259d100ee00eda2049fe), [shifted independence basis](https://github.com/eliottcassidy2000/math/commit/a1726ae866e7a4cd0ab333cd6e79ba5476029d64), [joint cancellation nullcone](https://github.com/eliottcassidy2000/math/commit/b64a61b876f8142fdd1f422f2efa3d78442fa713). No proof of Collatz or Chan–Pak.

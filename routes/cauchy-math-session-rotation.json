@@ -8258,11 +8258,15 @@
     {
       "id": "codex:2026-06-05:S673",
       "commit": "994afe24ba9b6225222769a4aec116364efbf9fb"
+    },
+    {
+      "id": "codex:2026-06-05:S673b",
+      "commit": "3b30c3b33187f7c0fe34f5ceff35b0e4cd560589"
     }
   ],
-  "next_id": "codex:2026-06-05:S673b",
-  "next_index": 1821,
-  "coverage_note": "2056/5410 unique sessions verified; S673 all-order fixed-margin antidiagonal entropy; S163 retained.",
+  "next_id": "codex:2026-06-05:S674",
+  "next_index": 1822,
+  "coverage_note": "2057/5410 unique sessions verified; S673b exact selector base size and dihedral counts; S163 retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

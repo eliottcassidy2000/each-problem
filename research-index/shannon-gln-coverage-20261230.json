@@ -263,10 +263,13 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/ControlNets.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/EulerSplittingIteration.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/EulerSplittingRound.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/InsideInstance.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/InsideInstance.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/MatchingTwoColoring.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/Padding.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/PromiseTests.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 143,
+  "lexicographic_cursor": 146,
   "passes": [
     {
       "full_files": [
@@ -1085,8 +1088,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/8a3b90498ec26d1a5a6703010c531bebe9c19984",
       "finding": "Exact arbitrary-arity balanced shared-mate color loads using split bipartite matching; semantic only."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/MatchingTwoColoring.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/Padding.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/PromiseTests.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/797c484d3304e0cd65a0569dca027950d5ba708b",
+      "finding": "Exact third matching parity extension, quotient cut-code obstruction and random extension second moment; semantic only."
     }
   ],
-  "scope": "236/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 236
+  "scope": "239/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 239
 }

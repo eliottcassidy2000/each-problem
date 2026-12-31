@@ -1,0 +1,5 @@
+# Weil chronological continuation 749 (2026-12-31)
+After [748](https://github.com/eliottcassidy2000/each-problem/blob/93277d30e4bc74bdbfb69de13b52544f7b8b671c/routes/weil-chronological-continuation-748-20261230.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 749/5415 contiguous transfers.
+- 749 index5396 S336 (2026-11-14), [all-hub separated anchor subset transfer](https://github.com/eliottcassidy2000/each-problem/commit/7f93b14eb54ff8c4d4830909e4a9e4fb0a0704b8): O(m k 2^k) arithmetic; extremal primary central gap reduces to two independent matching cutoffs; 23,400 checks including literal Hamilton paths. Only the fully separated frame contribution, not total Hamilton count or general Chan–Pak.
+- Next index5397 S337 folder 05-knowledge/results/session337_rooted_line_surfaces_20261114, manifest line753.
+Distinct current Collatz source audit: [2000/Cassidy density receiver](https://github.com/eliottcassidy2000/each-problem/blob/main/collatz/weil-cassidy-2000-delta-one-density-receiver.md); no archive cursor increment for that direct request.

@@ -7558,11 +7558,15 @@
     {
       "id": "codex:2026-06-03:S568",
       "commit": "0f4b6cdf8cf99dda199b7962ad295ac90f6bf64d"
+    },
+    {
+      "id": "codex:2026-06-03:S569",
+      "commit": "593f640f036986043af707cbc381253debdfab71"
     }
   ],
-  "next_id": "codex:2026-06-03:S569",
-  "next_index": 1646,
-  "coverage_note": "1881 of 5411 verified transfers; chronological rotation in progress.",
+  "next_id": "codex:2026-06-03:S570",
+  "next_index": 1647,
+  "coverage_note": "1882 of 5411 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -7587,5 +7591,5 @@
     "kind-pasteur:2026-03-17:s116n3",
     "monad-researcher:2026-06-02:s5"
   ],
-  "next_source": "6d693deb7f292d9b6c0cc036262bceb3a5f5b62e"
+  "next_source": "6a4ec27de9f45f51c4dcc779f95b4c8704d2446f"
 }

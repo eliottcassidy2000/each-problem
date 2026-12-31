@@ -4576,10 +4576,18 @@
       "output": "research/tournaments/shannon-s95-leibniz-cycle-walsh-variance.md",
       "commit": "4acc92760374f9790f857d09541d2dd4cf18a9c7",
       "proof": "Exact all-order Leibniz-cycle Walsh variance and pure quartic cancellation, first H-class collision n=5 and all-order padding, 33864 exact board checks."
+    },
+    {
+      "index": 264,
+      "raw_index": 265,
+      "id": "kind-pasteur:2026-03-14:S96",
+      "output": "research/tournaments/shannon-s96-eulerian-cyclotomic-growth-separation.md",
+      "commit": "9555869de6e4365d965a3b987d1bb9edd97487f7",
+      "proof": "Eulerian cube-root pole growth exceeds elementary all-tournament Hamilton upper bound at both n and n+1 for n≥21; exact recurrence n=21..29."
     }
   ],
-  "next_index": 264,
-  "next_id": "kind-pasteur:2026-03-14:S96",
+  "next_index": 265,
+  "next_id": "kind-pasteur:2026-03-14:S97",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4608,6 +4616,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 265,
+  "raw_next_index": 266,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

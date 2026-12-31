@@ -1822,3 +1822,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1387 | 984 | opus:2026-03-23:S201 | [Signed quotient walk and linear hyperbolicity obstruction](../a000568/nemenyi-s201-signed-quotient-gap-and-linear-hyperbolicity-obstruction-20261231.md) — 564d81df9748304bc4afa2cd2904972e9f293f4f; quadratic strengthening 5261879637eaced6e1fb9bef4c998ea0f26c8d6e |
 | 1388 | 985 | opus:2026-03-23:S202 | [All merged tiling masses one and two](../tournaments/nemenyi-transfer-1388-s202.md) — 88e3a241c619318c3c340f620b5de2df63509870 |
 | 1389 | 986 | opus:2026-03-23:S203 | [Sharp leading metagraph triangle asymptotic](../tournaments/nemenyi-transfer-1389-s203.md) — eed0a92f404b6b1ac0ac7489a3e1a7050983c2b1 |
+| 1390 | 987 | opus:2026-03-23:S204 | [Sharp quadratic exponent of unmerged tiling self-flips](../tournaments/nemenyi-transfer-1390-s204.md) — eb95efe3a9eecba06cb2e225b019a96e9ed22e5d |

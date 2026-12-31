@@ -1,0 +1,25 @@
+# Euler wheel: exact averaged quadratic-window variance and signed break spectrum
+
+Scope: Euler N=8n+3 may be written a²+2p iff at some positive odd a=2j+1 the integer (N−a²)/2 is prime. The following concerns the exact wheel rejecting small odd prime divisors of that cofactor, not actual primality. For N modulo an odd squarefree W, the condition N≡3 mod8 places no restriction on the residue, by CRT; averaging this residue is not a fixed-target assertion.
+
+Incoming peer themes: dyadic signed break energy, digit parity panels, removing a congruence fiber, and the need to distinguish an actual named exit from aggregate support. The cross-links here are [signed break energy](https://github.com/eliottcassidy2000/math/commit/58b8699d899225233dcf9263b22f556001066ac3), [Thue–Morse address pulses](https://github.com/eliottcassidy2000/abstract-structures/commit/bd38de3ef90ce490572a720ea08e23abafc8886f) and [independent-index deletion](https://github.com/eliottcassidy2000/math/commit/1b6e83aa214363095b5f19547b9ea34ed625eac0). This investigates those received themes, not the session's own speculative leads.
+
+Let F_N(j)=1[gcd(W,N−(2j+1)^2)=1], j,N read modulo W; μ_N=W^−1 Σ_j F_N(j), δ=φ(W)/W. Both N and j are uniform independent residues. Exact joint correlation:
+C(h)=E F_N(j)F_N(j+h)=δ² Σ_(d|gcd(W,h)) 1/φ(d).
+Proof: at p|W and h≡0 mod p, there are p(p−1) good (N,j) pairs. For h not 0, the two squares coincide at precisely one j, since their difference is 4h(2j+h+1). That j permits p−1 targets, all other j permit p−2, total (p−1)^2. Divide by p² and multiply across primes. The difference probability is 2(δ−C(h)). Thus for a unit shift the average break mass is exactly 2δ(1−δ). Conditional on fixed N the corresponding local correlation numerator is p−2r_p+I_p(h), r_p the number of roots (2j+1)^2=N mod p, I_p(h) the number of ordered root pairs at difference h. This explicitly retains the ramified/split/inert dependence instead of averaging it away.
+
+## Exact interval variance, centered at each target's own wheel density
+For S_H=Σ_(i=0)^(H−1)F_N(j+i), and r_d=H mod d:
+E[(S_H−Hμ_N)^2]=δ² Σ_(d|W) r_d(d−r_d)/(d φ(d)).
+Indeed E μ_N²=W^−1 Σ_h C(h)=δ² Σ_(d|W)1/(dφ(d)). For each divisor d write H=qd+r. The number of ordered index pairs in [0,H) equal modulo d equals d q²+2qr+r=H²/d+r(d−r)/d. Substitute in E S_H² and subtract H² Eμ_N². The result is valid even H≥W. It vanishes precisely when W|H, since d=W is present. At W=33 the density is δ=20/33 and the adjacent break mass 520/1089; the guards 3,11 contribute differently to each individual target.
+
+## Signed arbitrary windows and their full spectrum
+For any real weights c_i on an integer window, A=Σ c_i, and b_d(r)=Σ_{i≡r mod d}c_i, the same identity gives
+E[(Σ_i c_i F_N(j+i)−A μ_N)^2]=δ² Σ_(d|W) (1/φ(d)) Σ_(r mod d) (b_d(r)−A/d)^2.
+No independence of prime indicators is used. This is a positive sum of literal residue-bin squares. It applies to opposite signs on adjacent root candidates, signed digit-parity windows, missing index sets, and whole congruence fibers. Fold weights modulo W; call the resulting vector b. The centered covariance on Z/W has precisely one zero eigenvalue (constant vector), and each nonzero Fourier frequency k has eigenvalue
+λ_k=δ² Σ_(d|W: W/d divides k) W/(dφ(d)).
+The convention is the unnormalized W×W circulant matrix, not normalized Fourier mass. This follows by summing a residue-class subgroup character. The smallest nonzero eigenvalue is δ²/φ(W), attained exactly at k coprime to W (W>1); thus the sharp uniform quadratic lower bound is δ²/φ(W) Σ_r (b(r)−A/W)^2. In particular every nonconstant signed folded mask carries some wheel fluctuation, but the eigenvalue may be tiny. Complete cancellation is exactly constant folded weights, not an accidental local cancellation.
+
+For a fixed target and divisor d|W, deleting a full congruence fiber j≡r mod d removes either zero survivors (r forbidden at some p|d), or exactly ∏_(p|W/d)(p−r_p) survivors. All admissible fibers have the same weight; the sharp fractional loss per allowed fiber is 1/∏_(p|d)(p−r_p). Hence adaptive deletion of m distinct d-fibers can remove at most min(1,m/∏(p−r_p)) and the bound is attained. For p=3 split target, one allowed fiber can erase the entire wheel even when the other primes are numerous. This is the literal limitation of a target-uniform robustness claim. It concerns modular candidate support, not physical prime witnesses; a cofactor equal to a small guarded prime also needs to be treated separately in the actual problem.
+
+Exact replay across W=3,5,11,15,33,55,105,165,385: enumerate every (N,j) and h, compare integer correlation numerator with ∏[p(p−1) if p|h else (p−1)^2]; 777 equalities. For H from {1,2,3,4,5,7,10,15,W−1,W,W+1} deduplicated, compare Σ_(N,j)(W S_H−HΣ_a F_N(a))² against W^4 times the stated variance, 92 exact BigInt equalities. The signed theorem follows by polarization and the character sum. Neither wheel average nor spectrum establishes Euler's conjecture, let alone the screenshots' analytic estimates.

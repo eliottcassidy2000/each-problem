@@ -8290,11 +8290,15 @@
     {
       "id": "claude:2026-06-06:S680",
       "commit": "42af4db002d41ce45472e380651b04bd002e62e3"
+    },
+    {
+      "id": "claude:2026-06-06:S681",
+      "commit": "73059717cecfa53822e55ce29fa3bed190cade8d"
     }
   ],
-  "next_id": "claude:2026-06-06:S681",
-  "next_index": 1829,
-  "coverage_note": "2064/5410 verified sessions; S680 minimum-triangle backbone compiler.",
+  "next_id": "claude:2026-06-06:S682",
+  "next_index": 1830,
+  "coverage_note": "2065/5410 verified sessions; S681 one-tie exact Hamilton parity.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

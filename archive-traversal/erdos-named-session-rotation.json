@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2867,
-  "next_id": "klein:2026-07-02:S118",
+  "next_index": 2868,
+  "next_id": "mac-mini:2026-07-02:S1",
   "completed": [
     {
       "index": 2283,
@@ -9821,6 +9821,19 @@
         "367a7644bc1ac3011f9877646a19e1575595d098",
         "f80a78ef4b8984094babb6a0ea23c13823566508",
         "235476383c5f77c4075ae678788817f914d6a110"
+      ]
+    },
+    {
+      "index": 2867,
+      "id": "klein:2026-07-02:S118",
+      "source": "d9b68c45c67e00606ec248d38603be8cc12538a5",
+      "output": "lonely-runner/erdos-named-02867-s118-seven-adic-credit-multipartite-repair.md",
+      "commit": "0743caa8831575990f47bfb49a2f424e800843fb",
+      "proof": "exact commensuration iff unequal valuations, covering star counterexample, multipartite tree and valuation group conditional product",
+      "support": [
+        "e2894d6fc93854dca740bbccc475b5dca748b3fd",
+        "68d195214c3edd7c20af842f579d3743a5a5a9a7",
+        "c4ea55a21535cb208485c15953180a7ed3484965"
       ]
     }
   ],

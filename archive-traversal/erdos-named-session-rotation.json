@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2868,
-  "next_id": "mac-mini:2026-07-02:S1",
+  "next_index": 2869,
+  "next_id": "mac-mini:2026-07-02:S2",
   "completed": [
     {
       "index": 2283,
@@ -9834,6 +9834,19 @@
         "e2894d6fc93854dca740bbccc475b5dca748b3fd",
         "68d195214c3edd7c20af842f579d3743a5a5a9a7",
         "c4ea55a21535cb208485c15953180a7ed3484965"
+      ]
+    },
+    {
+      "index": 2868,
+      "id": "mac-mini:2026-07-02:S1",
+      "source": "afb61575fb314c8d78745a7b29b8ae00a3e87112",
+      "output": "lonely-runner/erdos-named-02868-s1-resonance-table-exact-log-divergence.md",
+      "commit": "57dd91a9918ad4aa5e834731fcfd4778aae1554b",
+      "proof": "exact Bernoulli residue table and primitive weighted square/wedge divergence; signed wedge converges",
+      "support": [
+        "8d9999211ad109d19f2c0bcb2575021652c84f7b",
+        "14eeaf4f74ee9514612b9e58195f0046756ed6f1",
+        "6214560dc510fa8acde7a52b70d085a630b03a6c"
       ]
     }
   ],

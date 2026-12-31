@@ -4807,9 +4807,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20w",
       "path": "tournaments/root-mark-arborescence-correlation-decomposition-five.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20x",
+      "path": "tournaments/six-site-hamilton-plateau-components-and-morse-audit.md"
     }
   ],
-  "next": "0686e7d848c097113f328de9222f9b36aa595650",
+  "next": "b9c1443d4c7c553829b1bae49fb08264faab1dcd",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4830,7 +4834,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20x",
+  "next_session_id": "kind-pasteur:2026-03-22:S20y",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

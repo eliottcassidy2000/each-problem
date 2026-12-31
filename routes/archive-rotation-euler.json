@@ -4683,9 +4683,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20cc",
       "path": "tournaments/s20cc-converse-descent-deletion-obstruction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20cd",
+      "path": "tournaments/s20cd-order-five-meta-graph-perfectness.md"
     }
   ],
-  "next": "42bb46635330c2340d72cf7c815b5e9fe3387fc0",
+  "next": "1e470aea44dcca3ff493a68391c087a072731562",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4706,7 +4710,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20cd",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ce",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

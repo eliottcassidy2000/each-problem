@@ -9,7 +9,7 @@ Then **simultaneously for every odd m≥3**,
 
     α(C_m □ KG(n,k)) = mM − (m+3)B/2 + C.
 
-No relation between m and n is required. For example n≥k²+2k suffices. Indeed D≥M−kB−1 by a union bound on hitting a fixed k-set inside n−1 points, and M/B=(n−1)/(k−1)≥k+3+2/(k−1). For k≥3 use B≥k−1; k=2 is immediate. Also binom(n−4,k−2)≥B−2C and B≥4C. In this explicit range even the elementary nonstar bound k²B is enough without Hilton–Milner: fix a row member S, and for each i in S fix a member avoiding i; any member hitting S at i must also hit that second member.
+No relation between m and n is required. For example n≥k²+2k suffices. Indeed D≥M−kB−1 by a union bound on hitting a fixed k-set inside n−1 points, and M/B=(n−1)/(k−1)≥k+3+2/(k−1). For k≥3 use B≥k−1; k=2 is immediate. Also binom(n−4,k−2)≥B−2C and B≥4C. Correction: this explicit range uses Hilton–Milner. Without that theorem, the elementary nonstar bound k²B suffices instead when M/B≥k²+3 (for instance n≥1+(k−1)(k²+3)): fix a row member S, and for each i in S fix a member avoiding i; any member hitting S at i must also hit that second member.
 
 This sharpens the [guarded theorem](https://github.com/eliottcassidy2000/each-problem/commit/41e2655836ff6f57a0c3571539d022fc939f74b1). It bypasses the [counterexample to the stronger XOR bound](https://github.com/eliottcassidy2000/each-problem/commit/2ded57f589a253dc548776b84cc2520d502e2be2), not by improving the XOR bound but by counting separate paths.
 

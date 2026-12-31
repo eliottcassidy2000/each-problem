@@ -1961,3 +1961,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1519 | 1116 | opus:2026-03-24:S327 | [Prime carry entropy register, arithmetic rank and transcendence](../tournament-compression/nemenyi-s327-prime-carry-entropy-transcendence-rank.md) — 37dfbeaf116efe301607dc925d63066f9f992560 |
 
 | 1520 | 1117 | opus:2026-03-24:S328 | [Exact triangular code regret and sparse delta sphere](../tournament-compression/nemenyi-s328-triangular-minimax-regret-sparse-delta-sphere.md) — 264c6a2491a3411e7270156560687bece654c608 |
+
+| 1521 | 1118 | opus:2026-03-24:S329 | [Ferrers margin fiber connectivity and exponential Hamilton ambiguity](../a000568/nemenyi-s329-ferrers-margin-fibers-exponential-hamilton-ambiguity.md) — de7de5d0c957b544d52fb3c123de26609b7b8c34 |

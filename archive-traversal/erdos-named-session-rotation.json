@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2861,
-  "next_id": "klein:2026-07-02:S112",
+  "next_index": 2862,
+  "next_id": "klein:2026-07-02:S113",
   "completed": [
     {
       "index": 2283,
@@ -9743,6 +9743,19 @@
         "18ebae82533b666ac5ea013821ab20d2e4ce2da8",
         "f87a4fc466c29caf0e2e92e00957aeeca18e68f0",
         "83f9c9a5bc3ba03dcfccd835d8ee681c230407d1"
+      ]
+    },
+    {
+      "index": 2861,
+      "id": "klein:2026-07-02:S112",
+      "source": "bb521f09f4366796f3506139c0a19bad48c47852",
+      "output": "lonely-runner/erdos-named-02861-s112-sharp-full-window-interval-corridor.md",
+      "commit": "3bb1d6ac0d15759c0a0368f0da801cc0b7ae75cb",
+      "proof": "exact full W22 corridor census: unique tight AP, sharp positive 1/1960, sharp covering 1/490",
+      "support": [
+        "621f2286dd7053217685c27fa1bce9820189fa11",
+        "bec961117ba7b472033834ef45ceb3e05a50de9b",
+        "490b7fe1523a7856145cade31ed56052ee273e88"
       ]
     }
   ],

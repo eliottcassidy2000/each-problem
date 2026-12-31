@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2886,
-  "next_id": "mac-mini:2026-07-02:S19",
+  "next_index": 2887,
+  "next_id": "opus:2026-07-02:S34",
   "completed": [
     {
       "index": 2283,
@@ -10068,6 +10068,19 @@
         "df8823ef817a32ea12d849231f5f43051295a86c",
         "719989a2cfe67dc98542f771a1811546816ddb8f",
         "b7d165350276dde284231566178de36e151a4ae3"
+      ]
+    },
+    {
+      "index": 2886,
+      "id": "mac-mini:2026-07-02:S19",
+      "source": "f7f8b4387caa45baba41b8b462dbde214fd03615",
+      "output": "lonely-runner/erdos-named-02886-s19-sharp-trapezoid-sampled-area.md",
+      "commit": "447669940ca62e7f7f80fc3de00c8722fa702c2c",
+      "proof": "full trapezoid moment law and sharp 12/49 Bernoulli sampled-area tariff",
+      "support": [
+        "b496165fe2f5e6fa3c500d45b997319c6a5578c9",
+        "ec53fa4cb08bd236cbc1adea97b052052b3e25bd",
+        "c4fd35a3ebe12235194d9b39a4a2041715f326a3"
       ]
     }
   ],

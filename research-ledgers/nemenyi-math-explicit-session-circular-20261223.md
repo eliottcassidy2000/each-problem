@@ -1889,3 +1889,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1454 | 1051 | opus:2026-03-23:S268 | [Stationary Hamilton OU limit on quadratic clock](../a000568/nemenyi-s268-stationary-hamilton-ou-correct-clock.md) — 0233b806bbf1070c858edb47efaa74818b247e21 |
 | 1455 | 1052 | opus:2026-03-23:S269 | [Conditional bridge heat-trace lower bound](../a000568/nemenyi-s269-heat-trace-lower-thermal-clock.md) — 8b36448f5959dc728c36484b4570d9bbc2390ed0 |
 | 1456 | 1053 | opus:2026-03-23:S270 | [Connected even-carousel neutral Cayley fibers](../a000568/nemenyi-s270-connected-neutral-fibers-even-carousel.md) — 91f5ae1884f24667cd239065c8e720139a8f72cd |
+| 1457 | 1054 | opus:2026-03-23:S271 | [Neutral Cayley girth and genus obstruction](../a000568/nemenyi-s271-neutral-fiber-girth-and-nonpolytopality.md) — 60d37aa05c5ac020a8a85a84c8c21f4ae111834d |

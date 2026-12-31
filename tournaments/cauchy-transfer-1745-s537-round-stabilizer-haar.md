@@ -1,0 +1,24 @@
+# Transfer 1745/5412 — S537: exact round-tournament SCC and Haar stabilizer law
+
+Actual [S537 source](https://github.com/eliottcassidy2000/math/commit/67fc0e0e2a48d8cc615932b3094daf7eea878a78) corrects the small apex-reduced counts and conjectures the all-order SCC dichotomy. The raw output itself includes missing-edge objects (e.g. two-site score (0,0)), which are not tournaments. The following theorem concerns strict half-turn tournaments only, i.e. phase positions with no coincidence or antipodal contact. For distinct integer speeds these excluded times are finite per period and irrelevant to Haar phase measure.
+
+## All-order SCC dichotomy
+Sort positions around the actual circle. If the vertices are contained in an open semicircle, their tournament is transitive. If not, all cyclic consecutive gaps are strictly below 1/2 (a gap exactly 1/2 would be an excluded antipodal pair). Thus every cyclic successor is a directed edge in one fixed orientation, giving a directed Hamilton cycle and making the whole tournament strong. This proves the archive's dichotomy #SCC in {1,m} without relying on a finite class census. Conversely any transitive tournament has a source, whose outneighbors all lie in its forward open semicircle; the source and these vertices fit into a slightly shifted open semicircle. Hence the condition is exact.
+
+By the [twisted-necklace theorem of S535](https://github.com/eliottcassidy2000/each-problem/commit/4be94413393040a397e091f3c2dc88059f5451d4), the total number A(m) equals (1/(2m))sum_(d|m,d odd) phi(d)2^(m/d). The exact number of strong classes is A(m)-1, not an approximate "few single-blocks"; at m=12, A=172, hence 171 strong classes. The conjectured 20–30 is too low.
+
+## Actual stabilizer spectrum and uniform circle class law
+
+The twisted cyclic rotation R of the binary tape has order 2m, with R^m the complement. Since complement fixes no tape, the stabilizer of a tape has odd order d dividing m, and its size is exactly the tournament automorphism group: every automorphism preserves the intrinsic reduced cyclic order, and for a given rotation exactly one of the two lifts separated by R^m fixes the tape if that rotation preserves the board. In particular all possible odd divisors occur (take a generic period block of length 2m/d with half-period complement; a tape consisting of m/d zeros then m/d ones repeated cyclically in the doubled tape has exact doubled period 2m/d).
+
+For d odd dividing m, let E_d be the number of tapes with stabilizer order EXACTLY d. The number fixed by the unique subgroup of order d is 2^(m/d), by the twist fixed-point calculation. Möbius inversion on the odd divisor lattice gives
+    E_d = sum_(d|e|m,e odd) mu(e/d) 2^(m/e).
+Each orbit then has 2m/d tapes; the exact number of classes of automorphism order d is d E_d/(2m). This is a marked stabilizer census refining A(m). At m=12, E_3=2^4=16 and E_1=4096-16=4080, giving 2 classes with Aut order 3 and 170 with trivial Aut. One of the latter is transitive.
+
+Now take m independent uniform circle phases. Their reductions mod 1/2 are independent continuous uniform positions, and their semicircle signs are independent fair bits, independent of the positions. Sorting modulo 1/2 therefore leaves a uniform binary tape. For a named isomorphism class T,
+    P(T) = 2m/[2^m |Aut(T)|].
+This is not uniform on classes. In particular transitive probability equals m/2^(m−1), and strong probability equals 1−m/2^(m−1). The probability of a nontrivial stabilizer is at most sum_(d|m, d odd prime) 2^(−m(1−1/d)), exponentially small, at most m 2^(−2m/3). If m is a power of two all classes have trivial automorphism group exactly.
+
+This Haar model describes independent phases, not the distribution along a particular one-dimensional integer speed orbit. Conditioning on an independently uniform apex being safe leaves it unchanged, but the actual correlated speed orbit must retain its phase constraints. S535's same-bank ambiguous states prove why strong status alone does not establish loneliness. Also arbitrary tie-breaking at wall points cannot be inferred to retain half-turn structure; one should either keep physical ties explicitly or use only genuine nearby open cells.
+
+Three archive lenses: [score versus inclusion](https://github.com/eliottcassidy2000/math/commit/3132a13d09760cf6fc5222ea23522a13c1e824f2), [named class weighting](https://github.com/eliottcassidy2000/math/commit/39724d73d3090c353a5e3cfec3a5298a6674e7fe), [higher orbit accounting](https://github.com/eliottcassidy2000/math/commit/21a5c18c96e62b94a63816b4373a79c19db48418). Peer connection: [Weil's exact voltage-gcd packing law](https://github.com/eliottcassidy2000/proven-conjectures/commit/551b2fbc04c62579bebbd214dc3c0f8f622b5a8f) distinguishes one orbit of physical cycles from cardinality; here the twisted stabilizer fixes the actual probability weight, not only the class count.

@@ -1,0 +1,4 @@
+# Weil chronological continuation 756 (2026-12-31)
+After [755](https://github.com/eliottcassidy2000/each-problem/blob/a5b264727a06c4520163f87b69306c4121f0b11e/routes/weil-chronological-continuation-755-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 756/5415 contiguous transfers.
+- 756 index5403 dated-2026-12-22_coordinate_cube_anisotropy_threshold [exact single-deficient-coordinate Hall repair](https://github.com/eliottcassidy2000/each-problem/commit/48e7f5fc35362a9ff0915af03106e26a28236b0b): exact gain P max(0,n−b−(n−1)Σ1/R_i), b≥max(1,n−2), R_i≥n. Proves prior sharp-family gain uniformly, 300 flow checks. Multiple weak coordinates open.
+- Next index5404 dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum, folder sessions/2026-12-22_decimal_grid_phase_hausdorff_spectrum, manifest line760.

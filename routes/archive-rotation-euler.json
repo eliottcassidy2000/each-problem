@@ -4735,9 +4735,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20e",
       "path": "tournaments/odd-cycle-polynomial-root-invariants-corrections.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20f",
+      "path": "tournaments/score-cycle-support-residual-order-six.md"
     }
   ],
-  "next": "229c0aba90fb5ba82365436a69cc455404a20088",
+  "next": "6932c1a23eabe34caf1ad6aa46e739d6beaab133",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4758,7 +4762,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20f",
+  "next_session_id": "kind-pasteur:2026-03-22:S20g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

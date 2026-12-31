@@ -16,6 +16,6 @@ The finite table in the earlier certificate gives max_{0<=r<62}(73r-61g(r))=409 
 
     r_3(n²+ceil((12n-73-409h)/61)) <= min((n-1) r_3(n), n r_3(n-1))
 
-for n>=2 (in particular, as a beyond-square statement whenever the added width is positive). The leading width improves from 11n/62 to 12n/61 at logarithmic additive cost. The digit penalty is often smaller than the uniform one; for a single nonzero digit of value 1 it is exactly 73 in the displayed lower certificate.
+for n>=42, when this is in particular a beyond-square bound. The leading width improves from 11n/62 to 12n/61 at logarithmic additive cost. The digit penalty is often smaller than the uniform one; for a single nonzero digit of value 1 it is exactly 73 in the displayed lower certificate.
 
 More generally any independently certified g(p) gives asymptotic width coefficient g(p)/(p-1)-1 by the same argument. Superadditivity implies gamma=lim g(m)/m; there is a finite upper bound by the [bounded 153-uniform witness](https://github.com/eliottcassidy2000/each-problem/commit/480c58b387db779b8e14f87821c2ef9577e66213). The composition inequality on p^k proves gamma>=g(p)/(p-1); conversely these ratios approach gamma, hence their supremum is exactly gamma. This characterizes the asymptotic separation charge, not r_3. Relative width is still O(1/n), and the signed square and cube means and fixed-length asymptotic remain open.

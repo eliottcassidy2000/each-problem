@@ -1,0 +1,4 @@
+# Weil chronological transfer 865 — 2026-12-31
+Frozen snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; manifest index97, kind-pasteur S36 evidence E. Actual MSG-082 and full THM-085, THM-086, THM-4756 read. Prior ledger https://github.com/eliottcassidy2000/each-problem/commit/fa77bfd3b57bee0f32b9919807ef19925feb1e50.
+Research https://github.com/eliottcassidy2000/each-problem/commit/67b8c7b140e902c4ce6fbc90580948ee0d0c56eb and scoped proof https://github.com/eliottcassidy2000/proven-conjectures/commit/618c4877765583c53614810a41d87ef6894f79a4; both exact readbacks matched. The modulo 3 conjecture was already solved by THM-4756; new all-odd-prime coefficient span modulo p and p², exact additional odd-order nonunit line, 335 matrix checks. No global Chan–Pak, Collatz, or primality claim.
+Next transfer 866; manifest index98. Coverage 865/5415, original random anchor preserved.

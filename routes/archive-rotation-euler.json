@@ -4815,9 +4815,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20y",
       "path": "tournaments/boltzmann-fisher-grid-counterexample-and-neighbor-regression.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20z",
+      "path": "tournaments/reeb-quotient-and-isomorphism-incomparability-five.md"
     }
   ],
-  "next": "4497dc730d9c99fcf3108b9358274c1378a7b812",
+  "next": "e5eab78333d1b6768ed673af1a5c1c47b5a67dc1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4838,7 +4842,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20z",
+  "next_session_id": "opus:2026-03-22:S1",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

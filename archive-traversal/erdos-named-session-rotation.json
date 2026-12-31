@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2882,
-  "next_id": "mac-mini:2026-07-02:S15",
+  "next_index": 2883,
+  "next_id": "mac-mini:2026-07-02:S16",
   "completed": [
     {
       "index": 2283,
@@ -10016,6 +10016,19 @@
         "1b8ed3883fc2e4e35be43903e14e4bae027994c2",
         "313eb200bb8a4c1a6c27c1812a45484aa031ebf5",
         "c4f4b3f8b6150935f2f38b27dc2d075e4285fa9b"
+      ]
+    },
+    {
+      "index": 2882,
+      "id": "mac-mini:2026-07-02:S15",
+      "source": "aecb00fa95d87955bb0f630622cf1152baadb21f",
+      "output": "lonely-runner/erdos-named-02882-s15-sharp-short-resonance-plucker-bound.md",
+      "commit": "67132e33202e75017ae5eec37a9aeeba330d7d09",
+      "proof": "sharp (B−1)^r mixed-sign short-relation minors by weighted forest/cycle determinants, primitive wedge census and same-height HNF counterexample",
+      "support": [
+        "4b4812db8a5bca9b3e5ac6c14ca6a4afa3d9e2c9",
+        "32e3c1de5b5e0ca74d9b852d341ab3c69db11937",
+        "042b97efa4bc8d4ea55d854cf52119cd620f5146"
       ]
     }
   ],

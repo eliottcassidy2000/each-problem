@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2924,
-  "next_id": "mac-mini:2026-07-03:S20",
+  "next_index": 2925,
+  "next_id": "mac-mini:2026-07-03:S21",
   "completed": [
     {
       "index": 2283,
@@ -10483,6 +10483,14 @@
       "output": "lonely-runner/erdos-named-02923-macmini-s19-bernoulli-fourth-joint-trapezoid-error.md",
       "commit": "3649d1449f3be2db4f104b0d5386f9869d656d0d",
       "proof": "Exact random-phase trapezoid error distribution and variance; signed B4 16-term covariance kernel with sharp reduced two-clock tariff 1/(48M²N²); 1296 exact covariance and 36 sharp checks."
+    },
+    {
+      "index": 2924,
+      "id": "mac-mini:2026-07-03:S20",
+      "source": "932fe8cbe5c4abac8e3ea9c260444085e301c490",
+      "output": "lonely-runner/erdos-named-02924-macmini-s20-weighted-euclid-local-pair-overlap.md",
+      "commit": "4700b753c16920e552f941951fda0a56134defc1",
+      "proof": "Weighted Euclidean floor moment recursion and exact local two-comb overlap without tooth enumeration; 52440 moment and 8100 pair checks."
     }
   ],
   "broad_additional": {

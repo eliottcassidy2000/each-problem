@@ -4719,9 +4719,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20cl",
       "path": "tournaments/marked-spine-arbitrary-deletion-fiber.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20cm",
+      "path": "tournaments/staircase-cut-rank-and-constant-corrections.md"
     }
   ],
-  "next": "62c2a8ebfa234c59a16a89b91fcb4291f0a8d4c6",
+  "next": "30d14e883cb3223135d07ace0bb471739cb49918",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4742,7 +4746,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20cm",
+  "next_session_id": "kind-pasteur:2026-03-22:S20cn",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

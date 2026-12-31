@@ -22,7 +22,7 @@ Using the source's lex-bit forward orientation, mask61 has score (3,-3,-3,-1,1,3
 mask61: (-72,0,-72,-24,-24,0)
 mask83: (-72,-24,0,-72,0,-24).
 ```
-Already the unordered b_1 multiset differs (the first has two -72, two -24, two 0; the second also has two each -- so unordered multiset actually TIES). Keep the joint mark with s: at score +1, b_1 is -24 versus -72. This alone excludes any simultaneous permutation of vertices even though the scalar T(r) is exactly identical. Full all-permutation enumeration of the two boards matched the displayed formulas at all six positions.
+The unordered b_1 multiset also ties (each has two -72, two -24, two 0). Keep the joint mark with s: at score +1, b_1 is -24 versus -72. This alone excludes any simultaneous permutation of vertices even though the scalar T(r) is exactly identical. Full all-permutation enumeration of the two boards matched the displayed formulas at all six positions.
 
 For a *different*, two-endpoint matrix E_{u,v} with both first and last labels fixed and n>=3, its first skew coefficient is (n-3)!(s_u-s_v-2S_uv) for u!=v: all internally selected skew edges cancel independently, and the two endpoint sums give this expression. Summing over v!=u recovers (n-3)!(n-2)s_u, hence recovering the entire sign-skew board from just that coefficient. This is not the same observer as M and requires both endpoint names.
 

@@ -1,0 +1,25 @@
+# Norm-one rotations: local inverses and odd walks without a Galois hypothesis
+
+Let K be a number field embedded in C and stable under complex conjugation c. Write U={u in K*: u c(u)=1} and S=Z[U]. Since U is multiplicatively closed and contains -1, S is also exactly the set of finite sums of members of U (including 0). A prime of K is called stable if c fixes it. Neither normality nor centrality in a normal closure is assumed.
+
+## Rational localization, including a finite bank
+
+For every rational prime p, 1/p belongs to S if and only if no prime of K over p is stable. Consequently S intersect Q consists exactly of the rationals whose reduced denominators have prime factors of this kind.
+
+At a stable prime, every norm-one rotation has valuation zero, so S is integral there. Conversely, when every prime above p is paired with a different prime by c, use CRT to choose a in O_K with valuation 1 on one member of each pair and 0 on the other. For u=a/c(a), both u and its inverse are in U, and the smaller of their valuations is negative at every prime above p. In fact 1/p already belongs to R=Z[u,u^{-1}]. Otherwise take a maximal ideal of R containing p, then a maximal ideal M over it in R[O_K] by lying over (this extension is integral). Localize there. The resulting local ring contains the DVR at the contraction P to O_K and cannot contain the inverse of a uniformizer of P, since that uniformizer is in its maximal ideal. Yet one of u and u^{-1} has negative valuation at P, forcing the inverse of a uniformizer into the local ring by multiplication with a unit of the DVR and a nonnegative power of the uniformizer. Contradiction. For the rational-intersection claim, Bezout with a reduced numerator shows that a rational in S forces the inverse of every prime dividing its denominator.
+
+## One explicit odd walk when the dyadic criterion fails
+
+The graph UD(K), using complex distances on K, is bipartite if and only if some prime over 2 is stable and c acts trivially on its residue field. At such a prime all rotations reduce to 1: their norm relation reduces to u^2=1. On each additive coset of the valuation ring, reduce the translated coordinates and apply a binary linear functional taking 1 to 1.
+
+For the reverse direction one can give a single-generator odd-walk certificate. Assume there is no dyadic prime of the indicated type. For split pairs choose a by CRT as in the localization argument. At each stable dyadic prime prescribe for a a nonzero residue not fixed by c; the residue involution there is nontrivial by hypothesis. These conditions can be imposed simultaneously. Then u=a/c(a) has nonzero valuation at either prime of every split pair and has valuation zero but residue different from 1 at every stable prime. In any embedding of Q(u) into an algebraic closure of Q_2 the image r of u satisfies
+
+    v_2(1-r) = min(0,v_2(r)).
+
+Indeed extend the embedding to K; its pullback valuation comes from one of the primes just handled. Let P be the primitive integral minimal polynomial of u, with leading coefficient b and roots r counted once. Multiplicativity of the nonarchimedean Gauss norm gives v_2(b)+sum_r min(0,v_2(r))=0, by primitivity. Hence v_2(P(1))=0. The integer relation P(u)=0 is a sum of signed powers of u, all unit rotations. Its length modulo 2 is P(1) modulo 2, so it supplies an odd closed unit walk and thus an odd cycle. The length is at most the coefficient l1 norm of P. This proof does not assume that global conjugates of u are complex norm-one; only the powers of u used in the certificate are.
+
+## Eisenstein-containing multiquadratic case
+
+If zeta is a primitive sixth root in K, every 3-coloring has period (1+zeta)u for each u in U: in the translated unit diamond, the two opposite vertices that are common neighbors of the middle edge must share the third color. All of (1+zeta)S consists of periods. If no prime over 3 is stable, the localization lemma gives 1/3 in S, so (1+zeta) is invertible and 1 would be a period, impossible. This obstruction works without Galois hypotheses. For multiquadratic K it is also sufficient to have a stable prime over 3: residue degree is at most two, and either the norm-one directions are ±1 or the four norm-one elements in F9 lie in just two F3 lines. Project along an unused F3 line; use the coloring separately on each additive valuation-ring coset. The triangle from zeta proves exact chromatic number 3. Without that stable prime the lower bound is at least 4; this does not settle unrestricted plane coloring.
+
+Inputs: [local residue obstruction](https://github.com/MildlyMeticulous/hn-2adic-obstruction/blob/main/RESULTS.md), [reviewed tower example](https://github.com/eliottcassidy2000/proven-conjectures/commit/314a77c13224fc2ffb389ba4308e3e2aaaed47c1), and [two-prime tower comparison](https://github.com/eliottcassidy2000/each-problem/commit/0b86ca2bdb0817449cf6a67ac70ae6a654656588). The algebraic extension here is distinct from the symmetric-coefficient proof for central-conjugation Galois fields. For a small explicit multiquadratic diamond witness, trace denominators give much better complexity than the general method.

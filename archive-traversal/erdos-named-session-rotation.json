@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2898,
-  "next_id": "opus:2026-07-02:S45",
+  "next_index": 2899,
+  "next_id": "opus:2026-07-02:S46",
   "completed": [
     {
       "index": 2283,
@@ -10224,6 +10224,19 @@
         "2d6d6de533058930de152794bca33c92ce012de7",
         "e13c4223c944e5a7c8c9e542522393d0ea2d20d9",
         "53a2ae41afdbd705d6232117ec14f28be9f3e179"
+      ]
+    },
+    {
+      "index": 2898,
+      "id": "opus:2026-07-02:S45",
+      "source": "720b8778c94adb278d10ca96b6e3f3bde95358bd",
+      "output": "lonely-runner/erdos-named-02898-opus-s45-dispatch-completeness-dimension-obstruction.md",
+      "commit": "f2d494a458b5fa4e73527ddcef3c3982809ce6f2",
+      "proof": "actual DispatchComplete refuted at every cut; full-rank affine library obstruction for strict-safe primitive covering families",
+      "support": [
+        "4911b554d3c21f7fc53873d766c2bec015fecdd4",
+        "f46f2bc678c8df8c78ee258a1c65eb70e86a4e1a",
+        "c7c3b7a98a64a50256411364fa45c077b61baf0a"
       ]
     }
   ],

@@ -225,10 +225,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/RelocationIdentity.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/RelocationNets.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/SlotAssignmentNet.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/CellLabels.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/CellValue.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/Strands.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/Summation.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 96,
+  "lexicographic_cursor": 101,
   "passes": [
     {
       "full_files": [
@@ -921,8 +926,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/d8881462c96dfacc3b173073461fdde96c13853d",
       "finding": "Sharp heterogeneous bad-item quota with exact isolated attainment and conditional live-fibre rank."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/CellLabels.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/CellValue.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/Strands.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/Summation.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/23766a8e2a7f17ddbbcf97766a410ac9764ca804",
+      "finding": "Repeated named coordinate exact transfer and commutation only on disjoint coordinates."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 198
+  "completed_full_count": 203
 }

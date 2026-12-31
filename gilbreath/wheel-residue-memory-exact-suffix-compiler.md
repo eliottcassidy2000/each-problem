@@ -28,3 +28,6 @@ return {N,M,H,max,where,missing,peak}}
 for(let N of [8192,32768,262144])for(let M of [15,105])console.log(go(N,M))
 ```
 Archive analogues: [finite value gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [adaptive prefix budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [clopen endpoint language](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352).
+
+## Exact backward collar
+Run the identical mask/min-length DP in reverse, replacing shifts by −2h and starting with U at the final boundary. The maximum right collar for exact suffix feasibility at N=8192,32768,262144 is mod15 34,34,55 and mod105 40,62,108; maximizing starting boundaries respectively mod15 1887,1887,158461 and mod105 3389,23471,208005. Peak at largest N is 8,17 respectively. For each interior window on the quarter-million panel, at most 108 letters on either side recover exactly its globally admissible wheel language (initial and final exceptional windows keep their actual shorter boundary). Hence the row128 compiler's reported certificate is localized to at most 345 letters, conditional on that specific full-panel certificate. Unlike forward-only recovery this retains suffix feasibility as well. No predicate replay claimed for row128 here.

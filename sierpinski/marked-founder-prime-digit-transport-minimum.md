@@ -1,6 +1,6 @@
 # Minimum prime-digit transfer between fixed founder sectors
 
-For the [mixed-radix witness compiler](https://github.com/eliottcassidy2000/each-problem/commit/caf0102949ab61af8566cb46d9c7e91366be51e6), distinguish local lexicographic choices from deeper structural limitations. At each of the prescribed fourteen? fixed factor occurrences (the actual multiplicities sum to 12), factor local Hamilton cardinality H_i and local two-cover cardinality P_i into prime-sized digits as in the source. A common K-register must match exactly v_p(K) Hamilton digits with same-radix cover digits. Within the restricted class of prime-coordinate matching maps that retain prescribed block identity whenever possible, the minimum number of matched digit occurrences that must cross a block boundary is
+For the [mixed-radix witness compiler](https://github.com/eliottcassidy2000/each-problem/commit/caf0102949ab61af8566cb46d9c7e91366be51e6), distinguish local lexicographic choices from deeper structural limitations. At each of the prescribed twelve fixed factor occurrences, factor local Hamilton cardinality H_i and local two-cover cardinality P_i into prime-sized digits as in the source. A common K-register must match exactly v_p(K) Hamilton digits with same-radix cover digits. Within the restricted class of prime-coordinate matching maps that retain prescribed block identity whenever possible, the minimum number of matched digit occurrences that must cross a block boundary is
 
     Σ_i Σ_p max(v_p(H_i)−v_p(P_i),0).
 

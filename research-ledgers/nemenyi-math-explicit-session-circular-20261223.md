@@ -1877,3 +1877,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1442 | 1039 | opus:2026-03-23:S257 | [Divisor-square cycle index and low binary A000568 digits](../a000568/nemenyi-s257-divisor-square-cycle-index-low-binary-digits.md) — 8062615e29149697b9c1a6e769c9a83e816c2615 |
 | 1443 | 1040 | opus:2026-03-23:S258 | [Parity-dependent 2-adic twin defect](../a000568/nemenyi-s258-edge-orbit-2adic-twin-defect.md) — 3659c571ba7fa4fcc13c78de81e3975469415be6 |
 | 1444 | 1041 | opus:2026-03-23:S259 | [Royle even graph isolates and giant component](../a000568/nemenyi-s259-royle-even-graph-giant-and-isolates.md) — 6ef0f4cb3395e70441a7c9ca5e9bdeb1e1c2e025 |
+| 1445 | 1042 | opus:2026-03-23:S260 | [Odd-graph twin boundary asymptotic](../a000568/nemenyi-s260-odd-graph-twin-boundary-asymptotic.md) — 63ad54310b7bfcb4e8c8f3e7f039050c474ed678 |

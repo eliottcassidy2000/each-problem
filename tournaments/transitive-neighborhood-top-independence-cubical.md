@@ -1,0 +1,21 @@
+# Transitive class neighborhood: unique maximum independent set and exact top coefficients
+
+Extends peer https://github.com/eliottcassidy2000/each-problem/commit/e33a34b11594fadf09676f7844e8a4a682f259b3 (actual proof read). Its transitive-class induced neighborhood is the square-grid graph on the triangular domain Q_m={(a,b) in N²:a+b<=m}, m=n−3, adjacent by a unit coordinate change. We determine the top of the independence polynomial and the actual cubical geometry.
+
+Let B be the number of sites whose level s=a+b has the parity of m, and A the other parity. For m=2r, B=(r+1)² and A=r(r+1); for m=2r+1, B=(r+1)(r+2) and A=(r+1)².
+
+For any nonempty subset S of the small parity class A, split it by diagonal s (each s<m). Its outward/upward neighbors on level s+1 correspond to the positions of S_s and their one-site translates. Their union size is |S_s| plus the number of contiguous runs of S_s (at least |S_s|+1). These upward diagonals for distinct s are disjoint. Hence |N(S)|>|S| for all nonempty S, a strict Hall condition. Every independent set selecting S can use only B−|N(S)| vertices of the large color, so its size is <B. The unique maximum independent set is therefore precisely the large parity class (size B). For m>=1 the cone over Q_m has the same unique maximum, since selecting its apex gives size1.
+
+Write D(S)=|N(S)|−|S|. An independent set of size B−d with small part S is completed by choosing B−d−|S| large sites from B−|N(S)|. In particular the top-three coefficients of I(Q_m,x) are explicit. At m>=1:
+[x^B]I=1.
+[x^(B−1)]I=B+1_{m odd}.
+Reason D(S)<=1 forces S on one diagonal contiguous. If s≥1 it has a lower neighbor not counted upward, so D≥2; only S={origin} with s=0 (which belongs to small parity when m odd) has D=1. The empty S contributes B choices, and the extra S gives exactly one.
+
+[x^(B−2)]I (for B>=2) equals
+binom(B,2)+ 1_{m odd}(B−2) + C_m,
+where C_(2r)=2r+1 for r>=1, C_(2r+1)=2r+6·1_{r>=1}.
+To prove C_m counts S with D=2, upward contribution is number of runs across nonempty diagonals, so there are at most two runs. With S on one diagonal s>=1, D=2 requires exactly one contiguous run and exactly one lower neighbor. A contiguous run of size L has L+1−1_{left endpoint included}−1_{right endpoint included} lower neighbors, so only the two singleton endpoints on each positive small-parity diagonal qualify, plus the full two-site diagonal s=1 if present. (For s=0 there is only one site and D=1.) If S meets two diagonals, D=2 forces one run per diagonal and no extra lower neighbors outside the upward union. The lowest occupied diagonal must be s=0; the next must be s=2, so available only for m odd>=3. In that case S includes origin and can contain any nonempty interval of the three sites on s2, giving 6 possibilities. If more than two diagonals or runs, D>=3. The displayed coefficient follows: D=0 only empty S; D=1 origin uses 1 skipped large vertex among B−2 choices; D=2 forces all available large sites.
+
+Cubical structure: graph Q_m is a median graph. Distance is Manhattan, because a monotone path that first decreases needed coordinates then increases the others stays in the downset. The coordinatewise median of any three sites remains in Q_m: at least two sites have a>=median(a) and at least two b>=median(b), so one site has both, giving median(a)+median(b)<=m. The unique common interval point is the coordinate median. Fill all actual unit squares (there are m(m−1)/2), and retain all grid edges. This finite cubical complex is contractible: its planar union is coordinatewise downward closed, hence radial contraction to (0,0) stays inside. Vertex links are subgraphs of the four-cycle with no triangles, hence flag; by the standard cubical link criterion it is CAT(0). Its cell numbers V=(m+1)(m+2)/2, E=m(m+1), F=m(m−1)/2 give Euler characteristic1. This is the actual geometry of the transitive-neighborhood lattice, not the global tournament class graph or a claim of its CAT(0) property.
+
+Archive bridges: boundary tariff 72a7a56a6e1e16bdf4d0b4b0451b44b8c8ad11b3; Pascal caps 7867ec3aa498c1a68967acccda4676c941193122; relative acyclicity de30198be2b3ac17ceece4bfbeb184b717db6753. The small-parity diagonal runs are literal marked constraints, not an assumption that all sites behave independently.

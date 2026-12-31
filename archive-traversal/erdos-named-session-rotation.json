@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2845,
-  "next_id": "klein:2026-07-02:S99",
+  "next_index": 2846,
+  "next_id": "klein:2026-07-02:S100",
   "completed": [
     {
       "index": 2283,
@@ -9535,6 +9535,19 @@
         "9f916b97bf21f6e7eb0d15ab3e7a10f1acb47967",
         "719c1252cd274492f40dc24a6aba4bfc7402cac0",
         "c55b8d3dd673e2660f5cee8fc672e15036d60dd7"
+      ]
+    },
+    {
+      "index": 2845,
+      "id": "klein:2026-07-02:S99",
+      "source": "bbe38795621fa11cbc6d25a275fbcbde3abb72b9",
+      "output": "lonely-runner/erdos-named-02845-s99-four-omission-support-maxima.md",
+      "commit": "987b57143adae696c069f6b903dd4a946039c39b",
+      "proof": "omitted-support polynomial; 406 phase cells, four coefficient maxima jointly imply all 377 finite window cap inequalities",
+      "support": [
+        "95544592b65c062536a375359ba82ad8f6d7ae8e",
+        "92d6519360b1606a31a187d440936fa69baa2246",
+        "157ded17f94464bbb52c5f1015921d1cc54dce42"
       ]
     }
   ],

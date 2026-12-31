@@ -1884,3 +1884,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1449 | 1046 | opus:2026-03-23:S263 | [All-order fixed cut/cycle defect and second symmetry term](../a000568/nemenyi-s263-fixed-cut-cycle-defect-and-second-symmetry-term.md) — d73c72c9fbe7b2ccfd2781d03ec52510d1d4554d |
 | 1450 | 1047 | opus:2026-03-23:S264 | [Leading twin-subtracted residual and two carriers](../a000568/nemenyi-s264-parallel-edge-residual-leading-two-carriers.md) — 5e203751bdc06ce3e9606ca021558e2d9a27809a |
 | 1451 | 1048 | opus:2026-03-23:S265 | [Certified leading digit cycle-index engine](../a000568/nemenyi-s265-certified-leading-digit-cycle-index-engine.md) — c382f7390965e6a83b26fe210a88a06a0080b894 |
+| 1452 | 1049 | opus:2026-03-23:S266 | [Faithful signed modular-group residual tournament tower](../a000568/nemenyi-s266-modular-group-signed-residual-tournament-tower.md) — 074473e1dc12786010031dc55fddfa635a66c278 |

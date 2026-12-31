@@ -1,0 +1,13 @@
+# Two-killer histogram collision crosses the base threshold
+
+Proved counterfamily to reconstructing joint grid clearance from the individual histograms plus gcd of the pair and its sum/difference. This answers the question following [the single-killer histogram](https://github.com/eliottcassidy2000/each-problem/commit/8728feac280a42a8b379c8e1d00eefa09328b783).
+
+Let q=3 and let c≡3 mod 6, c≥9, 5∤c. Put N=3c and let the base be {c,2c}. The two extra speed banks A={1,2}, B={1,5} are each coprime to c individually. All four speeds are units modulo N, hence the two individual histograms agree exactly in both models. The joint conductor N and gcd of the killer pair with N agree; even gcd(1−v,N)=1 and gcd(1+v,N)=3 agree for v=2,5 (N odd, 3|N). The base-optimal grid consists of k/N with 3∤k.
+
+For A the largest minimum of the two killer distances on this grid is (c−1)/N<1/3. By reflection restrict 0≤k≤N/2. The real maximum of min(k,N−2k) occurs at k=c, and that k is forbidden by 3|c. For k<c the clearance numerator is at most k≤c−1, attained at c−1, while k>c has numerator ≤N−2k≤c−2. Thus no base-optimal phase survives both extra speeds at the base threshold.
+
+For B the maximum on the same grid is (N−5)/(2N), >1/3. Since N≡3 mod6, k=(N−1)/2 is 1 mod3 and is allowed; its reflected partner is also allowed. At these two k the killer numerators are (N−1)/2 and (N−5)/2. All remaining k, by reflection, satisfy k≤(N−3)/2, and the only candidate strictly beating the claimed value is k=(N−3)/2, forbidden because divisible by 3. The next point k=(N−5)/2 has first numerator equal to the claimed value (its other numerator is smaller for N≥27). So the claimed value is exact.
+
+Consequently with A the entire four-speed maximum is strictly below 1/3 (continuity, compactness, and any phase attaining 1/3 would have to be base-optimal), whereas with B it is exactly 1/3. This is NOT an LRC counterexample: the four-speed target is 1/5. Example c=9: killer maxima 8/27 vs 11/27 on the base-optimal grid, despite identical gcd and individual histogram registers. This is an infinite family with identical named local divisor data AND opposite base-margin survival, rather than just a difference in numerical peak.
+
+Archive lenses: [marked reflected windows](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [pair versus joint constraint](https://github.com/eliottcassidy2000/math/commit/a1726ae866e7a4cd0ab333cd6e79ba5476029d64), [literal contact subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). Exact residue sweep confirmed c=9,21,27,33,39,51,57,63,69,81,87,93,99. The missing datum is the marked modular slope, not the joint conductor alone.

@@ -1894,3 +1894,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1459 | 1056 | opus:2026-03-23:S273 | [Two-mark incidence Gram and line-Kneser spectral law](../a000568/nemenyi-s273-wiggly-two-mark-line-kneser-spectrum.md) — 6e57c362279347756a6dee79ebe49e1d77bc4d1b |
 | 1460 | 1057 | opus:2026-03-23:S273b | [Strict spine cut correction and sharp tile exposure](../a000568/nemenyi-s273b-spine-tile-cut-correction-sharp-independence.md) — 25ab3b0cad36351fe23370742265bb6486ae3654 |
 | 1461 | 1058 | opus:2026-03-23:S274 | [Rare non-twin neutral profile from four-module](../a000568/nemenyi-s274-rare-nontwin-neutral-profile.md) — d356889c689fecad50da684a84559ec58f9f4999 |
+| 1462 | 1059 | kind-pasteur:2026-03-24:S20cq | [Packed wavelet collision and exact conditional alphabet](../compression/nemenyi-s20cq-wavelet-clipping-noninjectivity-and-exact-alphabet.md) — d9c23d6602c10dcf55109f94e9419aff2a9276c7 |

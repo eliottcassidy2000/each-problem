@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2854,
-  "next_id": "klein:2026-07-02:S106",
+  "next_index": 2855,
+  "next_id": "klein:2026-07-02:S107",
   "completed": [
     {
       "index": 2283,
@@ -9652,6 +9652,19 @@
         "0a35117477206570d4ae6c1a0bea0725fe3ec987",
         "25152c0675f774613cf315e7a6806600655e5852",
         "bd515ee0e7cce81083ec610bda1bdf8e5f2d1107"
+      ]
+    },
+    {
+      "index": 2854,
+      "id": "klein:2026-07-02:S106",
+      "source": "b5af6d3095748d0a2b1ebee2fd7321a70c9c2ba2",
+      "output": "lonely-runner/erdos-named-02854-s106-sharp-F3-sublinear-offset-obstruction.md",
+      "commit": "6b1277755d4a8ce62ad6f13bd76d404ca5ff671d",
+      "proof": "explicit infinite sublinear offset counterexample to stated uniform F3; exact resonant rate term",
+      "support": [
+        "c8c7de202f4fc0e39ae9a9fb5b09c0e446f8c5a1",
+        "630da2e9e4d4a57d0f42867ac84bc83966f51673",
+        "d85b2b49a76f49af45640c46edecd8e7d822a9b9"
       ]
     }
   ],

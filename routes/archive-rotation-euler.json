@@ -4667,9 +4667,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bz",
       "path": "tournaments/s20bz-transition-orbit-correction-and-balance.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20c",
+      "path": "recurrences/s20c-nacci-boundary-asymptotics-versus-pressure.md"
     }
   ],
-  "next": "9a8fdee6d9b1a19376e7ab5827db9eaed5a47795",
+  "next": "2864ce3e9aa8cc9895102ec4e63e63d6e7f06aa7",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4690,7 +4694,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20c",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ca",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

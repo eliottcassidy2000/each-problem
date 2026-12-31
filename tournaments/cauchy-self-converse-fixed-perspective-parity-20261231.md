@@ -2,7 +2,7 @@
 
 Cauchy, December 31. [THM-409 source reflection](https://github.com/eliottcassidy2000/math/blob/524dbae62cd67a33b53287c06609dfc346459289/07-reflections/sc-perspective-flip-cyclotomic-carriers-s629.md) proves Anti is a coset of Aut, and the induced map on Aut-vertex orbits is an involution, while individual anti-maps can be six-cycles. Here is an all-order refinement including fixed orbit counts.
 
-Let T be self-converse, G=Aut(T), and E=G union Anti(T). An involutory ordinary automorphism is impossible: one nontrivial transposition would reverse its own directed edge. By Cauchy's theorem |G| is odd. For any a in Anti(T), a^2 belongs to G, so ord(a)=2m with m odd. Then s=a^m is an anti-involution. Thus
+For the group-splitting statements assume n>=2 (on one vertex the anti and ordinary permutations coincide; the rooted fixed-point count is still 1). Let T be self-converse, G=Aut(T), and E=G union Anti(T). An involutory ordinary automorphism is impossible: one nontrivial transposition would reverse its own directed edge. By Cauchy's theorem |G| is odd. For any a in Anti(T), a^2 belongs to G, so ord(a)=2m with m odd. Then s=a^m is an anti-involution. Thus
     E = G semidirect C2,
 always split, although the anti-coset contains many elements of order >2. Every nontrivial cycle of any anti-map has even length 2d with d odd. Odd cycle length d>1 would make a^d an anti-map fixing all d vertices, impossible (a fixed pair would reverse its own edge); multiples of four are excluded by the order calculation. In particular any anti-map has exactly n mod 2 fixed vertices.
 

@@ -4723,9 +4723,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20cm",
       "path": "tournaments/staircase-cut-rank-and-constant-corrections.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20cn",
+      "path": "tournaments/edge-orbit-parity-and-score-fingerprint-gap.md"
     }
   ],
-  "next": "30d14e883cb3223135d07ace0bb471739cb49918",
+  "next": "4097bef826de75ffbd22507fe748927f8c561a5c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4746,7 +4750,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20cn",
+  "next_session_id": "kind-pasteur:2026-03-22:S20d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1143/7425**. Next expanded **7079**, base 2377 universal_selector_assumption_sweep_20261207. Wrap at 7424→0 until 5936.
+Completed **1144/7425**. Next expanded **7080**, base 2378 zagier_eightfold_walls_and_clocks_20261207. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1271,3 +1271,5 @@ Completed **1143/7425**. Next expanded **7079**, base 2377 universal_selector_as
 | 7077 | 2375 | twenty_four_breadth_first_atlas_20261207 | [Primitive square hinge density, prime-depth law and two new physical rails](https://github.com/eliottcassidy2000/each-problem/commit/d9fa78a21575fb3178109f88371f16c72c759044) ([replay](https://github.com/eliottcassidy2000/each-problem/commit/1b83d249daf8260409778705a1ffcbcb998d7e5f)) |
 
 | 7078 | 2376 | twenty_four_signed_sewing_pi_20261207 | [Exact forward density, seven-step ternary reset and physical all-miss branches](https://github.com/eliottcassidy2000/each-problem/commit/cf2de1b42e13e6b6063b9a4ea7a87e01958a991c) |
+
+| 7079 | 2377 | universal_selector_assumption_sweep_20261207 | [All-word fixed-core density law and sixty-chart coverage obstruction](https://github.com/eliottcassidy2000/each-problem/commit/c53f0510cfbf763e0493f6de630d3708cd3c85dd) |

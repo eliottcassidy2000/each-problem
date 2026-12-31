@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 501,
+  "next_index": 502,
   "completed": [
     {
       "index": 5227,
@@ -4233,6 +4233,13 @@
       "source_commit": "f5f71849c2972a34387f2ffc4e34f5a4bc6d5702",
       "commit": "44e1fe27b4300fb340df38147315580500ac7870",
       "path": "research/tournaments/hardy-archive-S90ac-exact-orbit-certificate-erasure-budget.md"
+    },
+    {
+      "index": 501,
+      "id": "opus:2026-03-16:S90ad",
+      "source_commit": "3b97ace568b2c0dfc6e698d1a50ce78dc39790bd",
+      "commit": "29f58699d0b65cbe892dcbd692f2ae196485f354",
+      "path": "research/abstract-structures/hardy-archive-S90ad-rapidity-graph-error-correction.md"
     }
   ],
   "initial_manifest": {

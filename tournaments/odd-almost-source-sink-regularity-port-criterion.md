@@ -1,0 +1,13 @@
+# S20o: odd-order almost-source/sink regularity criterion
+
+[Source S20o](https://github.com/eliottcassidy2000/math/commit/36a1380f24d814c5069d73bce306ec51483f7c32), both message files read. The source incorrectly generalizes the regular-inner condition from a special reversal branch to the entire score class.
+
+Let n=2k+1, k>=2, and scores be (1,k,...,k,2k−1) with distinct extremes T,S. Let I be the remaining 2k−1 vertices.
+* If T→S then S beats every member of I and every member of I beats T. Hence each inner score is k−1, and the inner tournament is regular.
+* If S→T then S has a unique loss to a∈I and T wins uniquely against b∈I. For each i∈I the inner score is k−1−1_(i=a)+1_(i=b). Thus regular iff a=b. (If a≠b, the scores are k−2 at a, k at b, and k−1 elsewhere.)
+
+Both types actually exist for every odd n>=5: start with any regular I, choose a=b for the regular branch, or reverse the inner edge a→b to form the desired nonregular score pattern, then attach the boundary according to the formulas. Thus the source's claimed universal recursive regularity fails already at n=5. Direct enumeration of all 1024 labeled five-boards gives regular inner and S→T 120; regular inner and T→S 40; nonregular inner and S→T 120, matching the source's observed data.
+
+For the reversed branch there is an exact identity H(Tournament)=n H(I) for ALL inner tournaments, not just regular. The boundary blocks I→T→S→I form a directed 3-cycle of modules. For each Hamilton path ordering v1,...,vm of I (m=n−2), insert consecutive T,S into any of the m+1 positions, or place S at the start and T at the end. These m+2=n paths exhaust all possibilities, since if T is followed by anything, it must be S, and if S has a predecessor, it must be T. This gives the precise factor n in the reversed branch and explains H37 at even n=6 as NOT this unrestricted identity: n=6 inner H5 and n·5=30, but the even score class reversed branch has H37 according to original source. Correction: in fact deleting the adjacent boundary block may leave a *nonarc* between the two neighboring inner vertices. The insertion argument only gives n H(I) paths, not exhaustion. The exact correction counts ordered two-path covers of I whose first terminal and second initial vertex are oriented backwards; when T,S inserted internally, the bridge makes any direction possible. Therefore
+H(full)=n H(I)+K(I),
+where K counts ordered two-disjoint-path covers of I (nonempty parts) with a backward connecting arc. Equivalently H(full)=3 H(I)+C2(I), where C2 is total ordered two-path covers (the forward-connecting covers count (m−1)H(I)). At n=5 regular cycle C2=6 gives H=15; at n=6 H5, C2=22 gives H37. This is a two-port count, not a scalar recurrence from inner H alone.

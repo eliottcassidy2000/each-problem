@@ -12,7 +12,7 @@ All distinct walls of any speed at most W are separated on the circle by δ=1/(2
 
 For fixed q this is Ω_q(φ(2W)/W²), uniformly in C<W: inclusion-exclusion over the distinct primes of N counts units in the central interval with error at most 2·2^ω(N), so U/φ(N)→1−1/q as N→∞ (φ(N)/2^ω(N)→∞). For the remaining finite N>2q use the source's explicit unit existence. In particular the power of W in the original single-wall bound improves to −1−ε for every ε>0, since φ(2W)≫_ε W^(1−ε). These are scoped bounds for a unique largest leaf, not a claim about arbitrary shifted runners.
 
-If two leaves coincide, their overlap already contributes (q−1)/q² by the exact pair relation. If C is strictly largest, on both reflected intervals between 1/(2qC) and 1/(2qW) all leaves are dangerous and the center is safe, yielding S≥(q−1)(C−W)/(qCW). That case does not use the marked-wall count.
+If two leaves coincide, their overlap already contributes (q−1)/q² by the exact pair relation. If C is strictly largest, on the interval (1/(2qC), min(1/(2qW),(1−1/(2q))/C)) and its reflection all leaves are dangerous and the center is safe, yielding S≥2(q−1)[min(1/(2qW),(1−1/(2q))/C)−1/(2qC)]. That case does not use the marked-wall count.
 
 The following independent exact replay verifies the formula for M on 4,541 triples, not the asymptotic estimate:
 ```js

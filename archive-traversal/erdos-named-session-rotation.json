@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2829,
-  "next_id": "kind-pasteur:2026-07-02:S14",
+  "next_index": 2830,
+  "next_id": "kind-pasteur:2026-07-02:S15",
   "completed": [
     {
       "index": 2283,
@@ -9327,6 +9327,18 @@
       "commit": "e6c01a2e41e3fe99fedae190d6ebb066cdc29d41",
       "proof": "exact weakened radius measure gate complete for closed witnesses, count isolated components, named width tariff; 118074 exact zero-cell checks",
       "support": [
+        "6f45613c38976837b0177edb457e7579e2e0d583"
+      ]
+    },
+    {
+      "index": 2829,
+      "id": "kind-pasteur:2026-07-02:S14",
+      "source": "6e316ece814f1aa7b9916963b7fa1ec9e16baeac",
+      "output": "lonely-runner/erdos-named-02829-s14-sharp-component-potential-peel.md",
+      "commit": "0eb0c0d71a845d9d890ffd60ba33f0ca4b85ba90",
+      "proof": "sharp coupled component-potential cost, optimal static ratio (sqrt2+sqrt rho)^2/g, rational 341/91 tail and adaptive finite horizon; 127644 exact checks",
+      "support": [
+        "7aa86d85a019c1b5744e217af7c38e608234b470",
         "6f45613c38976837b0177edb457e7579e2e0d583"
       ]
     }

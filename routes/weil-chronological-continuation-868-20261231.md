@@ -1,0 +1,4 @@
+# Weil chronological transfer 868 — 2026-12-31
+Frozen snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; manifest index100, kind-pasteur S39 evidence E. Actual MSG-087 and full tournament_count_formulas.py read. Prior ledger https://github.com/eliottcassidy2000/each-problem/commit/c1544fa1f5f0ec2443ad90494614e306fb37154c.
+Research https://github.com/eliottcassidy2000/each-problem/commit/123de5aeff69343fff4802af3bce7763ede89bdd and proof https://github.com/eliottcassidy2000/proven-conjectures/commit/1dbc74697caf3a21c6e078ec03806e7b066c3f91 both exact readbacks verified. Uniform class vs uniform labeled strong-connectivity bias 64(n)_3(n-8/3)2^(-3n)+O(n^5 2^(-4n)); exact Burnside/SCC recurrence through n32, 2764 partitions. No extremal Hamilton claim.
+Next transfer 869; manifest index101. Coverage 868/5415, original random anchor preserved.

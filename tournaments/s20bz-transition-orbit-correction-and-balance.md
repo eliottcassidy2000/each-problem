@@ -1,0 +1,10 @@
+# S20bz: directed transition orbits, exact correction, and finite weighted balance
+Full historical diff read https://github.com/eliottcassidy2000/math/commit/1c30146188ba6968ab7438022fb8cf2bd9fa2975 . Order-seven E=4086 and the failure of the Wallis approximation independently confirmed in S20bw. The better orbit count T_n is exact but T_n/(2E_n)->1 does not follow from a handful of ratios.
+
+Let a(C)=|Aut(C)| and b(C,D)=# orbits of Aut(C) on arcs of representative C whose flips land in D. Directed transition orbits are precisely (C,one such orbit), including loops. Reversal of the marked arc is an equivariant involution between C→D and D→C, so b(C,D)=b(D,C) (unlike the representative number of individual arcs w(C,D)). Thus T_n=Σ_C,D b(C,D) and
+T_n−2E_n =Σ_C b(C,C)+2Σ_{C<D:b>0}(b(C,D)−1).
+Unweighted loop count, representative arc count, and orbit count are distinct. A loop orbit can map to itself or a different loop orbit under reversal, so one cannot divide the loop term by two without a fixed-point correction. The undirected cube edge orbit count is (T_n+F_n)/2, where F_n counts directed transition orbits fixed under reversal. Such a fixed orbit means there exists a relabeling sending T to T^e and sending e to itself, hence belongs to a loop.
+
+For an isomorphism C→D of a marked edge flip, the stabilizer of the marked arc is the same at both endpoints (automorphisms fixing e commute with flip). Consequently each directed transition orbit contributes a(C)/h arcs on C and a(D)/h arcs on D, for the common stabilizer order h. This gives the weighted detailed balance |C|w(C,D)=|D|w(D,C) independently of the simple edge count. It provides an exact carrier-weight register for the historical overhead sequence instead of the Wallis score-multiset surrogate.
+
+The Burnside count for directed transition pairs (T,e) only receives odd-cycle permutations: Fix(T,e)=Fix(T) binom(fix_vertices(sigma),2). Reversal fixed orbit counts require an additional involution read. No asymptotic second-order claim or OEIS priority.

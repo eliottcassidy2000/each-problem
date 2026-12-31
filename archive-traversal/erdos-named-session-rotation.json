@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2940,
-  "next_id": "mac-mini:2026-07-03:S36",
+  "next_index": 2941,
+  "next_id": "opus:2026-07-03:S48",
   "completed": [
     {
       "index": 2283,
@@ -10611,6 +10611,14 @@
       "output": "lonely-runner/erdos-named-02939-s35-penultimate-multiple-exact-spectrum.md",
       "commit": "29a848ab36b5a5fedfa267dc822ff511021141db",
       "proof": "All-order all-multiplier penultimate AP spectrum M=max(1/(q+2),j/(jq+r)), r least prime not dividing q; sharp plateau and strict pair of maximizers; 701 checks including overlaps."
+    },
+    {
+      "index": 2940,
+      "id": "mac-mini:2026-07-03:S36",
+      "source": "4f5dcf493f053415c3740fa0a7c02348f7129a81",
+      "output": "lonely-runner/erdos-named-02940-s36-rank-sensitive-theta-translation.md",
+      "commit": "2efd0342ba1d400fdb8d4544b9f956223ef2e35e",
+      "proof": "Rank-r uniform sharp absolute theta tail O_n(log^(n-r-1)(K)/K), extending Littlewood's pair-section via a named row quotient; AP second differences miss translation line; rank-two safe mass limit >=3/49 and O(1/a) signed convergence. Exact 108 shell checks and 816 basis reductions."
     }
   ],
   "broad_additional": {

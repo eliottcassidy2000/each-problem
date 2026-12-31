@@ -1,0 +1,26 @@
+# Zero-chamber min-plus margin and complete safe-mass spline
+
+Transfer July 5 S4, HYP-4108: [actual LRCGridAttainment.lean](https://github.com/eliottcassidy2000/math/blob/4239e05a930f00e3583926bfd3df67283172e618/04-computation/lean/TournamentH7/TournamentH7/LRCGridAttainment.lean) read through EOF (552 lines). The archived theorem supplies global attainment at a pair-sum grid and modulus <=2B without slack. Here we retain every physical zero chamber instead of scanning all pair-sum phases. No new Lean replay.
+
+Let V be distinct positive integral speeds. Sort the union of all its zero grids in [0,1], including endpoints. On one open chamber (l,r), let m_v=floor(vt), constant in the chamber. For t in its closure all safe inequalities at threshold h>=0 are
+(m_v+h)/v <= t <= (m_v+1-h)/v.
+Consequently define A(h)=max_v (m_v+h)/v, B(h)=min_v (m_v+1-h)/v. The safe part of the chamber closure is exactly [A(h),B(h)] if A<=B, empty otherwise. At h=0 the intersection is [l,r].
+
+## The exact min-plus local peak
+All lower endpoints must be <= all upper endpoints. Multiplying by positive v,w gives the equivalent bounds
+h <= ((m_w+1)v-m_v w)/(v+w) for every ordered pair v,w, INCLUDING v=w.
+Therefore the unique chamber peak is
+H_C=min_{v,w} ((m_w+1)v-m_v w)/(v+w).
+Every numerator is positive since the chamber is nonempty. A and B are strictly increasing and decreasing respectively; at H_C their common value is t_C=(m_v+m_w+1)/(v+w) for any minimizing pair. All minimizing pairs yield the same t_C, not different candidates. This is a two-constraint certificate *within the physical chamber*. It does not justify deleting observers globally, because their zeros carved the chamber.
+
+Only the actual chambers need processing. Their number is sum_{q divides some v} phi(q), including q=1, since the reduced zero denominators are exactly those divisors and 0=1 on the circle. The count is at most sum_v v; duplicates are merged. At fixed h each chamber costs only O(|V|) arithmetic operations (compute A,B), and all peaks can be computed by O(|V|^2) comparisons per chamber or by merging the two convex hull envelopes.
+
+## The complete safe-mass distribution
+S_C(h)=(B(h)-A(h))_+ is continuous and piecewise linear; on [0,H_C] it is concave and strictly decreasing. The threshold-safe Haar mass is S(h)=sum_C S_C(h). All breakpoints before closure are same-shore contacts, i.e. intersections of lines from the lower or upper envelope. Their reduced denominators divide |v-w|. The closure height is a pair-sum rational (denominator divides v+w). On any affine piece the slope is -(1/v+1/w) for the named active lower and upper speeds. At an internal kink the slope can only decrease. At the closure H_C it jumps upward by exactly the terminal 1/v+1/w. Thus each chamber has a signed atomic second-derivative measure: negative masses at same-shore replacements, one positive mass at its unique closure. There are at most 2|V|-2 internal switches (each distinct slope can enter its envelope at most once), one closure. Global aggregation can cancel atoms; the named chamber decomposition must be retained to read individual local peaks.
+
+A minimal counterexample to using just the two zero owners: V={1,4}, chamber (1/4,1/2). Both endpoints are owned only by 4, but the peak is at 2/5 with height 2/5, binding 1 on the left and 4 on the right, not the endpoint-owner prediction 1/2. Exact width on this chamber is 1/4-h/2 through h=1/3, then 1/2-5h/4 until 2/5, then zero. Removing speed 1 leaves the same named zero boundaries and changes the complete spline.
+
+## Replay
+Enumerated every nonempty subset of [1,10] and all 19679 zero chambers, using reduced fractions for the grid, exact pair numerator comparisons and testing all speeds at the winning phase. 1158 chambers admitted NO minimizing pair consisting of the two endpoint owners; 1750 had more than one minimizing ordered pair. Midpoint floors are exactly floor(v*(l+r)/2) with integer division. For each chamber take minimum of all pair fractions, reconstruct t_C, and assert every speed's modular distance at t_C is at least H_C. The minimizing pair guarantees equality and the chamber constraints guarantee inclusion. These checks are not a substitute for the proof.
+
+Archive lenses: [partial-cube bridge ranks](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L45423-L45431), [gap-race walls](https://github.com/eliottcassidy2000/math/blob/b432c9df5bfea9fa22b8f80a87c0b21303e083b4/05-knowledge/hypotheses/HYP-1995-lrc-exact-gap-race-wall-ledger.md), [Pascal boundary layers](https://github.com/eliottcassidy2000/math/commit/e13c4223c944e5a7c8c9e542522393d0ea2d20d9). Peer [Cauchy's observer-flag inner walls](https://github.com/eliottcassidy2000/each-problem/commit/b212e70c8df47599fbfc2c6495495f5c431bce10) distinguish a block from its internal contacts; here the exact negative and positive kink registers quantify that distinction. This is an exact all-height local algorithm and mass identity, not a universal positive-mass bound or global spectral gap.

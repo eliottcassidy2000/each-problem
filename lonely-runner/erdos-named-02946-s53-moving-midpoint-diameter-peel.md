@@ -1,0 +1,17 @@
+# Transfer 664: the moving-midpoint improvement to the phase-spread peel
+
+[Actual S53 mathematical commit](https://github.com/eliottcassidy2000/math/commit/74d7351aae8ca1c2a449c24d061ccbf6b8cc2298) recovered beyond the [state-only manifest receipt](https://github.com/eliottcassidy2000/math/commit/4d83de0ba22c681525ce7cc42613f84a66e49f9d). Source reflection and session proof summary read. It places a marked fast reference phase at the midpoint 1/2, using signed phase offsets and drift; reported Lean build is not independently replayed here. There is a stronger non-reference-centered criterion.
+
+Let J=[a,b] be an actual base-safe interval at height h in (0,1/2). For a fast cluster with positive speeds v_i, choose any fixed integer lifts k_i, and write x_i(t)=v_i t−k_i, lo(t)=min_i x_i(t), hi(t)=max_i x_i(t), g=(lo+hi)/2, w=hi−lo. Then w is convex; its maximum on J is exactly W=max(w(a),w(b)). Both lo and hi, hence g, are continuous and strictly increasing, with increase at least v_min times interval length. These claims follow from the maximum of affine pair differences and the common slope lower bound.
+
+Set eta=(1−2h−W)/2. If eta>=0 and [g(a),g(b)] meets any [k+1/2−eta,k+1/2+eta], all speeds are simultaneously safe there: each x_i lies within W/2 of g. In particular it is enough that
+    g(b)−g(a) >= 1−2eta = 2h+W.
+A sufficient test using no midpoint calculation is v_min(b−a)>=2h+W. Unlike the full reference-period sweep, this includes the width of the actual acceptable phase band. If the inequalities have slack there is positive safe length; endpoints are retained.
+
+With a central t0 and J=t0±delta, w(t)<=w(t0)+(v_max−v_min)delta. This uses actual diameter, not twice the maximum radius measured from an arbitrarily selected runner. Furthermore the reference may move with the extreme lifts, with no extra speed or sign assumption. The exact test for each integer common lift is simply
+    max(a, max_i((k+h+k_i)/v_i)) <= min(b,min_i((k+1−h+k_i)/v_i)).
+The moving-midpoint rule is a sufficient compression of this exact constraint, not an assertion every legal time uses a common lift.
+
+Strict hostile example: h=1/14, base speed 10, J=[9/200,11/200], t0=1/20; fast speeds 100,109,111. At t0 their relative phases are 0,9/20,11/20. EVERY fast reference has a maximum circular phase distance >=9/20>3/7, so the old centered-at-a-runner hypothesis already fails at the anchor, before any drift. Choose lifts k_i=5. On J all differences are nonnegative in speed order and W=11*(11/200)=121/200<6/7. The midpoint g(t)=211t/2−5 has increase 211/200>1, so the new criterion certifies the cluster. Explicit t=11/211 lies in J, with the extreme lifted phases 45/211 and 166/211, central 109-phase 144/211; all clear 1/14, as does 10t. This example does not refute the old theorem (only its applicability). It proves a strictly more general phase-lift criterion.
+
+The [source-sink marked cut](https://github.com/eliottcassidy2000/each-problem/commit/2e724de048d4ea2dd32d4a6d7b0c28a8439e5348) illustrates the same distinction: the true extreme boundary is chosen by the objective, not necessarily the convenient prescribed anchor. The fixed-lift coverage of arbitrary clusters is still not proved.

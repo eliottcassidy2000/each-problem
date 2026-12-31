@@ -1,0 +1,4 @@
+# Weil chronological continuation 762 (2026-12-31)
+After [761](https://github.com/eliottcassidy2000/each-problem/blob/e4636ce45c020af37a4a1c7d0333b1503cc4e753/routes/weil-chronological-continuation-761-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 762/5415 contiguous transfers.
+- 762 index5409 dated-2026-12-22_first_excess_two_three_lanes [global runner-up and gap](https://github.com/eliottcassidy2000/each-problem/commit/164f6beb52f076443184a75693bc397a902d2684): all b≥3, both central orbits of size eight are top and runner-up; exact polynomial gap ~4 C³/(b+1), explicit digit lists, maximum census b2..20 and runner-up b3..12. Prior all-order central max proof credited.
+- Next manifest line766: 5410	dated-2026-12-22_radical_clock_cylinder_packing	2026-12-22	sessions/2026-12-22_radical_clock_cylinder_packing.

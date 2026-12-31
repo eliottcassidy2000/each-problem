@@ -1965,3 +1965,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1521 | 1118 | opus:2026-03-24:S329 | [Ferrers margin fiber connectivity and exponential Hamilton ambiguity](../a000568/nemenyi-s329-ferrers-margin-fibers-exponential-hamilton-ambiguity.md) — de7de5d0c957b544d52fb3c123de26609b7b8c34 |
 
 | 1522 | 1119 | opus:2026-03-24:S330 | [Actual adaptive predictor collision and causal repair](../tournament-compression/nemenyi-s330-adaptive-predictor-actual-collision-causal-repair.md) — c27a3ff00f9388512edebd2e46d91fef3484c05d |
+
+| 1523 | 1120 | opus:2026-03-24:S331 | [Exact straight-edge residual and general causal graph-shell boundary](../tournament-compression/nemenyi-s331-ring-code-shell-edge-exact-boundary-law.md) — 72d4fedcc72663645bb0df4a4ddc608979aee4ca |

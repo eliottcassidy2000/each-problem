@@ -28,7 +28,7 @@ Three related archived proof mechanisms:
 - [Ferrers row/range collision](https://github.com/eliottcassidy2000/each-problem/commit/de7de5d0c957b544d52fb3c123de26609b7b8c34): endpoint marginals cannot reconstruct named order.
 - [Legal polygon rotations](https://github.com/eliottcassidy2000/each-problem/commit/ad6c394e037adc85dd298cca20e6ed388d868360): reassociation legality depends on physical chords.
 - [Literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871): named tests distinguish what a quotient loses.
-- [Hadamard's marked two-port matching](https://github.com/eliottcassidy2000/each-problem/commit/1c34bc0b1b3a9b29800d906dbc0705b03edabf4b): crossing a seam needs actual marked endpoints (the linked card concerns SCC seam products).
+- [Hadamard's clocked Hankel minor](https://github.com/eliottcassidy2000/each-problem/commit/1c086d1cab224772fe60dfaa96808c9afdf8a308): keep the named split before passing to aggregate measurements.
 
 Independent exhaustive checks: for k=1,2,3,4 enumerate all injective words (2,5,16,65); for all 278854 ordered triples simultaneously check association and S identity. For each k verify all pairs plus support identify every state. Mathematical proof above covers all k.
 

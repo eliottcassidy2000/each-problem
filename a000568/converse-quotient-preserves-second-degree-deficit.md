@@ -1,0 +1,13 @@
+# Converse merging preserves the ordinary deficit to exponentially smaller error
+
+Let V,E be the ordinary unlabelled tournament vertices and simple nonloop flip edges, and V_c,E_c the converse-merged counts. With m=binom(n,2),
+```
+2E_c/(mV_c) - 2E/(mV) = O(2^(-c n²))
+```
+for some absolute c>0. In particular the [ordinary second deficit scale](https://github.com/eliottcassidy2000/each-problem/commit/e29ceda5c0a4daceeac3a9b0505cb3b34063bbcf) transfers with the same coefficient, under the same two-carrier input. This does not assert equality of the exact even and odd edge-orbit formulas.
+
+**Rare signed-displacement set.** Call T bad if some relabeling p followed by global converse, g, has Hamming distance d(T,gT)≤2 in the labelled arc-coordinate cube. Every pair of sites fixed by p is reversed by g; thus p has at most two fixed sites. The only other fixed unordered pairs consist of the two sites of a transposition, giving at most floor(n/2) additional fixed pairs. The permutation on unordered pairs therefore moves m-O(n) coordinates and its total orbit count b satisfies b≤m/2+O(n). For each choice of up to two discrepancy sites, one orientation bit per coordinate orbit determines a possible solution (or that orbit's consistency makes it impossible). Thus, even without dividing by stabilizers, the bad labelled count is at most n! (1+m+binom(m,2)) 2^(m/2+O(n)). Since V≥2^m/n!, the proportion of bad *ordinary classes* is O(2^(-c n²)) for any fixed c<1/4 and sufficiently large n. Badness is invariant under relabeling and converse.
+
+**Where the lost degree can occur.** On the ordinary simple graph the converse involution identifies vertices in pairs except for self-converse classes, which are bad. At a good class the quotient preserves its degree: a collapse of an edge to a loop would give a signed displacement of one; identifying two distinct ordinary neighbors of that class would give a signed displacement of at most two, by composing their edits with the label identification. Conversely every neighbor of the quotient vertex lifts to a neighbor of either representative, hence to one of the chosen representative by converse. Both old and new degrees are bounded by m. Thus all nontrivial degree corrections are supported on the bad classes and the normalized sums differ by O(V_bad/V). This argument leaves the exact parity-sensitive [signed Burnside ledger](https://github.com/eliottcassidy2000/each-problem/commit/a9eb50e5ff717663c3304c4e999094dd599bc00c) intact.
+
+The proof is unaffected by any polynomial number of permitted signed discrepancies in the counting step, provided the allowed number is o(n²/log n); distance two is the only one needed for simplicity and degree.

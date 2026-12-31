@@ -1,0 +1,35 @@
+# Physical Collatz forest compiler and the sharp four-step binary-tree subdivision
+
+Status: elementary proved statements about the already known basin of 1, not a Collatz convergence proof or a universal Chan–Pak theorem. Extends Ramanujan's hook decomposition, the forest-degree theorem [ebb72b5](https://github.com/eliottcassidy2000/each-problem/commit/ebb72b5bff1949ff484e6e00fc916aaf6f48915a), and Heraclitus's parity/Hamilton deletion tree in Slack thread 1798689293.158579. The shortcut convention is T(x)=x/2 for even x and (3x+1)/2 for odd x. Its two inverse letters are E(x)=2x and O(x)=(2x-1)/3, the latter only when integral.
+
+## 1. Exact physical embedding with no extra vertices
+
+Take a finite rooted caterpillar in the following precise sense: one marked spine, with at most one disjoint side chain attached to each spine vertex. At a fork use O for the spine continuation and E for the side chain; use E everywhere else. (Allow a virtual common root for a forest.) If the spine has L edges and B forks, its final label has the form (2^L x-c)/3^B. Accumulate c=0,j=0 initially, with updates E: c←2c; O: c←2c+3^j, j←j+1. Terminal integrality requires exactly one root class modulo 3^B. It implies each prefix is integral by backwards reduction of the recurrence modulo 3^j; side chains then require no new congruences.
+
+The actual odd ancestors R_r=(4^r-1)/3 hit every class mod 3^B exactly once per period 3^B: 4 generates 1+3Z modulo 3^(B+1), since v_3(4^(3^i)-1)=i+1. Choose the matching r in [B+3,B+2+3^B]. All labels exceed 2, since O sends x+1 to (2/3)(x+1) and E increases x+1; even the worst B contractions leave (2/3)^B(R_r+1)>3. Each label is therefore a positive integer in the known basin of 1. Distinct paths cannot collide at the same depth by determinism of T and the distinct parity of E and O. A collision at unequal depths would make the nonperiodic root periodic. Thus all marked Hasse edges and physical reachability relations are embedded exactly; omitting the virtual root costs no forest vertices.
+
+More generally, for any fixed rooted binary tree whose child edges are assigned distinct letters at each fork, compute one congruence per terminal path as above. A literal embedding into the basin exists iff all congruences agree modulo 3^min(B_i,B_j) for every pair of leaf paths. Necessity is immediate; sufficiency follows by choosing R_r in the single compatible class at the largest B_i and sufficiently large. This is a finite exact test, not an assumption that all tree orientations are possible.
+
+## 2. Optimal base-four bound for a genuine binary subtree
+
+Call a physical vertex viable for an infinite binary subdivision if its two inverse branches can both support infinitely many future branch points. Necessarily x≡2 or 8 mod 9: O exists only for x≡2 mod 3, and x≡5 mod 9 makes O(x) divisible by 3, after which only E is possible forever.
+
+On the two residues {2,8} the following deterministic compiler works. Use as base root R_8=21845≡2 mod 9. From any viable residue x:
+- on the branch beginning E, follow E until the first return to {2,8} mod 9. From 2 this takes 2 steps; from 8 it takes 4 steps.
+- on the branch beginning O, the child is a unit mod 3. Then follow E until the first return to {2,8} mod 9. Multiplication by 2 cycles the six units as 1,2,4,8,7,5. The greatest wait to reach {2,8} is 3, so the whole O branch takes at most 4 steps.
+
+Both branch paths consist of actual inverse edges, remain positive, and never collide by the same deterministic-parent argument. Inductively this embeds the full infinite rooted binary tree as a topological subtree of the known basin of 1 with every edge subdivided into 1 to 4 shortcut edges. The natural metric on the image subtree lies between the tree metric and four times that metric. Every finite rooted binary tree is obtained by restricting it. For depth h there are at least 2^h distinct marked vertices at physical depth at most 4h.
+
+Four is optimal for any such infinite binary subdivision in the positive shortcut inverse graph. Suppose every edge takes at most three steps. A branch point must lie in {2,8} mod 9 for the reason above. At residue 8 the even branch runs through residues 7,5,1; its only possible detour by O is at 5, which enters the permanently sterile multiples of 3. Thus the next branch point on the even side cannot be within 3 edges. Consequently every branch point must have residue 2. From x≡2 mod 9, the even-starting route within three steps can only reach a residue-2 branch point by E,E,O, i.e. y=(8x-1)/3; this requires 8x-1≡6 mod27, hence x≡11 mod27. But then the other branch starts with O(x)≡7 mod9. Its next two steps can be E,E (7→5→1) or E,O (entering a multiple of 3), neither of which reaches residue 2. Thus both sides cannot lead to residue-2 branch points within 3 steps, even allowing arbitrary detours. This proves the sharp bound 4.
+
+Exact replay depth 12: 4096 leaves, 20,940 distinct physical vertices, lengths 1,2,3,4 occur respectively 1209,3798,598,2585 times among the 8190 abstract edges. Every consecutive edge verified by T. This is a nontrivial metric comparison with the degree-three Moore address tree, not a proof that the entire Collatz graph is such a tree or that all its components meet the root.
+
+## 3. Fermat and mixed extension counts
+
+All minimal prime-power combs of the earlier forest-degree theorem are realized without subdivision by section 1. Example marks 3,9 give the 9-vertex forest for 27 extensions: virtual root 341, spine 341→227→454→908→1816→3632→2421→4842, leaves 682 at 341 and 7264 at 3632. Every arrow is one reverse shortcut.
+
+For 45, the optimal forest has 6 vertices, a genuine non-singleton shuffle. Use R_5=341 as virtual root. Side chain 682→1364; spine continues 227 with children 454 and 151→302. Count binom(6,2)·3=45; the rooted-forest hook formula forces 45|N!, impossible N≤5. Singleton-only combs need 9 vertices because no subset of distinct odd divisors of 45 up to 8 has product 45. Marks 5 and 9 attain 9.
+
+The dyadic R_(2^t)=F_1...F_t is simultaneously an actual odd-to-odd accelerated ancestor of 1, the extension count of a physical shortcut forest with F_t vertices, and the Hamilton count of the earlier ordered join of extreme-reversal tournaments. The factor marks are shared, but adjacency is not. In contrast R_3=21 is a physical forest count but is excluded from the Hamilton spectrum. Therefore no unqualified equal-count translation from these forests to tournaments can exist.
+
+Archive provenance: [Lucas/Mersenne chained returns](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac) gives the return telescopes; [clopen endpoint language](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352) motivates the exact leaf congruence compatibility; [Moore versus 65 gluing](https://github.com/eliottcassidy2000/math/commit/098fffc807ebc2d7f8c5d31e499bd79d9bbebfb7) motivates distinguishing an embedded address tree from an identification of the entire physical graph.

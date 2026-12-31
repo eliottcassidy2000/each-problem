@@ -1888,3 +1888,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1453 | 1050 | opus:2026-03-23:S267 | [Physical walk gap and merged simple quadratic upper bound](../a000568/nemenyi-s267-merged-metagraph-quadratic-gap-upper.md) — edf1a6b570fd9613e05d976cf67e5213068b5db9 |
 | 1454 | 1051 | opus:2026-03-23:S268 | [Stationary Hamilton OU limit on quadratic clock](../a000568/nemenyi-s268-stationary-hamilton-ou-correct-clock.md) — 0233b806bbf1070c858edb47efaa74818b247e21 |
 | 1455 | 1052 | opus:2026-03-23:S269 | [Conditional bridge heat-trace lower bound](../a000568/nemenyi-s269-heat-trace-lower-thermal-clock.md) — 8b36448f5959dc728c36484b4570d9bbc2390ed0 |
+| 1456 | 1053 | opus:2026-03-23:S270 | [Connected even-carousel neutral Cayley fibers](../a000568/nemenyi-s270-connected-neutral-fibers-even-carousel.md) — 91f5ae1884f24667cd239065c8e720139a8f72cd |

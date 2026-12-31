@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2922,
-  "next_id": "klein:2026-07-03:S122",
+  "next_index": 2923,
+  "next_id": "mac-mini:2026-07-03:s19",
   "completed": [
     {
       "index": 2283,
@@ -10467,6 +10467,14 @@
       "output": "lonely-runner/erdos-named-02921-klein-s121-small-tightener-orbit-conductor.md",
       "commit": "6528b2b55afb1065d2b387f3d126f12ea8e386fb",
       "proof": "Global actual blocking-subbank greedy bound for ≤6 tighteners: lcm effective periods ≤25920 and scale descent; primitive minimal f=2 m≤2, f=3 m≤4; 123945 conditional orbit checks."
+    },
+    {
+      "index": 2922,
+      "id": "klein:2026-07-03:S122",
+      "source": "8ad759c3a796619ec80c715a17b09a2d4447fc6d",
+      "output": "lonely-runner/erdos-named-02922-klein-s122-eisenstein-joint-metric-limit.md",
+      "commit": "c6cd1b87cc4c8954f199808534d9cd0941f7d9bb",
+      "proof": "Correct sixth-root norm and exact four-corner lift; joint limiting bivariate hexagonal law with covariance 11/1728 and correlation .5414057, persistent positive discordance; 21356 exact lift checks."
     }
   ],
   "broad_additional": {

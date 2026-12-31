@@ -4567,9 +4567,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bb",
       "path": "tournament-fibers/s20bb-cycle-length-divisibility-realization.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20bc",
+      "path": "tournament-fibers/s20bc-actual-ternary-return-law.md"
     }
   ],
-  "next": "df5ae1208c752eded9348b39ec24dc8c25bf20b1",
+  "next": "667096e303b485bff4861a4d8849595133dbc354",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4590,7 +4594,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20bc",
+  "next_session_id": "kind-pasteur:2026-03-22:S20bd",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,9 @@
+# S20ci: exact seventh-order converse edge census and parity fence
+Source [S20ci](https://github.com/eliottcassidy2000/math/commit/e895e97296c2ec0b3a348ae66c09b3423f83197a) corrects the order-seven SC split, leaving merged edge count unknown. Independent full orbit census over 2^21 masks (orbit-marked by all 7! relabelings once per representative) gives:
+n | V | SC | E | blue | black | collapsed L | fixed SC-SC edges | quotient E | doubled K | quotient blue | quotient black
+5 |12|8|30|14|16|0|12|21|0|13|8
+6 |56|12|290|200|90|5|13|143|6|98|45
+7 |456|88|4086|2986|1100|0|174|2123|7|1573|550.
+Blue means equal SC status, black means differing SC status. Thus at 7 blue fraction 2986/4086≈73.08%, not inferred from random vertex proportions. K is the extra duplicates beyond edge-orbit identification, in E'=(E-L+E_SS)/2−K. The archived width prediction already fails n7, so the claimed complete analytical description must not include it.
+
+There is an elementary all-order parity fence explaining L=0 at n7: for any tournament, reversing a single arc changes the outdegree parity at its two endpoints, while taking converse changes every parity iff n is even (since d^op=n−1−d). At odd n the number of odd-score sites is unchanged by converse; a flip between equal-parity endpoints cannot land on the converse. This is necessary, not sufficient; it does not assert all odd-n collapsed counts vanish. The stronger finite odd-n statement here is the actual exact orbit census. The source's purported blue lower bound from random mixing has no general justification; sparse asymptotic bound in S20ce is a separate proof.

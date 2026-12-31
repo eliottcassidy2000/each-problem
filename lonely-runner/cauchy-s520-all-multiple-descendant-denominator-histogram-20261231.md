@@ -1,0 +1,13 @@
+# S520: exact descendant denominator histogram for every ladder multiple
+
+Actual [S520](https://github.com/eliottcassidy2000/math/commit/ec31a6642befa36c7f1458abe49d578e70e27292) n18 observer-source gate audit records endpoint denominators doubling along 9→18→36, but the broader d-multiple ladder has a precise prime-sensitive correction.
+
+For even N and B the fixed scaled base, assume its good endpoints all lie away from 0 and 1/2, and use V_d={1}∪dB with d multiple of N/2. (These hypotheses were directly checked for N14,16,18 hard skips.) Each reduced base endpoint x=a/b has N|b, because it arises as (Nk±1)/(Nq), with numerator coprime to N. Its retained physical lifts are t=(jb+a)/(db) for K=(1−2/N)d consecutive integers j, by the exact clipping theorem. Each physical point is distinct and still a good endpoint.
+
+Let D_b be the largest divisor of d coprime to b (remove complete prime powers of d whose primes divide b). Then the cancellation factor c=gcd(jb+a,db)=gcd(jb+a,D_b) divides D_b. The j-register is a permutation modulo D_b because gcd(b,D_b)=1. Also D_b divides K: N|b, so D_b divides the multiplier d/(N/2) and K=(N/2−1)·d/(N/2). Hence the retained j run consists of K/D_b complete residue systems modulo D_b. Exact denominator histogram contributed by this SINGLE base endpoint is:
+    reduced denominator db/c, multiplicity (K/D_b)·φ(D_b/c), for every c|D_b.
+For each distinct base denominator multiply by its number of base endpoints and add coincident denominator bins. This counts reductions, not merely formal endpoint expressions. It applies equally to isolated good points and positive-corridor endpoints.
+
+For N18 skip8 the base denominator multiplicities are {18:6,54:2,198:2,234:2,288:8,306:2}, obtained by exact base endpoint enumeration (or the source's 9-scale bins divided by9 and counts by8). Along d=9·2^r every D_b=1, so there is no cancellation at all: denominators scale by d and multiplicities by 8d/9. This proves the archived dyadic observation for all depths. Along d=45, every D_b=5, so four fifths of each bin stay db and one fifth become db/5, with exact integral counts. Along d=99, b=198 carries prime11 and has no cancellation, while the other base bins have a 10:1 split into db and db/11. Thus non-dyadic depth may change the actual reduced denominator profile even though total endpoint debt and physical corridor scaling retain their simple laws.
+
+This strengthens the source's intended torsion-layer ledger by an exact cyclotomic-factor read on the actual reduced endpoint denominators. It does not assert that all initial one-speed gate replacements remain soluble or that arbitrary composite-denominator LRC systems have such a base.

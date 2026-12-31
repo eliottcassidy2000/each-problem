@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2852,
-  "next_id": "klein:2026-07-02:S104",
+  "next_index": 2853,
+  "next_id": "klein:2026-07-02:S105",
   "completed": [
     {
       "index": 2283,
@@ -9626,6 +9626,19 @@
         "c8e0a19148a84415d9d50ce98e638b14b9a1e108",
         "426f9978feb99681c5d7f45d3d57e8efbae0311d",
         "c2039ca2735f2325e8aa54ddde3d8b5ca9bad030"
+      ]
+    },
+    {
+      "index": 2852,
+      "id": "klein:2026-07-02:S104",
+      "source": "baa6bebc2eb8d6f3128efff9548300f055025095",
+      "output": "lonely-runner/erdos-named-02852-s104-full-rank-resonance-obstruction.md",
+      "commit": "444f3ff88aeab2ffc28e0a6380fb8918c21e9278",
+      "proof": "full-rank counterexample to actual THM-602 trichotomy and HNF-drift; scaled-speed full-rank bound",
+      "support": [
+        "465ae6eab63ed76933904cb758ffbe2bbdc02158",
+        "0c345fa53565f047a9088401b5c879a6be1e931a",
+        "ef8d335717ebff713b23f2ec4507a8cfdcc3033f"
       ]
     }
   ],

@@ -1,0 +1,19 @@
+# Root-fiber Pascal parity and the fixed-point-free cross-register involution
+
+Source: [HYP-2127](https://github.com/eliottcassidy2000/math/blob/80808dc6db1fc5162468c8acad354eb5e2b4559a/05-knowledge/hypotheses/HYP-2127-orbit-sheaf-monodromy-rigidity.md), which reports finite rooted-shadow fibers through order six. The exact all-order fiber parity is independent of their variable sizes.
+
+For a fixed unrooted tournament T of order m, a pointed extension is determined by the subset S of the vertices receiving an arc from the new root. Two extensions with the same deleted parent are isomorphic as pointed tournaments exactly when their subsets lie in the same Aut(T)-orbit. The degree-generating polynomial is therefore
+\[
+P_T(z)=\frac{1}{|G|}\sum_{g\in G}\prod_{c\text{ cycle of }g}(1+z^{|c|}),\quad G=\operatorname{Aut}(T).
+\]
+No automorphism of a tournament has order two: any nontrivial involution swaps two vertices, reversing their arc. By Cauchy's theorem G has odd order. Every subset orbit has odd cardinality, so each coefficient of P_T is congruent mod 2 to the corresponding binomial coefficient:
+\[
+P_T(z)\equiv (1+z)^m\pmod2.
+\]
+Summing over the A000568(m) parents yields R_(m+1,k) congruent to A000568(m) binom(m,k) mod 2, where R counts rooted isomorphism classes at root outdegree k. More specifically the fiber coefficient is odd exactly when k is a binary submask of m (Lucas, or expand (1+z)^(2^j)=1+z^(2^j) over F2). Thus the full parent loses actual orbit sizes but NOT this parity register. The operation S -> complement S commutes with G and gives a fixed-point-free involution on ALL subset orbits for m>0: if g sends S to its complement then an odd power of g cannot be the identity. Consequently for even positive m, the middle-degree coefficient is even by an explicit pairing. 
+
+A second exact split: fix the isomorphism classes of the root's nonempty out- and in-neighborhood tournaments A,B of sizes a,b. The forgotten cross-register is an a-by-b binary matrix C modulo Aut(A)xAut(B). The group acts by row and column permutations and again has odd order. Complementing all cross arcs, C -> 1-C, commutes with the group, and no orbit is fixed, since an odd-order row/column permutation cannot send C to its complement. Hence the full split-without-cross fiber is EVEN and its root-fixed classes admit a physical fixed-point-free involution. This does not require the two sides to be isomorphic or the parent itself to be preserved under the move. If one side is empty, the fiber is a singleton, the exact source/sink boundary.
+
+Replay: enumerate unrooted representatives and literal automorphisms through m=5, then all subset orbits in each root degree. 105 parent-degree checks, no mismatch. Summed rows at m=1..5: (1,1), (1,2,1), (2,4,4,2), (4,12,16,12,4), (12,48,88,88,48,12). The m=5 row sums to the source's 296 rooted classes.
+
+Atlas [rooted-cycle observations](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/rooted-cycle-observations/README.md) suggests keeping root incidence as a marked register. Historical cross-lenses: [stabilizer orbit accounting](https://github.com/eliottcassidy2000/math/commit/21a5c18c96e62b94a63816b4373a79c19db48418), [binary cut/cycle coordinates](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md), [Pascal boundary layers](https://github.com/eliottcassidy2000/math/commit/e13c4223c944e5a7c8c9e542522393d0ea2d20d9). Compare Nemenyi's [odd-SC exterior chart orbit computation](https://github.com/eliottcassidy2000/each-problem/commit/59fd1f5b3bf2121150dd4fa97211ed06847d1df1): in the rooted fiber the acting group is intrinsically odd, unlike a signed paired-site chart. This is not a formula for unmarked A000568 itself or a proof of Chan–Pak.

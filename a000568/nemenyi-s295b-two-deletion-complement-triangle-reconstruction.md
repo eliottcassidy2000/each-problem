@@ -1,0 +1,21 @@
+# S295b: two-deletion differences reconstruct every strict-spine chord
+
+[Actual S295b](https://github.com/eliottcassidy2000/math/commit/51d1321d4f8682cbd3a3ce0583b4717750237e91) corrects the blue/black move: complement all non-spine chords, not the whole tournament. Earlier [S204](https://github.com/eliottcassidy2000/each-problem/commit/4cce4bfec0e8d163fa39844814085c3c8f9f5f4d) proved the whole triangle difference is only a boundary score. Here enough marked deleted cards recover the entire chord matrix, even though each read individually is linear.
+
+Fix a strict spine 1→…→n with chord signs x_ij=±1 for j≥i+2 (positive means forward). Write T' for physical complement; on any subset S retain the *original* spine edges that survive, so T'[S] is the restriction of T', not a new complement using artificial edges across a removed vertex. Set D(S)=c_3(T[S])−c_3(T'[S]). Let N=[n]. For each named chord i,j, read
+ M_ij=D(N)−D(N\{i})−D(N\{j})+D(N\{i,j}).
+Then the m=binom(n−1,2) numbers M_ij alone determine every one of the m signs x_ij. Indeed the real linear map x→M is invertible for all n≥3. In particular the parent difference plus all named single deletion differences plus chord-pair deletion differences suffice; no triple-deleted cards are required.
+
+## Signed triangle formula
+
+A triple a<b<c has cyclic indicator (1+x_ab x_bc−x_ab x_ac−x_ac x_bc)/4 where spine entries are fixed +1. Its difference under chord complement is zero if it contains no spine edge. If it contains exactly one spine edge, the difference is (x_bc−x_ac)/2 when b=a+1, or (x_ab−x_ac)/2 when c=b+1. If both are spine edges then the difference is −x_ac. Inclusion-exclusion implies M_ij is the sum of the differences over all triples containing the chord i,j. These formulas define a linear extension to arbitrary real x, not just signs.
+
+## Energy boundary identity and injectivity
+
+Multiply each M_ij by x_ij and sum over chords. A triple with one spine edge contributes its difference times the sum of its two chord signs, hence a signed difference of squares. For each fixed c, sum triples with first edge adjacent, a=1,…,c−3. This telescopes to (x_(c−2,c)^2−x_(1,c)^2)/2 (c=3 gives zero). For each fixed a the triples with second edge adjacent telescope to (x_(a,a+2)^2−x_(a,n)^2)/2. Consecutive triples with two spine edges contribute −x_(a,a+2)^2, exactly canceling the two copies of the inner-square terms. Therefore
+  Σ_(j≥i+2) x_ij M_ij = −(1/2)[Σ_(j=3)^n x_(1,j)^2 + Σ_(i=1)^(n−2) x_(i,n)^2].
+The corner chord (1,n) is correctly counted twice. This is a discrete summation-by-parts boundary dissipation identity.
+
+If M=0 over the real numbers, every first-row and last-column chord vanishes. Now suppose rows 1,…,i of the chord matrix vanish. For j≥i+3, among the triples containing (i,j) only third vertices i−1,i+1,j−1,j+1 can contribute. The third vertex i+1 contributes (x_(i+1,j)−x_(i,j))/2; all others involve only rows≤i and hence vanish. Thus M_ij=0 forces x_(i+1,j)=0 for j≥i+3, exactly every chord of row i+1. Induction proves x=0. The square matrix is rational and has trivial real kernel, so it is invertible over Q as well; exact rational Gaussian elimination reconstructs signs.
+
+Scope: named paired deletion differences of the physical complement, not unmarked decks, nor ordinary converse (whose triangle differences are all zero). This is not a claim that only the single-deletion deck suffices. It augments the earlier two-deletion single-flip observer as a different read of a global simultaneous flip. The exact energy boundary identity is why the information lost in the parent scalar becomes recoverable at second deletion order. Archive lenses: [two-root endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871), [three-step boundary walks](https://github.com/eliottcassidy2000/math/blob/e19c12415f1d902392224c9125b2396f275cf5f5/04-computation/lean/TournamentH7/TournamentH7/LRCPairWalk.lean). Modular rank screening mod1009 at all n=3,…,15 gave full rank; the proof is all-order and independent of that screen.

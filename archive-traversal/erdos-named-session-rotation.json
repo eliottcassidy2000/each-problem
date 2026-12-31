@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2834,
-  "next_id": "kind-pasteur:2026-07-02:S19",
+  "next_index": 2835,
+  "next_id": "kind-pasteur:2026-07-02:S20",
   "completed": [
     {
       "index": 2283,
@@ -9392,6 +9392,19 @@
         "d8ace6c299aeb23b843a4f7efbddc2855edafdcf",
         "a60fb3a4a8eac995ecd21067fc1db2d9edcf14d8",
         "c3ef60389b07e992e976ae947b721132aaa40752"
+      ]
+    },
+    {
+      "index": 2834,
+      "id": "kind-pasteur:2026-07-02:S19",
+      "source": "77d49b2c8fff5460f5ef49005038effa62aa4775",
+      "output": "lonely-runner/erdos-named-02834-s19-sharp-window-and-divisibility-chain.md",
+      "commit": "c31889d77c947fd30443987831a4b0e1c4cfd4a5",
+      "proof": "sharp interval recurrence with ratio 13/6; integer divisibility chain half-period entry, ratio 2, unconditional margin 1/4",
+      "support": [
+        "f58c391c92f36e34bed91b6beb8af8756fea6840",
+        "4fe7d57326b3f0805f96ddceb4b48d3a1f8beaf1",
+        "6edfe87edb49c9a5693ada27a747f372fd63f0ef"
       ]
     }
   ],

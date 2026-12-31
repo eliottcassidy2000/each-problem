@@ -4855,9 +4855,13 @@
     {
       "session": "opus:2026-03-22:S161",
       "path": "tournaments/gray-landscape-strict-versus-weak-plateau.md"
+    },
+    {
+      "session": "opus:2026-03-22:S162",
+      "path": "tournaments/greedy-hillclimber-exact-failure-and-diff-coding.md"
     }
   ],
-  "next": "3dfb793f5e9bb6b1966c6c4295f4f4fe76c61232",
+  "next": "cf5025f4cafbd7fac0a5ca6255f994eca2508bac",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4878,7 +4882,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S162",
+  "next_session_id": "opus:2026-03-22:S163",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

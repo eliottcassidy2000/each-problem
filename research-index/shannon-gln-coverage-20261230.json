@@ -139,10 +139,10 @@
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus/Factors.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean"
   ],
   "priority_next": [
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean"
   ],
   "lexicographic_cursor": 21,
@@ -590,8 +590,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/d8fe730d7191c7243718920e6cbd690443afdafa",
       "finding": "Factor advice 24→16 by removing identity flags, optimal raw 13 bits, existing 6n+1 adder credited. Actual full source read, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/7fc0d458004ea32c5d0e5c22cbec608bb3009ba2",
+      "finding": "Known-tag implication bank exact m−d, unknown fixed bank all pairs; actual full source read, no kernel replay."
     }
   ],
-  "scope": "112/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 112
+  "scope": "113/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 113
 }

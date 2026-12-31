@@ -5080,10 +5080,18 @@
       "output": "chan-pak/shannon-opus-s71e-all-order-three-odd-cycle-gap.md",
       "commit": "117cedc576013bf6287e0f886da999fb886efb5f",
       "proof": "All-order three odd-cycle exact classification and bounded strong-core dictionary through six cycles"
+    },
+    {
+      "index": 327,
+      "raw_index": 328,
+      "id": "opus:2026-03-14:S71f",
+      "output": "chan-pak/shannon-opus-s71f-exact-three-triangles-and-flip-derivative.md",
+      "commit": "e57b32bab4b1bf5f484d4e89fe4a0def3f522fd0",
+      "proof": "All-order three-triangle SCC classification; exact one-arc complement-weighted OCF derivative, normalized nesting correction"
     }
   ],
-  "next_index": 327,
-  "next_id": "opus:2026-03-14:S71f",
+  "next_index": 328,
+  "next_id": "opus:2026-03-14:S71g",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5112,6 +5120,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 328,
+  "raw_next_index": 329,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

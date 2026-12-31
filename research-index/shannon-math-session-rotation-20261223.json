@@ -4936,10 +4936,18 @@
       "output": "research/tournaments/shannon-s109-hamilton-size-bias-testing-threshold.md",
       "commit": "f104276822808bc283dc38b24b7a499d828a3c81",
       "proof": "Exact asymptotic size-bias TV, optimal ROC, independent planted-path linear sample threshold via triangular-array likelihood CLT."
+    },
+    {
+      "index": 309,
+      "raw_index": 310,
+      "id": "kind-pasteur:2026-03-14:S109b",
+      "output": "research/tournaments/shannon-s109b-corrected-hamilton-egf-singularity.md",
+      "commit": "0c3a18e3745fa148de3626af640ecd4d79675d6c",
+      "proof": "Corrected second moment EGF polylogarithm singularity and explicit first-moment/variance ambiguity."
     }
   ],
-  "next_index": 309,
-  "next_id": "kind-pasteur:2026-03-14:S109b",
+  "next_index": 310,
+  "next_id": "kind-pasteur:2026-03-14:S109c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4968,6 +4976,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 310,
+  "raw_next_index": 311,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

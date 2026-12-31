@@ -1,0 +1,21 @@
+# The reverse extreme matching is the unique strict-spine cycle optimizer
+
+Count directed Hamilton cycles up to rotation. Begin with the increasing transitive tournament on n named sites and reverse k chords, not any consecutive spine arc. For k>=2, whenever n>=20 k² log(k+1), the unique maximizing reversal bank consists of the reverse-rank matching from the first k to the last k labels. In particular this permits growing k as long as k² log(k+1)=o(n). This extends the [Hamilton-path localization](https://github.com/eliottcassidy2000/each-problem/commit/47cdfc3f549263191334c2f9108929c0261e1196) to the cycle problem; it is not an extremum over arbitrary initial tournaments.
+
+## Circular localization
+
+For a used set of b reversed edges, b<n, let r be its number of directed runs. It must be a linear forest. The marked run order, anchored at a specified run, has (r−1)! circular orders. Every free vertex is placed in one of r increasing slots, so each used subset contributes at most (r−1)! r^(n−b−r). This is the transitive specialization of the circular [linear-forest slot tariff](https://github.com/eliottcassidy2000/each-problem/commit/08ad3979ccd236847c08f6bdc546a6182c9f60a6); one does not need a merge here because the increasing order is unique within a slot. If r<=k−1, the aggregate over subsets is <=2^k(k−1)!(k−1)^n.
+
+Write M=n−2k. The top sector r=b=k is possible only for a matching. Its raw ceiling is (k−1)!k^M, attained by every extreme matching. Any nonextreme matching loses at least k^(M−1) of these assignments: if a free vertex is below a used low endpoint or above a used high endpoint, placing it in the offending circular slot is impossible. If all free vertices lie between the shores but some low exceeds a high, arrange the corresponding two distinct reversed edges consecutively around the circle. The slot between them is empty of valid paths even with no free vertices. These exhaust failure of the first-k/last-k extreme configuration. Thus localization is strict once k^(M−1)>2^k(k−1)!(k−1)^n. Nonmatchings have no top sector at all.
+
+## Ranking within the extreme bank
+
+Pair low i with high rank pi(i). All used runs contribute the same (k−1)!k^M. If exactly one pair is unused, its low i can enter i−1 slots (those after smaller used lows), and its high can enter k−pi(i) slots (those before larger used highs). The only forbidden allocation has both in the same slot with no middle vertex between. This gives the exact coefficient of (k−1)^M:
+
+    (k−2)! sum_(i=1)^k (i−1)(k−pi(i)).
+
+For k>=3 the error is bounded in absolute value by B_k (k−2)^M with B_k=(k−2)! k³+2^k(k−1)!k^(2k). Indeed the one-unused-pair sector has at most k³(k−2)! flagged placements, each forbidding an empty slot. Sectors with b<=k−2 have at most 2^k used subsets, at most (k−1)! circular orders, at most k^(2k) choices for leftover endpoints, and at most (k−2)^M choices for middle sites. This is uniform in pi. Strict rearrangement gives a unique maximizer of the displayed integer sum, namely pi(i)=k+1−i, and its gap to other permutations is at least one. Ranking is therefore strict when (k−2)! (k−1)^M>2 B_k (k−2)^M. For k=2 and M>=1 the extreme charts have exactly 2^M cycles plus a single one-run cycle for reverse rank only.
+
+The two sufficient inequalities hold for n>=20 k² log(k+1) by log(k/(k−1))>=1/k, log((k−1)/(k−2))>=1/(k−1), and (k−1)!<=k^(k−1): the first logarithmic RHS after dividing by k^(M−1) has constant at most k log 2 +3k log k, and the second constant after division by (k−2)! is at most 4k log(k+1) for k>=3. The same condition gives M>=1. These are explicit sufficient thresholds, not claimed minimal. For k=1 the unique optimum is the first-to-last chord reversal, giving one Hamilton cycle.
+
+Archive parallels: [marked cyclic radix slots](https://github.com/eliottcassidy2000/math/commit/34498eab3856d09f264c95665d5093fffb2d6568) distinguish literal slot constraints from volume; [full Petersen repair polynomial](https://github.com/eliottcassidy2000/math/commit/17e828c6697c51fddad702bfa17dfc3f0fe7b31c) removes marked forbidden configurations before extracting coefficients; [eight-slot cyclic fixed-lift obstruction](https://github.com/eliottcassidy2000/math/commit/7fe3eb1bad85db47344efcf1cf26147d32e2e1cf) distinguishes consistent complete charts from isolated observations.

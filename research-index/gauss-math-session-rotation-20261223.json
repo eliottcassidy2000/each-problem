@@ -16619,10 +16619,15 @@
       "id": "opus:2026-07-04:S68",
       "index": 3007,
       "commit": "0eebf8b8a595d69d432c993cc0cc557f4a822672"
+    },
+    {
+      "id": "opus:2026-07-04:S69",
+      "index": 3008,
+      "commit": "a004b43a138b7ff802b241a220a9f7c6f033adac"
     }
   ],
-  "next_index": 3008,
-  "next_id": "opus:2026-07-04:S69",
+  "next_index": 3009,
+  "next_id": "opus:2026-07-04:S70",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary. Dec24 reconciliation: corrected numeric indices from stable merged manifest; 50 previously unvisited interleaved records between S89 and December endpoint are now visited in date order before wrapping to index zero. No completed ID was removed. Dec29 15:11 UTC: reconstructed full 5415 manifest from 750-row reconciliation shards through 4500; found 57 interleaved unvisited identities behind the partial manifest cursor. All completed IDs matched and their exact indices restored; continue from first unfinished identity on full cyclic order, skipping already completed IDs only.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

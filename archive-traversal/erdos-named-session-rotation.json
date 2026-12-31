@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2837,
-  "next_id": "kind-pasteur:2026-07-02:S22",
+  "next_index": 2838,
+  "next_id": "kind-pasteur:2026-07-02:S23",
   "completed": [
     {
       "index": 2283,
@@ -9431,6 +9431,19 @@
         "44589f5cf4fb006614684b768762a55c2d93a499",
         "0c76311af1051674bd37327f0042f53b247db033",
         "655ea22ac6a918646582b6fe1b0cf86bce7ac3fd"
+      ]
+    },
+    {
+      "index": 2837,
+      "id": "kind-pasteur:2026-07-02:S22",
+      "source": "edef4c976068475e93f09eb6b85184f0ba7d65a1",
+      "output": "lonely-runner/erdos-named-02837-s22-chordal-gcd-fat-window.md",
+      "commit": "70e8f5659fa93495c5c9dc89bef4b71fd44ba28e",
+      "proof": "chordal Bonferroni gcd clique formula; eight-rate fat window beyond named forest",
+      "support": [
+        "bb4b25f1b9791286371cd99b376a3d9aa934f5de",
+        "44c6e64cc7229ec5942862ac768bd5957e70c43a",
+        "87533b9f8edbe2255f31a001ef9856b1eb6af4b0"
       ]
     }
   ],

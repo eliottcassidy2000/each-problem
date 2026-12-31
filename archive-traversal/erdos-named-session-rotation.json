@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2853,
-  "next_id": "klein:2026-07-02:S105",
+  "next_index": 2854,
+  "next_id": "klein:2026-07-02:S106",
   "completed": [
     {
       "index": 2283,
@@ -9639,6 +9639,19 @@
         "465ae6eab63ed76933904cb758ffbe2bbdc02158",
         "0c345fa53565f047a9088401b5c879a6be1e931a",
         "ef8d335717ebff713b23f2ec4507a8cfdcc3033f"
+      ]
+    },
+    {
+      "index": 2853,
+      "id": "klein:2026-07-02:S105",
+      "source": "51fc80bab2e54db28a3fc47283782ed7add6b9f1",
+      "output": "lonely-runner/erdos-named-02853-s105-three-tail-left-gap-family.md",
+      "commit": "14bc6115bafd5a3d181473b75ffd3e6362dd002c",
+      "proof": "infinite 3-divisible-tail left gap maxima, 1281555 exact comparisons",
+      "support": [
+        "0a35117477206570d4ae6c1a0bea0725fe3ec987",
+        "25152c0675f774613cf315e7a6806600655e5852",
+        "bd515ee0e7cce81083ec610bda1bdf8e5f2d1107"
       ]
     }
   ],

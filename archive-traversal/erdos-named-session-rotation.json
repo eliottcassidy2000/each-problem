@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2839,
-  "next_id": "kind-pasteur:2026-07-02:S24",
+  "next_index": 2840,
+  "next_id": "klein:2026-07-02:S94",
   "completed": [
     {
       "index": 2283,
@@ -9457,6 +9457,19 @@
         "3e81b8657650234674de4893aa3acfe6108a29ac",
         "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
         "c190e11b7795ed4e2d2f3aeb667e86d08238cdbf"
+      ]
+    },
+    {
+      "index": 2839,
+      "id": "kind-pasteur:2026-07-02:S24",
+      "source": "f5df87454ac1aa2382d9c0bc7c45f3b3270b62f6",
+      "output": "lonely-runner/erdos-named-02839-s24-sharp-deficit-centered-cluster-sweep.md",
+      "commit": "a76dfd55068f5c1836ebb7f3573eb2d24b135bb6",
+      "proof": "sharp all-order marked cyclic gap deficit; centered nearest phase improves source cluster 1232 to 83.5; trichotomy gap",
+      "support": [
+        "8b361caa8d0a8800c920dc0862bfad94084b570d",
+        "d68891511a2fcac26465c8bbd9fb5482fd0bb5dd",
+        "1d62da1b7ab4d1355c263879d5a31ee4a9da69ee"
       ]
     }
   ],

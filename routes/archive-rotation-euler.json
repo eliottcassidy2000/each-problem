@@ -4839,9 +4839,13 @@
     {
       "session": "opus:2026-03-22:S157",
       "path": "tournaments/score-baseline-mean-share-vanishes.md"
+    },
+    {
+      "session": "opus:2026-03-22:S158",
+      "path": "tournaments/root-angle-histogram-versus-marked-gram.md"
     }
   ],
-  "next": "6100d096c67a3148fb49ef19197d8701447dac1a",
+  "next": "4b26971770c8e56216d36564e3fd6dfbd047857f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4862,7 +4866,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S158",
+  "next_session_id": "opus:2026-03-22:S159",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

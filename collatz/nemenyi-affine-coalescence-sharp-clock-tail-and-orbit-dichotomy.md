@@ -93,3 +93,20 @@ For a finite family a_i y+b_i with fixed nonzero a_i in Z_2 and b_i in Z_2, choo
 
 ## Archive links and open boundary
 [Clopen endpoint addresses](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352), [stopped basin currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1), [ternary atom tariff](https://github.com/eliottcassidy2000/math/commit/6e0192a28ca49dc8edb115268e454c5746ad5f9e), and the [inverse slope antichain](https://github.com/eliottcassidy2000/each-problem/commit/5726bdb8954c3d7109c14f0a49ae87dde055b822) all distinguish marks and stopping clocks. An affine family with almost-sure joining says nothing by itself about where the common orbit terminates. All-integer Collatz, and uniform physical merge bounds over growing offsets, remain open.
+
+## 6. Uniform growing-shift bound and high-mass image compression
+
+The [concave tariff](https://github.com/eliottcassidy2000/each-problem/commit/d1253e7c46f003d8a7b452fb320302999ea45df9) sharpens the dependence on d. Here is the independent derivation from section 3. Write V=|d|^beta and W(v)=log(e+v). Jensen gives E W(V')<=W(rho v+C), whose difference from W(v) is bounded above by a negative absolute constant outside a fixed finite set. The same finite-set attempt argument proves E_d J=O(log(e+|d|)) uniformly over initial offsets. Next f(v)=[log(e+v)]^2 is concave on v>=0 (second derivative <=0), and f(rho v+C)-f(v)<=-c W(v) outside a finite set. Enlarge the bounded error inside that set to obtain E f(V')-f(V)<=-c W(V)+C. Summing stopped drift gives E_d sum_{j<J}W(V(d_j))=O(log(e+|d|)^2). Since 1+v_2(d) <= C'W(V(d)) for nonzero integers, this bounds total matched/mismatch cost.
+
+Then the section 4 estimate with uniform conditional truncated return means gives
+```
+P_d(L>t) <= C[log(e+|d|)/sqrt(t)+log(e+|d|)^2/t]
+          <= C' min(1,log(e+|d|)/sqrt(t)).
+```
+This improves the fixed-shift estimate uniformly per shift (not simultaneously), e.g. |d|<=exp((log X)^(1/2-epsilon)) with t=floor(log_2 X/2).
+
+For a stronger physical compression in *mass*, fix 0<epsilon<1/2, N large, t=floor(log_2 N/2), and D=floor(exp(c epsilon sqrt(log N))) with sufficiently small absolute c. For uniform n in [1,N-D], average the preceding finite-cylinder bound over d=1,...,D. The expected fraction of failed neighboring merges is at most epsilon/2 for large N. By Markov, except for at most epsilon of these starts, at least D/2 of the neighbors share the same actual F^t endpoint. Thus the outputs of these good starts all have fibers of size >=D/2, so at most 2N/D distinct output values carry >=1-epsilon-o(1) of the uniform full-interval input mass. The identity for a deterministic map from uniform input,
+```
+log_2 N - H(F^t(U_[1,N])) = E log_2 |(F^t)^(-1)(F^t(U)) intersect [1,N]|,
+```
+shows entropy loss at least (1-epsilon-o(1))log_2(D/2)=Omega(sqrt(log N)) for fixed epsilon. This is a stretched-exponential compression of high-mass image support, not the entire image set or any bound on endpoint heights. The sharp adjacent-run count remains a separate assertion.

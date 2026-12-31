@@ -1,0 +1,45 @@
+# A sharp two-character central-cover law, including finite-slope blindness
+
+31 December 2026. Scope: exact lattice central lifting and alternating pencils; not a verification of Long's proposed geometric-origin comparison.
+
+The actual supplied 43-page Christopher D. Long, *Geometric Origin of Tensor Factors on Smooth Quasi-Projective Varieties*, Hexagon 2612.12768v1, SHA256 f814392943c7b22b7ce70ecb86e56e0f005f4c77ca324e3af2b4b2add75b858e, was read at the introduction, §§1–2, 9–11. [Source](https://hexagonmath.org/pdf/2612.12768v1). In §9 the finite central characters are retained separately; §11 emphasizes that an existing lift is distinct from the horizontal comparison. This note extends the [cyclic-cover calculation](https://github.com/eliottcassidy2000/each-problem/commit/546780301762fb1c69339b05ea5046da3c115ee2) to a center with two coordinates. It is independent of the proposed Theorem 9.
+
+## 1. Exact generic rank law
+
+Let k=F_q and let A,B be alternating forms on V=k^n (zero diagonal even at characteristic 2). Write 2m=rank_{k(T)}(A+TB). Then the maximum dimension of a common totally isotropic k-subspace is exactly n−m.
+
+The upper bound follows by extending any common isotropic space to k(T): quotienting out the radical of the generic form gives a symplectic space of dimension 2m.
+
+For the lower bound use the classical Scharlau/Kronecker–Dieudonné alternating-pencil form (Brooksbank–Maglione–Wilson, [arXiv:1508.03033, Lemma 3.8, Theorem 3.9 and Proposition 3.10](https://arxiv.org/pdf/1508.03033)). For clarity the precise consequence used is that an alternating pencil is a direct sum by simultaneous congruence of zero blocks, regular blocks of size 2d with off-diagonal rectangular corner actually square of generic rank d, and singular blocks of size 2d+1 with rectangular corner d by d+1 of generic rank d. This follows by taking the simultaneous isotropic decomposition of Lemma 3.8, applying Kronecker–Dieudonné to its off-diagonal matrix pencil (including transpose blocks), and pairing each rectangular block with its alternating transpose. Choose the larger side of every block, and all zero blocks. Their direct sum is common isotropic and has dimension n−m. No assertion about three or more forms is used.
+
+Let Lambda be a free abelian group whose reduction maps onto V as an additive group and let a central lifting obstruction have commutator (A,B) pulled back along this map to k^2. A subgroup M of Lambda lifts iff its image in V is common isotropic: choose commuting lifts of a free Z-basis of M. Even if that image is merely an additive subgroup, its k-span is common isotropic by bilinearity. Thus its index is at least q^m, attained by the preimage of the common isotropic (n−m)-space. Consequently **minimum lift index = q^m**. In the center (Z/2)^2 this applies with q=2. On a free lattice there are no extra finite-order generator relations. On a finite source group additional power/Bockstein obstructions can occur, so the same conclusion is not inferred there.
+
+## 2. Finite scalar characters can miss exponentially many sheets
+
+Put r_z=rank(Au+Bv)/2 for z=[u:v] in P^1(k), and d_z=m−r_z. Then
+
+    sum_{z in P^1(k)} d_z <= m.
+
+Indeed choose a principal 2m by 2m submatrix whose Pfaffian P(u,v) is not identically zero. Such a principal submatrix exists by alternating elimination over k(T). Its homogeneous Pfaffian has degree m, also in characteristic two, by its signed perfect-matching expansion. At any projective direction z it vanishes to order at least d_z: change basis of that submatrix at z to isolate its radical. If its specialized rank is 2s<=2r_z, the radical has 2(m−s) indices. Each matching has at least m−s factors involving a radical index, each vanishing at z in the local parameter. The Pfaffian changes only by the determinant of the constant basis change (polynomial identity, valid at 2). Thus every term has local order at least m−s>=d_z. Summing orders of distinct rational points proves the claim.
+
+It follows that the maximum scalar half-rank is at least m−floor(m/(q+1)). The bound is sharp for every m: take m two-dimensional symplectic blocks, multiplying each block by one linear form with a unique rational zero; distribute the host zeros as evenly as possible across q+1 projective slopes. Over k(T) all m blocks survive; on the best finite slope exactly floor(m/(q+1)) vanish. The minimum common lift degree is q^m but the largest single-coordinate cyclic cover test can report only q^(m−floor(m/(q+1))). For q=p^f, the cyclic tests may be read as F_p trace characters: trace of a nonzero F_q alternating form has the same radical and its F_p rank is f times the F_q rank. The q=2 example is particularly small: three blocks with multipliers u,v,u+v give ranks (4,4,4) at the three binary directions but generic rank 6, and lift index 8 rather than 4. The maximal common isotropic space is exactly 3-dimensional. Direct sums with t copies produce degree gap 2^t.
+
+This is a different failure from the [three-form obstruction](https://github.com/eliottcassidy2000/each-problem/commit/bd4f573fad96ee763072a2aa5cf9f21f6dd46432): a two-form system reaches its generic-rank bound, whereas three forms can require more even when their scalar pencils are nonsingular. The two-coordinate result is an abstract obstruction-bank calculation, not a claim that every bank arises inside a specified simple algebraic group. For realizability with some central isogeny, assign the alternating coordinate forms separately to finite Heisenberg projective representations (split the radical of each), then use a product of SL-to-PGL isogenies, where the central commutators lie in the indicated roots of unity. The exact lattice pullback criterion remains valid.
+
+## 3. Small extension-field detector
+
+For a geometric slope of degree e over k, the same argument bounds its defect at each of its e conjugates. For any finite Frobenius-stable collection S of geometric projective points, sum_{z∈S} d_z<=m. In particular testing the entire P^1(F_{q^a}) guarantees recovery of generic rank if q^a+1>m. This threshold is sharp: if q^a+1<=m, take one regular corner block for each irreducible factor of the homogeneous polynomial u v^{q^a}−u^{q^a}v, using companion matrices and the infinite one-dimensional corner; their degrees sum to q^a+1. All tested slopes are roots, and each block contributes generic half-rank equal to its degree. Padding with symplectic 2-blocks preserves the obstruction. The finite-field equation is used here only as a polynomial encoding of every geometric point, not as a claimed lift by changing the actual fundamental group.
+
+The same threshold for a Frobenius-stable finite collection S with |S|>m guarantees that some sampled point attains generic rank; sharpness when |S|<=m follows from the same companion construction with one block for each orbit. Thus adding *algebraic* slopes can recover a joint rank that every actual scalar character misses.
+
+## 4. Exact replay
+
+Over F2 exhaust all alternating form pairs in dimensions 1–4 (1+4+64+4096=4165 pairs) and 200 seeded random pairs each in dimensions 5,6 (4565 total). Enumerate all subspaces by reduced-row-echelon matrices, test both forms on all row pairs, and compute generic rank as the maximum evaluated over P^1(F8) (nine directions, more than m<=3). All 4565 pairs satisfy max common isotropic dimension n−m and the finite-slope gap bound. The explicit three-block binary witness returns half-rank 3 and F8 rank list 4,4,6,6,6,6,6,6,4. Replay algorithm: represent bit vectors and alternating matrices as binary row masks; enumerate pivot sets and entries strictly to the right in nonpivot columns; evaluate all marked pairings by parity. F8 arithmetic uses x^3+x+1. These tests support the proof, not replace it.
+
+## 5. Archival bridges
+
+- [Newton lattice precision](https://github.com/eliottcassidy2000/math/commit/c32339b42f1c827212b5e5b6be84154a300d83fd): equal proper projections hide a joint fixed divisor. Here all finite slopes undercount a common rank.
+- [Hexagonal isogeny-distance exponents](https://github.com/eliottcassidy2000/math/commit/f4790d0033121676ba35ff210fa6f7af34fede90): the same packing limit admits different integral costs. Here the scalar geometry and actual integer cover index likewise differ.
+- [Anchor-dependent diagonal repair flag](https://github.com/eliottcassidy2000/math/commit/e45524cef202e15976d434365104f96dd7483cc5): physical diagonal support, not a generic symmetric mark census, determines a nested repair. Here projective support records exactly which finite slopes fail.
+
+The marked central cover has a complete proof for rank-two elementary commutator banks on free lattices. None of this proves the paper's moving Hecke comparison, ordinary Collatz, Chan–Pak, or a global Hardy bound. The physical-height obstruction in the Collatz thread likewise separates finite arithmetic charts from actual integral realizations; the useful shared mechanism is recording the missing generic/physical constraint, not an equivalence of the conjectures.

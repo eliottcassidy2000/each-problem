@@ -4912,10 +4912,18 @@
       "output": "research/tournaments/shannon-s108f-top-succession-mark-deficit.md",
       "commit": "ddeb485a10dc1e8b269b0f794c5ab6777e7afe33",
       "proof": "Exact blank-gap top succession deficit formula, sharp relative loss, 36 permutation checks."
+    },
+    {
+      "index": 306,
+      "raw_index": 307,
+      "id": "kind-pasteur:2026-03-14:S108g",
+      "output": "research/tournaments/shannon-s108g-maximal-run-partition-mobius.md",
+      "commit": "7c367ae11c6c8c513ba877cbdd04d241811247f9",
+      "proof": "Exact maximal value composition, singleton run factorization, all-weight formal OGF, 45 checks."
     }
   ],
-  "next_index": 306,
-  "next_id": "kind-pasteur:2026-03-14:S108g",
+  "next_index": 307,
+  "next_id": "kind-pasteur:2026-03-14:S108i",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4944,6 +4952,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 307,
+  "raw_next_index": 308,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

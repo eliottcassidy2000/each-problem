@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1153/7425**. Next expanded **7089**, base 2387 arithmetic_comparison_atlas_20261208. Wrap at 7424→0 until 5936.
+Completed **1154/7425**. Next expanded **7090**, base 2388 base11_fifth_golden_projective_105_20261208. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1284,3 +1284,4 @@ Completed **1153/7425**. Next expanded **7089**, base 2387 arithmetic_comparison
 | 7086 | 2384 | a5_tournament_relay_petersen_20261208 | [Minimal scalar subgroup decoder](https://github.com/eliottcassidy2000/each-problem/commit/5b6e411332c435603ea1805158ece8f46c568d8c) |
 | 7087 | 2385 | abc_marked_arithmetic_triangles_20261208 | [Exact denominator tariff](https://github.com/eliottcassidy2000/each-problem/commit/19287f68879b5a577a889c296edeaad0b6c7cfd9) |
 | 7088 | 2386 | absolute_shtuka_first_charts_20261208 | [All Tate-power extension charts and integral one-leg decoder](https://github.com/eliottcassidy2000/each-problem/commit/deadd6ad901906ab2ba21e3fd062da25618a5b22) |
+| 7089 | 2387 | arithmetic_comparison_atlas_20261208 | [One-prime comparison rainbow forests and exact edge census](https://github.com/eliottcassidy2000/each-problem/commit/7ca1b84ae601f1b4d11eb49e7fd14dc5033ddcba) |

@@ -1,0 +1,15 @@
+# S525: exact Ferrers signature count and the first Fibonacci failure
+
+Actual [S525](https://github.com/eliottcassidy2000/math/commit/87170f57e51c4b3a6fc06679e34ee096780e74ad) conjectures 2^(N−2) interval-feasible Ferrers signatures and repeats the older circular 2·Fib(m−2) fit. The exact word model proves the former and contradicts the latter at m=9.
+
+Let m=N−1 and N≥5 so the safe arc length L=1−2/N exceeds 1/2. Order m distinct non-antipodal runner positions by their actual coordinate inside the safe arc. Translate the first point to0, reduce all positions modulo1/2, and sort those folded coordinates. Record hemisphere bits in folded order: w=(0,w_1,…,w_(m−1)). The actual ordered positions are precisely the zero-bit subsequence in folded order followed by the one-bit subsequence in folded order. All arc comparisons are determined by the folded rank and hemisphere bit (equal bits follow the folded order, unequal bits reverse it, up to the source's global convention). Thus each word supplies exactly one Ferrers signature in actual linear rank order.
+
+Conversely from such a signature with first actual vertex marked, its arcs determine the hemisphere bits of every actual vertex, and switching one hemisphere recovers the strict transitive folded order. Therefore the word is uniquely recovered. Every word is realizable: choose folded positions in a sufficiently short interval [0,ε) with ε<L−1/2 and place the two bit shores in their respective half-turns, then translate the resulting m points into the interior safe arc. Hence exactly 2^(m−1)=2^(N−2) signatures, not merely the finite observed values. At N=4 (L=1/2) the nondegenerate safe menu has only the transitive signature.
+
+Forgetting the marked first point identifies words by root changes around the folded order. The cyclic difference register d=(w_0 XOR w_1,…,w_(m−2) XOR w_(m−1),w_(m−1) XOR 1) has odd parity; changing root by one folded site rotates d. Every odd binary cyclic word integrates uniquely once the root is fixed. Consequently the isomorphism classes are exactly odd-parity binary necklaces, with count
+    C_m=(1/m)Σ_(q|m, q odd) φ(q) 2^(m/q−1).
+The cardinality of the Ferrers signature fiber of each necklace is its minimal rotational period (m divided by its rotational stabilizer order). In particular the transitive class has m signatures (difference word with one 1), and the odd regular class has one (all ones). These explain the source's per-class signature census, not only its overall counts.
+
+At m=3,4,5,6,7,8 this gives 2,2,4,6,10,16, agreeing accidentally with 2·Fib(m−2). But m=9 gives (256+2·4+6)/9=30, NOT 26. Thus HYP-1996's Fibonacci extrapolation fails at the very next order, whereas S523's necklace formula is exact by the above proof. Further m=10,11 give 52,94. The closed/tie image is the distinct wall-compactified criterion of S512; the same arithmetic source menu does not mean all speed systems hit it.
+
+This generalizes the actual fixed-safe-arc signature enumeration, gives an exact orbit-size measure rather than raw A000568, and leaves the global reachability problem intact.

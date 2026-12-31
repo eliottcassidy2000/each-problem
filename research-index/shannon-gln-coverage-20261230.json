@@ -128,7 +128,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Control.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -511,8 +512,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/e09bd5771bd77b333a4d8ab7072bf324e9793421",
       "finding": "Exact bivariate inventory for two involutions factoring a permutation, cycle exchange cost +2, optimal per-round balancing; whole source read, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/acfaf460d320b8ffd3eaef7f3afb6c6c205c841a",
+      "finding": "Literal slot recovers u,m; sharp fiber multiplicity upper bound 2^|L|, idle fixes v; whole source read, no Lean build."
     }
   ],
-  "scope": "101/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 101
+  "scope": "102/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 102
 }

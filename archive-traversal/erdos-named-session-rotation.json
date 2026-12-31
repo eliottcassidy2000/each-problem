@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2918,
-  "next_id": "klein:2026-07-03:S119",
+  "next_index": 2919,
+  "next_id": "klein:2026-07-03:S119b",
   "completed": [
     {
       "index": 2283,
@@ -10435,6 +10435,14 @@
       "output": "lonely-runner/erdos-named-02917-kps-s39-rational-far-cluster-residue-correction.md",
       "commit": "cd4d09b7513808b396f100620490a7ad90683137",
       "proof": "Exact multi-offset residue correction F(N)=F_inf+Σ C_e(N mod Q)/(N+e) at every positive height via signed Bernoulli endpoint antiderivative; Vandermonde moments detect all cancellation; 480 masses +1050 periodic comparisons."
+    },
+    {
+      "index": 2918,
+      "id": "klein:2026-07-03:S119",
+      "source": "840f1d5ea229933009bd441facf1a7df582f1185",
+      "output": "lonely-runner/erdos-named-02918-klein-s119-aligned-farey-aperture-deck.md",
+      "commit": "dbeb506f23a32b60de7ccc05a08cd03ca3e6d850",
+      "proof": "Exact core Farey tent; common tail aperture reduces all aligned mediants to principal side; deep-well high-clearance mass and closed harmonic totative value 4637/194040; exact 100 comparisons."
     }
   ],
   "broad_additional": {

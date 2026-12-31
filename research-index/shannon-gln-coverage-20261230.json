@@ -260,10 +260,13 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesNets.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesReduction.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesSemantics.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/ControlNets.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/ControlNets.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/EulerSplittingIteration.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/EulerSplittingRound.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/InsideInstance.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 140,
+  "lexicographic_cursor": 143,
   "passes": [
     {
       "full_files": [
@@ -1073,8 +1076,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/81e4ee5675ed4fa1a8ec15f0075efe0cc005117f",
       "finding": "k-stage sharp name-width geometry and exact mate edge-coloring, preserving slot injectivity through each physical shift."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/EulerSplittingIteration.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/EulerSplittingRound.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/InsideInstance.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/8a3b90498ec26d1a5a6703010c531bebe9c19984",
+      "finding": "Exact arbitrary-arity balanced shared-mate color loads using split bipartite matching; semantic only."
     }
   ],
-  "scope": "233/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 233
+  "scope": "236/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 236
 }

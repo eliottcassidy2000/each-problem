@@ -4959,9 +4959,13 @@
     {
       "session": "opus:2026-03-22:S187",
       "path": "tournaments/edge-approximation-bias-sign-s187-20261231.md"
+    },
+    {
+      "session": "opus:2026-03-22:S188",
+      "path": "tournaments/generic-local-cube-radius-and-density-s188-20261231.md"
     }
   ],
-  "next": "aa2f9c875b609183ef46be068688acd2c18b5d6a",
+  "next": "b67453a68541666c28f95f8f9d297c67a23d3738",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4982,7 +4986,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S188",
+  "next_session_id": "opus:2026-03-22:S189",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

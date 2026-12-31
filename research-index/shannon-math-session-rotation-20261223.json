@@ -4848,10 +4848,18 @@
       "output": "research/tournaments/shannon-s107h-newton-sums-strong-witness-bank-and-tail-criterion.md",
       "commit": "02d10fbcfb35be98679847ff69e02cef043424a3",
       "proof": "Strong exact witness bank for S_k through 24 except known 7,21; proved necessary/sufficient seed condition for infinite marked tail tribonacci realization."
+    },
+    {
+      "index": 298,
+      "raw_index": 299,
+      "id": "kind-pasteur:2026-03-14:S107i",
+      "output": "research/tournaments/shannon-s107i-newton-trace-singer-partial-difference-set.md",
+      "commit": "940ff2ced24d06f9eb5da87c392b243102f7dfa1",
+      "proof": "Exact Newton-trace period and partial Singer difference set of zero indices over irreducible prime cubic; triple incidence test and ten prime controls."
     }
   ],
-  "next_index": 298,
-  "next_id": "kind-pasteur:2026-03-14:S107i",
+  "next_index": 299,
+  "next_id": "kind-pasteur:2026-03-14:S107j",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4880,6 +4888,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 299,
+  "raw_next_index": 300,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

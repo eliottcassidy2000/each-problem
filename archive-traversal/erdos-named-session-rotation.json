@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2910,
-  "next_id": "kind-pasteur:2026-07-03:S32",
+  "next_index": 2911,
+  "next_id": "kind-pasteur:2026-07-03:S33",
   "completed": [
     {
       "index": 2283,
@@ -10371,6 +10371,14 @@
       "output": "lonely-runner/erdos-named-02909-kps-s31-exact-discrete-marked-mass-envelope.md",
       "commit": "aeb5586715a16cf0c832213fea54b1bf0fa17bec",
       "proof": "Exact physical-phase discrete periodic mass envelope for arbitrary rational region, marked one multiple; initial cap sum 4738→2617 max143→79; 43893 exact comparisons, shared-mark test ties at root"
+    },
+    {
+      "index": 2910,
+      "id": "kind-pasteur:2026-07-03:S32",
+      "source": "7c4019f15371365bddac12b1f589ca6148a7801a",
+      "output": "lonely-runner/erdos-named-02910-kps-s32-noncontiguous-coherent-cover-cap.md",
+      "commit": "7fa38ae7d1336bb57768cb351e5bf01fc1681fed",
+      "proof": "All noncontiguous subsets and coherent common marked speed, exact finite tail; root cap sum 4738→1915 max72; 3.18M exact comparisons; seven-unit branch closed independently by Cauchy"
     }
   ],
   "broad_additional": {

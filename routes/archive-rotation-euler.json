@@ -4619,9 +4619,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bo",
       "path": "tournament-fibers/s20bo-triangle-design-variance-exact-disjoint-pair.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20bp",
+      "path": "tournament-fibers/s20bp-signed-burnside-character-correction.md"
     }
   ],
-  "next": "9a2633098bfa25aa755f08aaf2d49b5a16d1af49",
+  "next": "48b961402b09dd960f443e88e2e15739d3aabc90",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4642,7 +4646,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20bp",
+  "next_session_id": "kind-pasteur:2026-03-22:S20bq",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

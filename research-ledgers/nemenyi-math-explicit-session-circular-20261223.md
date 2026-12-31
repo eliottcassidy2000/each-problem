@@ -1856,3 +1856,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1421 | 1018 | opus:2026-03-23:S238 | [Exact conditional mod-four Hamilton flip bias](../a000568/nemenyi-s238-hamilton-mod4-conditional-rank-bias-20261231.md) — 74e3ad333ae6624f9bf4c298aeab9420f0fe6059 |
 | 1422 | 1019 | opus:2026-03-23:S239 | [Permanent nonlattice obstruction and repaired census](../a000568/nemenyi-s239-permanent-nonlattice-hamilton-gradient-20261231.md) — 3840f88197e21b9da3d5f8c486b3fc99587e9393 |
 | 1423 | 1020 | opus:2026-03-23:S240 | [Square completion and integral quotient clique homology](../a000568/nemenyi-s240-quotient-square-completion-integral-clique-homology-20261231.md) — 8ef02ec4b24a78020ed554a404e11382e2cbb8c0 |
+| 1424 | 1021 | opus:2026-03-23:S241 | [Colored twin edge orbits and one-even-cycle physical loop law](../a000568/nemenyi-s241-colored-twin-edge-orbits-and-single-even-physical-loops-20261231.md) — dc7b676088b9fa6bd1c839875c1e5882cecdacb4 |

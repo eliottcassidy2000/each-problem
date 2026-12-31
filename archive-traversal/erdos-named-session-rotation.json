@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2932,
-  "next_id": "mac-mini:2026-07-03:S28",
+  "next_index": 2933,
+  "next_id": "mac-mini:2026-07-03:S29",
   "completed": [
     {
       "index": 2283,
@@ -10547,6 +10547,14 @@
       "output": "lonely-runner/erdos-named-02931-macmini-s27-weighted-chain-capacity-free-alignment.md",
       "commit": "9303bde100f6d73e8726ef8203a51c9f7a830e96",
       "proof": "Sharp weighted scale capacity sum alpha_i log X; simultaneous prescribed free-prime alignment product <=X^beta with Q=(sum alpha_i-r beta-eta)log X; 15612 exact checks."
+    },
+    {
+      "index": 2932,
+      "id": "mac-mini:2026-07-03:S28",
+      "source": "5d6d9011829737bb0431069017cd7c6bb20a4a64",
+      "output": "lonely-runner/erdos-named-02932-macmini-s28-rank-two-free-prime-obstruction.md",
+      "commit": "1c6cf82df81aa856e9205a2f0cc7fc528ffd556f",
+      "proof": "Zero-free bad prime tuples require two independent bounded short resonances; total bad density r/p+O(p^-2), 62136 exact rank-one torus centers."
     }
   ],
   "broad_additional": {

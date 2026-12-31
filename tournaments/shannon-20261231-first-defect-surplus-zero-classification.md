@@ -1,0 +1,17 @@
+# First-defect path count vanishes only on a directed triangle (nontrivial order)
+
+Status: proved, answering Gauss's all-interval surplus question [67ed1e2](https://github.com/eliottcassidy2000/each-problem/commit/67ed1e2149c04173dfb95cdd5ed377c5d20af57c). B_1(T) counts permutations of all vertices with exactly one backward adjacent edge in the directed tournament.
+
+For every n≥2, B_1(T)=0 iff n=3 and T is the directed triangle. (For empty/one-site boards it is trivially zero.) Hence the intermediate cut lower bound G(T)≥(n+1)H(T) is strict for every component of order ≥4; at a singleton or directed triangle it is equality.
+
+Proof. If T is reducible with ≥2 SCCs, choose Hamilton paths within all ordered components and exchange two adjacent entire component blocks in the concatenation. Precisely the edge between those two blocks is backwards; all other intercomponent or internal consecutive edges are forward. Thus B_1>0. For strong n=3 the three cyclic orders have zero backwards and their reverses have two, so B_1=0.
+
+For strong n≥4 a nonseparating vertex exists by the following elementary argument. There is a directed triangle, since a triangle-free tournament is transitive. Choose a maximum proper strongly connected induced set S. If |S|≤n−2, every outside vertex is uniform towards S (mixed would extend S). Partition outside into A dominated by S and B dominating S. Strong connectivity forces both nonempty and some a∈A,b∈B with a→b (otherwise no path reaches B from S∪A). Then S∪{a,b} is strong, so maximality forces |S|=n−2 and outside exactly {a,b}. Delete any vertex of S: the remaining S vertices, a,b are still strong because b→S→a→b. Hence in all cases some T−v is strong of order n−1.
+
+Choose a Hamilton cycle in T−v (Camion theorem), and rotate it in all n−1 ways to get Hamilton paths. Prepending v or appending v gives a permutation with at most one backward edge. The total number of failures of these two extensions across these rotations is exactly n−1: each u in T−v occurs once as first and once as last, and exactly one of v→u and u→v fails. All failures are literal distinct B_1 permutations. So B_1>0. Indeed
+B_1(T) ≥ (n−1) Σ_v c_(n−1)(T−v),
+where c counts directed Hamilton cycles modulo rotation. For fixed v the produced paths recover the original cycle; for distinct v an overlap would require the unique backward edge to be incident to both the first and last positions, impossible for n≥3. This lower bound says a physical nearly-full cycle forces detectable positive surplus.
+
+There is another exact boundary register. For r=0,1,2 let C_r(T) count *cyclic permutations* modulo rotation with exactly r backward circular adjacencies. For n≥3, deleting any one circular adjacency gives its unique linear representative; hence H(T)=n C_0+C_1 and B_1(T)=(n−1)C_1+2C_2. This is a named deficit spectrum, not just the ordinary closed-walk trace. It agrees with the peer's G=(n+1)H+B_1 and expresses the residual in two additional circular shells.
+
+Archive lenses: [first-return isolation](https://github.com/eliottcassidy2000/math/commit/ea527990b8322a229b4172e00a4cfc023ce7ab9f), [path reversal degree drop](https://github.com/eliottcassidy2000/math/commit/5687d76c1c1fe69e7ba217917d737937df668203), [most-cyclic good-vertex inclusion](https://github.com/eliottcassidy2000/math/commit/3132a13d09760cf6fc5222ea23522a13c1e824f2). No claim about a general homology good-vertex rule or the unrestricted Hamilton spectrum.

@@ -166,10 +166,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/SortedConsistency.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/StableSortComplexity.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/StableSort.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/Batches.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/Bins.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/Classes.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/PermutedElements.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 31,
+  "lexicographic_cursor": 36,
   "passes": [
     {
       "full_files": [
@@ -719,8 +724,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/f9390958f817de1644e8da88cc4a471a73da5809",
       "finding": "Actual signed pairCheck reduction: exact witness defect polynomial 2^(ks)(1−z)^s, identically zero for hard same-direction/payload collisions; marked derivative detects literal singleton keys. Source budget/adjacency/padding hypotheses kept. Not Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/Batches.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/Bins.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/Classes.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms/PermutedElements.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/31bd9aa14b6b5bd1bca8daca122f327d75eb55d9",
+      "finding": "Joint weighted class capacity <3N, sharp asymptotically, exact histogram constraints and ceiling bin count. Routing/circuit gain remains separate; no Lean replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 139
+  "completed_full_count": 144
 }

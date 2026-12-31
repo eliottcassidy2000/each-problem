@@ -1870,3 +1870,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1435 | 1032 | opus:2026-03-23:S250 | [Exact triangle packing covariance and uniform score projection](../a000568/nemenyi-s250-triangle-packing-covariance-and-score-projection.md) — c240764328db0df92dc985e7c9f926340033091f |
 | 1436 | 1033 | opus:2026-03-23:S251 | [Ternary oriented-graph edge cycle index](../a000568/nemenyi-s251-oriented-digraph-ternary-edge-cycle-index.md) — 6fe3f08cfed76b6ef5b3744d7234e12cfc01cd5e |
 | 1437 | 1034 | opus:2026-03-23:S252 | [Sharp three-ballot anonymization loss](../a000568/nemenyi-s252-anonymous-consensus-sharp-quadratic-loss.md) — 109f540b4c59a02f1511c4ec39fccd2d47f067af |
+| 1438 | 1035 | opus:2026-03-23:S253 | [Exact matching-conditioned class query](../a000568/nemenyi-s253-optimal-next-unlabelled-query-matching.md) — 2d1ed76688df07026cf2410adf468f6252782759 |

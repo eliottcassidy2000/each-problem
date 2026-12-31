@@ -22,3 +22,6 @@ For every nonempty valuation r layer, put a=2^r and let v_max be the largest num
 
 ## Links
 [S1981 Farey saturation proof](https://github.com/eliottcassidy2000/each-problem/commit/cb55722b8a6c6ca4360f04c9c937159623dbeccb). The exact hole law prices a *deleted denominator* rather than a typical phase. [Fractional-base fibers](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354) and [Farey insertion](https://github.com/eliottcassidy2000/math/commit/abe75417c85f503fb5bbcb0ddc6f5031d86e5c74) retain named layers. As in the Collatz marked ternary renewal, the physical coverage is not the same as a self-affine picture.
+
+## Exact maximum clearance after layer deletion
+For m<N the optimum is exactly 1/m, with equality precisely at t=a/m for gcd(a,m)=1. Indeed retained [1,m−1] forces the upper bound by the m points 0,t,...,(m−1)t; equality requires equally spaced points, hence t=a/m a unit. All retained speeds are nonmultiples of m so those times work. For m>=N there is no deletion, optimum 1/N. Along any fixed dyadic deletion modulus m=2^r the good-mass limit is 2^{1−r}(2/3−4/π²), while the optimal clearance is 2^{-r} for N>m. The exact optimum and integrated mass are distinct reads. Independent review arithmetic_bridges validates formula, endpoint argument and asymptotic.

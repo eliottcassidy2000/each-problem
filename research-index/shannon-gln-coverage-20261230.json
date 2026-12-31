@@ -143,7 +143,9 @@
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean",
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/BitonicSortingNetwork.lean",
-    "AbcConjecture/Preliminaries/Tensor/SortingNetworks/Statements.lean"
+    "AbcConjecture/Preliminaries/Tensor/SortingNetworks/Statements.lean",
+    "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedNetworks.lean",
+    "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedConstraints.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -613,8 +615,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/8b1c805d212310ae8335a54e5615ff14a3dbe3c5",
       "finding": "Any oblivious sort transcript already detects global equal-key consistency by swapping two consecutive distinct present values. Saves u terminal flip layers, no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedNetworks.lean",
+        "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedConstraints.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/e36c7125a8cbc1225578dec537f73a441e89c191",
+      "finding": "Exact independent named-port rank versus explicitly shared-port threshold graph; Kruskal forest realizes full rank at all coordinate levels. No Lean replay."
     }
   ],
-  "scope": "116/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 116
+  "scope": "118/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 118
 }

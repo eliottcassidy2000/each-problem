@@ -1,0 +1,17 @@
+# Free-cut pressure exists and has the expected derivative at zero
+
+In the generic ordinal model with independent P(a=k)=(1−p)p^(k−1), assume positive drift 1/(1−p)>log_2 3. Let F_n count free cuts in n transitions. Then for all real θ
+
+    ψ_p(θ)=lim_(n→∞) n^(−1) log E exp(θ F_n)
+
+exists, is finite and convex, and is differentiable at zero with derivative ρ(p), the limiting mean free-cut density. In particular the [exact Rényi identity](https://github.com/eliottcassidy2000/each-problem/commit/e265089778ea4855926505b88756d46f6c099eea) gives a limiting normalized log affinity log C+ψ_r(−log C) whenever the interpolating r has positive drift. No exact off-zero pressure or full large-deviation rate function is proved.
+
+Existence: split the physical list of increments at a fixed index (the two windows share a boundary vertex, not an increment). A free cut in the whole order is free in the subwindow containing its connecting edge. Thus F_(n+m)<=F_n+F'_m pathwise with independent subwindow counts. The log moment sequence is subadditive for θ>=0 and superadditive for θ<=0. Fekete's lemma on both sides applies since 0<=F_n<=n. Convexity follows by taking the finite pointwise limit of convex normalized log moments.
+
+Exponential concentration: first truncate both drawdowns at distance R from the connecting valuation, respecting actual window endpoints. Each truncated indicator depends on at most 2R+1 increments and dominates its true indicator. A distance beyond R that changes an indicator must take a one-sided drawdown below its truncated minimum, which is at most zero in walk coordinates. Thus it supplies an interval of at least R increments with negative sum of a−log_2 3. Enlarge the interval, if needed, by the single connecting increment so its marked position belongs to it. Its negative-sum test still uses the original interval, and the enlarged length is at most twice that original length.
+
+If δn indicators differ, pick one such enlarged interval per affected position. Their union has size at least δn. Greedily select disjoint intervals, longest first; each discarded interval lies in the triple enlargement of a selected interval, so total selected enlarged length is at least δn/3. Their original test lengths total at least δn/6, and the tests are independent on these disjoint intervals. For some b<1 the chance of any specified such bank is at most b^(δn/6), by a small negative exponential tilt for the positive-drift increments. The number of disjoint banks of at most n/R intervals is at most exp(O(n log R/R)): record their ordered endpoints, with an extra binary side flag per interval to recover the unenlarged test. Thus with R a sufficiently large fixed function of δ, the probability of δn changed indicators is exponentially small in n.
+
+For fixed R the truncated count is exponentially concentrated around its mean by the bounded differences inequality (one valuation changes at most 2R+1 indicators). Its interior mean tends to ρ(p) as R→∞ by the drawdown tail, and the window endpoint contribution is O(R). Together these statements give P(|F_n/n−ρ(p)|>ε)<=C_ε exp(−c_ε n) at every fixed ε>0.
+
+Finally Jensen and E F_n/n→ρ(p) give ψ_p(θ)−θρ(p)>=0. On the concentration event the centered exponential cost is at most exp(n|θ|ε); its complement costs at most C_ε exp(n(|θ|−c_ε)). For sufficiently small |θ| this gives ψ_p(θ)−θρ(p)<=|θ|ε. Sending ε to zero proves differentiability at the origin.

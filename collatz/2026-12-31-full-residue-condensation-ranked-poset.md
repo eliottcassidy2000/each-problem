@@ -1,0 +1,21 @@
+# Full finite Collatz quotient condensation: exact SCC count and ranks
+
+Extends [the prime-to-six quotient theorem](https://github.com/eliottcassidy2000/each-problem/commit/950f8adc7d940704b139bcbc184a60270b287843) to every modulus M=2^k 3^a q, gcd(q,6)=1. Use the shortcut map, and include an arc if one positive lift realizes it.
+
+**Complete classification.** If a=0 there is one SCC. If a>=1 write Q=3^a q. There is one SCC consisting of all classes that are units modulo 3, and it is the unique sink of the SCC condensation. The remaining SCCs are:
+- singleton classes divisible by 3 whose dyadic coordinate is nonzero;
+- for dyadic coordinate zero, precisely the cycles of multiplication by 2^{-1} on the classes of Z/Q divisible by 3.
+
+In particular the exact total number is
+1+(2^k-1)Q/3 + sum_{d|Q/3} phi(d)/ord_d(2),
+where ord_1(2)=1. For a>=1 the condensation is ranked by distance to its unique sink: rank 0 on the unit SCC, rank v_2(z)+1 for nonunit classes with nonzero dyadic coordinate z, rank k+1 on every nonunit zero-dyadic cycle. All intercomponent arcs lower rank exactly one; its height (number of edges) is k+1. This is a finite quotient poset with explicit ranks, not the true Collatz descent poset.
+
+Proof: The unit region is invariant under A=x/2 and B=(3x+1)/2 at odd modulus. Choose the initial k parity letters forced by the starting dyadic coordinate. The resulting 3-adic residue remains a unit. Extend by an arbitrary parity word transporting the q-coordinate to a prescribed value using the affine commutator theorem. More precisely, choose j such that 2^{-j}(-1) equals the desired final unit modulo 3^a; such j exists since 2 generates the units mod 3^a. Then the final word B^a A^j resets the 3^a-coordinate to that desired value (B has fixed point -1 and multiplier 3/2). This final word is invertible modulo q, so choose the intervening q-transport to its preimage of the desired q-coordinate. The complete word realizes the prescribed initial dyadic coordinate and, as its output advances by odd 3^s on lifts spaced by 2^L, any final dyadic coordinate via CRT with Q. Every ordered pair in the unit region is connected by a single actual finite trajectory.
+
+Outside the unit region, an odd step enters it immediately, and an even step preserves divisibility by 3. A nonzero dyadic coordinate of valuation s<k forces exactly s even letters before an odd letter; each edge within the nonunit region decreases that valuation by one. It can therefore never return. The zero dyadic coordinate can only return to zero by an even edge, and there it follows multiplication by 2^{-1} modulo Q. These permutation cycles are strongly connected. If k>0, an even lift can also move its dyadic coordinate to 2^(k-1), taking the only possible exit towards the unit region. If k=0, an odd lift exits directly. This proves both the classification and rank law. Dividing the nonunit Q-residue by 3 identifies it with Z/(Q/3); splitting by additive order d gives phi(d) elements in cycles of length ord_d(2). This proves the count. The generation of units by 2 follows from ord_3(2)=2 and v_3(2^2-1)=1, lifting to ord_(3^a)(2)=2*3^(a-1) by binomial expansion.
+
+**Exact replay:** for k=0..4,a=0..3,q=1..13 coprime to 6, with M<=1800, enumerate arcs from representatives v and v+M (other lifts have same outputs mod M), run Tarjan SCCs, and compare formula by explicit doubling orbits mod Q/3. All 93 modulus cases agree.
+
+The rank detects the last forced departure from the multiples of three, and is constant throughout the unit region. It is therefore not an unbounded descent invariant, even with a fixed large ternary modulus. This separates root reachability, actual lift chronology, and arithmetic height. The [Fermat stabilizer flag](https://github.com/eliottcassidy2000/each-problem/commit/950f8adc7d940704b139bcbc184a60270b287843) supplies the exact binary refining group structure in prime moduli, but does not change this SCC collapse.
+
+Archive links: [stopped basin currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1), [dyadic prefix budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [finite height gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151).

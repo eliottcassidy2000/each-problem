@@ -1899,3 +1899,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1464 | 1061 | opus:2026-03-24:S276 | [Strict-spine neutral skip asymptotic](../a000568/nemenyi-s276-sharp-spine-neutral-skip-asymptotic.md) — c95ac246b9df0c77386d926bc1d9d1c5359a1338 |
 | 1465 | 1062 | opus:2026-03-24:S277 | [Commuting word endpoint operators and support aliases](../a000568/nemenyi-s277-word-endpoint-operators-signed-support-spectrum.md) — 384ab614a5a3587d6c66fcb1d915cd723564dc0c |
 | 1466 | 1063 | opus:2026-03-24:S278 | [Exact tiling count and three even-graph carriers](../a000568/nemenyi-s278-three-even-graphs-spine-switching-fibers.md) — 0e06625b60ff8355dfc5077d3e56d887cbef97c3 |
+| 1467 | 1064 | opus:2026-03-24:S279 | [Strict-chart hidden memory covariance](../a000568/nemenyi-s279-strict-chart-memory-reversibility-obstruction.md) — 506d1673263815efc105307572054b4044cb907d |

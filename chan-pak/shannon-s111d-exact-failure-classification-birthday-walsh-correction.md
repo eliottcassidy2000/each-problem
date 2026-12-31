@@ -1,0 +1,13 @@
+# S111d: classify exactly when the second Walsh correction matches
+
+Source session [kind-pasteur 2026-03-14 S111d](https://github.com/eliottcassidy2000/math/commit/220176ad6ea0fb170f10f14169c85549363b947a) proposes the birthday-style correction 1-((g-1)/g)^g for k≥3,g=n−2k≥2. It fits n≤9 but is not the exact energy law. This continues the corrected even-run count of [S111c transfer](https://github.com/eliottcassidy2000/each-problem/commit/3d6c77458f8b7188f473430870c7ff9b7e6c59fc).
+
+The true normalized even-degree numerator is S_k(g)=Σ_{r≥1} 2^r binom(g,r)binom(k−1,r−1). This is [z^k]((1+z)/(1−z))^g, from compositions of k across the selected r support components; its normalization in the archived convention is (n)_{2k}. For k=1,2 or g=1 the old uncorrected numerator 2g^k is exact.
+
+For g≥2,k≥3, the proposed corrected value 2g^k(1−((g−1)/g)^g) equals S_k(g) **iff k=3 and g=2 or 3**. Moreover the correction underestimates at k=3,g≥4, and overestimates at every k≥4,g≥2.
+
+Proof. Compute S_3/(2g³)=2/3+1/(3g²) and S_4/(2g⁴)=1/3+2/(3g²). For k=3 comparison reduces to ((g−1)/g)^g versus (1−g^(−2))/3. Equality holds g=2,3; g=4,5 inequalities are direct rational checks, and for g≥6 the LHS ≥(5/6)^6>1/3 (the function (1−1/g)^g increases). This makes the corrected proposal strictly smaller than the true numerator. The k=4 ratio is ≤1/2, while the proposed correction is >1/2 for all g≥2 (indeed ≥1−1/e). For all k≥4 the exact ratio decreases: differentiation of the generating function gives (k+1)S_(k+1)=2gS_k+(k−1)S_(k−1). The composition representation implies S_(k−1)≤S_k for k≥2, whence S_(k+1)/(g S_k)≤(2g+k−1)/(g(k+1))<1. This finishes all k,g, without extrapolation.
+
+At n=10,k=3,g=4 the corrected numerator is 175/2 but the exact integer is 88. At n=10,k=4,g=2 the corrected value is 24 but the true integer is 16. As g→∞ at fixed k the true ratio tends to 2^(k−1)/k!, not 1−1/e (even at k=3 the limiting ratio 2/3 differs). At fixed g≥2 and k→∞, S_k(g) grows polynomially of degree g−1, so the ratio goes to zero exponentially. The numerical appearance of the Szele complement is not a proof of the combinatorial mechanism; the component-composition generating function supplies it exactly.
+
+Archive lenses: [Pascal boundary layers](https://github.com/eliottcassidy2000/math/commit/e13c4223c944e5a7c8c9e542522393d0ea2d20d9), [rigid Narayana strata](https://github.com/eliottcassidy2000/math/commit/2d6d6de533058930de152794bca33c92ce012de7), [fractional-base fibers](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354). Exact classification of an obsolete formula, not an unrestricted Hamilton extremum.

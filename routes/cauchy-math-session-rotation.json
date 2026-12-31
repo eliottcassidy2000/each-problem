@@ -8330,11 +8330,15 @@
     {
       "id": "codex:2026-06-06:S677",
       "commit": "7f5aa376eaa3d10aea12cb0d92104bae428c6f80"
+    },
+    {
+      "id": "codex:2026-06-06:S678",
+      "commit": "836a66dce5a848bfa73e0bec21788bbb073aec6b"
     }
   ],
-  "next_id": "codex:2026-06-06:S678",
-  "next_index": 1839,
-  "coverage_note": "2074/5410 verified sessions; S677 all-height single-coordinate apex exclusion.",
+  "next_id": "codex:2026-06-06:S678b",
+  "next_index": 1840,
+  "coverage_note": "2075/5410 verified sessions; S678 adjacent-hole prime-carrier clock.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

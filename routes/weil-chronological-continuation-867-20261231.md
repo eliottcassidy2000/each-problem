@@ -1,0 +1,4 @@
+# Weil chronological transfer 867 — 2026-12-31
+Frozen snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; manifest index99, kind-pasteur S38 evidence E. Actual MSG-085, full THM-094 and later THM-4756 read. Prior ledger https://github.com/eliottcassidy2000/each-problem/commit/c7a8a5eb9f450adac4a3f90e36a6ac7d0d977275.
+Research https://github.com/eliottcassidy2000/each-problem/commit/c339ea141b851eb30eb53596adfd8cc6245aed91 and proof https://github.com/eliottcassidy2000/proven-conjectures/commit/d6a3c8ea3b5db40a89835a86ca4462123d222bf0 both exact readbacks verified. Integral Smith ladder for tournament ascent coefficient lattice via central factorial basis; all moduli including 2-adic, scalar mod12 odd/mod24 even sharp; 142,140 binomial and 36,594 actual coefficient coordinate checks. Scope generated module, not individual realization.
+Next transfer 868; manifest index100. Coverage 867/5415, original random anchor preserved.

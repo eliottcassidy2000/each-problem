@@ -4624,10 +4624,18 @@
       "commit": "bb44c12a88ef00594348de8bdfbbcaebb4fe3e3b",
       "proof": "Turyn coupling of three Fano registers, exact punctured [21,12,5] covering radius3 with four nearest repairs in all 280 deepest cosets",
       "raw_index": 270
+    },
+    {
+      "index": 270,
+      "id": "kind-pasteur:2026-03-14:S102",
+      "output": "research/tournaments/shannon-s102-round-robin-venue-break-hamilton-separation.md",
+      "commit": "e9a5cbf60843ba519adf240d66600a1a9ce4d4f7",
+      "proof": "all-order cyclic schedule unique zero-break assignment up to converse; Fano break energy exact and 128 sign-mask check",
+      "raw_index": 271
     }
   ],
-  "next_index": 270,
-  "next_id": "kind-pasteur:2026-03-14:S102",
+  "next_index": 271,
+  "next_id": "kind-pasteur:2026-03-14:S103",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4656,6 +4664,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 271,
+  "raw_next_index": 272,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1949,3 +1949,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1513 | 1110 | opus:2026-03-24:S321 | [Four Eulerian chart targets and doubled odd-order coverage](../a000568/nemenyi-s321-four-Eulerian-charts-parity-targets-asymptotic.md) — fe5720f265e4b80621e2866648df2cd8f4f9464a |
 
 | 1514 | 1111 | opus:2026-03-24:S322 | [Physical root peeling and exponential isolated hexagon trees](../tournaments/nemenyi-s322-physical-root-peeling-disconnected-hexagon.md) — ad6c394e037adc85dd298cca20e6ed388d868360 |
+
+| 1515 | 1112 | opus:2026-03-24:S323 | [Catalan endpoint-marked minimal score transition register](../a000568/nemenyi-s323-catalan-endpoint-score-transfer.md) — 8b1d555d9897f1326e439bf250e411ff4ba3adba |

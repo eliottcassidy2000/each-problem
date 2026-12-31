@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2960,
-  "next_id": "kind-pasteur:2026-07-04:s3",
+  "next_index": 2961,
+  "next_id": "kind-pasteur:2026-07-04:s4",
   "completed": [
     {
       "index": 2283,
@@ -10804,6 +10804,19 @@
         "2c6481bfaf98d9e65b29c193fcf1aac320d9ec97",
         "61d507d4d28b2d03b9aa93b1b8ac8f1095caec39",
         "dae8f82d2f6fa438f7e479733883bb50bc6e591c"
+      ]
+    },
+    {
+      "index": 2960,
+      "id": "kind-pasteur:2026-07-04:s3",
+      "source": "e9c4fbf8b242f97c19373a8f0c14d81b983710c7",
+      "output": "tournaments/erdos-named-02960-kps-s3-ap-gw-physical-tie-lifts.md",
+      "commit": "b82cef0c9fd79dab65342bc7d7bb7d12df5bd73e",
+      "proof": "all-order physical score separation and complete 160-lift Hamilton census at order 13",
+      "support": [
+        "e7c1201b4e6ed4b79a97f531a800fcb29a51cbec",
+        "42889141a7075bfaf595adf40bfb7e4101c93549",
+        "5687d76c1c1fe69e7ba217917d737937df668203"
       ]
     }
   ],

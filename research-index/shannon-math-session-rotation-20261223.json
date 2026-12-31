@@ -4904,10 +4904,18 @@
       "output": "research/tournaments/shannon-s108e-position-neighborhood-inclusion-exclusion.md",
       "commit": "bbc623dc670455cc15e227055ff6f8969496252c",
       "proof": "Exact conditional forced anti-mark law via closed neighborhood, uniform Poisson approximation, quadratic weighted transfer."
+    },
+    {
+      "index": 305,
+      "raw_index": 306,
+      "id": "kind-pasteur:2026-03-14:S108f",
+      "output": "research/tournaments/shannon-s108f-top-succession-mark-deficit.md",
+      "commit": "ddeb485a10dc1e8b269b0f794c5ab6777e7afe33",
+      "proof": "Exact blank-gap top succession deficit formula, sharp relative loss, 36 permutation checks."
     }
   ],
-  "next_index": 305,
-  "next_id": "kind-pasteur:2026-03-14:S108f",
+  "next_index": 306,
+  "next_id": "kind-pasteur:2026-03-14:S108g",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4936,6 +4944,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 306,
+  "raw_next_index": 307,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

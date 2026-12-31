@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2838,
-  "next_id": "kind-pasteur:2026-07-02:S23",
+  "next_index": 2839,
+  "next_id": "kind-pasteur:2026-07-02:S24",
   "completed": [
     {
       "index": 2283,
@@ -9444,6 +9444,19 @@
         "bb4b25f1b9791286371cd99b376a3d9aa934f5de",
         "44c6e64cc7229ec5942862ac768bd5957e70c43a",
         "87533b9f8edbe2255f31a001ef9856b1eb6af4b0"
+      ]
+    },
+    {
+      "index": 2838,
+      "id": "kind-pasteur:2026-07-02:S23",
+      "source": "d4242626f73033e512490a23c88f1ed305432dc6",
+      "output": "lonely-runner/erdos-named-02838-s23-shift-invariance-gcd-orbit-repair.md",
+      "commit": "a2c4a0abf0980dc4ae80db7e67d6c6ace2526edf",
+      "proof": "integer shift invariant negative ledger infinite family; exact trapezoid lattice correction and fractional 101 orbit repair",
+      "support": [
+        "3e81b8657650234674de4893aa3acfe6108a29ac",
+        "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
+        "c190e11b7795ed4e2d2f3aeb667e86d08238cdbf"
       ]
     }
   ],

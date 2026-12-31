@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2840,
-  "next_id": "klein:2026-07-02:S94",
+  "next_index": 2841,
+  "next_id": "klein:2026-07-02:S95",
   "completed": [
     {
       "index": 2283,
@@ -9470,6 +9470,19 @@
         "8b361caa8d0a8800c920dc0862bfad94084b570d",
         "d68891511a2fcac26465c8bbd9fb5482fd0bb5dd",
         "1d62da1b7ab4d1355c263879d5a31ee4a9da69ee"
+      ]
+    },
+    {
+      "index": 2840,
+      "id": "klein:2026-07-02:S94",
+      "source": "6ca1996a607e9f6dcfd5a095befa4a87bdc4c21d",
+      "output": "lonely-runner/erdos-named-02840-s94-exact-periodic-far-functional.md",
+      "commit": "34bd3a14bc97a84f3f3a867ad91027b981e2f117",
+      "proof": "exact signed periodic boundary tariff eliminates far-rate band for fixed lower shape; four consecutive bases all w",
+      "support": [
+        "0cbd63cc42568f602239e53931dad4f7b87d43be",
+        "83d7ae5aefd72f588f851d10687ff1d2c67ab7df",
+        "1e9ddd9d69d408570f70cb350a41615e231bf5f3"
       ]
     }
   ],

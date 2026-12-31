@@ -69,6 +69,6 @@ assert F(6,7)*min(Ms)-F(72,49000)>res[0]
 print("minimum",min(Ms)/2,"at d=2, r=63 or 69")
 ```
 
-Connection: the literal phase register is the same type of mark kept in the recent [Farey high-peak/outlier discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798746009380009), but here it is the *integrated measure*, not peak clearance or first denominator. The d=2 equality is a whole-cylindrical support constraint, not a weak average. The 13 core deletions make the old end-drop reduction exact in this wider family without claiming that every speed set has a small core.
+Connection: the literal phase register is the same type of mark kept in the recent [all-denominator marked Farey-side compiler](https://github.com/eliottcassidy2000/each-problem/commit/2ce28cfded716a52275bb9a0830d9db438182456), but here it is the *integrated measure*, not peak clearance or first denominator. The d=2 equality is a whole-cylindrical support constraint, not a weak average. The 13 core deletions make the old end-drop reduction exact in this wider family without claiming that every speed set has a small core.
 
 Independent audit: a separate exact integer interval-event computation reproduced all 13 core masses, the 923-entry d=1 bank and both d=2 equality cases; it also checked the analytic cutoff and gcd conditions.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2862,
-  "next_id": "klein:2026-07-02:S113",
+  "next_index": 2863,
+  "next_id": "klein:2026-07-02:S114",
   "completed": [
     {
       "index": 2283,
@@ -9756,6 +9756,19 @@
         "621f2286dd7053217685c27fa1bce9820189fa11",
         "bec961117ba7b472033834ef45ceb3e05a50de9b",
         "490b7fe1523a7856145cade31ed56052ee273e88"
+      ]
+    },
+    {
+      "index": 2862,
+      "id": "klein:2026-07-02:S113",
+      "source": "dd9c3d38255acdd8d5680c8b7415576e8608caab",
+      "output": "lonely-runner/erdos-named-02862-s113-exact-optimal-bank-counts-and-128-term-census.md",
+      "commit": "20d502933d571f92918e2fe62ebbba0d88f69f42",
+      "proof": "128-term coverage count and exact denominator-optimal full-bank counts W20..24, 288 at W24 D27",
+      "support": [
+        "d17701a70bcf15680905039d90b287ce3d2a846c",
+        "04c6e12f6af8bbc6bcad57122157b43f09981f93",
+        "32770910b132026d50a8862422681da1e62552a3"
       ]
     }
   ],

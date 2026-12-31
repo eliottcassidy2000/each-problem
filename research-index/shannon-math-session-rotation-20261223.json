@@ -4920,10 +4920,18 @@
       "output": "research/tournaments/shannon-s108g-maximal-run-partition-mobius.md",
       "commit": "7c367ae11c6c8c513ba877cbdd04d241811247f9",
       "proof": "Exact maximal value composition, singleton run factorization, all-weight formal OGF, 45 checks."
+    },
+    {
+      "index": 307,
+      "raw_index": 308,
+      "id": "kind-pasteur:2026-03-14:S108i",
+      "output": "research/tournaments/shannon-s108i-bivariate-egf-fixed-width-recurrence.md",
+      "commit": "13039307bdd51d180017270f42b1dc04a30822f5",
+      "proof": "Exact fixed-width polynomial ODE and Borel EGF, corrected derivative formula at u=1."
     }
   ],
-  "next_index": 307,
-  "next_id": "kind-pasteur:2026-03-14:S108i",
+  "next_index": 308,
+  "next_id": "kind-pasteur:2026-03-14:S109",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4952,6 +4960,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 308,
+  "raw_next_index": 309,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

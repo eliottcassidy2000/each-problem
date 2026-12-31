@@ -1,0 +1,11 @@
+# S183: blue incidence under the self-converse measure
+
+[Actual source script/output](https://github.com/eliottcassidy2000/math/commit/6b4e23170f7a6de6fe439a9da410205e91b7aeaf) read. S183 correctly notices the distinction between all-nonspine-flip and single-arc reversal, but divides a pair count by the class count rather than twice that pair count, and confuses distinct edges with weighted incidences. The GS fraction is 2^{-floor((n-2)^2/4)} (the archived printed quadratic expression is incorrect).
+
+Let n=2m or 2m+1. A fixed anti-involution s with m transpositions and at most one fixed point has m fixed unordered edge pairs; each can be oriented arbitrarily, and every remaining two-edge orbit has one free bit. Thus exactly 2^{m^2} boards at even n and 2^{m(m+1)} at odd n admit s. Number of distinct such s is n!/(2^m m!). Every self-converse class contributes n!/|C_Aut(T)(s)| pairs (board,s), as all anti-involutions are conjugate and there are n!/|Aut| labelings. Hence
+sum_SC 1/|C_Aut(T)(s)| = 2^{m^2}/(2^m m!) for even n, or 2^{m(m+1)}/(2^m m!) for odd n.
+This is the exact weighted self-converse mass, not the unweighted class count.
+
+The total GS tiling count is 2^{m(m-1)} at even n, 2^{m^2} at odd n. Dividing this by the weighted SC mass yields exactly m!/2^{0}=m! at even n and m! at odd n, since the factors 2^m cancel the exponent difference. Equivalently in the uniform ensemble of boards admitting a fixed s, the expected number of symmetric directed Hamilton paths is m!. Proof directly: there are 2^m m! candidate ordered half paths through the pairs, and all m required half-path/middle edge bits lie in distinct reflection orbits and are fair, hence each has probability 2^{-m}. The same holds in both parities. By the S181 centralizer formula the mass-normalized blue incidence is factorial, not the raw class-uniform mean claimed in the source.
+
+Without any asymptotic rigidity assumption, unweighted average weighted blue degree <=m!, since each centralizer has order >=1. Distinct-neighbor average can be smaller due to parallel flip pairs and loops. At n=7 there are 512 GS tilings and 256 blue pairs, so the raw mean weighted incidence over 88 (if using the archived count) would be 512/88, not 256/88. The exact formula for the mass requires no such census and does not transfer to the single-arc graph.

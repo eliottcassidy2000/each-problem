@@ -1967,3 +1967,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1522 | 1119 | opus:2026-03-24:S330 | [Actual adaptive predictor collision and causal repair](../tournament-compression/nemenyi-s330-adaptive-predictor-actual-collision-causal-repair.md) — c27a3ff00f9388512edebd2e46d91fef3484c05d |
 
 | 1523 | 1120 | opus:2026-03-24:S331 | [Exact straight-edge residual and general causal graph-shell boundary](../tournament-compression/nemenyi-s331-ring-code-shell-edge-exact-boundary-law.md) — 72d4fedcc72663645bb0df4a4ddc608979aee4ca |
+
+| 1524 | 1121 | opus:2026-03-24:S332 | [Gray Pascal ramp variation and exact score-wire boundary](../tournament-compression/nemenyi-s332-gray-pascal-ramp-variation-wire-boundary.md) — f382e2e2e991419c0f81156b1b804b3d43da81a5 |

@@ -266,10 +266,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/InsideInstance.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/MatchingTwoColoring.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/Padding.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/PromiseTests.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/PromiseTests.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/SortedPairing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/StageConditions.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 146,
+  "lexicographic_cursor": 148,
   "passes": [
     {
       "full_files": [
@@ -1097,8 +1099,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/797c484d3304e0cd65a0569dca027950d5ba708b",
       "finding": "Exact third matching parity extension, quotient cut-code obstruction and random extension second moment; semantic only."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/SortedPairing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/StageConditions.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/12533cd3f672d1fcaea294df95d41bf58384dfb5",
+      "finding": "Sharp mixed pair inversion tariff in each doubled key fiber, parity and exact count; actual mate tags still separate."
     }
   ],
-  "scope": "239/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 239
+  "scope": "241/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 241
 }

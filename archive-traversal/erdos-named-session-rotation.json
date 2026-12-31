@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2830,
-  "next_id": "kind-pasteur:2026-07-02:S15",
+  "next_index": 2831,
+  "next_id": "kind-pasteur:2026-07-02:S16",
   "completed": [
     {
       "index": 2283,
@@ -9340,6 +9340,19 @@
       "support": [
         "7aa86d85a019c1b5744e217af7c38e608234b470",
         "6f45613c38976837b0177edb457e7579e2e0d583"
+      ]
+    },
+    {
+      "index": 2830,
+      "id": "kind-pasteur:2026-07-02:S15",
+      "source": "f29852a4ce22789dac230aafa13887749acdb89e",
+      "output": "lonely-runner/erdos-named-02830-s15-optimal-fourteen-clock-window.md",
+      "commit": "0dc9dfa613c31c66b45e5c424b7ffa8a67fb6f39",
+      "proof": "exact universal fourteen-clock window through 24, first impossible W=25 by cardinality 26, seven optimal covering clocks through 20; repeat-free padding and exact replay",
+      "support": [
+        "2da3b3e4d195076ba14e6335ccc9c3b5ec5e9622",
+        "16f44f7a8105bae15ecd1733988075a3006ffb59",
+        "89649e8a4c749e392b072ff1d9973393e0fc4c2b"
       ]
     }
   ],

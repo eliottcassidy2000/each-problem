@@ -4695,9 +4695,17 @@
     {
       "session": "kind-pasteur:2026-03-22:S20cf",
       "path": "tournaments/converse-near-anti-automorphism-rare-collapsed-edges.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20cg",
+      "path": "tournaments/converse-order-seven-exact-burnside-split.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ch",
+      "path": "tournaments/hamilton-band-assortativity-metric-correction.md"
     }
   ],
-  "next": "10bb302f7fc328d8e115b2448900668942e16b6b",
+  "next": "e895e97296c2ec0b3a348ae66c09b3423f83197a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4718,7 +4726,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20cg",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ci",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

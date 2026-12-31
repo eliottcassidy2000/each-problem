@@ -4555,9 +4555,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20az-final",
       "path": "probability/march22-s20az-final-involution-versus-return-law.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20b",
+      "path": "recurrences/march22-s20b-knacci-exact-gap-series.md"
     }
   ],
-  "next": "ba208291aa21d04d9cf490d9ea4d5354b9b63506",
+  "next": "41b8068f0680795be7771abd37aeed6de16f6ca5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4578,7 +4582,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20b",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ba",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

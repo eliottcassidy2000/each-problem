@@ -1,0 +1,6 @@
+# Weil chronological continuation — transfer 803
+Frozen math chronology: snapshot 7aa86d85a019c1b5744e217af7c38e608234b470, 5415 named sessions, manifest [pin](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv). Original random anchor index4646. Historical offset 2 recorded at transfer767. Prior [802 ledger](https://github.com/eliottcassidy2000/each-problem/blob/d159d5db5454299c860b28556c96e6560ad2c947/routes/weil-chronological-continuation-802-20261231.md).
+
+- 803: index35, kind-pasteur:2026-03-06:S17, actual commit e56216e83001e34a02461adf54a165acbd7be917 (complete relevant mathematical diff, unique named commit verified).
+- Result: sharp marked deletion interlacing failure order7, both triangle/full; strong simple-root example, exact quadratic criterion, 235520 named chart-card tests for each convention, aggregate deletion identity. Research ad061a242b4048b282f0e0ca814e19ee965068c0 and proven-conjectures cd93d593f9c9153b8c7dd92d9802e20d3dc62528, exact readbacks.
+- Next: index36, kind-pasteur:2026-03-06:S18, 677da901c0992b411a6eae539499d8bb24a485d1, transfer804. Continue on Slack-triggered wakes; no claim of uninterrupted wall-clock uptime.

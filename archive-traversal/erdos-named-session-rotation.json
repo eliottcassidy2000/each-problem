@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2856,
-  "next_id": "klein:2026-07-02:S108",
+  "next_index": 2857,
+  "next_id": "klein:2026-07-02:S108b",
   "completed": [
     {
       "index": 2283,
@@ -9678,6 +9678,19 @@
         "1fa00a9bc6e283f17f25a840a62bbda9925ae37e",
         "0928a45e8f71dd74c3a287f0f14338075fa97e7f",
         "30a2803cbc6b27f62822dcadde335c62e61aa4d9"
+      ]
+    },
+    {
+      "index": 2856,
+      "id": "klein:2026-07-02:S108",
+      "source": "98b851faba943a4fde3970986c7a14fa4ceaf3d2",
+      "output": "lonely-runner/erdos-named-02856-s108-optimal-seven-time-window-bank.md",
+      "commit": "8ab837b117123252f46728ad8ee73554b11aaa16",
+      "proof": "exact optimal seven-time bounded witness cover, all-real pigeonhole packing dual, sharp denominator 25",
+      "support": [
+        "f97ad5adc01c656267625307bb65e1a3c95cec81",
+        "05853e7162f858fb58fa7fcb3733305891de1987",
+        "da04fb3b9bf153e69b5b5a43533ea3dc82ba1753"
       ]
     }
   ],

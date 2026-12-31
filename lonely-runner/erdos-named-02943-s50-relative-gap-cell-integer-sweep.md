@@ -67,3 +67,10 @@ let ex=relative(100000000,Array.from({length:12},(_,i)=>13*i),new F(14,183).sub(
 console.log({checks,yes,no,example:ex.t.str(),cells:ex.cells});
 
 ```
+
+Exact one-cell example replay using the code above:
+```js
+let N1=100000004,D1=Array.from({length:12},(_,i)=>13*i),A1=new F(14,183).sub(new F(4,1000000000)),B1=new F(14,183).add(new F(4,1000000000));
+let w1=D1.map(d=>N1+d),ex1=relative(N1,D1,A1,B1);
+if(safe(w1,A1)||safe(w1,B1)||ex1.cells!==1||ex1.t.str()!=="107103977/1400002058"||!safe([1,...w1],ex1.t))throw Error("one-cell example");
+```

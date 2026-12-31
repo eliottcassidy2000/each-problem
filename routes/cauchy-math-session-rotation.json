@@ -8238,11 +8238,15 @@
     {
       "id": "codex:2026-06-05:S668",
       "commit": "61a36b2f139de65ba86ca65e0a9417164b9598fd"
+    },
+    {
+      "id": "codex:2026-06-05:S669",
+      "commit": "94a5356940a84c13f9d5b37969c6b0f96bad42db"
     }
   ],
-  "next_id": "codex:2026-06-05:S669",
-  "next_index": 1816,
-  "coverage_note": "2051/5410 unique sessions verified; S668 all-size minimal colored path state and branching compiler; S163 retained.",
+  "next_id": "codex:2026-06-05:S670",
+  "next_index": 1817,
+  "coverage_note": "2052/5410 unique sessions verified; S669 exact Cartesian box reconstruction and corner-prefix obstruction; S163 retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8268,5 +8272,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "a718474ab828989abfd45665661f144bd5c2cbd7"
+  "next_source": "eda11cca2f79a6cc710a9c7cd07813b6fcae973e"
 }

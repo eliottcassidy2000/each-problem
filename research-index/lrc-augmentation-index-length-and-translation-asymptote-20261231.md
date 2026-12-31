@@ -26,3 +26,10 @@ for sufficiently large a, with exact explicit cutoff above. All maximizing times
 - [S580 exact consecutive Farey tent](https://github.com/eliottcassidy2000/each-problem/commit/f502c7c78b607d3b56abdbe8259e02e6d1dbc185) supplies an entire fixed-index varying family.
 - [S579 divisibility layer holes](https://github.com/eliottcassidy2000/each-problem/commit/5cb80a869a7a29e3e40d7da85fdb7b6b3d670b0d) illustrates why keeping a phase label is insufficient without its physical gap.
 - The [Collatz marked debt tree](https://github.com/eliottcassidy2000/each-problem/commit/1e7b67e9d8bd43a4115799e66e2c78ed0e2ca22e) likewise has a quotient clock and an unwrapped size tariff. Here the tariff is a shortest signed relation and can be proved directly. No general LRC claim.
+
+## Sharp-order, Bezout-free cutoff (independent strengthening)
+In fact the balancing candidate at the nearest L-grid point always gives ε<=D/[2L(a+b)] for L odd, with no size condition, because its endpoint phases are symmetric and intermediate offsets interpolate. Put k_i=d_i/g. For actual maximizing phases y_i in [.5−ε,.5+ε], each k_i(y_j−y0)−k_j(y_i−y0) is integral. For k_i<=k_j, its absolute value is <=2ε k_j (the positive coefficients total k_j and negative total −k_j). Thus if
+    a+b > D²/(gL),
+all those integers vanish. Consequently y_i−y0=d_iτ with τ=(y_D−y0)/D, and gcd gives g(t−τ)∈Z. The balancing argument in the main proof now applies. For even L the result remains unconditional. This cutoff requires no Bezout norm. For a two-site pattern the cross relations are trivial and the conclusion holds without a cutoff.
+
+The leading quadratic cutoff scale really can be necessary. For odd D>=3 use pattern {0,1,D}, g=L=1 and a=(D²−2D−1)/2; here a+b=D²−D−1. At t=1/D the phases a,a+D are .5−1/(2D), and a+1 is .5+1/(2D), so actual M>=.5−1/(2D) > .5−D/[2(a+b)], the aligned value. Thus no universal cutoff asymptotically smaller than D²/g works already in the primitive three-site family. Independent audit arithmetic_bridges supplied the integral-phase and sharpness arguments; the L improvement uses the sharper initial candidate.

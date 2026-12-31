@@ -4771,9 +4771,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20n",
       "path": "tournaments/almost-source-sink-score-class-exact-six-census.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20o",
+      "path": "tournaments/odd-almost-source-sink-regularity-port-criterion.md"
     }
   ],
-  "next": "36a1380f24d814c5069d73bce306ec51483f7c32",
+  "next": "d7ee095875dc7a316e9c82be19e0a99e9a1dd1fb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4794,7 +4798,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20o",
+  "next_session_id": "kind-pasteur:2026-03-22:S20p",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

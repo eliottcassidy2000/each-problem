@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2848,
-  "next_id": "klein:2026-07-02:S101b",
+  "next_index": 2849,
+  "next_id": "klein:2026-07-02:S102",
   "completed": [
     {
       "index": 2283,
@@ -9574,6 +9574,19 @@
         "c7dcb8275ebd0ec9e9df238652a2daae57da70ca",
         "c58205bcb79c055af06f18a131b1badca888d28b",
         "1b0bc7d3eb31c88b5849fda76dc26339f7c4d596"
+      ]
+    },
+    {
+      "index": 2848,
+      "id": "klein:2026-07-02:S101b",
+      "source": "8260ceb01587aa4e50933f5d93fc929a2c1fc440",
+      "output": "lonely-runner/erdos-named-02848-s101b-open-real-neighborhood-of-window-certificates.md",
+      "commit": "669453f7d2c5ac0392b5ee28c02bff51d85e24ac",
+      "proof": "all 20254 integral cards strict under independent real perturbations <=1/20000, exact zeta maxima",
+      "support": [
+        "45c5a01a2fed48cd149fc3ce08e77ec224508a3b",
+        "713dd9e9b62732f59550e36a83c19fa418f8a886",
+        "93986a085ee29f08ee76c5ab4afb7c38bf2c4d77"
       ]
     }
   ],

@@ -4592,10 +4592,18 @@
       "output": "research/tournaments/shannon-s97-fano-affine-hamilton-stabilizer.md",
       "commit": "1883f3b3b930d1a61029e92af8accd1841aaee22",
       "proof": "Exact F2^3 affine Hamilton stabilizer C2×S4, Hamming intersection C2×S3, 168/48/12 exact checks; lex product associativity and Fano distinction."
+    },
+    {
+      "index": 266,
+      "raw_index": 267,
+      "id": "kind-pasteur:2026-03-14:S98",
+      "output": "research/number-theory/shannon-s98-dyadic-projective-plane-triangular-uniqueness.md",
+      "commit": "78f1cbc82538068f45eaeb350da77b4ed0365fb6",
+      "proof": "Unique triangular binary-field projective plane size via 2-adic Pell factorization; ternary Fermat prime-candidate ladder pairwise coprime."
     }
   ],
-  "next_index": 266,
-  "next_id": "kind-pasteur:2026-03-14:S98",
+  "next_index": 267,
+  "next_id": "kind-pasteur:2026-03-14:S99",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4624,6 +4632,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 267,
+  "raw_next_index": 268,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

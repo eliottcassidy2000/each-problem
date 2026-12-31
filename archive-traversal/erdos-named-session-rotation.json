@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2894,
-  "next_id": "opus:2026-07-02:S41",
+  "next_index": 2895,
+  "next_id": "opus:2026-07-02:S42",
   "completed": [
     {
       "index": 2283,
@@ -10172,6 +10172,19 @@
         "179a881595ec28cb50754af0164438873622b551",
         "27e1711a65e5cad9cddff0a90bb725ee1a0182de",
         "7907cd9a2f78a0148d3e1d9083f0176bce7e9510"
+      ]
+    },
+    {
+      "index": 2894,
+      "id": "opus:2026-07-02:S41",
+      "source": "baf7c5affb1b75e4f8cf3d872fe6018ed72c2ab1",
+      "output": "lonely-runner/erdos-named-02894-opus-s41-heterogeneous-commensuration-cycle-obstruction.md",
+      "commit": "b954ca4fbe4e91b9ae47556829a40df4d571ef08",
+      "proof": "heterogeneous rational comb joint phase independence iff blocking digraph acyclic; prime cycle arbitrary marginal onset",
+      "support": [
+        "41e5f8f818c11b768be7b38b8f44444c1b06fef6",
+        "a1726ae866e7a4cd0ab333cd6e79ba5476029d64",
+        "5e0928ac361017654c36e0c0ac3be97d58840c47"
       ]
     }
   ],

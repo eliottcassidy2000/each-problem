@@ -186,10 +186,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationExpansion.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/ProductOverPairsKey.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/BlockWords.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/Basic.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 51,
+  "lexicographic_cursor": 56,
   "passes": [
     {
       "full_files": [
@@ -783,8 +788,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/cc1b554c99302e9dc72f6e11b95f9830f7a9ebb1",
       "finding": "Shared greedy dependency cone improves arity to 2*3^D+D+3, and linear for repeated permutation. Source premises retained."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationExpansion.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/ProductOverPairsKey.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/BlockWords.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/Basic.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/ed6f321c669a408884ace8eb98351cf9c451b5e9",
+      "finding": "Exact failure-aware signed BlockWords coefficient window and sharp error-box maximum; source Tri hypotheses retained, no Lean replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 159
+  "completed_full_count": 164
 }

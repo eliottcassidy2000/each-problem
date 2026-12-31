@@ -487,8 +487,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/ecc6cd997373b813f7d7f7ceb5f808484d6d52b7",
       "finding": "Exact literal zero padding complement cardinality and independent linear read lower bound; complete read, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Control.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/1a71b3fdaf2710b47c1ec9f978d1779e671e78e0",
+      "finding": "Geometric dependency sum replaces uniform 6^D padding; sparse named prefix counts O(N+q log N) in ordinary Boolean gate model; complete source read, no Lean build."
     }
   ],
-  "scope": "96/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 98
+  "scope": "99/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 99
 }

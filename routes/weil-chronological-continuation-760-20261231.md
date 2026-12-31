@@ -1,0 +1,4 @@
+# Weil chronological continuation 760 (2026-12-31)
+After [759](https://github.com/eliottcassidy2000/each-problem/blob/e66821300cf2f60e8ffb7e7838b29273f4ee04a5/routes/weil-chronological-continuation-759-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 760/5415 contiguous transfers.
+- 760 index5407 dated-2026-12-22_F6_base16_256_coset_degree_witness [second entrance](https://github.com/eliottcassidy2000/each-problem/commit/c4fb3ac4016cb659f65591317bba3da4887a7227): complete anchored zero relations length≤511 over 23 normalized types; lengths 256 and 257 only, 32 physical majority values each, occurrence counts 64 and 512; exact count formula at all subgroup indices below 512. Doesn't improve global degree bound or decide unknown Fermat primes.
+- Next manifest line764: 5408	dated-2026-12-22_F6_base16_320_coset_two_moment	2026-12-22	sessions/2026-12-22_F6_base16_320_coset_two_moment.

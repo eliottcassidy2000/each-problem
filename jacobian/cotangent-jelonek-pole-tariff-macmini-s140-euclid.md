@@ -34,3 +34,18 @@ The conclusion is local to the generic discriminant component with a!=0; no clai
 For an independent exact check take t nonzero rational, a rational, D nonzero rational, y=(1-D)/t, x=t/D, u=1/D and z=D(aD^2-y^2D-3y^2); evaluate the formulas and check the parameter c, determinant -2, and residue coefficients with Laurent arithmetic. The symbolic calculation above itself works in the residue field C(a,t) and proves the pole orders.
 
 Related historical mechanisms: [same-frame height](https://github.com/eliottcassidy2000/math/commit/c32339b42f1c827212b5e5b6be84154a300d83fd), [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f), and [coherent local torsion](https://github.com/eliottcassidy2000/math/commit/69b59fd79492397816ac46e29046aedca139dc8c). Their common lesson is that the actual local frame retains a multiplicity absent from the unmarked support.
+
+## Addendum: the entire exceptional pole flag is one scalar order
+
+No further eliminant is required on the local D-chart. Write P=(P1,P2,P3), L=P1+3tP2-t^3P3. The following identities are exact, with u=D^-1 and w=ty=1-D:
+
+    p_z = u^3 L,
+    p_y = 3y(u^2+u)L + (3at+2y)P1
+          + (1+6at^2+6ty)P2 - 3t^2 P3,
+    p_x = -3y^3 u L + (3ayD-2y^3)P1
+          + (3aD+6atyD-6ty^3)P2
+          + (2-3at^2D+3w^2-3w(1+D))P3.
+
+The earlier differentiated formulas yield these by substituting uD=1 and ty=1-D. In particular every remainder is regular in D. For any covector section regular on an arc at generic D=0 (including a section constrained by leading-residue cancellation), put j=ord_D L in the DVR, or +infinity if identically zero. Regardless of how P varies along the arc, the joint physical source pole is exactly max(1,3-j): p_z gives the larger pole if j<2; x gives one otherwise. Thus the full flag for the *joint maximum* is 3,2,1 according to j=0,1,>=2; the hyperplane alone is the first step, and its first-order contact is the second. If an arc uses a ramified parameter of order e in D, replace 1,3 by e,3e and j by its actual parameter order. This is an exact pole formula for bounded covectors and a generic point of the marked D chart, not a global specialized eliminant multiplicity formula.
+
+The 26 exact Laurent-matrix specializations t=±1, a=-6,...,6 independently verified the preceding residue matrix and determinant -2; the addendum uses the same symbolic differentiation, now retaining the regular remainder.

@@ -8270,11 +8270,15 @@
     {
       "id": "codex:2026-06-05:S674b",
       "commit": "38f08a020f6aeb77840f3ce7865792460a8f7e95"
+    },
+    {
+      "id": "codex:2026-06-05:S675",
+      "commit": "9ccd78b005d34ffbdc228d1a9beea98029f4f8dd"
     }
   ],
-  "next_id": "codex:2026-06-05:S675",
-  "next_index": 1824,
-  "coverage_note": "2059/5410 unique sessions verified; S674b exact threshold Hamilton gauge count; S163 retained.",
+  "next_id": "codex:2026-06-05:S675b",
+  "next_index": 1825,
+  "coverage_note": "2060/5410 unique sessions verified; S675 all-order weighted blue-black parity; S163 retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

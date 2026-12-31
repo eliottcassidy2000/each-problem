@@ -130,7 +130,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/WeightAlgebraDigits.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/WeightAlgebraDigits.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Indicators.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -527,8 +528,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/b62d105f358506a80e0385e09b2e5d4708abd648",
       "finding": "Sharp weighted integer tail and l1 crosspolytope digit support with coefficient-budget lengths; full source read, no Lean kernel replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Indicators.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/ddb4369428ac56d1068f49184daf99cfd5377bc8",
+      "finding": "Sharp d(q−1) polynomial degree tariff for mass-preserving nonunique fiber selection, complete source read, no Lean kernel replay."
     }
   ],
-  "scope": "103/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 103
+  "scope": "104/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 104
 }

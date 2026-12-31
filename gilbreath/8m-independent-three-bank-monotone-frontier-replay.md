@@ -49,7 +49,7 @@ assert set(Z)=={(17,29,53,107,199),(17,29,31,199,337),(17,29,337,383)}
 print([sorted(isolated+list(S)) for S in Z])
 ```
 
-Sorted-list domination injects each cheaper prime into a distinct prime at least as large in the competing bank. Thus the three actual full-scan feasible prototypes suffice for every nonnegative increasing additive prime price. A and B are exactly the two nondominated count/sum points (19,17281), (20,16920); D has (20,17287), so is not a count/sum improvement. Minimum maximum prime 7757; the disjoint pair {7757,15749} requires it. This independently verifies the lower-bound optimization on the full explicit witness family and all three upper scans, not only local cones.
+Sorted-list domination injects each cheaper prime into a distinct prime at least as large in the competing bank. Thus the three actual full-scan feasible prototypes suffice for every nonnegative increasing additive prime price. A and B are exactly the two nondominated count/sum points (19,17281), (20,16920); D has (20,17128), so is not a count/sum improvement. Minimum maximum prime 7757; the disjoint pair {7757,15749} requires it. This independently verifies the lower-bound optimization on the full explicit witness family and all three upper scans, not only local cones.
 
 ## Literal scanner stdout in A, B, D order
 ```

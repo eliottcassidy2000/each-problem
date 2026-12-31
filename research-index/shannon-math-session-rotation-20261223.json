@@ -5120,10 +5120,18 @@
       "output": "research-index/math-transfer-0638-weighted-pascal-rare-run-crossover.md",
       "commit": "41a4daf8d1e1f535f42053d6df5f4838597f65ae",
       "proof": "Exact weighted composition rare-run Poisson crossover and Perron expansion; Hadamard volume correction"
+    },
+    {
+      "index": 332,
+      "raw_index": 333,
+      "id": "opus:2026-03-14:S71k",
+      "output": "research-index/math-transfer-0639-baer-disjointness-field-partitions.md",
+      "commit": "68eae982afddd00893ebd89f02e5e8bbc66ce47b",
+      "proof": "All-q pair-marked Baer field partition uniqueness, disjointness degree and exact Fano count; source algebra/Hamilton claims scoped"
     }
   ],
-  "next_index": 332,
-  "next_id": "opus:2026-03-14:S71k",
+  "next_index": 333,
+  "next_id": "opus:2026-03-14:S71l",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5152,6 +5160,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 333,
+  "raw_next_index": 334,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

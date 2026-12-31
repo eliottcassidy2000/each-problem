@@ -1,0 +1,34 @@
+# S105j: integral partition-marked deletion tomography and the first shape-separating operator
+
+The actual [S105j archived master table](https://github.com/eliottcassidy2000/math/commit/9169dd44d11a36b3f855f13d0488cd2a28d1f0e0) gets the inherited/new n=6 energy split correct and the n=5 degree-three support hypothesis wrong (a Hamilton order cannot contain a degree-three tree). The [signed symmetric-deck tomography](https://github.com/eliottcassidy2000/each-problem/commit/82047ba66e83546e54acce7712cb1c03a37f61bd) recovers component count over Q. We give a minimal *integral* inverse that retains an arbitrary partition of named vertices, and isolate the exact limitation of every vertex-deletion read. The latter answers the [fourth-shell regression](https://github.com/eliottcassidy2000/each-problem/commit/ec87411eab432bda1e60506730485186cf50ed65) path/fork question.
+
+## General marked tomography
+Fix n vertices, degree d=2k>=2, R=min(k,n−d)>=1. Partition V into disjoint named shores V_i of sizes n_i, i=1,...,m. A degree-d nonzero Walsh support is a forest of r even paths, 1<=r<=R, using d+r vertices. Its unused-count vector u=(u_1,...,u_m) lies in
+    U={u integers: 0<=u_i<=n_i, n−d−R<=sum u_i<=n−d−1}.
+Let F_u(T) be the signed normalized degree-d sum of supports using precisely that unused profile. Every u is feasible: choose the occupied vertices in each shore, and put any even-path forest of d edges and the prescribed r on their union (a composition of k into r positive parts exists). The sets of Walsh monomials for distinct u are disjoint, nonempty and therefore linearly independent as functions.
+
+For any deletion profile j, define
+    D_j=((n−sum j)_d/(n)_d) sum_(A subset V: |A cap V_i|=j_i) f_(n−sum j,d)(T−A),
+where f_(M,d) is the mean-normalized d-th Walsh shell on an M-card. A support with profile u is present on exactly product_i binom(u_i,j_i) such cards; the falling-factorial scale restores its parent coefficient. Hence exactly
+    D_j=sum_(u in U) product_i binom(u_i,j_i) F_u.
+
+Choose the bank of deletion profiles j in U itself (highest to lowest coordinate order). Then the matrix is unit triangular over Z; the exact integer inverse is
+    F_u = sum_(j in U, j>=u coordinatewise)
+           (-1)^(sum j−sum u) product_i binom(j_i,u_i) D_j.
+Indeed for each v>=u, every intermediate j between u and v belongs to U (the sum band is order-convex). Substitute the forward formula and use binom(j_i,u_i)binom(v_i,j_i)=binom(v_i,u_i)binom(v_i−u_i,j_i−u_i). The binomial alternating sum vanishes unless v=u. Thus recovery works over every commutative ring for these scaled registers, without divisions in the inversion itself. It uses |U| scalar reads, minimal among universal linear reads because the F_u are linearly independent. It is not a lower bound on nonlinear inference from discrete integer Hamiltonian values.
+
+For one shore this uses the highest R deletion orders from n−d−R to n−d−1, giving the integer triangular inverse. The peer's first R deletion orders are also unimodular: translate the binomial polynomial x by the integer n−d−R, which is an integer unit-triangular change of basis. Singleton shores give a named Boolean inversion of all occupied vertex sets. If each scaled D_j has additive absolute error <=eps, the error of this explicit inverse on F_u is at most eps sum_(j>=u, j in U) product binom(j_i,u_i), bounded by eps product_i binom(n_i+1,u_i+1). This is an adversarial input-error bound, not an assertion of optimal numerical conditioning.
+
+## The shape information that every vertex deck loses
+Each individual vertex-deletion projector acts diagonally on an edge monomial according only to its occupied vertex set. In particular two different graphs on the same five named vertices, e.g. the four-edge path and the fork, have identical eigenvalues under *every* vertex-deletion projector and any linear combination or composition of them. Thus even the singleton-shore version cannot separate these shapes within a general signed motif polynomial that contains both. (The fork is not itself a nonzero support of the Hamilton fourth shell; it appears in the centered-score-square residual.) This is a linear observer obstruction, not a claim that arbitrary nonlinear inference or separately supplied shape statistics cannot distinguish actual tournaments.
+
+There is a minimal extra scalar operator on the two remaining shape sectors. For each edge e, write R_e for conditioning on all other tournament signs, i.e. averaging the two possible orientations of e; then I−R_e selects monomials containing e. Let
+    A_2 = sum_(unordered adjacent edge pairs e,f) (I−R_e)(I−R_f).
+It acts on a support graph S by the exact multiplier sum_v binom(deg_S(v),2), the number of adjacent edge pairs in that support. On the four-edge path, fork, star the multipliers are respectively 3,4,6. Therefore after the star and all other sectors have been removed by their known reads, let K=aP+bF be the remaining signed path/fork combination (with the actual coefficients). Then
+    aP=4K−A_2 K,      bF=A_2 K−3K.
+One extra scalar read A_2K is necessary and sufficient for the universal two-shape linear recovery, because the two disjoint Walsh support banks are independent. This is a physical edge-sign average on the cube, distinct from a vertex-card observation; no cycle or homology count is substituted.
+
+For all three five-site shapes, apply A_2 twice as well and invert the three distinct eigenvalues 3,4,6, if the star read is not otherwise supplied. The exact obstruction and resolution are about named support degree patterns, not a universal assertion that adjacency-pair counts distinguish all even trees.
+
+## Archive bridges
+[THM-2339 prime-owner deletion allocation](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/01-canon/theorems/THM-2339-prime-owner-deletion-and-target-allocation-hypergraph.md) uses Boolean inversion only after retaining block ownership; here the analogous multivariate binomial interval is order-convex. [Scalar deletion character quotient](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/scalar-deletion-face-orders-as-rational-character-quotients.md) shows why repeated prime labels need separate block axes rather than one scalar order; here shore count register is exact, but same-vertex-set shapes remain indistinguishable by that observer. [Deletion-collision hierarchy](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/littlewood_tournament_deletion_rank_gumbel_hierarchy_20261212.md) distinguishes actual constraint rank from raw deletion-event count; here rank gives the exact minimum of linearly independent aggregate observations. Neither this integral inversion nor the extra edge-pair read proves Hamilton extremality or a deterministic high-degree bound.

@@ -1,0 +1,27 @@
+# Archive S389: the bounded danger alphabet can require all thirteen moments
+
+Source read: [Klein S389 / THM-1820](https://github.com/eliottcassidy2000/math/commit/f7cf2cca2c6b6fe1e1f109aa4d40101e8346a0cc) links LRC(14) and Gaussian moment vanishing through bounded versus unbounded detection depth. Its finite-alphabet termination is correct, but one must distinguish continuous live mass, isolated maximizers, general moment-LP certificates, and particular discrete quintic certificates (THM-671). The following actual consecutive-speed witness shows that the continuous first twelve factorial moments do not certify positive live mass by positivity of an arbitrary count law alone.
+
+Let speeds be 1,2,...,13, uniform t on the circle, and X_delta(t)=# {1<=v<=13: ||vt||<delta}. At delta=1/14, the live set consists exactly of the six rational points a/14 with gcd(a,14)=1. Indeed the fourteen points 0,t,...,13t have every pair circular distance >=1/14 iff they are equally spaced: all fourteen gaps are then >=1/14 and sum to one. Thus the exact threshold is feasible but the live mass is zero. A continuous moment measure ignores this finite set. This is not a counterexample to LRC.
+
+For delta=1/14-epsilon, with 0<epsilon sufficiently small, the live mass is exactly
+    P(X=0)=2 epsilon sum_(a unit mod 14) 1/a = (23324/6435) epsilon.
+To verify the neighborhoods, the same gap argument shows each sorted point is within 13 epsilon of its equally spaced coordinate. Thus t is within 13 epsilon of some a/14; a nonunit would give an exact multiple v a/14 with 1<=v<=13, contradicting the feasible margin when 169 epsilon<delta. At a unit rational a/14, write b=a^(-1) mod14. The only two active inequalities are for b and 14-b, so the allowed shift interval is [-epsilon/b,epsilon/(14-b)]. For epsilon<1/(28*169), all other inequalities are slack in the requisite neighborhood (their original distance is >=2/14). Their two active linear branches do not wrap. This proves the slope formula and disjointness.
+
+## A sharp moment-only impossibility
+For delta on this left neighborhood, let p_k=P(X_delta=k). Every p_k for k=1,...,13 is positive and uniformly bounded below as epsilon approaches zero: for k=1,...,12 use t in (delta/(k+1),delta/k), where exactly the first k speeds are dangerous and no wrapped speed is dangerous because t<delta<1/14. For k=13 use (0,delta/13). Reflection doubles these intervals. In particular p_k>=2delta/(13*12) for all k>=1.
+
+Set
+    q_k=p_k-p_0*(-1)^k binom(13,k), 0<=k<=13.
+Then q_0=0, q_k>=0 for all k when p_0 is small enough, and sum q_k=1. For every polynomial f of degree<=12, sum_k (-1)^k binom(13,k)f(k)=0 by the thirteenth finite difference. Therefore p and q have identical first twelve factorial moments, indeed identical integrals of every polynomial of degree at most 12. The actual speed measure p has a positive good interval; the unrestricted count-law relaxation q has no good mass. Hence **no bound from these twelve moments alone, valid for all laws on {0,...,13}, can certify positive live mass for this actual speed instance**. The thirteenth moment suffices exactly by inclusion-exclusion. This does not assert q is realized by integer speeds.
+
+All odd ordinary Bonferroni truncations at depth m<13 are negative sufficiently close to the tight boundary, since for X>=1 the alternating partial sum is (-1)^m binom(X-1,m), and P(X=13)>=2delta/13. Thus B_m<=p_0-binom(12,m)*2delta/13<0 for m=1,3,...,11 near the boundary. B_13=p_0>0. This distinguishes raw continuous factorial moments from a discrete, specially selected modulus or an inequality exploiting geometric constraints beyond the moment register. It does not refute a separately proved discrete B5 theorem with different sampling.
+
+## Exact instance and replay
+Take epsilon=1/100000000. The common endpoint grid denominator is D=504504000000000=14*100000000*lcm(1,...,13), and delta numerator d=(100000000-14)*360360. Split at all boundary points (a*D±d)/v modulo D. There are 184 endpoints including 0,D. The integer interval mass vector p*D is
+    [18286016,267436867247936,173003123435008,25024996496500,17417397561564,3603599495496,7721998918920,1286999819820,1000999859860,800799887888,655199908272,545999923560,461999935320,5543999223840].
+The corresponding q*D is
+    [0,267437104966144,173001697125760,25030226297076,17404323060124,3627133598088,7690620115464,1318378623276,977465757268,813874389328,649970107696,547426232808,461762217112,5544017509856].
+All values are nonnegative, and the first 12 binomial moments (including moment zero) agree exactly. Easiest reproduction: at each adjacent grid endpoints L,R test the midpoint by comparing v*(L+R) modulo 2D against 2d or 2D-2d, count k and add R-L to mass[k]. Then use the displayed finite difference. No floating point decisions.
+
+Archive bridge: the [actual THM-1820 source](https://github.com/eliottcassidy2000/math/commit/f7cf2cca2c6b6fe1e1f109aa4d40101e8346a0cc) supplies the bounded-support question; the [adaptive discrete moment LP](https://github.com/eliottcassidy2000/each-problem/commit/330d08ad522ffffff849f626a203280fab903f36) treats sharper low-order bounds; [Riemann's prime-power Cartier register](https://github.com/eliottcassidy2000/each-problem/commit/07578a077d01a15de54a3eb49e1e9bde020fde76) is a contrasting algebraic coefficient detector. Exact physical endpoint information, not alphabet size alone, determines whether a low-order safe certificate is possible. No unrestricted GMC or LRC result.

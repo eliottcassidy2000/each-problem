@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2859,
-  "next_id": "klein:2026-07-02:S110",
+  "next_index": 2860,
+  "next_id": "klein:2026-07-02:S111",
   "completed": [
     {
       "index": 2283,
@@ -9717,6 +9717,19 @@
         "9034348e276604f90d180f35554136a682e529ec",
         "ce96c2a5a991ffae706679ee2cbd48990c92dd3e",
         "0381de1fd6f8a6a0f7d4e3ee8fa6e61836488317"
+      ]
+    },
+    {
+      "index": 2859,
+      "id": "klein:2026-07-02:S110",
+      "source": "860b3755752169981c35457b41c255ab13ecb1c8",
+      "output": "lonely-runner/erdos-named-02859-s110-all-signed-window-optimal-bank.md",
+      "commit": "56a3853e953da14bbb174cbb320a31ad4103a8ea",
+      "proof": "14 universal rational probes with max denominator26 for all signed repeated bounded tuples through22; both objectives sharp",
+      "support": [
+        "4d22ce18b3ec2628804d0fa02b4af55cded41402",
+        "a559a2dc7c21da646339d25fd5f675b7f49dcabd",
+        "4b14497b230da9eb890eeac580f4b491b91c7e0b"
       ]
     }
   ],

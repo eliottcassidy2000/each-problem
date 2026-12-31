@@ -21,7 +21,7 @@ n    total  all-short formulas checked  smallest safe measure among all-short sa
 12    2500                         231  34505/1193808
 14    2500                         122  156707/4288284
 ```
-All 1841 all-short component bank calculations agreed with a separate full safe-interval sweep, exactly. These minima are measures over the sampled configurations, not universal margins.
+All 1881 all-short component bank calculations agreed with a separate full safe-interval sweep, exactly. These minima are measures over the sampled configurations, not universal margins.
 
 ```python
 from math import gcd,lcm

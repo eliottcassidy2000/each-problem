@@ -1,0 +1,3 @@
+# Weil chronology 817
+
+Frozen math snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; reconciled manifest 5415 sessions, anchor index 4646. Previous 816 ledger f1a768831b74450317034ffda6988c0fd52e58b2. Session index 49 kind-pasteur:2026-03-06:S23b source a3265ed8f3f9011aec42759f64570272570bee28, actual diff reviewed. Proof and replay each-problem 86acde9d0af220f8ec51803e90c55d660282fba8; proven-conjectures a897c7a5388d155eab6c478f944682d115ce46e7; both read back exactly. Squarefree rank-one resolvent and literal insertion, 38,200 integer coefficient checks; full-card scalar uniformity rigidity and four-variable determinant/Pfaffian obstructions. Not a Chan–Pak proof. Next index 50 kind-pasteur:2026-03-06:S24 source 6928755c7af86695f08f476e50063dbba2f12de9.

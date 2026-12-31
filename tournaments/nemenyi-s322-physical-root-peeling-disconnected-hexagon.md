@@ -1,0 +1,32 @@
+# S322 transfer: physical root decompositions and disconnected legal peeling forests
+
+Source [S322](https://github.com/eliottcassidy2000/math/commit/ccec37f10f83a57e664b1c2067b16360631888fa), actual code and output. In a Hamilton-ordered tournament on 0,...,n-1, the nonconsecutive tile set (i,j), j-i>=2, is the set of positive nonsimple roots e_i-e_j in A_(n-1). Its height is j-i, NOT j-i-1. Endpoint deletion removes n-2 tiles, simultaneous endpoint deletion removes 2n-5, leaving binom(n-3,2). The proposed hypotenuse operation on all range-two tiles removes n-2 independent tiles; it is not a single vertex deletion. If base roots are disallowed, BOTH length two and length three roots are indecomposable, while every interval of length>=4 splits into 2 and the remainder. There are 2n-5 such pure-tile atoms for n>=3. These are root labels, not a multiplicative relation on arbitrary tournament signs.
+
+For a precise root-defect register, set x_(i,i+1)=0 and x_ij=0/1 according to whether nonbase arc agrees/disagrees with the order. Choose one arbitrary split k(i,j) in each interval of length>=2 and define d_ij=x_ij+x_ik+x_kj (F2). The map x->d is a unitriangular bijection, by height. Thus choosing a decomposition does not lose any independent bits, nor force longer signs from the shortest root atoms. The new coordinates are the literal triangle discrepancies. Requiring all of them zero forces the transitive chart, regardless of the chosen splits.
+
+## Physical internal deletion
+
+Keep the first and last sites of the marked Hamilton path fixed. Delete internal vertices one at a time, retaining a directed Hamilton path in the inherited order. A deletion v between the currently adjacent sites i,j is legal exactly when i->j. Full deletion to the endpoint pair also requires the apex 0->n-1.
+
+The last deletion k inside [i,j] splits the previous deletions into two interval subtrees. Inductively this gives a binary tree with interval labels: the leaves are unit intervals, every internal interval must be a forward arc, and each parent splits at a named intermediate vertex. Conversely any such all-forward tree gives a physical deletion history: arbitrary interleavings of its left and right histories, then delete its root split. With D_ij the number of trees and N_ij the number of deletion sequences, the exact recurrences for j-i>=2 are
+
+D_ij=1_(i->j) sum_{i<k<j} D_ik D_kj,
+N_ij=1_(i->j) sum_{i<k<j} binom(j-i-2,k-i-1) N_ik N_kj,
+
+unit interval base D=N=1. The binary tree is a rooted interval hierarchy that cannot be chosen from a free numerical model independently of the physical arc signs. The tree corresponds to a triangulation of the convex n-gon: each split contributes a triangle (i,k,j); its added diagonals must all be forward, with apex separately required. Rotation replaces one diagonal by its other quadrilateral diagonal; it is legal iff the new diagonal is forward.
+
+## First disconnected legal-rotation carrier is the hexagon, with exponential isolated trees
+
+On 0,...,5 permit the six nonboundary diagonals
+03,04,13,15,24,25
+and forbid 02,14,35; orient all consecutive arcs and apex 05 forward. Exactly TWO legal full triangulations exist:
+{15,24,25} and {03,04,13}.
+Proof by the interval recurrence: at root 05 only the split k=1 or4 works (02 or35 prevents splits 2,3); for k=1 the interval [1,5] splits only at2, [2,5] only at4; for k=4 the interval [0,4] splits only at3, [0,3] only at1. Unit-length children and resulting length-two intervals are forced. The two triangulations share no diagonals, so are isolated from each other by single rotations. This is a counterexample to assuming all physically admissible root decompositions of a fixed staircase communicate by associative replacement.
+
+It is the first such order: quadrilateral has two adjacent triangulations; pentagon has a 5-cycle of triangulations. Each pentagon diagonal lies in two consecutive triangulations, so forbidding it removes an adjacent pair. A disconnected feasible induced set would consist of nonadjacent surviving triangulations. Their union permits at least one connecting triangulation: for each of the five possible unordered distance-two pairs in the cycle, their union has four diagonals, and the sole forbidden diagonal removes two adjacent vertices, leaving the connected three-vertex path. If two triangulations are feasible in a larger bank, their union is feasible and this path remains. Thus no earlier disconnection with nonempty feasible set.
+
+For EVERY n>=6 one can force at least 2^floor((n-2)/4) isolated legal trees, in fact exactly that many. Divide the polygon by fan diagonals from 0 into k=floor((n-2)/4) hexagons sharing successive separator diagonals and, if needed, one final 3/4/5-gon. The j-th block has vertices 0,4j+1,...,4j+5 for j=0,...,k-1. Inside each hexagon transport the six allowed diagonals above by its local cyclic index; permit all separators and the fixed triangulation of the residual small block. Forbid every other diagonal. No allowed diagonal crosses any separator, so maximality forces every separator into each legal triangulation. The remaining choices factor across blocks exactly, each contributing two isolated triangulations. A legal rotation within a block is impossible since it would need a forbidden diagonal; a rotation of a separator is impossible because its replacement would cross that separator. This proves exponential many disconnected physical decomposition trees without any claim that all tournaments or actual Collatz branches have this structure.
+
+Exact replay: recursively generated 2,5,14 triangulations at n=4,5,6; for each pair test its union admissibility bank, sufficient for a disconnection witness (if any larger bank disconnects them, the union cannot reconnect them). Checked 1,10,24 pairs respectively until first witness, exactly two legal diagrams in that bank.
+
+Three archive lenses: [two-read Vandermonde extraction](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95), [path reversal degree drop](https://github.com/eliottcassidy2000/math/commit/5687d76c1c1fe69e7ba217917d737937df668203), [finite invariant incomparability](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/MSG-2694-from-kind-pasteur-2026-07-21-kps-s128c142-thm-196.md). The shared higher-order mechanism is that a free associative tree can be disconnected by named physical legality even after all recursive shape constraints are satisfied.

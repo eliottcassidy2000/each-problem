@@ -1,0 +1,17 @@
+# S97: the Fano-Hamilton correspondence is an affine stabilizer, not a forbidden-value proof
+
+[Archived S97](https://github.com/eliottcassidy2000/math/commit/2e300257f7ac5e53b4386ed10262550989add45b) linked the eight orientations of K3, seven Fano directions, 168=|GL3(F2)|, and the conjectured missing Hamilton counts 7,21. The exact symmetry structure can be recovered without promoting the numerical echo to proof.
+
+Let the eight labeled 3-tournaments be the affine cube V=F2^3 of orientation bits, with one cyclic orientation chosen as the origin. The other directed cycle is v=(1,1,1). These two have three Hamilton paths each; the remaining six are transitive with one path each. Thus the Hamilton count is H(x)=1+2[ x∈{0,v} ].
+
+**Theorem.** The subgroup of AGL3(F2) preserving H is isomorphic to C2×S4, order 48. Its intersection with Hamming-cube isometries is exactly vertex-relabeling plus converse, isomorphic to C2×S3, order 12.
+
+Indeed an affine map preserving the two-point set {0,v} must have translation t∈{0,v} and linear part L fixing v; these conditions suffice. The translations by v are central. The linear stabilizer has size 168/7=24. In a basis with v as first coordinate it consists of blocks [[1,a],[0,B]], B∈GL2(F2), a∈F2^2, and is the semidirect product F2^2⋊GL2(F2)≅AGL2(F2)≅S4 (standard contragredient reparametrization of the row module). Thus the claimed direct product follows. Every cube isometry has a translation and coordinate permutation; all six coordinate permutations fix v, and exactly the two translations preserve the cyclic pair. Vertex relabeling of a triangle acts faithfully (on all labeled tournaments) and preserves the Hamming metric by signed coordinate permutations; converse commutes, preserves H, and is not the same transformation as any vertex relabeling (it fixes the underlying three edge labels while reversing their signs). The two groups have the same order 12, so are equal.
+
+**Consequences.**
+- The quotient |AGL3|/48=28 counts affine lines in the eight-site geometry (all 2-subsets). Seven counts directions, with four parallel affine lines per direction.
+- The quotient |GL3|/24=7 is the orbit of the special antipodal direction. The quotient 168/8=21 is the number of point-line incidence flags of the Fano plane: each of seven points is in three lines. These are precise group orbit counts but neither is established as a forbidden Hamilton count by this analogy.
+- No choice of labeling by F2^3 makes H invariant under the full linear GL3: the orbit sizes of that action are 1 and 7, incompatible with the 2 and 6 fibers of H. In particular preserving Hamilton count, preserving Hamming metric, and preserving an unmarked Fano incidence structure are different operations.
+- Lexicographic tournament product is associative up to the canonical reassociation of ordered triples: the first differing coordinate decides the arc in either bracketing. Hence the proposed Cayley–Dickson nonassociativity analogy cannot be literal for the lexicographic product.
+
+Exact small check: enumerate all 168 invertible 3×3 binary matrices and all eight translations; the stabilizer of the pair has 48 elements, its linear parts that are coordinate permutations number 6, hence the Hamming intersection has 12. The direction stabilizer of order 24 is a marked finite object. This does not prove Chan–Pak or show that the forbidden-value list is exhaustive.

@@ -1,0 +1,9 @@
+# S20p: staircase interface does not determine Hamilton counts
+
+[Source S20p](https://github.com/eliottcassidy2000/math/commit/d7ee095875dc7a316e9c82be19e0a99e9a1dd1fb), both message files read. A tournament with a named directed Hamilton spine 0→1→...→n−1 has one independent bit for every nonadjacent pair i<j, namely (n−1)(n−2)/2 bits, corresponding to staircase delta_(n−2).
+
+Under reversal of the named spine combined with taking the converse, the bit for (i,j) becomes the bit for (n−1−j,n−1−i). Reflection-symmetric patterns therefore give self-converse tournaments, not necessarily regular ones; the all-forward pattern is transitive and symmetric at every n. Every self-converse tournament need not be regular, and the existence of an anti-isomorphism does not specify this named spine reversal.
+
+Already n=4 disproves an interpretation of the two short-gap interface bits alone as determining H. Fix the named spine and the two length-two bits 0→2 and 1→3. Set both to one. If 0→3 then all arcs are forward and H=1 (mask63 in lexicographic edge order). If 3→0 then H=5 (mask59); same short interface and same spine. A transfer may need extra interior observables; merely counting the possible interface strings does not prove the asserted scalar matrix exists, nor a spectral asymptotic or extremal characterization. Independent enumeration of all eight spine-compliant four-boards gives, for length-two bits 00,01,10,11, the two H values (5,5), (5,3), (5,3), (5,1) respectively when the long bit is 0 or1.
+
+The exact boundary-port identity from [S20o](https://github.com/eliottcassidy2000/each-problem/commit/f0431c70e2291aa77ed83dc1c2085b2a8078f8f7) supplies an actual transfer in a special two-apex branch, with a two-path-cover statistic in addition to H. It does not establish an arbitrary L-border matrix of the size proposed in S20p.

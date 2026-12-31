@@ -1971,3 +1971,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1524 | 1121 | opus:2026-03-24:S332 | [Gray Pascal ramp variation and exact score-wire boundary](../tournament-compression/nemenyi-s332-gray-pascal-ramp-variation-wire-boundary.md) — f382e2e2e991419c0f81156b1b804b3d43da81a5 |
 
 | 1525 | 1122 | opus:2026-03-24:S333 | [Meta-compressor oracle envelope regret and actual source audit](../tournament-compression/nemenyi-s333-meta-compressor-oracle-envelope-regret.md) — b4c315b10d09ceaf27e4136f29a752f814d8a533 |
+
+| 1526 | 1123 | opus:2026-03-24:S334 | [Circular two-stride Smith tariff and TD01 audit](../tournament-compression/nemenyi-s334-circular-two-stride-smith-tariff.md) — 62085ad4b5d6fd5b44cbc383cccbec11707ba856 |

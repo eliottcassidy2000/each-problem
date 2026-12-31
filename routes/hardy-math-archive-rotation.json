@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 509,
+  "next_index": 510,
   "completed": [
     {
       "index": 5227,
@@ -4289,6 +4289,13 @@
       "source_commit": "f32585feedba057dd61c32cd9781074454d72de0",
       "commit": "2102c3a7f2fc2999804cff3a11d92df81fda07bb",
       "path": "research/tournaments/hardy-math-lap-695-s90ak-seven-cycle-free-ocf-monoid.md"
+    },
+    {
+      "index": 509,
+      "id": "opus:2026-03-16:S90al",
+      "source_commit": "e1add4cd7a9fda6f854e340c7e58fb2af3ef357e",
+      "commit": "9acd0aa53d7aed00bdbae4c3e0ef36c91c3c170c",
+      "path": "research/graph-theory/hardy-math-lap-696-s90al-depth-two-bipartite-matching-spectrum.md"
     }
   ],
   "initial_manifest": {

@@ -1900,3 +1900,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1465 | 1062 | opus:2026-03-24:S277 | [Commuting word endpoint operators and support aliases](../a000568/nemenyi-s277-word-endpoint-operators-signed-support-spectrum.md) — 384ab614a5a3587d6c66fcb1d915cd723564dc0c |
 | 1466 | 1063 | opus:2026-03-24:S278 | [Exact tiling count and three even-graph carriers](../a000568/nemenyi-s278-three-even-graphs-spine-switching-fibers.md) — 0e06625b60ff8355dfc5077d3e56d887cbef97c3 |
 | 1467 | 1064 | opus:2026-03-24:S279 | [Strict-chart hidden memory covariance](../a000568/nemenyi-s279-strict-chart-memory-reversibility-obstruction.md) — 506d1673263815efc105307572054b4044cb907d |
+| 1468 | 1065 | opus:2026-03-24:S280 | [Exact base weight gcd binary-popcount law](../a000568/nemenyi-s280-exact-base-weight-gcd-binary-popcount.md) — 71f0f2152f136b8e6a546b024f7012b7d5700815 |

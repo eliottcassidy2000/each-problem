@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2843,
-  "next_id": "klein:2026-07-02:S97",
+  "next_index": 2844,
+  "next_id": "klein:2026-07-02:S98",
   "completed": [
     {
       "index": 2283,
@@ -9509,6 +9509,19 @@
         "28cdf1370da7f0bae639915852f031921e430b15",
         "ff87089c14f360ab9421e21a579c5b0cc5c8a617",
         "dc92e2f68875921f6f6477ba13521c52494e8a45"
+      ]
+    },
+    {
+      "index": 2843,
+      "id": "klein:2026-07-02:S97",
+      "source": "42c54d4e60dd190a82d5a72337b04edc45166bc0",
+      "output": "lonely-runner/erdos-named-02843-s97-linear-critical-mass-floor.md",
+      "commit": "3ea0076f1205ec80c3c5d90b71b87fd588088106",
+      "proof": "linear global critical mass floor >1/15 for seven speeds; local tower inference not implied; S96 covers all binding outlier widths",
+      "support": [
+        "ef15f82a6575f8c2ad51d8022699ca2365f4b06c",
+        "f452e4642c0da4df7a628c20f2aa0d1cea6dbb1b",
+        "0d181b43d51f4d5f9031045961a41beca6bf8151"
       ]
     }
   ],

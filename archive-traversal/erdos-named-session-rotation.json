@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2935,
-  "next_id": "mac-mini:2026-07-03:S31",
+  "next_index": 2936,
+  "next_id": "mac-mini:2026-07-03:S32",
   "completed": [
     {
       "index": 2283,
@@ -10571,6 +10571,14 @@
       "output": "lonely-runner/erdos-named-02934-macmini-s30-homogeneous-grid-rank-six-tightness.md",
       "commit": "40ed1b9a68440aebebbb4d378a5747992d6bffa6",
       "proof": "Sharp homogeneous vanishing degree6 on signed four-letter grid, explicit codim5 small-direction compiler; combine independently reviewed Riemann/Gauss codim6 theorem with exact quadrature to get rank7 bad-prime obstruction; 575778 exact five-mask checks."
+    },
+    {
+      "index": 2935,
+      "id": "mac-mini:2026-07-03:S31",
+      "source": "ec786885d91e991277aad7652e85535ea596825c",
+      "output": "lonely-runner/erdos-named-02935-macmini-s31-critical-saturation-switch-clock.md",
+      "commit": "9c749f578d7ee7c7765c4443df3613af56e2bad6",
+      "proof": "Exact saturated orbit capacity either all noncritical or seven all-critical; critical isolated-switch Jacobsthal bound mW|I|<=178 or334; 40000 exact checks."
     }
   ],
   "broad_additional": {

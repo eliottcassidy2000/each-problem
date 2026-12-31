@@ -1,0 +1,6 @@
+# Weil chronological transfer 781 — 2026-12-31
+
+Frozen 5415 named historical sessions at 7aa86d85a019c1b5744e217af7c38e608234b470; anchor index4646 S124, wrap after5414, retain count offset discussed in transfer767.
+Previous [780](https://github.com/eliottcassidy2000/each-problem/blob/11a28582d59339fd64756922b8b13347143abedb/routes/weil-chronological-continuation-780-20261231.md).
+Index13 [kind-pasteur S14](https://github.com/eliottcassidy2000/math/commit/0654d455472e02108d9a8082a7de8c24867ec264), full commit/THM-020 read. Produced [strong nonreal-root witnesses at EVERY n≥9](https://github.com/eliottcassidy2000/each-problem/commit/5ca1fb7079976989fe8ac4f92a9c8bd4d3f4654c); literal one-return triangle chain gives exact polynomial, violates Newton all m≥1 and ordinary log-concavity over n12,15,...,213. Independent named-cycle counts through n14. Known claw-free theorem ensures sharp n≤8 boundary. No priority claim for first historical witness; no Chan–Pak conclusion.
+Next index14 / transfer782: kind-pasteur S14b group commits [Paley synthesis](https://github.com/eliottcassidy2000/math/commit/db7be28c3dfcbe83a7b0f31021c7e8154bf3c49e), [hierarchy](https://github.com/eliottcassidy2000/math/commit/afaf4b7ddc80ea6c6301d5fedfd4c529f3ee6042), [literature](https://github.com/eliottcassidy2000/math/commit/013ae53ffe2d9db518b2737aaffaa372c2ec53b1).

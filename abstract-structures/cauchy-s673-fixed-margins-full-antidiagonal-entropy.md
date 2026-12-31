@@ -1,0 +1,18 @@
+# Fixed sparse margins can hide EVERY possible antidiagonal
+
+Source [S673 constructive antidiagonal reflection](https://github.com/eliottcassidy2000/math/blob/e076fa13b1644afdb7da390a1784de21a715de5d/07-reflections/borel-constructive-embedded-maximality-s673.md) finds mixed buckets for row/column weights at n=4. There is an all-order sharp entropy example: for every n>=4, the set of n-by-n binary matrices with EVERY row sum and EVERY column sum exactly two realizes every one of the 2^n diagonal words. This is considerably stronger than merely one collision, and holds even with extremely sparse fixed margins.
+
+Proof. Specify desired diagonal epsilon in {0,1}^n, let Z be its zero sites. We need a simple loopless directed graph on the named sites with indegree=outdegree 2-epsilon_i, then insert the diagonal ones.
+
+* Z empty: use a directed Hamilton cycle.
+* Z has one site z: split the other sites into two nonempty lists. Use two directed cycles, each following z through its own list and back to z. Every other vertex has indegree and outdegree one, z has two. Two-cycles are allowed because this is a binary matrix, not a tournament.
+* |Z|=2: use a directed two-cycle on Z and a directed Hamilton cycle on all n sites with the two elements of Z nonadjacent in its circular order. This is possible when n>=4 by interspersing two separate non-Z sites; any remaining sites can be inserted arbitrarily. The edge sets are disjoint.
+* |Z|>=3: use a directed cycle through Z. Take its reverse cyclic order as the relative Z order in a Hamilton cycle of all sites, inserting all non-Z sites if any between consecutive Z sites. There is no common arc with the first directed Z cycle, since reversal of a cycle of length>=3 reverses each arc, and inserted sites only remove Z-Z arcs from the second cycle.
+
+In every case the union is simple and loopless, and the indicated degrees are realized. Insert epsilon on the diagonal to get the promised binary matrix.
+
+Consequently the margins contain ZERO information about the prescribed Cantor antidiagonal 1-epsilon in the worst case. Any deterministic protocol that is given these margins and then asks binary questions about the matrix (even adaptive, even arbitrary one-bit functions, not restricted to named cells) must have at least n queries in the worst case to recover the antidiagonal. There are 2^n distinct outputs and at most 2^d transcripts in a depth-d binary query tree. Reading exactly the n named diagonal bits attains it. The conclusion also holds under a uniform distribution over one chosen realization per diagonal word (entropy n bits); we do not assume the uniform distribution over all margin matrices has this exact entropy.
+
+Scope: this is about reconstructing the particular diagonal witness, not finding *some* word that is absent from every row. In this family, any word of weight other than two is automatically absent, so the latter task is much easier. That distinction is the address-versus-existence lesson of S673. We also do not claim a lower bound on Borel selectors or a Friedman incompleteness result.
+
+Connections: [S670 affine-character descent obstruction](https://github.com/eliottcassidy2000/each-problem/commit/89f309f1fab2f3989fd7e4d9d685e7d8069e9b08), [S665 endpoint polynomial vs moment alias](https://github.com/eliottcassidy2000/each-problem/commit/aa6c01b636d5b750ffae7c58d9794b233fd137bf), [marked integral lattice](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/marked-integral-lattice/README.md). The recent peer's P5 cut/cycle observer shows the same need to identify the actual measured bit, not a scalar count.

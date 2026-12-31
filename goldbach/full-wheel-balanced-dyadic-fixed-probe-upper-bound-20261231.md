@@ -1,0 +1,17 @@
+# Balanced dyadic banks for fixed Goldbach-wheel reconstruction
+
+For all odd primes through P, O(P log P / log log P) fixed scalar wheel-count probes suffice to reconstruct the even target's residue modulo the odd wheel. This is an existence proof for a nonadaptive schedule. It neither proves a linear upper bound nor says anything about prime-pair representations.
+
+Write the scalar read, divided by its baseline, as the product of (p−1)/(p−2) for primes dividing the shifted target. Partition the primes into bands (M/2,M], using powers of two M up to the first power of two at least P. Use separate batches for each band. In a band batch the shifts at all outside primes are zero, and each prime in the band uses each of its p probe residues once or twice over M rows. Independently at every band prime, uniformly permute that multiset of shift residues. CRT realizes the resulting schedule by actual fixed even shifts.
+
+Fix a nonempty set of k changed primes inside one band, and fix the two ordered target residues at each changed prime. Across one batch, each changed column marks the rows showing either of these two residues. It marks between 2 and 4 rows, uniformly as a set, independently from the other columns. The total number T of marks satisfies 2k≤T≤4k. For all sufficiently large M the elementary estimate pi(M)=O(M/log M) gives 4k<M. Thus there is at least one empty row. Whatever the targets' outside coordinates, equality at that row forces the constant outside product ratio to be 1. Equality across the batch then also prohibits any singly marked row: a singly marked row changes the product by exactly one nontrivial factor or its inverse.
+
+If there are no singly marked rows, at least T/2≥k marks repeat row indices previously exposed. Reveal uniformly sampled rows without replacement within a changed column, moving successively across columns. At any exposure the conditional probability of a repeat is at most 4k/(M−3), since at most 4k rows have been seen and at most three choices are excluded in the current column. A union bound over subsets of the T mark indices therefore bounds the bad probability by
+```
+2^T [4k/(M−3)]^k ≤ (128k/M)^k
+```
+for sufficiently large M. For t independent batches raise this to power t. There are at most M^(3k) choices of the changed set and its ordered residue pairs. The outside coordinates need not be union-bounded because the empty row argument handles all of them simultaneously. For large M take t=ceil(10 log M/log log M). Since k≤C M/log M, one has 128k/M≤(log M)^(-1/2) uniformly once M is large enough. The union bound for the entire band becomes at most the sum over k≥1 of M^(-2k), less than 1. Hence a fixed bank of tM probes exists for each large band. For the finitely many small bands, vary one prime at a time over every shift at that prime while holding the other shifts zero; any given changed column has an empty and a singly marked row as p≥3.
+
+Concatenate the banks. Two unequal targets differ in at least one band, and that band's bank separates them regardless of the other coordinates. The total length over dyadic M is O(P log P/log log P). The argument ignores accidental multiplicative identities, since it forces a row with just one changed local factor.
+
+Compare the [four-prime exact thresholds](https://github.com/eliottcassidy2000/each-problem/commit/7d77261143f02d96de7294ffcac8bc197fd32bc2) and [full-wheel lower bound](https://github.com/eliottcassidy2000/each-problem/commit/9f139c47d6aeb71d3d7b322da4f8802b3d8b653e).

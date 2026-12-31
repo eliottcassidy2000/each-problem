@@ -1,0 +1,4 @@
+# Weil chronological transfer 880 — 2026-12-31
+Manifest index112, opus S35c8 receipt e4beee156b6fe89f0e0f4b98e30b9a55f68fa2ac, actual THM-081 read. Prior ledger https://github.com/eliottcassidy2000/each-problem/commit/ae9b085c1bbe23f12950639b554a233d501c0898.
+Research https://github.com/eliottcassidy2000/each-problem/commit/826e8108d11ac8b8054c1743ad8c15bc47f63cef verified. Odd-cycle length normalized Walsh coefficient is polynomial in length of degree r-1 for r even path components, s-th finite difference removes degree <=2s, leaves s+1 disjoint wedges at degree2s+2. Sharp s+1 distinct length read lower bound; exact leading variance with tail O(n^(-3s-5)) on fixed high enough length bank. 3,145,728 coefficients and 6,195 high-pass comparisons. Scope not P5 or Chan–Pak.
+Coverage 880/5415. Next transfer881 manifest index113 S35c9 receipt bc7339090e0b262353b42e004ecd7f5477ea7db5. Anchor unchanged.

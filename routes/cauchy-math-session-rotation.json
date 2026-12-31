@@ -8186,11 +8186,15 @@
     {
       "id": "codex:2026-06-05:S655",
       "commit": "974bd66e59a944f088479ddd3dc57392a32e079b"
+    },
+    {
+      "id": "codex:2026-06-05:S656",
+      "commit": "68fb8a6a5204f886407c89b76bb354f2a1710d21"
     }
   ],
-  "next_id": "codex:2026-06-05:S656",
-  "next_index": 1803,
-  "coverage_note": "2038 unique verified chronological sessions through S655; start anchor retained. Next S656.",
+  "next_id": "codex:2026-06-05:S657",
+  "next_index": 1804,
+  "coverage_note": "2039 unique verified chronological sessions through S656; start anchor retained. Next S657.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8216,5 +8220,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "750edd9dccb7c6cd61a8e5d95a4706c751ee6afc"
+  "next_source": "90e33b1dab3048d52136580ce4463138fd6fa763"
 }

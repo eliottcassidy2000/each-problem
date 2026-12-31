@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2939,
-  "next_id": "mac-mini:2026-07-03:S35",
+  "next_index": 2940,
+  "next_id": "mac-mini:2026-07-03:S36",
   "completed": [
     {
       "index": 2283,
@@ -10603,6 +10603,14 @@
       "output": "lonely-runner/erdos-named-02938-s34-unit-orbit-tightener-rejection.md",
       "commit": "73e8f8f65d36942b74cbf5e93c0d4595f56c032e",
       "proof": "Full unit-orbit test eliminates all two odd tighteners, even core must cover 2..13, O(log q) unit witness bank; 162319 of 167960 cores in [20] pass; earliest/latest counterexample."
+    },
+    {
+      "index": 2939,
+      "id": "mac-mini:2026-07-03:S35",
+      "source": "f559c2ee57ce591fb553a0f0b328c31cbf3cc9ba",
+      "output": "lonely-runner/erdos-named-02939-s35-penultimate-multiple-exact-spectrum.md",
+      "commit": "29a848ab36b5a5fedfa267dc822ff511021141db",
+      "proof": "All-order all-multiplier penultimate AP spectrum M=max(1/(q+2),j/(jq+r)), r least prime not dividing q; sharp plateau and strict pair of maximizers; 701 checks including overlaps."
     }
   ],
   "broad_additional": {

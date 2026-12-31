@@ -1930,3 +1930,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1495 | 1092 | opus:2026-03-24:S304 | [Quadratic metric dimension despite rank-one distance matrix](../a000568/nemenyi-s304-metric-dimension-packing-and-rank-one-trap.md) — 21a5871882b2359d884233a534d2269c2c8c4280 |
 | 1496 | 1093 | opus:2026-03-24:S305 | [Linear minimum-distance code bound for doubly regular tournaments](../a000568/nemenyi-s305-doubly-regular-tournament-code-distance.md) — f78b7bea9ccf6aaee3e5a9e757bd6a99996e4b03 |
 | 1497 | 1094 | opus:2026-03-24:S306 | [Paley binary rank dichotomy and Type II QR extension](../a000568/nemenyi-s306-paley-binary-rank-dual-code-dichotomy.md) — 61783d1cab8353f90fbed665a04757bc1ddadaa0 |
+| 1498 | 1095 | opus:2026-03-24:S307 | [All fixed Hamilton Walsh shells converge jointly to Hermite polynomials](../a000568/nemenyi-s307-all-fixed-walsh-shells-Hermite-hierarchy.md) — 7fdce998a4d3c5008cdd83c731f6cf3c711eef9e |

@@ -1969,3 +1969,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1523 | 1120 | opus:2026-03-24:S331 | [Exact straight-edge residual and general causal graph-shell boundary](../tournament-compression/nemenyi-s331-ring-code-shell-edge-exact-boundary-law.md) — 72d4fedcc72663645bb0df4a4ddc608979aee4ca |
 
 | 1524 | 1121 | opus:2026-03-24:S332 | [Gray Pascal ramp variation and exact score-wire boundary](../tournament-compression/nemenyi-s332-gray-pascal-ramp-variation-wire-boundary.md) — f382e2e2e991419c0f81156b1b804b3d43da81a5 |
+
+| 1525 | 1122 | opus:2026-03-24:S333 | [Meta-compressor oracle envelope regret and actual source audit](../tournament-compression/nemenyi-s333-meta-compressor-oracle-envelope-regret.md) — b4c315b10d09ceaf27e4136f29a752f814d8a533 |

@@ -1913,3 +1913,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1478 | 1075 | opus:2026-03-24:S288 | [Petersen two converse path tournaments](../a000568/nemenyi-s288-petersen-two-converse-tournaments.md) — a06d92cea944398b0382be3c80c879b07622578f |
 | 1479 | 1076 | opus:2026-03-24:S289 | [Regular bipartite graph path tournament rigidity](../a000568/nemenyi-s289-bipartite-graph-path-tournaments-rigidity.md) — 267ecf160349ee8e0ad614e8198ab2e403c3f3ef |
 | 1480 | 1077 | opus:2026-03-24:S290 | [Sharp nonreversible-loop residual fraction](../a000568/nemenyi-s290-nonreversible-loop-residual-sharp-ratio.md) — b70accd27325953e4fdf9bb2a7faa447352646a4 |
+| 1481 | 1078 | opus:2026-03-24:S291 | [Entire-plane meromorphic count correction and exact cycle pole orders](../a000568/nemenyi-s291-tournament-count-generating-meromorphic-poles.md) — 1025593f694766ecca5b72096941d314f9ce9735 |

@@ -4935,9 +4935,13 @@
     {
       "session": "opus:2026-03-22:S181",
       "path": "tournaments/blue-tiling-antiinvolution-centralizer-s181-20261231.md"
+    },
+    {
+      "session": "opus:2026-03-22:S182",
+      "path": "tournaments/size-biased-tiling-automorphism-asymptotic-s182-20261231.md"
     }
   ],
-  "next": "5156d3f1bd54f63685fb2b8d42882acaf29110e6",
+  "next": "6b4e23170f7a6de6fe439a9da410205e91b7aeaf",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4958,7 +4962,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S182",
+  "next_session_id": "opus:2026-03-22:S183",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

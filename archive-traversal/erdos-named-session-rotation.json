@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2841,
-  "next_id": "klein:2026-07-02:S95",
+  "next_index": 2842,
+  "next_id": "klein:2026-07-02:S96",
   "completed": [
     {
       "index": 2283,
@@ -9483,6 +9483,19 @@
         "0cbd63cc42568f602239e53931dad4f7b87d43be",
         "83d7ae5aefd72f588f851d10687ff1d2c67ab7df",
         "1e9ddd9d69d408570f70cb350a41615e231bf5f3"
+      ]
+    },
+    {
+      "index": 2841,
+      "id": "klein:2026-07-02:S95",
+      "source": "b4971d161fb205fe83fb63bd1577ed0c080f97d6",
+      "output": "lonely-runner/erdos-named-02841-s95-shared-grid-exact-census.md",
+      "commit": "2be30a4130f8cffcce9a6ac6d5fd92bd801302e5",
+      "proof": "218348 exact lower shapes to spread18; 199784 damped checks; consecutive maximizer fails k11,12,13",
+      "support": [
+        "0c97276f73690ce0661c8baa30eeb310c4c7e1cd",
+        "ea527990b8322a229b4172e00a4cfc023ce7ab9f",
+        "1aaf0ab0a55a14fabcb46559d5a3176287a4e2d2"
       ]
     }
   ],

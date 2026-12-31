@@ -1,0 +1,17 @@
+# The affine correction threshold 1 is a language-complexity boundary
+
+Hardy's exact D<1 word classification (Slack 1798749868.918219) asks whether 1<D<=2 admits a regular-language decomposition. In the stated physical parity-word correction convention, start empty D=0 and precompose F_0(d)=2d, F_1(d)=(1+2d)/3. This is a statement about corrections on dyadic parity cylinders, not actual convergence.
+
+For a fixed threshold T>1 intersect the language 1<D<=T with the regular language 1^*0^{>=2}1. There the correction is exact:
+D(1^a0^b1)=1+(2/3)^a(2^b/3-1).
+Indeed F_1^a is contraction about fixed point1, and F_0^b F_1(0)=2^b/3. Since b>=2, D>1. The upper bound is equivalent to
+2^b <= 3+3(T-1)(3/2)^a.
+Thus for each sufficiently large a the admissible b run from 2 to B(a)=floor(log2(3+3(T-1)(3/2)^a)), growing without bound with a. In particular infinitely many prefixes 1^a have distinct continuation sets 0^b1. Myhill–Nerode: no finite-state automaton recognizes this band, or the full language D<=T (its intersection with this regular branch would be the same).
+
+Stronger: neither language is context-free. Context-free languages are closed under intersection with regular languages and their Parikh images are semilinear (Parikh's theorem). The image here is exactly (a+1,b), 2<=b<=B(a). Its largest asymptotic ratio b/(a+1) is log_2(3/2), irrational by unique prime factorization. Any finite union of linear sets of nonnegative integer vectors with b<=C(a+1) has a rational maximum asymptotic slope if unbounded: no nonzero vertical period vector is allowed, and the asymptotic slopes are convex combinations of the rational slopes of finitely many period vectors; the largest one is approached by repeating its vector. Contradiction. This is not merely a failure of a particular finite automaton but of every context-free grammar, even on this two-run restriction.
+
+At T=2 the exact inequality is 2^(a+b) <= 3·2^a+3^(a+1); B(a)=a log_2(3/2)+log_2 3+o(1) up to flooring. Exact fixed-length count among these words is (1-log_3 2)m+O(1) for m=a+b+1: rewrite b=m-a-1, so the minimal admissible a=(m-1-log_2 3)/log_2 3+O(1), and a<=m-3. This branch therefore has exponentially negligible fair-bit probability O(m/2^m). The language-complexity obstruction says nothing about the full 1<D<=2 mass or a universal Collatz descent proof.
+
+Contrast Hardy's threshold below1, which admits the regular forms 1^a0^b and 1^a010^b. Crossing fixed point1 introduces a real unbounded trade between dilation 2 and contraction 2/3, an irrational boundary rather than an arbitrary numerological 2/3 coincidence.
+
+This also complements the [combinator finite-state resource chart](https://github.com/eliottcassidy2000/each-problem/commit/3ca6fb6f6cb48b6d8f1cfb2ec705cdb224e00429): a finite local alphabet alone is no guarantee of finite-state termination. Archive lenses [stopped currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1), [dyadic prefix budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [two-regime offset perpetuity](https://github.com/eliottcassidy2000/math/commit/a3d96031bf97fc7dccc291a391fe7918f64cfea3).

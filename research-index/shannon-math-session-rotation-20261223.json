@@ -4512,10 +4512,18 @@
       "output": "research/collatz/shannon-s87-finite-majority-clock-route-receiver.md",
       "commit": "5b4b90b1f15a9771051171457bf4ffa84d0e88fa",
       "proof": "Correct Pascal ratios and uniform finite majority-bit transport on full Q9 atom bank at dyadic lift 10; finite-late canonical lower receiver."
+    },
+    {
+      "index": 256,
+      "raw_index": 257,
+      "id": "kind-pasteur:2026-03-14:S88",
+      "output": "research/tournaments/shannon-s88-sparse-pascal-fibonacci-clock.md",
+      "commit": "26b7e4d3a693157e47f22e4739e3c4af221d5522",
+      "proof": "Exact odd Pascal paired locations, mod6 signed Lucas gates and Fibonacci echo; disproves eventual period24, leading phase3."
     }
   ],
-  "next_index": 256,
-  "next_id": "kind-pasteur:2026-03-14:S88",
+  "next_index": 257,
+  "next_id": "kind-pasteur:2026-03-14:S89",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4544,6 +4552,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 257,
+  "raw_next_index": 258,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

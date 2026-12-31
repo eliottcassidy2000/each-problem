@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2941,
-  "next_id": "opus:2026-07-03:S48",
+  "next_index": 2942,
+  "next_id": "opus:2026-07-03:S49",
   "completed": [
     {
       "index": 2283,
@@ -10619,6 +10619,14 @@
       "output": "lonely-runner/erdos-named-02940-s36-rank-sensitive-theta-translation.md",
       "commit": "2efd0342ba1d400fdb8d4544b9f956223ef2e35e",
       "proof": "Rank-r uniform sharp absolute theta tail O_n(log^(n-r-1)(K)/K), extending Littlewood's pair-section via a named row quotient; AP second differences miss translation line; rank-two safe mass limit >=3/49 and O(1/a) signed convergence. Exact 108 shell checks and 816 basis reductions."
+    },
+    {
+      "index": 2941,
+      "id": "opus:2026-07-03:S48",
+      "source": "d73d2627c5116e796c9e89bcfa0884a41f0d6128",
+      "output": "lonely-runner/erdos-named-02941-s48-quantile-clock-transport-discrepancy-blindness.md",
+      "commit": "3cc64cf338934751b32042d8e4c87b03715da291",
+      "proof": "Exact all-quantile W∞ clock coupling for M a+b; infinitely many primitive equal-range equal-gap equal-star-discrepancy families with three different limiting mean laws; exact 8-site minimum drop R11→12 and AP correction; 708 rows, 6 integrals, 600 discrepancy checks."
     }
   ],
   "broad_additional": {

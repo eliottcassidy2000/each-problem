@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2959,
-  "next_id": "kind-pasteur:2026-07-04:s2",
+  "next_index": 2960,
+  "next_id": "kind-pasteur:2026-07-04:s3",
   "completed": [
     {
       "index": 2283,
@@ -10791,6 +10791,19 @@
         "1e9ddd9d69d408570f70cb350a41615e231bf5f3",
         "b432c9df5bfea9fa22b8f80a87c0b21303e083b4",
         "63f7b9f03cc32885d49cfff0aed862e87d9ce611"
+      ]
+    },
+    {
+      "index": 2959,
+      "id": "kind-pasteur:2026-07-04:s2",
+      "source": "2c1331cdd5339a3c1d5ef404b6ab60bf95465c32",
+      "output": "lonely-runner/erdos-named-02959-kps-s2-single-swap-farey-roof.md",
+      "commit": "e8b240fea919cd6b3647cde2eff4d91b13854ee1",
+      "proof": "general single-swap q-base exact clearance, coprime min slope, two strict maximizers",
+      "support": [
+        "2c6481bfaf98d9e65b29c193fcf1aac320d9ec97",
+        "61d507d4d28b2d03b9aa93b1b8ac8f1095caec39",
+        "dae8f82d2f6fa438f7e479733883bb50bc6e591c"
       ]
     }
   ],

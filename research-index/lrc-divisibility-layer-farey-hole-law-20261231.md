@@ -1,0 +1,24 @@
+# Divisibility-layer deletion and the exact Farey hole law
+Transfer 1982, actual 1718, opus 2026-06-03 S579, [source](https://github.com/eliottcassidy2000/math/commit/5cd5533964f2c3d1761875138cd6007cf3b65162). Extends the archive's 2-adic self-affine layer geometry and S1981 Farey saturation curve. This is a family theorem, not general LRC.
+
+For N>=2, AP speeds 1..N-1, target δ=1/N, remove every speed divisible by m>=2. Denote the strict-safe mass by M(N,m).
+
+**Theorem.**
+M(N,m)=2 sum_{1<=q<N, m|q} sum_{N-q<=b<N, gcd(b,q)=1} (1/q−1/N)/b.
+
+**Proof.** Every remaining sleeve around a rational reduces to some a/q with q<N, m∤q; the largest sleeve at that center is exactly radius δ/q (speed q itself). Conversely no multiple of a removed denominator can remain. Use the Farey sequence of order N−1 on [0,1], including both endpoints. No two deleted centers are adjacent because adjacent denominators are coprime, whereas deleted denominators share m. An original adjacent surviving pair b,d has gap after sleeve subtraction (1−(b+d)/N)/(bd)≤0, since b+d>=N. At a deleted center with left and right neighbor denominators b,d, the distance between those two surviving centers is 1/(bq)+1/(qd); the open gap after subtracting both sleeve widths is exactly (1/q−1/N)(1/b+1/d)>0. Other sleeves cannot enter this gap: distinct reduced centers separated by >=1/(q1 q2), and any sleeve radius 1/(N q1) is strictly smaller than the separation to any other center. Thus a sleeve cannot pass a neighboring surviving center. Every coprime b in [N−q,N−1] occurs exactly once as a left-neighbor denominator of a reduced fraction of denominator q (determinant1), with reflection giving the same sum over right denominators. No deleted q=1, hence endpoint gaps do not need a cyclic correction. Strict and weak safe masses agree since endpoints are a finite set.
+
+**Universal limit for each fixed m.**
+Let c_m=(6/π²)/m times product_{p|m} p/(p+1).
+The primitive lattice pairs (q,b) with m|q have density c_m. Möbius inversion gives c_m=Σ_{d>=1} μ(d)/(d lcm(m,d)); this absolutely convergent series factors into the stated Euler product. On compact rectangles the normalized pair count tends to area times c_m (truncate d, bound the tail from the same summable density term, or use the ordinary O(N log N) lattice error). Consequently
+lim_{N→∞} M(N,m)=2 c_m ∫_0^1 (1/x−1)[−log(1−x)] dx
+=2 c_m (π²/6−1).
+The integrand before integrating y is (1/x−1)/y on x+y>=1, x,y<1. The small-x boundary contributes O(ε) uniformly: for q<=εN, b>=N−q, at most q summands each O(1/(Nq)). Near y=0 with x>=1/2, (1/x−1)/y<=2; hence bounded. Other boundaries have measure zero. This justifies Riemann convergence. The integral follows by the series for -log(1−x)/x and ∫_0^1 -log(1−x) dx=1.
+
+In particular m=2 leaves exactly the odd-speed layer. Its limiting good mass is 2/3−4/π²=0.261381932097..., quite different from the even-layer-only limit 1−6/π²=0.392072898... (N even, applying S1981 early prefix to speeds 1..N/2−1 with target 1/N). The two good sets have zero intersection mass because together they include all speeds. Their favorable regions are not modeled by assigning independent survival to the strata. At N=14 the odd-only mass is 0.23929721072578; N=28 0.26263267372242; N=100 0.26311808625949; N=1000 0.26135615038436. Direct independent interval union comparisons for N=3..100, m=2..min(13,N): 1121 checks; maximum absolute floating discrepancy 9.7e−15. The proof itself uses exact Farey lengths.
+
+## Correcting the archived ratio-two stratification
+For every nonempty valuation r layer, put a=2^r and let v_max be the largest number <N of the form a times an odd integer. At t=1/N the exact minimum distance is min(a,N−v_max)/N. The gap N−v_max is the positive residue of N−a modulo 2a (zero represented by 2a). When N=2^h u with u odd, for r<=h the numerator equals 2^r (provided the layer exists), but for r>h it can drop to 2^h. Thus the all-layer geometric claim is false; e.g. N=14,r=2 has minimum 2/14 rather than 4/14. If N is even, the odd layer alone contains both binders 1,N−1 and min=1/N; if N odd the right binder is even. The whole even layer is a scaled AP of order N/2 for even N, not of the odd factor u unless h=1. At even N it has minimum 2/N at the displayed clock, but its measure is independently given above. Double scaling up the full tower does not imply general LRC.
+
+## Links
+[S1981 Farey saturation proof](https://github.com/eliottcassidy2000/each-problem/commit/cb55722b8a6c6ca4360f04c9c937159623dbeccb). The exact hole law prices a *deleted denominator* rather than a typical phase. [Fractional-base fibers](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354) and [Farey insertion](https://github.com/eliottcassidy2000/math/commit/abe75417c85f503fb5bbcb0ddc6f5031d86e5c74) retain named layers. As in the Collatz marked ternary renewal, the physical coverage is not the same as a self-affine picture.

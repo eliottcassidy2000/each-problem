@@ -4867,9 +4867,13 @@
     {
       "session": "opus:2026-03-22:S164",
       "path": "tournaments/staircase-evacuation-fixed-point-mismatch.md"
+    },
+    {
+      "session": "opus:2026-03-22:S165",
+      "path": "tournaments/blue-skeleton-nonpolytopal-leaf-obstruction.md"
     }
   ],
-  "next": "7eca1f381cc3d482f6d8bea7efb72af5273388f3",
+  "next": "a327eb6b724090f90e295115435dd65a128776f8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4890,7 +4894,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S165",
+  "next_session_id": "opus:2026-03-22:S166",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2907,
-  "next_id": "kind-pasteur:2026-07-03:S29",
+  "next_index": 2908,
+  "next_id": "kind-pasteur:2026-07-03:S30",
   "completed": [
     {
       "index": 2283,
@@ -10341,6 +10341,19 @@
         "46f5149fa829be01217757fcb4c4e83414681e58",
         "b64a61b876f8142fdd1f422f2efa3d78442fa713",
         "d0699173eca5b209c13e21bba20474b8e3286983"
+      ]
+    },
+    {
+      "index": 2907,
+      "id": "kind-pasteur:2026-07-03:S29",
+      "source": "20b978c5abe02d2a85098a7a092d4ccfa1b03a7e",
+      "output": "lonely-runner/erdos-named-02907-kps-s29-logarithmic-prime-witness-fixed-core.md",
+      "commit": "a6b9ca97f8b002547ea052f65f37a5a8beb1a325",
+      "proof": "prime-avoidance Fourier logarithmic denominator upper for fixed strict core and ≤6 sufficiently large outsiders; LCM family Θ(log max) via elementary folded-run bound; 6 exact examples",
+      "support": [
+        "2740869ed302e3f80dadca6478485fa51a6f2b51",
+        "6aa19cc3fc452d78b3d5fe143192aa30043c9215",
+        "0ffdb61a8cc0406629d6c43617a20508a8788fbd"
       ]
     }
   ],

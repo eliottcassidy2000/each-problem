@@ -1,0 +1,15 @@
+# Transfer 667: blocked rational census can coexist with asymptotically independent continuous phases
+
+[Actual S56 source](https://github.com/eliottcassidy2000/math/commit/da6f178b17b88f513757f144a42b35b4b4183d1f) studies the finite cyclic Fourier count and whether covering forces useful commensurability. Its modular mean must use the actual number of safe residues divided by q, not exactly 6/7 in general. Indeed for radius 1/14 the strict-danger residue count is 2 ceil(q/14)−1 for q>=2, by enumerating integers of least absolute residue strictly below q/14. The continuous mean is exactly 6/7. Distinguish these two models.
+
+There is an explicit infinite hostile family to any proposed implication from divisibility coverage to small physical resonance. Choose B>=52 divisible by lcm(2,…,Q) for arbitrary Q>=14. Take thirteen distinct speeds
+    v_0=B^13, v_j=B^13+B^j+1 (1<=j<=12).
+These are primitive (gcd(v_0,v_1)=1), fully covering, and ratio <=1+1/B+1/B^13<2, so non-dominant. Every rational denominator q<=Q is blocked by the single named v_0. Nevertheless every nonzero integer relation Σ h_i v_i=0 has ||h||_infinity>H=floor((B−1)/26). Proof: the equation is
+    (Σ h_i) B^13 + Σ_{j=1}^{12} h_j B^j + Σ_{j=1}^{12} h_j=0.
+All thirteen positional coefficients and the constant have absolute value <=13H<B/2. Reduction mod B repeatedly forces each coefficient to vanish, ending with Σh_i=0; hence all h_i=0. Thus small-resonance freedom survives arbitrary CRT coverage at near-unit ratio.
+
+Quantitative continuous measure: for f(t)=1[||t||>=1/14], let f_M=f*K_M be its Fejér smoothing of degree M−1, M=H+1. Then 0<=f_M<=1 and mean 6/7. Since no nonzero relation of coordinate degree <=H exists, the integral of Π_i f_M(v_i t) over a full period is exactly (6/7)^13. The true product differs in L1 by <=13||f−f_M||_1. Translation by u changes the safe arc by total measure <=2|u| on |u|<=1/2. The kernel satisfies K_M(u)<=min(M,1/(4M u²)). Thus the L1 smoothing error is <=(2+log M)/M: integrate 4u·K_M(u) over 0..1/2, splitting at 1/M. We obtain
+    |mu_safe−(6/7)^13| <= 13(2+log M)/M.
+As Q->infinity and B->infinity, arbitrarily many finite rational denominators are completely blocked while the continuous safe measure tends exactly to the independent product, with explicit rate. This proof does not use a random constructor or equate low spectrum with the whole physical phase address. It also explains why free-modulus capacity for an lcm-blocker is not a lower bound for continuous safety.
+
+The exact finite Fourier identity for residue-safe indicator g is q times the sum of products of its discrete Fourier coefficients over congruence relations, with the actual finite mean. Here all q<=Q counts are exactly zero despite the positive continuous limiting mean. This separation parallels [the peer's named Walsh entropy](https://github.com/eliottcassidy2000/each-problem/commit/41c75fb43167036c2909f8dabfe54fe58f388c4f): a compressed statistic controls one measure but not the full marked response. No global LRC proof.

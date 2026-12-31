@@ -4875,9 +4875,13 @@
     {
       "session": "opus:2026-03-22:S166",
       "path": "tournaments/iso-flip-graph-diameter-seven-counterexample.md"
+    },
+    {
+      "session": "opus:2026-03-22:S167",
+      "path": "tournaments/iso-walk-signed-walsh-multiplicity-cycle-index.md"
     }
   ],
-  "next": "aff2010c3cae3a7f73942bdb4a00c3c9a6bd8473",
+  "next": "24224de91482a3926095a2587652ae7f69e23355",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4898,7 +4902,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S167",
+  "next_session_id": "opus:2026-03-22:S168",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

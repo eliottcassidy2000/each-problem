@@ -8322,11 +8322,15 @@
     {
       "id": "claude:2026-06-06:S689",
       "commit": "b8a6ed1243ac9f5b4d5dbe543e21f64792ac0ddd"
+    },
+    {
+      "id": "claude:2026-06-06:S690",
+      "commit": "b8d3991daf2b930fba0e82cf6bcba94fb6ba81bf"
     }
   ],
-  "next_id": "claude:2026-06-06:S690",
-  "next_index": 1837,
-  "coverage_note": "2072/5410 verified sessions; S689 diamond-chain Cassini zeros.",
+  "next_id": "codex:2026-06-06:S677",
+  "next_index": 1838,
+  "coverage_note": "2073/5410 verified sessions; S690 paired Pfaffian fold.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

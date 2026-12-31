@@ -141,7 +141,9 @@
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/BitonicSortingNetwork.lean",
+    "AbcConjecture/Preliminaries/Tensor/SortingNetworks/Statements.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -603,8 +605,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/38e4c5af6ad07aeac022cd2faafc962e4fa81e79",
       "finding": "Linear multiway addition budget 10Σs_i+kT+3k−1, exact rank-deficient selector conductor; ordinary proof from source primitives, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/BitonicSortingNetwork.lean",
+        "AbcConjecture/Preliminaries/Tensor/SortingNetworks/Statements.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/8b1c805d212310ae8335a54e5615ff14a3dbe3c5",
+      "finding": "Any oblivious sort transcript already detects global equal-key consistency by swapping two consecutive distinct present values. Saves u terminal flip layers, no Lean replay."
     }
   ],
-  "scope": "114/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 114
+  "scope": "116/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 116
 }

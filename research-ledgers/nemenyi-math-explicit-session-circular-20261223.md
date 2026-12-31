@@ -1886,3 +1886,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1451 | 1048 | opus:2026-03-23:S265 | [Certified leading digit cycle-index engine](../a000568/nemenyi-s265-certified-leading-digit-cycle-index-engine.md) — c382f7390965e6a83b26fe210a88a06a0080b894 |
 | 1452 | 1049 | opus:2026-03-23:S266 | [Faithful signed modular-group residual tournament tower](../a000568/nemenyi-s266-modular-group-signed-residual-tournament-tower.md) — 074473e1dc12786010031dc55fddfa635a66c278 |
 | 1453 | 1050 | opus:2026-03-23:S267 | [Physical walk gap and merged simple quadratic upper bound](../a000568/nemenyi-s267-merged-metagraph-quadratic-gap-upper.md) — edf1a6b570fd9613e05d976cf67e5213068b5db9 |
+| 1454 | 1051 | opus:2026-03-23:S268 | [Stationary Hamilton OU limit on quadratic clock](../a000568/nemenyi-s268-stationary-hamilton-ou-correct-clock.md) — 0233b806bbf1070c858edb47efaa74818b247e21 |

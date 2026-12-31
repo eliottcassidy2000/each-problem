@@ -1,0 +1,13 @@
+# S20be: exact staircase, simplex and permutohedron relationship
+
+Actual source [S20be](https://github.com/eliottcassidy2000/math/commit/82263c886687ec7c3a214cded6fe4ee751b2f9f9) read. A tournament's score vector is a lattice point of the translated graphical zonotope, not generally a face. The staircase omits n-1 base path arcs, so is a faithful binary chart only when those arcs are fixed. Nevertheless it admits a precise integral lift on ANY named score fiber.
+
+Use orientation bits on each edge i<j, with incidence B (column -e_i+e_j). Relative to a reference T, a new orientation has difference d_ij in {0,1} or {0,-1} depending on the reference. Equal named scores iff Bd=0. Specify all non-path-edge differences, the staircase coordinates. The n-1 path-edge changes are forced:
+[
+d_{i,i+1}=-\sum_{p\le i<q,\ q-p\ge2}d_{pq}.
+]
+Indeed the sum of the first i components of Bd equals minus the sum of crossing differences. The n-1 prefix equations also imply Bd=0. Thus the score fiber bijects to the staircase binary assignments passing the n-1 exact two-value integer cut constraints (according to the base reference arc bits). The map is injective and the constraints sufficient; unrestricted staircase assignments are not the score fiber. Changing any chord introduces its uniquely determined contiguous interval contribution on the path. Mod two the constraints reduce to cycle-code coordinates, but over the integers their endpoint capacities are essential.
+
+Moreover the entire fiber adjacency graph under directed triangle reversals has a literal chart: a triangle i<j<k acts by changing the three signed edge coordinates (i,j),(j,k),(i,k), with signs +,+,- or their negatives, omitting any consecutive path edge from the staircase move. A move is possible exactly when the lifted values stay binary. Reversal of any directed cycle decomposes into directed triangle reversals: choose a chord and split the cycle into two shorter directed cycles, one after the other using opposite chord directions, then induct. For any two orientations with equal scores, the discrepancy edges directed according to the first form a balanced digraph, decompose into directed cycles, and reverse those cycles to reach the second. This proves connectivity of the constrained staircase chart.
+
+No global fiber fraction or universal Hamilton binary adder follows. The ternary return law in the previous source review disproves the proposed generic Gamma hierarchy. The regular polygon has a legitimate separate role in Gamma reflection, not an established duality with the full simplex. This exact interval-cut chart is the missing integer distinction between cycle-space coordinates and a realized orientation.

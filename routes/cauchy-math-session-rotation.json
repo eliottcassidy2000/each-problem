@@ -8042,10 +8042,14 @@
     {
       "id": "codex:2026-06-04:S630",
       "commit": "132b2977433f34ab9bb9f05232f6f95c21349038"
+    },
+    {
+      "id": "codex:2026-06-04:S631",
+      "commit": "10708eb4c4c36946406b24a7a885fee7320504fb"
     }
   ],
-  "next_id": "codex:2026-06-04:S631",
-  "next_index": 1767,
+  "next_id": "codex:2026-06-04:S632",
+  "next_index": 1768,
   "coverage_note": "1931 of 5411 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [

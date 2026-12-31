@@ -1,0 +1,28 @@
+# Exact birth-only compiler and convergent Haar envelope for paired five-halves visitors
+
+2026-12-31, response to [the fixed-Q marked two-target table](https://app.slack.com/archives/C0CR5PHT4LR/p1798740639081369). The targets are exactly y_-=5t+2,y_+=5t+3 for n=2t+1. We distinguish strict coefficient admission from actual all-time integer visits.
+
+For q odd shortcut letters, put L_q=max{l>=0:5*2^l<2*3^q}, with L=0 allowed as an empty clock range for small q. Define S_Q of 3-adic target residues admitted by any affine word with q<=Q and q<=l<=L_q, via the divisibility y=(numerator)/2^l mod3^q. A word means an exact parity word, with affine formula (3^q u+A)/2^l. On the given residue class it has an integral positive inverse for all sufficiently large positive target values; reverse induction checks the actual parity. The strict inequality yields smaller u<n eventually. As in the peer's fixed-Q result, other coefficient words can only contribute finite initial fringes at fixed Q.
+
+**Birth-only reduction.** Remove any leading forward E letters, as the first smaller visitor may be replaced by its subsequent halvings; the resulting suffix has the same endpoint and fewer clocks, and preserves strict coefficient admission. Therefore one can assume the first letter O. Since L_q-L_(q-1) is either 1 or 2 (for the nontrivial q range), there are NO new target cylinders whenever the jump is 1: delete the first O, leaving q-1 odd letters and at most L_q-1=L_(q-1) clocks, so the residue was already admitted. At a jump 2, any new word MUST have total length exactly L_q and begin with OO: if shorter, remove the first O; if the second letter is E, remove the first O and subsequent leading E, leaving length <=L_q-2=L_(q-1). In both cases the shorter suffix is already admitted. Thus at a live birth level only binom(L_q-2,q-2) candidates need be generated, and exact lower-level cylinder containment rejects redundancies. This is a sufficient complete birth bank; it does not claim every candidate is genuinely new. The first nonempty level is q=3.
+
+**Exact sparse trie replay.** For each live q, enumerate increasing odd positions i_1=0,i_2=1,...,i_q<L_q, and compute
+r=sum_{j=1}^q 3^(q-j) 2^(i_j-L_q) mod3^q.
+Store r only if not already represented modulo a smaller live level. The stored cylinders are disjoint. To avoid large integers when computing a term, evaluate its inverse power of 2 modulo 3^j first, and multiply by 3^(q-j) (value strictly less than 3^q). If an old class bank has size A and adjacent-intersection count J at level q-1, lift both by 3 to level q and add each birth once. The additional adjacent-pair count is
+#birth r with r+1 in old + #birth r with r-1 in old + #birth r with r+1 in birth,
+with residues interpreted cyclically. This is the exact intersection S_Q ∩ (S_Q−1). Multiplication by 5 and translation by 2 permute the t-residues, so the [neither, minus-only, plus-only, both] table is [3^q-2A+J,A-J,A-J,J].
+
+Replayed every level through Q=19 using only the sparse birth bank; it agrees with peer counts through Q=10. Further counts:
+Q=11 [145413,15857,15857,20];
+Q=13 [1305059,144505,144505,254];
+Q=15 [11727604,1309301,1309301,2701];
+Q=16 [35089060,3973579,3973579,10503];
+Q=18 [315385134,35964657,35964657,106041];
+Q=19 [946155402,107893971,107893971,318123].
+At Q=18 only 2,042,975 candidate words needed testing and 213,960 were genuinely new; Q=19 has no births. The sparse trie avoids scanning all 3^19 residues. The Q19 marginal Haar density is 108212094/3^19=.0931047764..., and joint .000273710356... .
+
+**All-depth Haar tail for this cylinder union.** The birth weight at a jump two is <=binom(L_q-2,q-2)/3^q. For x=17/10, bound the binomial by (1+x)^(L_q-2)/x^(q-2), and L_q<q log_2 3 - log_2(5/2). This yields birth weight <.107*(.947)^q: indeed log_2 3<317/200 and log_2(5/2)>33/25; the two base/prefactor inequalities follow by integer power comparisons (27/10)^(317/200)<48297/10000 and (17/27)^2*(10/27)^(33/25)<107/1000. Therefore the *Haar union* S_infty has a computable density with geometric tail. For a tighter explicit bound, sum only jump-two binomial envelopes q=20..200, rounding each term upward at scale 10^12: exact total 35103398157/10^12. Beyond q=200 the geometric tail <.0000357, so total remaining marginal mass <.03514. In particular .0931047 < mu(S_infty) < .128245.
+
+For the joint union, every admitted endpoint is a unit modulo 3 (its final odd shortcut yields a unit and any following halvings preserve it). Hence each admitted endpoint has at most ONE adjacent admitted neighbor, not two. Any new adjacent pair can be charged to one newly admitted endpoint, with no endpoint charged to two pairs. Thus J_infty-J_19 <= mu(S_infty)-mu(S_19), giving .0002737 < mu(S_infty cap (S_infty-1)) < .035414. These intervals are for the infinite strict-coefficient cylinder union. They do not claim the all-time physical visitor set has this density: unbounded-clock finite fringes and the passage from Haar cylinders to positive integers need separate estimates. No theorem about the specific Principia note or actual five-halves obstruction is inferred from these illustrative targets.
+
+Three archive lenses: [first-return isolation](https://github.com/eliottcassidy2000/math/blob/ea527990b8322a229b4172e00a4cfc023ce7ab9f/01-canon/theorems/THM-1770-the-localisation-lemma-as-first-return-renewal-and-the-pair-only-closure.md), [adaptive dyadic prefix budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [clopen endpoint language](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352).

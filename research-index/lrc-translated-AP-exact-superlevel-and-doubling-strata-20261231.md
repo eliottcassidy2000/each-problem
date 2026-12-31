@@ -26,3 +26,6 @@ m(t)=min(s(q)(t−p/q), s(s)(r/s−t)),
 not merely bounded by it. (Here s(s) denotes the minimal multiple of denominator s.) This establishes the complete superlevel mass for every δ>=0:
 Σ_{q,r<=b,gcd(q,r)=1,q+r>b}(1/(qr)−δ[1/s(q)+1/s(r)])_+.
 No nonlocal sleeve can cut the tent. Independent reviewer arithmetic_bridges supplied this unimodular proof, making the wide-family law complete beyond the high-clearance regime.
+
+## Exact second Farey peak (reviewer strengthening)
+For a>=3 and b>=2a−1, let K=ceil(a/2), r2 be the smallest odd >=b−1. The second-highest distinct peak is (2+r2/K)^−1. The pair (2,r2) attains it. For any q>=3 with q<a, its inverse peak is at least q+(b+1−q)/K, at least 2+(b−1)/K+1−1/K>=2+r2/K because K>=2. For both denominators >=a inverse peak >=b+1 >=2+r2/K. The q=1 pair uniquely gives the global peak, and q=2 other contacts cannot beat r2. For a=2, the second peak is 1/(b+1) except b=3,5 where it is 1/(b+2): a coprime sum b+1 pair with both denominators>=2 exists iff φ(b+1)>2, and in the two exceptional cases the pair (2,b) realizes b+2. This gives the sharp threshold for the two endpoint-only tents (strict δ above second peak, weak at the threshold adds at least one extra isolated point). Independent reviewer arithmetic_bridges supplied this exact refinement.

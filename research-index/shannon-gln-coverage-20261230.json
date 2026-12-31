@@ -145,7 +145,8 @@
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/BitonicSortingNetwork.lean",
     "AbcConjecture/Preliminaries/Tensor/SortingNetworks/Statements.lean",
     "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedNetworks.lean",
-    "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedConstraints.lean"
+    "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedConstraints.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Gauges.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -623,8 +624,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/e36c7125a8cbc1225578dec537f73a441e89c191",
       "finding": "Exact independent named-port rank versus explicitly shared-port threshold graph; Kruskal forest realizes full rank at all coordinate levels. No Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Gauges.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/8ab80270203a67f4a2e903d34ffc5db1a0976f71",
+      "finding": "Normalized finite Gauge interval exactly [1,tensor rank], sharp indicator and rank endpoints; spectral multiplicativity yields asymptotic upper bound. No Lean replay."
     }
   ],
-  "scope": "118/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 118
+  "scope": "119/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 119
 }

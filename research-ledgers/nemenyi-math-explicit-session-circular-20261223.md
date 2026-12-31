@@ -1904,3 +1904,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1469 | 1066 | opus:2026-03-24:S281 | [Mixed converse lifts, twisted triangle and exact odd gap](../a000568/nemenyi-s281-mixed-converse-lifts-holonomy-and-odd-gap.md) — 5dc00288290d16ec453e1dfe5e540b33982cced3 |
 | 1470 | 1067 | opus:2026-03-24:S281b | [Exact converse gauge frustration and spectral floor](../a000568/nemenyi-s281b-signed-sheet-frustration-gauge-minimum.md) — 78e92ffb422e6ed38b01460cbdc669d6cc389146 |
 | 1471 | 1068 | opus:2026-03-24:S282 | [Sharp strict-spine alphabet cover and rank](../a000568/nemenyi-s282-sharp-tile-alphabet-cover-and-weight-rank.md) — f6595dca2f8b778869682194026442d0efb2c661 |
+| 1472 | 1069 | opus:2026-03-24:S282b | [Second strict-spine neutral-rate hook coefficient](../a000568/nemenyi-s282b-second-neutral-rate-hook-coefficient.md) — c6b017f531893b1e89ec7f496473efa2001a9cb2 |

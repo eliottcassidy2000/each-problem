@@ -1,0 +1,10 @@
+# A logarithmic clock deficit for balanced seven-adic Collatz lifts
+
+Ramanujan's logarithmic-forms refinement of the [elementary clock lemma](https://github.com/eliottcassidy2000/each-problem/commit/ae986b9ca1730e178dc6615af1d41a4310b8acc5) applies uniformly to every possible physical lift of the same seven-adic target. It also yields a summable finite-level tail, not only a limiting slope.
+
+Check [Yu, Acta Arith. 89 (1999), Theorem 1 and §1](https://bibliotekanauki.pl/articles/1390501.pdf#page=1): take field Q, prime 7, bases 2,3, exponents t,−j with 1≤t and 0≤j≤t. The two bases are 7-units, the product is not 1 by unique factorization, and 7≡3 mod 4 as required in (1.2). The valuation of 2^t/3^j−1 is that of 2^t−3^j. Set B=max(3,t) in (1.8). Both height factors in the introductory displayed corollary equal ln 7. It gives the conservative explicit bound
+    v_7(2^t−3^j) ≤ K ln(max(3,t)),    K=19·20^6·27·7·(5+ln 2)<1.4·10^12.
+
+For the equal independent balanced digit law, existence of a t-step physical lift segment from the h+1 mark to the h mark forces (2^t−3^j)z≡B_word mod 7^h. A parity word therefore conditions at least h−K ln(max(3,t)) digits. For any finite allowed word bank W with lengths at most T, the measure of targets permitting *any* word from W is ≤ |W|·max(3,T)^(K ln 3)·3^(−h). This bounds arbitrary adaptive selections because the union is over words, not over physical parent heights. In particular the entire bank of words of length ≤T gives ≤2^(T+1) max(3,T)^(K ln 3) 3^(−h).
+
+Hence for almost every balanced z, **at every sufficiently large h every lift has t_h ≥ h log₂3 − (K ln3+3)log₂ h − O(1)**. Indeed the rejected events with T=floor(h log₂3−(K ln3+3)log₂h) have measures O(h^(−3)), so their union after rung H has measure O(H^(−2)) (with very large effective constants). Summing yields raw depth ≥(log₂3)H²/2−O(H log H). This supplements the [Subspace-Theorem entropy bound](https://github.com/eliottcassidy2000/each-problem/commit/09623e6893c09987d392123ed34a1d0b35a5b900) with an explicit logarithmic error. No positive lower bound is asserted for every address, nor equality of the optimal clock, nor global convergence.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2906,
-  "next_id": "kind-pasteur:2026-07-03:S28",
+  "next_index": 2907,
+  "next_id": "kind-pasteur:2026-07-03:S29",
   "completed": [
     {
       "index": 2283,
@@ -10328,6 +10328,19 @@
         "c10693a9478f93df9940661cb998d8f290fba791",
         "b008077496de00639004bad5fdc31b2d822586f5",
         "a5de3e65c58d8b4c4b33a2dfb978601448f0932e"
+      ]
+    },
+    {
+      "index": 2906,
+      "id": "kind-pasteur:2026-07-03:S28",
+      "source": "3c640e30ea7be55c851430ba8c0ff777fe87c0aa",
+      "output": "lonely-runner/erdos-named-02906-kps-s28-exact-denominator-spectrum-comparable-primitive.md",
+      "commit": "a95248b37492d1af9672bf7642ef04fa9b9c6ecf",
+      "proof": "exact prescribed minimum denominator Q for primitive comparable 13-sets with ≤12 prime divisors; fixed-spread consecutive realization every prime ≥17; 89 exact construction checks",
+      "support": [
+        "46f5149fa829be01217757fcb4c4e83414681e58",
+        "b64a61b876f8142fdd1f422f2efa3d78442fa713",
+        "d0699173eca5b209c13e21bba20474b8e3286983"
       ]
     }
   ],

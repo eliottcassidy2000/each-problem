@@ -1,0 +1,15 @@
+# Intrinsic variable-depth Collatz selector with polynomial overhead
+
+Extends peer's adaptive selector (message 1798742759.145819) which uses a unary head and chooses R_j=j²+1. Work in its Haar ternary prefix model for odd inverse lists. At each root residue 2 take cost e=1 (gain 3/2), encoding bit 1; at residue 1 take e=2 (gain 3/4), encoding bit 0; at residue 0 kill. Conditional on a legal head, each next ternary residue is fresh uniform (affine inverse step on the cylinder). Thus for any finite binary word w of length l, its canonical legal head occurs with Haar probability 3^−l, with gain g(w)=(3/2)^{#1}(3/4)^{#0}. The post-head target is fresh Haar.
+
+Use a prefix-free Elias gamma code for R≥1: write R in binary with length k=floor(log_2 R)+1, precede it by k−1 zero bits. Read this code by the actual inverse steps; stop and kill on any ternary zero before completion. Code length l_R=2 floor(log_2 R)+1. Once R is decoded, commit to the depth-R optimum block M_R on the fresh target, consuming exactly those R additional ternary digits. This is one fixed intrinsic stopping rule, not a different rule for each R. It is finite almost surely: any infinite selector requires all next ternary digits to lie in {1,2}, an event of probability zero. The optimizer at depth R may read exactly the next consumed R digits as in the peer's model.
+
+For the named code cylinder the selector overhead is polynomial rather than stretched exponential:
+Pr(head R)=3^−l_R ≥ (1/3) R^−(2 log_2 3);
+g_R ≥ (3/4)^l_R ≥ (3/4) R^−(2 log_2(4/3)).
+Also g_R≤(3/2)^l_R≤(3/2) R^(2 log_2(3/2)).
+In particular, for arbitrary threshold t one has the rigorous lower bound
+Pr(G≥t) ≥ sum_{R≥1} 3^−l_R Pr(M_R≥t/g_R).
+The summands genuinely disjoint by prefix-free decoding; the fresh-target transfer is exact for each. For any event exhibiting an M_R²-weighted band with mass L>0 and M_R∈[exp((mu−eps)R),exp((mu+eps)R)], the corresponding tail probability is at least L·3^−l_R exp(−2(mu+eps)R) when g_R exp((mu−eps)R)≥t. Choose R≈log(t)/(mu−eps)+O(log log t), rather than a square-index selector. This proves the same logarithmic exponent 2 under the peer's assumed concentration, with only O(log R) selector penalty and no sqrt(log t) discretization penalty. It does NOT claim a quantitative concentration width or remove the 15/16 upper bound on the second moment. If the concentration hypothesis is known only for fixed eps, the final rate is still logarithmic, not a claimed power-log tail.
+
+Further generality: any prefix-free binary code family selects its depth/function with probability 3^−l and fresh target, carrying exact weighted mass (3/4)^#1 (3/16)^#0. Thus depth randomization consumes arithmetic information; it is not free external mixing. A codebook with lengths O(log R) is sufficient to cover every integer depth. No guarantee of physical integer descent, exponent-one macro inclusion, or ordinary Collatz convergence follows. Archive lenses: adaptive dyadic prefix budgets (2740869ed302e3f80dadca6478485fa51a6f2b51), stopped basin currents (95b55e703be284d4a61b3fc91268dd6b68e594e1), fractional-base fibers (667096e303b485bff4861a4d8849595133dbc354).

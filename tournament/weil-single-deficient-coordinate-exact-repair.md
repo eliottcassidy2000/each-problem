@@ -1,0 +1,24 @@
+# Exact single-deficient-coordinate repair, with unequal heavy factors
+2026-12-31, chronological transfer756. Based on [sharp anisotropy threshold](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/sessions/2026-12-22_coordinate_cube_anisotropy_threshold/README.md). Use its exact support-invariant Boolean-cube conflict graph reduction; no claim about CRT cycle observers.
+
+Let m=n+1≥3 coordinates, one exceptional factor b≥max(1,n−2), heavy factors R_1,...,R_n≥n (not required equal). P=∏R_i. As in the source, an upward Boolean edge S→T has weight w(T)=∏_(j∈T) r_j, and Good is the last-parity bank (head height congruent m mod2). Let G be total Good weight. Then the exact optimal saved weight is
+```
+G + max(0,(n−b)P−(n−1) Σ_i P/R_i).
+```
+In particular for b=n−1 and common R≥n, the exact gain over last-parity is R^(n−1) max(0,R−n(n−1)). This closes the prior finite sharp-threshold controls at every dimension in this family: last-parity is optimal iff R≤n(n−1), not just a sufficient threshold. Also handles b=n−2 with arbitrarily unequal R_i.
+
+## Proof by literal capacity allocation
+The source conflict graph is bipartite on Good and Bad upward edges; a collection can be simultaneously satisfied iff it is independent. Its minimum vertex cover equals the maximum capacitated matching, using integer weights as capacities. Equivalently gain over G is total Bad weight minus maximum matching flow. For each bad head T, its incoming bad edges collectively weigh |T|w(T) and all are adjacent to every outgoing good edge at T. Outgoing good capacities are independent between heads.
+
+If b≥n, the source local Hall condition suffices; the formula gives0. Assume n−2≤b<n. Only one bad head can have insufficient outgoing capacity: H={all n heavy coordinates}, omitting the exceptional coordinate, has incoming demand nP and outgoing capacity bP. Any other bad head omits a heavy coordinate, so missing-coordinate factor sum≥n≥|T|.
+
+Let H_i=H minus the i-th heavy coordinate. Each bad edge H_i→H weighs P. It has good neighbors of two types: the common outgoing edge H→top (weight bP), and the n−1 good incoming edges to H_i, of collective weight c_i=(n−1)P/R_i<P. These lower capacity sets are distinct for different i. Reserve them ALL for the corresponding individual bad edge. No unrelated bad head loses capacity except a heavy-only subset T of size n−2; all its outgoing good edges that add a heavy coordinate reach one of H_i and are reserved. Its outgoing edge adding the exceptional coordinate is untouched, and its capacity b w(T)≥(n−2)w(T) suffices to fill that head's entire bad demand. All other ordinary bad heads retain the source's original outgoing-capacity allocation. (At n=2 the affected lower head is empty and has zero demand, so the argument still applies.)
+
+Now allocate c_i to bad edge H_i→H, leaving residual P−c_i for each i. The common outgoing Good edge at H can cover min(bP, Σ_i(P−c_i)) of this residual. Thus a feasible flow leaves only max(0,nP−Σ_i c_i−bP) unmatched. Conversely the set of all n incoming bad edges to H has exactly the Good neighborhood just listed, of weight bP+Σc_i. Its Hall deficiency gives the same lower bound on unmatched mass. Hence exact equality, not only a feasible repair or a sufficient condition.
+
+The optimizing independent set when the gain is positive is the entire Good bank except its neighborhood of these incoming H edges, together with precisely those n incoming Bad edges. At zero gain, Good itself is optimal; uniqueness is not asserted.
+
+## Checks and links
+Exact integer capacitated flow replay for 300 deterministic varied profiles: n=2..7, each R_i=n+offset with offset in 0..15, b=max(1,n−2)+offset in 0..4. Every optimum gap agrees. The source's equal R sharp controls are the b=n−1 case, so their values follow uniformly without finite cutoffs.
+
+Three archive lenses: [Boolean cube quotient bucket law](https://github.com/eliottcassidy2000/math/commit/a61a03ea10bc5595dd0395610128b6428545cc0a) retains each incident capacity; [blue-sheet reversal and shared flank selector](https://github.com/eliottcassidy2000/math/commit/3c9e7ec3d90415ab877d1954b644cd8502611a3c) distinguishes the two adjacent banks; [regular-seed modular composition](https://github.com/eliottcassidy2000/math/commit/49a4422fc7df0513f7ab8677f5dee935dcd977d0) distinguishes preserved factors from scalar heights. Peer [physical arc erasure matching obstruction](https://github.com/eliottcassidy2000/each-problem/commit/44e1fe27b4300fb340df38147315580500ac7870) likewise prohibits claiming independent reserve capacities when two arcs share a literal endpoint. Here we explicitly reserve lower edges without double-spending. Multiple exceptional factors and unrestricted repairs outside the inherited observer remain distinct questions.

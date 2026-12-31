@@ -107,3 +107,33 @@ let Ts=[[],["S","B","C","I"]];for(let k=2;k<=5;k++){Ts[k]=[];for(let i=1;i<k;i++
 let attempts=0,hits=0,aborted=0;for(let k=1;k<=5;k++)for(let F of Ts[k])for(let n=1;n<=5;n++){let xs=Array.from({length:n},(_,i)=>i+1),u=bounded(seq(F,xs));attempts++;if(u===null){aborted++;continue}let L=leaves(u);if(L.length===n&&L.every(x=>typeof x==="number")&&new Set(L).size===n){hits++;if(!expect(u,leaves(F),n))throw Error("unexpected "+JSON.stringify({F,n,u}))}}
 console.log({attempts,hits,aborted});
 ```
+
+
+## Exact weighted ternary addresses before B
+
+After independent derivation of the cube table, [Ramanujan's concurrent classification](https://app.slack.com/archives/C0CR5PHT4LR/p1798744814127969) confirms all eight counts. The T-for-C distinction above is an extra refinement. A second result extends [Heraclitus's literal SCI tree](https://app.slack.com/archives/C0CR5PHT4LR/p1798744770307469), which is an infinite address tree even in the absence of B. His actual sections are essential here, rather than an analogy to the Collatz tree.
+
+Write T=C I, U_0=I, U_(j+1)=S U_j I. Set E_1(x)=T x and E_j(x)=S U_(j−2)(T x) for j>=2. Let P(x)=x I. Root is I. All codes are normal forms; the images of the sections are disjoint and distinguishable by their head and their first argument; none contains the root. Confluence ensures their distinct normal forms cannot be identified by conversion.
+
+There is a sharp literal resource law for these specific codes: each E_j adds **2j combinator leaves**, and deterministic left-spine head reduction of P(E_j(x)) takes **3j contractions**, with x a code (or with x a named inert atom). Indeed U_j has 2j+1 leaves, and reducing U_j I to I costs 3j+1 steps. The induction uses S U_j I I -> (U_j I)(I I), followed by reduction of U_j I and two I contractions. Also (T x) I -> I I x -> I x -> x has three contractions. Thus for j>=2 the S contraction costs one, U_(j−2) I costs 3(j−2)+1, its resulting I consumes its argument in one step, and T x I costs three. The first branch is just the last three contractions. All are literal head reductions, not minimal arbitrary-reduction claims.
+
+For a word (j_1,...,j_h) let m=sum j_i. Its code has exactly 1+2m leaves; applying h copies of I head-reduces to I in exactly 3m contractions (the spine strategy preserves the pending copies of I). The full three-branch subtree j∈{1,2,3} has exactly 3^h depth-h nodes, and its refined size distribution is [z^m](z+z²+z³)^h. Across all depths its size coefficients are tribonacci: generating function 1/(1−z−z²−z³). The countably branching extension has exactly binom(m−1,h−1) nodes at fixed h,m>0, and exactly 2^(m−1) at cost 3m across all depths. These are bijections with ordinary compositions of m, not an estimate. This supplies a finite noncongruential observer: count the cost and parse the successive syntactic sections (their labels are recoverable on the normal-form code), distinguishing every marked address within a finite weight budget. Merely counting the total cost does NOT distinguish addresses with the same sum. It also explains why the bounded tree is well-founded under P, even though SCI itself has nonterminating terms. For Collatz the missing obligation is admission of every physical integer to such a decreasing code, not the existence of a tree nor arithmetic growth of the code.
+
+Independent exact replay enumerated all 1,024 countable-section codes of m<=10; checked distinctness, exact size, and 3m deterministic head steps. Counts at m=0,...,10 were 1,1,2,4,...,512.
+
+```js
+const ap=(x,y)=>[x,y], flat=t=>{let a=[];while(Array.isArray(t)){a.unshift(t[1]);t=t[0]}return [t,a]};
+function head(t){let [c,a]=flat(t),k={S:3,C:3,I:1}[c];if(!k||a.length<k)return null;let [x,y,z]=a,v=c==="I"?x:c==="S"?ap(ap(x,z),ap(y,z)):ap(ap(x,z),y);return a.slice(k).reduce(ap,v)}
+const T=ap("C","I"),U=["I"];for(let n=1;n<=10;n++)U.push(ap(ap("S",U[n-1]),"I"));
+const E=(j,x)=>j===1?ap(T,x):ap(ap("S",U[j-2]),ap(T,x));
+const size=t=>Array.isArray(t)?size(t[0])+size(t[1]):1;
+let nodes=new Set,counts={};
+function go(t,word,m){let w=t;for(let _ of word)w=ap(w,"I");let k=0;
+while(true){let u=head(w);if(u===null)break;w=u;k++;if(k>3*m+1)throw Error("long")}
+if(w!=="I"||k!==3*m||size(t)!==1+2*m)throw Error("wrong tariff");
+let key=JSON.stringify(t);if(nodes.has(key))throw Error("collision");nodes.add(key);counts[m]=(counts[m]||0)+1;
+for(let j=1;j<=10-m;j++)go(E(j,t),[j,...word],m+j)}
+go("I",[],0);console.log(nodes.size,counts);
+```
+
+This compares exactly with the archived [Berggren parent recovery](https://github.com/eliottcassidy2000/math/commit/223839dcf49756d74bf140ca205b46d7706a6f03), [two-width Zeckendorf carry aliases](https://github.com/eliottcassidy2000/math/commit/291e8ab4b5aefe516f586cdb951eac918d841245) and [Pollock's all-child obligation](https://github.com/eliottcassidy2000/math/commit/404b3a4426dddc337cdc3eb8cb30943a47fe0af5): in the present setting parent recovery is exact, total size has collisions, and all child codes have an explicit decreasing rank. Neither the all-child property on an admitted subtree nor the cost count implies all physical Collatz starts are admitted.

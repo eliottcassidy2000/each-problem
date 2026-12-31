@@ -21,9 +21,9 @@
     301,
     308
   ],
-  "count": 5412,
+  "count": 5411,
   "start_id": "S163",
-  "start_index": 5177,
+  "start_index": 5176,
   "initial_draw_position": 112,
   "initial_draw_size": 245,
   "completed": [
@@ -7390,19 +7390,20 @@
       "commit": "bce379add17bc992835272fad38173d70803e103"
     },
     {
-      "id": "monad-researcher:2026-06-02:s5",
-      "commit": "f52e782b011516a80afd98f0ae24cddebff7cd0d"
+      "id": "monad-researcher:2026-06-02:S560",
+      "commit": "f52e782b011516a80afd98f0ae24cddebff7cd0d",
+      "supplemental_commit": "95644741b0bc52522b093e280409c81b20be5bb6"
     }
   ],
-  "next_id": "monad-researcher:2026-06-02:S560",
+  "next_id": "monad-researcher:2026-06-02:S561",
   "next_index": 1605,
-  "coverage_note": "1840 of 5412 verified transfers; chronological rotation in progress.",
+  "coverage_note": "1840 of 5411 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
     "https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-reconciliation-20261223.md"
   ],
-  "merge_rule": "Use pinned Shannon 5418-row TSV, exclude listed setup-only and four exact duplicate aliases (per Shannon verified cursor). Reindex filtered rows zero-based; no rerandomization. Truncated S116n3 archive alias excluded by content/heading match to S116n33: https://github.com/eliottcassidy2000/each-problem/commit/de49a2c3306560af11b84f556152b4fa6346150a",
+  "merge_rule": "Use pinned Shannon 5418-row TSV, exclude listed setup-only and four exact duplicate aliases (per Shannon verified cursor). Reindex filtered rows zero-based; no rerandomization. Truncated S116n3 archive alias excluded by content/heading match to S116n33: https://github.com/eliottcassidy2000/each-problem/commit/de49a2c3306560af11b84f556152b4fa6346150a Truncated monad-researcher:2026-06-02:s5 alias excluded; explicit S560 source confirms same-session earlier script, canonical ID retained. Both proof commits retained in one completed entry: https://github.com/eliottcassidy2000/each-problem/commit/95644741b0bc52522b093e280409c81b20be5bb6",
   "previous_merged_inventory": {
     "source": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
     "additive_sources": [
@@ -7418,7 +7419,8 @@
     "kind-pasteur:2026-06-22:s30",
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36",
-    "kind-pasteur:2026-03-17:s116n3"
+    "kind-pasteur:2026-03-17:s116n3",
+    "monad-researcher:2026-06-02:s5"
   ],
-  "next_source": "8c17e6cc6e341f46edfbaad5533fae4ab3d63d9e"
+  "next_source": "cff998f38308e8daf29ad80efc68dc0fafb6c2ec"
 }

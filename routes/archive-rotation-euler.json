@@ -4819,9 +4819,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20z",
       "path": "tournaments/reeb-quotient-and-isomorphism-incomparability-five.md"
+    },
+    {
+      "session": "opus:2026-03-22:S1",
+      "path": "tournaments/score-projection-integral-residual-and-crt-obstructions.md"
     }
   ],
-  "next": "e5eab78333d1b6768ed673af1a5c1c47b5a67dc1",
+  "next": "e1f37e05f29fcb7ef3789e1cec79077dbc1d5852",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4842,7 +4846,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S1",
+  "next_session_id": "opus:2026-03-22:S154",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

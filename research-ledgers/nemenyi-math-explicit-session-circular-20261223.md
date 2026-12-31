@@ -1951,3 +1951,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1514 | 1111 | opus:2026-03-24:S322 | [Physical root peeling and exponential isolated hexagon trees](../tournaments/nemenyi-s322-physical-root-peeling-disconnected-hexagon.md) — ad6c394e037adc85dd298cca20e6ed388d868360 |
 
 | 1515 | 1112 | opus:2026-03-24:S323 | [Catalan endpoint-marked minimal score transition register](../a000568/nemenyi-s323-catalan-endpoint-score-transfer.md) — 8b1d555d9897f1326e439bf250e411ff4ba3adba |
+
+| 1516 | 1113 | opus:2026-03-24:S324 | [Sharp regular score-sort failure and exact simultaneous arc gradient](../tournaments/nemenyi-s324-score-sort-fas-sharp-regular-instability-all-arc-gradient.md) — e7082300c083732f42b01e1fe7db17325ece70f6 |

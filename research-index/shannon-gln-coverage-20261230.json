@@ -206,10 +206,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/WireRemoval.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/Control.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/ControlSizes.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/ControlSizes.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/FunctionsOnGoodInputs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/LabelMap.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/SortedDealing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/WindowAssignment.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/CellRewriting.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 71,
+  "lexicographic_cursor": 76,
   "passes": [
     {
       "full_files": [
@@ -847,8 +852,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/bcf4b3b5b5504548a5aab3ff15837e489687c9ba",
       "finding": "Exact abstract crossing cut rank ceiling attainable by named equality routing; exact share cardinality, scalar control relax 10Nq^4; no replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/FunctionsOnGoodInputs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/LabelMap.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/SortedDealing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/WindowAssignment.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/CellRewriting.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/31b2d7aff49a0a300b67e0b74d3a91beb158e0a3",
+      "finding": "Sharp sorted dealing discrepancy by column, paired-tag capacity identity and actual constrained advice count."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 179
+  "completed_full_count": 184
 }

@@ -1,0 +1,56 @@
+# Transfer 635 (KPS S39): all-height exact residue correction for translated far clusters
+
+Source index 2917, `kind-pasteur:2026-07-03:S39`, [actual source script and comb-discrepancy argument](https://github.com/eliottcassidy2000/math/commit/8b8d12649b98f39b07709ca8ea5e471de2cddf36). The source charges actual component count rather than a loose V² proxy, but does not prove a uniform looseness gap. Extend [transfer 634 conditional cluster law](https://github.com/eliottcassidy2000/each-problem/commit/cbea90e6aed00b1f23058093f857029ff01eead2) from a discrepancy bound to an exact rational-in-height correction on every residue class. This is a multi-offset version of the earlier [single-comb marked phase envelope](https://github.com/eliottcassidy2000/each-problem/commit/aeb5586715a16cf0c832213fea54b1bf0fa17bec).
+
+Let U be a fixed positive integer speed bank, E a fixed distinct nonnegative offset bank with min(E)=0 and N>=1, and h a rational in (0,1/2). Write F(N) for the strict safe mass of U union (N+E), and let F_inf be its conditional limit from transfer 634. Then there exists an explicit finite integer conductor Q and rational coefficient functions C_e on Z/Q such that EXACTLY
+
+    F(N) = F_inf + sum_(e in E) C_e(N mod Q)/(N+e)       (N>=1).
+
+## Derivation from literal gaps
+
+Use the fixed Farey cells of order max(1,max E), sort the marked phases {e t}, and intersect with the actual safe intervals of U. The cyclic final gap has right endpoint 1, represented by offset zero with integer part -1. In any named gap, let j t-p, k t-q be the affine endpoints. Clip to the interval (s,t) on which its length exceeds 2h. This is a single affine test. All endpoints s,t are rational and independent of N.
+
+The observer -N x modulo 1 at time x is strictly safe in that gap iff
+
+    (N+j)x-p+h < integer ell < (N+k)x-q-h.
+
+At most one integer qualifies in a given gap, and the disjoint gaps never double count it. Because N+j,N+k>0, equality at a moving endpoint holds only on a finite set. Thus the local mass is exactly the integral of the difference of the two floor functions. Every gap is literal, including the crossing of the circular origin (the final gap convention).
+
+Set P(y)={y}(1-{y})/2. The elementary antiderivative J(y)=(y²-y)/2+P(y) has derivative floor(y) away from integers and is continuous. Hence, for that gap clipped to (s,t):
+
+    exact mass = integral_s^t [(k-j)x + p-q-2h] dx
+       + [P((N+k)t-q-h)-P((N+k)s-q-h)]/(N+k)
+       - [P((N+j)t-p+h)-P((N+j)s-p+h)]/(N+j).
+
+The first term is exactly its conditional limiting area. Collect the two boundary terms by offset e. Take Q the lcm of the denominators of the clipped endpoints across all nonempty blocks; adding Q to N preserves every periodic P value, proving the law. The correction can be evaluated without scanning the full period or any speed-height grid. Offsets not incident to a surviving gap simply have zero coefficient. The coefficient of each e is a signed sum of bounded endpoint values, P∈[0,1/8].
+
+If F_inf>0, every sufficiently large N is strictly safe by the explicit rational correction; if F_inf=0, strict safety for any N is impossible, since a physical strict-safe point would give a nonempty open neighborhood in the mixed (x,y) torus, making F_inf positive. More precise all-height comparisons to any fixed rational target µ_0 are just polynomial sign tests on each residue class, after multiplying by the positive product of (N+e). No assertion that Q is the least period. This fixed-bank conductor may be large.
+
+## Every first nonvanishing power is visible
+
+On each residue class, the expansion around infinity has order-(r+1) coefficient sum_e (-e)^r C_e, r>=0. These are the literal finite moment reads of the offset register. If the first |E| coefficients vanish, the Vandermonde on the distinct offsets is invertible over Q, so every C_e is zero and the equality F(N)=F_inf is exact for the whole residue class. Otherwise the first nonzero moment determines the eventual sign and the first nonzero order is at most |E|. This is stronger than an unsigned O(1/N) discrepancy, without supposing that the first-order value is never zero.
+
+## Sharp hostile two-offset example
+
+For U={1}, E={0,1}, h=1/14, F_inf=121/196. The complete law has Q=14, as follows (rows indexed by N mod 14, scale both numerator vectors by 1/196):
+
+    196*C_0 = [0,33,32,25,12,-7,-32,-35,-16,-3,4,5,0,-11]
+    196*C_1 = [11,0,-5,-4,3,16,35,32,7,-12,-25,-32,-33,0].
+
+Therefore first-order coefficients are [11,33,27,21,15,9,3,-3,-9,-15,-21,-27,-33,-11]/196, not one common limiting constant. At residue 6 the finite correction is (3N-32)/(196N(N+1)), so N=6 has negative correction but N=20 and every later height in that residue have positive correction. This shows explicitly why a single envelope constant misses physical phase and why separate signs matter.
+
+## Exact replay
+
+480 direct common-denominator safe mass comparisons, 1,050 periodic coefficient checks, 474 clipped nonempty blocks (48 combinations of low banks, offset banks and thresholds, ten N values each). Code emits the entire example table. No floating-point arithmetic in the certificate.
+
+```js
+function bg(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a}function f(n,d=1n){n=BigInt(n);d=BigInt(d);if(d<0n){n=-n;d=-d}let g=bg(n,d);return [n/g,d/g]}let add=(x,y)=>f(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),neg=x=>[-x[0],x[1]],sub=(x,y)=>add(x,neg(y)),mul=(x,y)=>f(x[0]*y[0],x[1]*y[1]),div=(x,y)=>f(x[0]*y[1],x[1]*y[0]),cmp=(x,y)=>{let v=x[0]*y[1]-y[0]*x[1];return v<0n?-1:v>0n?1:0},fl=x=>x[0]>=0n?x[0]/x[1]:(x[0]-x[1]+1n)/x[1];let min=(x,y)=>cmp(x,y)<=0?x:y,max=(x,y)=>cmp(x,y)>=0?x:y;function J(y){let k=fl(y);return sub(mul(f(k),y),f(k*(k+1n),2n))}function affine(c,b,x){return add(mul(f(c),x),b)}function area(c,b,L,R){return div(sub(J(affine(c,b,R)),J(affine(c,b,L))),f(c))}
+let fareys=new Map();function cells(N){if(!fareys.has(N)){let fs=[];for(let q=1;q<=N;q++)for(let p=0;p<=q;p++)if(bg(BigInt(p),BigInt(q))===1n)fs.push(f(p,q));fs.sort(cmp);fareys.set(N,fs)}return fareys.get(N)}
+let terms=0;
+function chart(I,a,d,h){a=BigInt(a);d=BigInt(d);let F=cells(I.at(-1)),S=f(0);for(let i=0;i+1<F.length;i++){let L=F[i],R=F[i+1],mid=div(add(L,R),f(2));let points=I.map(j=>{let z=mul(f(j),mid),p=fl(z);return {j,p,phase:sub(z,f(p))}});points.sort((x,y)=>cmp(x.phase,y.phase));points.push({j:0,p:-1n});for(let t=0;t+1<points.length;t++){let {j,p}=points[t],{j:k,p:q}=points[t+1],A=a+d*BigInt(j),B=a+d*BigInt(k),C=mul(f(d),sub(h,f(p))),E=mul(f(d),sub(neg(h),f(q)));let lo=L,hi=R,delta=B-A,inter=sub(E,C);if(delta===0n){if(cmp(inter,f(0))<=0)continue}else{let root=div(neg(inter),f(delta));if(delta>0n)lo=max(lo,root);else hi=min(hi,root)}if(cmp(lo,hi)>=0)continue;S=add(S,sub(area(B,E,lo,hi),area(A,C,lo,hi)));terms++}}return div(S,f(d))}
+function direct(I,a,d,H,Q){let V=I.map(j=>a+d*j),D=1n;for(let v of V){let z=BigInt(v*Q);D=D/bg(D,z)*z}let cs=[[0n,D]];for(let v of V){let z=D/BigInt(v*Q),next=[];for(let j=0;j<v;j++)for(let [x,y] of cs){let lo=BigInt(j*Q+H)*z,hi=BigInt((j+1)*Q-H)*z,p=x>lo?x:lo,q=y<hi?y:hi;if(p<q)next.push([p,q])}cs=next}return f(cs.reduce((s,[x,y])=>s+y-x,0n),D)}
+function safe(U,H,Q){let D=1n;for(let v of U){let z=BigInt(v*Q);D=D/bg(D,z)*z}let cs=[[0n,D]];for(let v of U){let z=D/BigInt(v*Q),next=[];for(let j=0;j<v;j++)for(let [x,y] of cs){let lo=BigInt(j*Q+H)*z,hi=BigInt((j+1)*Q-H)*z,p=x>lo?x:lo,q=y<hi?y:hi;if(p<q)next.push([p,q])}cs=next}return cs.map(([x,y])=>[f(x,D),f(y,D)])}function mixed(U,E,H,Q){let h=f(H,Q),F=cells(Math.max(1,E.at(-1))),S=f(0);for(let i=0;i+1<F.length;i++){let l=F[i],r=F[i+1],mid=div(add(l,r),f(2));let pts=E.map(j=>{let z=mul(f(j),mid),p=fl(z);return {j,p,phase:sub(z,f(p))}});pts.sort((x,y)=>cmp(x.phase,y.phase));pts.push({j:0,p:-1n});for(let z=0;z+1<pts.length;z++){let c=pts[z+1].j-pts[z].j,b=sub(f(pts[z].p-pts[z+1].p),mul(f(2),h));let left=l,right=r;if(c===0){if(cmp(b,f(0))<=0)continue}else{let root=div(neg(b),f(c));if(c>0)left=max(left,root);else right=min(right,root)}for(let [x,y] of safe(U,H,Q)){let s=max(x,left),t=min(y,right);if(cmp(s,t)>=0)continue;let avg=div(add(affine(c,b,s),affine(c,b,t)),f(2));S=add(S,mul(avg,sub(t,s)))}}}return S}
+function frac(x){return sub(x,f(fl(x)))}function P(x){let r=frac(x);return div(mul(r,sub(f(1),r)),f(2))}function compiler(U,E,H,Q){let h=f(H,Q),F=cells(Math.max(1,E.at(-1))),S=f(0),blocks=[],period=1n;let core=safe(U,H,Q);for(let i=0;i+1<F.length;i++){let l=F[i],r=F[i+1],mid=div(add(l,r),f(2));let pts=E.map(j=>{let z=mul(f(j),mid),p=fl(z);return {j,p,phase:sub(z,f(p))}});pts.sort((x,y)=>cmp(x.phase,y.phase));pts.push({j:0,p:-1n});for(let z=0;z+1<pts.length;z++){let j=pts[z].j,k=pts[z+1].j,low=sub(h,f(pts[z].p)),high=sub(neg(h),f(pts[z+1].p)),c=k-j,b=sub(high,low),left=l,right=r;if(c===0){if(cmp(b,f(0))<=0)continue}else{let root=div(neg(b),f(c));if(c>0)left=max(left,root);else right=min(right,root)}for(let [x,y] of core){let s=max(x,left),t=min(y,right);if(cmp(s,t)>=0)continue;S=add(S,mul(div(add(affine(c,b,s),affine(c,b,t)),f(2)),sub(t,s)));blocks.push({j,k,low,high,s,t});for(let v of [s,t])period=period/bg(period,v[1])*v[1]}}}function coefficients(n){let out=new Map();for(let {j,k,low,high,s,t} of blocks){for(let [e,b,sign] of [[k,high,1],[j,low,-1]]){let delta=sub(P(affine(n+e,b,t)),P(affine(n+e,b,s)));out.set(e,add(out.get(e)||f(0),mul(f(sign),delta)))}}return out}function val(n){let out=S;for(let [e,C] of coefficients(n))out=add(out,div(C,f(n+e)));return out}return {S,blocks,period,coefficients,val}}let n=0,periodchecks=0,blockcount=0;for(let U of [[1],[1,2],[2,5],[1,3,7]])for(let E of [[0],[0,1],[0,2,5],[0,1,2,3]])for(let [H,Q] of [[1,14],[1,7],[1,4]]){let c=compiler(U,E,H,Q);blockcount+=c.blocks.length;for(let N of [10,11,12,13,14,15,16,23,50,100]){let v=safe([...U,...E.map(j=>N+j)],H,Q).reduce((s,[x,y])=>add(s,sub(y,x)),f(0));if(cmp(v,c.val(N))!==0)throw Error("exact");n++;let cs=c.coefficients(N),ds=c.coefficients(N+Number(c.period));for(let [e,x] of cs){if(cmp(x,ds.get(e))!==0)throw Error("period");periodchecks++}}}let c=compiler([1],[0,1],1,14);text({n,periodchecks,blockcount,period:String(c.period),base:c.S.map(String),rows:Array.from({length:Number(c.period)},(_,i)=>[i,[...c.coefficients(i)].map(([e,p])=>[e,p.map(String)])])})
+```
+
+Three archive joins: [Pell phase bank's Bernoulli limit profiles](https://github.com/eliottcassidy2000/math/commit/cef5599f3c0e896dbe32f7b32dec748dddfe05f5) already shows arithmetic clocks can survive normalization; [Gilbreath residue-separated endpoint marks](https://github.com/eliottcassidy2000/math/commit/29438613180bc40916be919b077e02502a731650) keep the actual boundary coefficient; [Rule 30 two-pole minimal lag register](https://github.com/eliottcassidy2000/math/commit/1982d8da4df2758c960761024a69d33f6472a2d6) distinguishes vanishing read from all-pole cancellation. [Euler's three-track CRT census](https://github.com/eliottcassidy2000/each-problem/commit/7b52748bf726aa86abd26e9b05d2dad19af50847) similarly separates residues from the actual height; here the positive rational denominators retain that height. The full LRC tight locus and unrestricted seven-core branch remain open; the conductor formula only fixes the U,E family.

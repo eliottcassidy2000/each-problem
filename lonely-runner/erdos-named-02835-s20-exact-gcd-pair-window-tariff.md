@@ -1,0 +1,31 @@
+# S20 transfer 553/5399 — exact gcd tariff for near-equal pair windows
+
+Source [kind-pasteur 2026-07-02 S20](https://github.com/eliottcassidy2000/math/commit/4e00ece6c24e15b6ed6e9ce352e33976ea90f0c8), actual [LRCPairBlock.lean](https://github.com/eliottcassidy2000/math/blob/4e00ece6c24e15b6ed6e9ce352e33976ea90f0c8/04-computation/lean/TournamentH7/TournamentH7/LRCPairBlock.lean) read. Source pair window entry 13/(7a), output 1/(14b) for a<=b<3a. We replace the three-candidate dodge by a sharp arithmetic interval operator. Logical index 2835, raw 2854. No new Lean kernel replay claimed.
+
+## Exact two-clock tariff
+Let 0<h<1/2, 0<a<=b positive integers, and desired closed output length ell>=0. An output with center x fits the pair's h-good bands iff x avoids the open forbidden intervals centered at k/a and j/b with radii R_a=h/a+ell/2 and R_b=h/b+ell/2 respectively, provided ell<=min((1-2h)/a,(1-2h)/b). This equivalence follows because the closed output interval has to stay in one good component for each speed. Impose 2(R_a+R_b)<=1/b; this automatically implies the length guard. Write R=R_a+R_b, d=gcd(a,b)/(ab).
+
+**Exact longest forbidden connected component of center space:**
+`D=max(2R_a,2R_b,R+d(ceil(R/d)-1))`.
+Indeed every open component comprises at most one interval from each type. A single interval cannot overlap two of the other type because their centers are at least 1/b apart yet both distances would be strictly <R; same-color intervals are disjoint. Touching open endpoints do NOT join components. Distances between the two center lattices are exactly integer multiples of d by Bezout, including zero. Their largest *strictly overlapping* separation is d(ceil(R/d)-1). The union of two overlapping open intervals of unequal radii has length max(2R_a,2R_b,R+separation). Every separation is realized, so the formula includes the maximizer. In particular equality at a touching endpoint is not a forbidden point.
+
+It follows that a closed interval of length L always contains a common closed output of length ell iff L>=ell+D. For L>=ell the candidate center interval has length L-ell, and such an interval necessarily meets the complement of all open components exactly when its length is >=D. Conversely a smaller center interval can be placed strictly inside a maximal forbidden component. If L<ell it cannot contain the output at all. This is a universal starting-phase statement, not merely a sufficient estimate. It also covers a=b; the two identical center lattices simply duplicate intervals.
+
+## Better block compiler
+For real positive a<=b the weaker bound D<=2R still applies under the same separation guard (no arithmetic maximum claimed without integer clocks). Thus a sufficient backwards tariff is
+`L_prev >= 2h/a+2h/b+3ell`, with `ell <= 1/(2b)-h/a-h/b`.
+This composes with S19's singleton tariff 2h/w+2ell and its full-width guard. Starting from ell=0 at the last level, propagate these affine maps under the guards; every initial interval of adequate length has a simultaneous good point. The integer pair tariff ell+D is sharper when using literal phases. The usual cited-margin core is still a separate input.
+
+For h=1/14 and 1<=b/a<=3 (including endpoint), ell=1/(14b) needs L<=1/(2a) as a sufficient universal threshold: 2h/a+2h/b+3ell=(2b+5a)/(14ab)<=1/(2a). In other words, guaranteeing that length takes input only 1/(2a), less than 13/(7a).
+Better: ell=3/(14b) is admissible throughout the range with L=13/(14a). Both the output is tripled and entry halved relative to source. Pair-to-pair gap ratio a_next/b>=13/3 suffices versus source 26. These are safe worst-case constants; the gcd formula often does better. At ratio r=b/a, output up to (6-r)/(14b) is allowed; can optimize backwards using the actual pair ratios. When the guard fails, larger components become possible and this formula is no longer asserted.
+
+## Replay
+Enumerated a=1..60, b=a..3a, j=0..5 with b+j a<=6a, h=1/14, ell=j/(14b). Scale by 28ab: radii A=2b+ja, B=2a+ja; the center difference step is 28 gcd(a,b). Exact prediction max(2A,2B,A+B+step floor((A+B-1)/step)). Independently enumerate intervals around every center in one common period 28ab/gcd(a,b), plus one center beyond both ends for each type, sort and union ONLY when next left < previous right. Read longest component meeting the period. All 16,830 configurations (1,518,289 input intervals) agree. No floating comparisons or epsilon merging.
+
+## Archive lenses
+- [One-unit ordered Smith carry](https://github.com/eliottcassidy2000/math/commit/e89af5ec9fe113a652735599f5f2b884fe56a005): equal occupancy and local divisibility costs survive sorted merges. Here the arithmetic gcd is the literal lattice spacing, not just an analogy to valuation.
+- [Kummer sign lifetime](https://github.com/eliottcassidy2000/math/commit/0c5b1740a34a2fa5e6d9c124aa0fe45beaccdc33): a transient bit can survive arbitrarily many finite levels; similarly the strict endpoint is a real state not a rounding convention. We keep the ceiling-minus-one rather than silently closing forbidden intervals.
+- [Bosonic versus signed enumeration](https://github.com/eliottcassidy2000/math/commit/531f4f67987ed5a2da23691e55c6c81bd35216b2): the archived unsigned Vandermonde identity needs the correction to the staircase character, as independently shown by Euclid [here](https://github.com/eliottcassidy2000/each-problem/commit/1b6e4c56f6fb3914fac09f5dd74f130761652340). Likewise counting candidate multiplicities cannot replace the physical union of intervals; the present operator uses exact support, not a complexity-class extrapolation.
+- Cauchy's [first-even ladder](https://github.com/eliottcassidy2000/each-problem/commit/a3229ac2b00f239e6ed3cfe0b9baa07a6c52c057) isolates physical Farey neighbors rather than the global minimum; the above gcd tariff is its two-color local analog and respects strict touching. For a third color, a component may walk through multiple centers of each type even when no individual pair can alternate twice; the analogous bound requires actual overlap graph connectivity, not pairwise maxima.
+
+Scope: exact local block lemma and conditional transport from a cited lower core, not unrestricted LRC, Collatz or Chan–Pak. 

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2931,
-  "next_id": "mac-mini:2026-07-03:S27",
+  "next_index": 2932,
+  "next_id": "mac-mini:2026-07-03:S28",
   "completed": [
     {
       "index": 2283,
@@ -10539,6 +10539,14 @@
       "output": "lonely-runner/erdos-named-02930-macmini-s26-localized-prime-witness-margin.md",
       "commit": "c1571f239eb1bed2380894e5d07471ed60936d3a",
       "proof": "Localized powered Fejer guard yields explicit shrinking-margin prime witness O_r(epsilon^-r log^r(2/epsilon) log(2M/epsilon)); 5970 coefficient checks and deep-well first denominator 27."
+    },
+    {
+      "index": 2931,
+      "id": "mac-mini:2026-07-03:S27",
+      "source": "2dce9d454c14d8191f92d600569147bbe01fbfd4",
+      "output": "lonely-runner/erdos-named-02931-macmini-s27-weighted-chain-capacity-free-alignment.md",
+      "commit": "9303bde100f6d73e8726ef8203a51c9f7a830e96",
+      "proof": "Sharp weighted scale capacity sum alpha_i log X; simultaneous prescribed free-prime alignment product <=X^beta with Q=(sum alpha_i-r beta-eta)log X; 15612 exact checks."
     }
   ],
   "broad_additional": {

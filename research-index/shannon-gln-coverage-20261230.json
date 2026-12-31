@@ -254,10 +254,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/RankBounds.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Main.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Size.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/AdderTreeThermometerCode.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/AdderTreeThermometerCode.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/ButterflySum.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 132,
+  "lexicographic_cursor": 133,
   "passes": [
     {
       "full_files": [
@@ -1034,8 +1035,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/39517648ce1513518467440fa80b73e1ad93e7f0",
       "finding": "Direct coherent m-way sum with forced decoder, disabled auxiliary pinning and additive selector tariff."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/ButterflySum.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/3d6246d2d372694be4ac9acbd6a8cf9b35b6ee45",
+      "finding": "Saturated nonnegative addition quotient reduces budget butterfly width to log2(sigma+2) rather than 2T+1."
     }
   ],
-  "scope": "227/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 227
+  "scope": "228/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 228
 }

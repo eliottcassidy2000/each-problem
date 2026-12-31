@@ -4755,9 +4755,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20j",
       "path": "tournaments/triangle-packing-six-subset-dp-and-partial-input-audit.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20k",
+      "path": "tournaments/signed-root-angle-gram-spectrum-and-triangle-recovery.md"
     }
   ],
-  "next": "1f347623665246232eaa321f8e56884e84537281",
+  "next": "fff54300820cabc790265bf4cdfa12ee598471d4",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4778,7 +4782,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20k",
+  "next_session_id": "kind-pasteur:2026-03-22:S20l",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -255,7 +255,7 @@
     "AbcConjecture/Foundations/DiagonalArgument/Main.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 124,
+  "lexicographic_cursor": 126,
   "passes": [
     {
       "full_files": [
@@ -1012,6 +1012,14 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/7434a4bc4e649195ed480da27501129a64bb1df7",
       "finding": "Signed sparse Newton moment finite-group rank register, optimal variable-count exponent for fixed total degree."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/bccaf4a2538b58a2cafd771330a863c6309d6352",
+      "finding": "Four-factor full adder and O(J) carry-save population count using actual plain-net calculus."
     }
   ],
   "scope": "225/129497 complete files read; partial scans excluded. No kernel replay.",

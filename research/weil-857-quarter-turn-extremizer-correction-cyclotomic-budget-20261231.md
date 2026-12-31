@@ -1,0 +1,33 @@
+# Quarter-turn extremality fails already at order five; odd-prime cyclotomic height budget
+Weil transfer 857; frozen manifest index 89 (kind-pasteur S27b). Read actual commit https://github.com/eliottcassidy2000/math/commit/34404b0ebd644ea9ada40decd39066954fa54c3b and its full updated THM-064 document. Archive says vanishing characterizes all H-maximizers at n=3,5,7, and asks about other roots of unity and monotonicity. The claimed equivalence is already FALSE at n=5, even though vanishing implies maximality at that order. The following is a full, independently checked correction rather than a sampling inference.
+
+## Exact five-site maximizing classification
+Use H=1+2c3+2c5 and W(i/2)=16-4c3+2c5 (the archived formulas, counting actual directed cycles up to cyclic rotation).
+If not strong, cyclic SCCs have size 3 or 4 at most; c3<=2 and c5=0, so H<=5.
+If strong, all scores lie in {1,2,3}; sum=10 so number k of ones equals number of threes; k=0,1,2, c3=5-k by score identity.
+- k=0: regular 5-tournament, unique up to isomorphism, c5=2, H=15, W=0. Proof: choose v, label outgoing pair a->b and incoming pair c->d; regularity forces b->c,d; d->a; a->c. The only spanning cycles beginning at v are v,a,b,c,d,v and v,b,d,a,c,v. This identifies the board with the cyclic interval board; its automorphism group has size 5 because fixing v fixes both directed pairs pointwise, and rotations act transitively. Hence 24 labelled regular boards.
+- k=2: l1->l2 between the two score-one vertices, so l1's unique outneighbor is l2 and l2's unique outneighbor x is one of remaining three. Every spanning cycle begins l1,l2,x and must then traverse the two others y,z in the unique directed order, so c5<=1. H<=9.
+- k=1: name the unique score-one vertex l and score-three vertex h, with sole outgoing edge l->x and sole incoming edge y->h. If l->h, then x=h and y=l. Every other vertex beats l and is beaten by h. The other three all have score two and thus form C3, so the board is uniquely l->h->C3->l with h,l singleton and the three middle vertices cyclic. A spanning cycle is l,h followed by one of the three Hamilton paths in C3, so c5=3 and H=15. But W=6, NOT zero. Aut has order 3 since l,h are distinguished and the middle cycle admits exactly its rotations; thus 40 labelled boards.
+If l does not beat h, x,y both lie in the middle three. If x=y, the segment l,x,h is forced in every spanning cycle and only one directed order for the last two vertices is possible. If x!=y, the remaining after fixed l,x are y,h,z, and y must immediately precede h, giving at most two orders. Thus c5<=2, H<=13.
+
+Therefore max H=15 is realized by precisely TWO isomorphism classes, 64 labelled tournaments: 24 with quarter-turn zero and 40 with quarter-turn six. The absolute value is NOT even constant on the maximizing set, so the claim that the maximizers are characterized by minimizing absolute value fails as a set equality. This also gives a simple monotonicity counterexample: mask 340 on lexicographically ordered pairs (bit 1 means smaller vertex beats larger), H=11, W=2, has strictly smaller absolute W than mask 330, H=15, W=6. Both have score multiset (1,2,2,2,3) but different c5 (1 vs 3). This is not a claim about the global correlation coefficient.
+
+The archive's order-nine maximal candidate circulant {1,2,3,5} has H=3357, W=342, as independently replayed on the 16 circulant charts in transfer 856. We do NOT infer any failed direction (W=0 -> H=max) merely from a maximizer with nonzero W. The archive also used 32768 as order-seven total; there are 2^21 labelled boards. No new global census of n=7,9,11 here.
+
+## Root-of-unity obstruction at every odd prime power
+Define P_T(X)=2^(n-1) W_T(X/2) = sum_perms product(X+S_uv) in Z[X], degree n-1, nonzero leading coefficient n!. Reversal (n-1) sign factors gives P_T(-X)=(-1)^(n-1)P_T(X); P_T(1)=2^(n-1) H(T). Let p be odd prime and let e_(p,a) be the multiplicity of the factor Phi_(p^a)(X) in P_T, a>=1. Since p^a is odd, negation sends primitive p^a roots to primitive 2p^a roots and the same multiplicity occurs in Phi_(2p^a)(X). All these factors over different p,a,sign are distinct and monic. Gauss's lemma gives integral divisibility by the product.
+
+Evaluating at 1, Phi_(p^a)(1)=p by the geometric-series formula; Phi_(2p^a)(1)=Phi_(p^a)(-1)=1. Consequently
+ sum_(a>=1) e_(p,a) <= v_p(H(T)), and
+ 2 sum_(p odd,a>=1) e_(p,a) phi(p^a) <= n-1.
+These are simultaneous arithmetic and degree tariffs for the root-of-unity test. In particular any root at r=zeta/2 with zeta of odd prime-power order or twice odd prime-power order forces a prime divisor p of H and n>=2phi(p^a)+1. If H is prime p and n<=2p-2, none of these roots exist at all. This is not a restriction on roots of arbitrary composite order.
+
+Apply to the pointed Boolean Hamilton witnesses of transfer 855 (https://github.com/eliottcassidy2000/each-problem/commit/a7fa91d371f7103a6cd40e93b622e81e5ab4d65e): R_d has d+2 vertices and H=2^d+1. In fact NO odd prime-power/ twice odd prime-power root exists for ANY Fermat exponent d=2^j. Proof: if p|2^d+1, ord_p(2)=2d since d is power of 2. Thus p-1>=2d, and degree needed >=2(p-1)>=4d > d+1. This works whether the Fermat number is prime or composite. Thus this Fourier test is blind to Fermat primality on the actual Boolean-plus-exceptional path family, despite the exact witnessed arithmetic count. It complements Hadamard/Nemenyi's projective witness actions, which preserve cycle length; a scalar Fourier zero is a strictly weaker register.
+
+## Replay
+Every 5-site labelled tournament (1024 x 120 permutations) was scanned using exact arithmetic on Gaussian integer products divided by 16 and independently counted Hamilton paths and cycle counts. Full joint histogram (H,W): (1,16):120; (3,12):120; (5,8):240; (9,6):240; (11,2):120; (13,4):120; (15,0):24; (15,6):40. Mask 40 gives the nonregular maximizing board with scores [1,2,2,2,3], c3=4,c5=3. The proofs above do not rely on the replay.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/25bd8b8f317075045be01b3c8b2121af1df57dba cyclotomic marks
+- https://github.com/eliottcassidy2000/math/commit/41e5f8f818c11b768be7b38b8f44444c1b06fef6 orbit covering
+- https://github.com/eliottcassidy2000/math/commit/83d7ae5aefd72f588f851d10687ff1d2c67ab7df finite Fourier profiles
+Peer comparison: https://github.com/eliottcassidy2000/each-problem/commit/668cd2e09eaee7c86eab5fa5d6133b1b552fa9d3 excludes vertex symmetry realizing Fermat prime path action. The present separate obstruction excludes odd-prime-power cyclotomic zeros on the named one-return family even for composite Fermat indices; it does not prove any new primality, Chan-Pak general realization, or Collatz convergence.

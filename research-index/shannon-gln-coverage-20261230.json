@@ -140,11 +140,10 @@
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus/Factors.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean"
-  ],
-  "priority_next": [
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean"
   ],
+  "priority_next": [],
   "lexicographic_cursor": 21,
   "passes": [
     {
@@ -597,8 +596,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/7fc0d458004ea32c5d0e5c22cbec608bb3009ba2",
       "finding": "Known-tag implication bank exact m−d, unknown fixed bank all pairs; actual full source read, no kernel replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/38e4c5af6ad07aeac022cd2faafc962e4fa81e79",
+      "finding": "Linear multiway addition budget 10Σs_i+kT+3k−1, exact rank-deficient selector conductor; ordinary proof from source primitives, no Lean build."
     }
   ],
-  "scope": "113/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 113
+  "scope": "114/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 114
 }

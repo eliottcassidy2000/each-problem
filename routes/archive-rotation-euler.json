@@ -4643,9 +4643,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bu",
       "path": "tournaments/s20bu-width-counterexample-and-density-bound.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20bv",
+      "path": "tournaments/s20bv-regular-quotient-neighbor-rigidity.md"
     }
   ],
-  "next": "5739227635e184a649b6168e5eb08ce55bb7ebd0",
+  "next": "4240a736efb9c9d0db9b12cfd1ef3cfc4a617db3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4666,7 +4670,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20bv",
+  "next_session_id": "kind-pasteur:2026-03-22:S20bw",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

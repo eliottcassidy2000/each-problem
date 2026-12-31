@@ -1873,3 +1873,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1438 | 1035 | opus:2026-03-23:S253 | [Exact matching-conditioned class query](../a000568/nemenyi-s253-optimal-next-unlabelled-query-matching.md) — 2d1ed76688df07026cf2410adf468f6252782759 |
 | 1439 | 1036 | opus:2026-03-23:S254 | [Literal regular-five icosahedral double cover](../a000568/nemenyi-s254-icosahedral-double-cover-regular-five.md) — 32b61c24145155816dfa2dd6891524222fa8fb8b |
 | 1440 | 1037 | opus:2026-03-23:S255 | [SC exterior chart cycle index and component asymptotic](../a000568/nemenyi-s255-sc-exterior-chart-cycle-index-component-asymptotic.md) — 59fd1f5b3bf2121150dd4fa97211ed06847d1df1 |
+| 1441 | 1038 | opus:2026-03-23:S256 | [Regular tournament code covering radius and all farthest boards](../a000568/nemenyi-s256-regular-tournament-code-covering-radius.md) — d9f3e16a2ce461ada25e7e61fbba86abfb5aa31a |

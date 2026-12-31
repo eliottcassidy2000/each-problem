@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2842,
-  "next_id": "klein:2026-07-02:S96",
+  "next_index": 2843,
+  "next_id": "klein:2026-07-02:S97",
   "completed": [
     {
       "index": 2283,
@@ -9496,6 +9496,19 @@
         "0c97276f73690ce0661c8baa30eeb310c4c7e1cd",
         "ea527990b8322a229b4172e00a4cfc023ce7ab9f",
         "1aaf0ab0a55a14fabcb46559d5a3176287a4e2d2"
+      ]
+    },
+    {
+      "index": 2842,
+      "id": "klein:2026-07-02:S96",
+      "source": "ed9cfdcacb07e09747a291e0f022ddda667a79fc",
+      "output": "lonely-runner/erdos-named-02842-s96-exact-one-outlier-spread18.md",
+      "commit": "e34b050c98451e8c234060f12ac07385de443611",
+      "proof": "exact signed tariffs close all one-outlier rows over spread18 bases; 199784 tariffs, 673189 checks",
+      "support": [
+        "28cdf1370da7f0bae639915852f031921e430b15",
+        "ff87089c14f360ab9421e21a579c5b0cc5c8a617",
+        "dc92e2f68875921f6f6477ba13521c52494e8a45"
       ]
     }
   ],

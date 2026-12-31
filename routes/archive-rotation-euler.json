@@ -4671,9 +4671,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20c",
       "path": "recurrences/s20c-nacci-boundary-asymptotics-versus-pressure.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ca",
+      "path": "tournaments/s20ca-action-groupoid-vs-geometric-quotients.md"
     }
   ],
-  "next": "2864ce3e9aa8cc9895102ec4e63e63d6e7f06aa7",
+  "next": "b3fa1f17509aa9754683b58a1d26e91967008c3e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4694,7 +4698,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ca",
+  "next_session_id": "kind-pasteur:2026-03-22:S20cb",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

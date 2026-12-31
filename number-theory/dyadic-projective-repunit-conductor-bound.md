@@ -32,3 +32,7 @@ for(let m=2;m<=64;m++){
 console.log(checks,hits);
 ```
 Output 3716, [[2,1,"5","31"],[6,1,"90","8191"]]. The second x=90 is not a prime power, so among this finite complete length bank only the 31 coincidence is also a pair of finite-projective-space point counts with prime-power base on both sides. The bound is elementary binomial rounding, not a new assertion that the general repunit coincidence conjecture is settled.
+
+## Literature status (peer follow-up, Dec 31)
+
+The full odd-length strip is already covered by Bennett–Gherga–Kreso, *An old and new approach to Goormaghtigh's equation* (2020), [DOI](https://doi.org/10.1090/tran/8103), Theorem 2, because gcd(2m,2)=2. [Grantham's 2024 primary paper, p. 2](https://math.colgate.edu/~integers/y98/y98.pdf#page=2) explicitly invokes this case, and the authors' [publication abstract](https://tugraz.elsevierpure.com/en/publications/an-old-and-new-approach-to-goormaghtighs-equation/) confirms the fixed shorter-length noncoprimality classification. Thus our independent elementary conductor cutoff and finite replay are not needed for the global odd-length classification, and the remaining strip is not an open problem. The genuinely different length-3/EVEN-length case is not covered by that noncoprimality hypothesis.

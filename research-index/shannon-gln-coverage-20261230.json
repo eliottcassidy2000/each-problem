@@ -154,7 +154,9 @@
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/ThreePoints.lean",
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Degeneration.lean",
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/RandomExtension.lean",
-    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Identities.lean"
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Identities.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/WalshHadamard.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/RoutingNetwork.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -659,8 +661,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/22a7aa79024c14cd0c805195d1d41fc445f35078",
       "finding": "Canonical laminar cut expansion; exact sup-norm repair D/2 and sharp logarithmic approximate transitivity tariff; relative restriction exponent equals max spectral ratio by arbitrary-base cone telescoping. No Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/WalshHadamard.lean",
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/RoutingNetwork.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/b9cdaf16fa540e904cc4978482a16cb15bcd1bc1",
+      "finding": "Exact rank-one Fourier multiplier and punctured support; full matrix walk rank-lumped TV, constant-window asymptotic cutoff at matrix side length. No Lean replay."
     }
   ],
-  "scope": "127/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 127
+  "scope": "129/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 129
 }

@@ -5008,10 +5008,18 @@
       "output": "chan-pak/shannon-s110g-arbitrary-edge-observer-wedge-law.md",
       "commit": "6441dd0d79585f96021bbef4f62b0f42518355c8",
       "proof": "Universal wedge variance and exact distributional independence iff matching; gap-diagonal compiler"
+    },
+    {
+      "index": 318,
+      "raw_index": 319,
+      "id": "kind-pasteur:2026-03-14:S110h",
+      "output": "chan-pak/shannon-s110h-top-shell-signed-bias.md",
+      "commit": "96cdfb0b98cf8ae53b15a62d4fafef3da14cfb01",
+      "proof": "Fixed spare top-shell tangent singularities and first unused-slot ratio"
     }
   ],
-  "next_index": 318,
-  "next_id": "kind-pasteur:2026-03-14:S110h",
+  "next_index": 319,
+  "next_id": "kind-pasteur:2026-03-14:S110i",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5040,6 +5048,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 319,
+  "raw_next_index": 320,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

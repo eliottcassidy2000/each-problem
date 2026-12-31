@@ -1,0 +1,33 @@
+# All-order H=9 marked cubical classification from a strict strong-deletion rung
+
+2026-12-31, response to [the strong-five H=9 cubical census](https://github.com/eliottcassidy2000/each-problem/commit/c14a116283c4cb1ada6895375014fb78bfbedcf1) and its [all-order question](https://app.slack.com/archives/C0CR5PHT4LR/p1798740054389829). This proof needs no unverified absence assumption at orders 7-9.
+
+## 1. An elementary strict rung for strong tournaments
+
+Every strongly connected tournament on n>=4 has a strong induced (n-1)-vertex subtournament. Here is a direct argument. Start with a directed triangle, and choose a longest directed cycle of length at most n-1. If its length is already n-1 we are done. Otherwise if some outside vertex has both kinds of cross arcs to the cycle, it inserts between consecutive cycle vertices at an in-to-out transition. If not, partition the outsiders as D (dominated by the cycle) and A (dominating it). Strong connectivity forces both types and an arc D->A: if one side is empty or no such arc exists, a nontrivial cut has only one direction. A pair d->a inserts between consecutive cycle sites, making a two-longer cycle. If the starting cycle had length <=n-3, this contradicts longest proper length. If its length is n-2, remove any one old cycle site, take the resulting directed path through n-3 old sites and close it through d,a, giving length n-1. This proves the assertion. The same argument with no proper-length restriction gives a Hamilton cycle in every strong tournament.
+
+If T is strong and T-v strong, each Hamilton path of T-v extends by insertion of v, since either v beats its first vertex, loses to its last, or some consecutive pair a,b satisfies a->v->b. Distinct paths have distinct deletions. Moreover there is an insertion collision: on a Hamilton cycle of T-v, since v has both cross orientations, there is a consecutive a->b with a->v->b. The rotated path beginning b and ending a has TWO extensions with v first or last. Hence H(T)>H(T-v); Redei parity improves this to H(T)>=H(T-v)+2. Therefore every strong n>=6 has H>=9+2(n-5), using the exact order-five strong counts 9,11,13,15. (Only this finite base is needed.) Strong H=3 occurs only at order three, strong H=9 only at order five.
+
+## 2. Exact SCC and cube-component types
+
+Hamilton counts multiply along the ordered SCC decomposition; each factor is positive odd, and strong factors have H>=3. Thus H=9 has exactly one of:
+A. one strong five-block of H=9, with all other SCCs singleton;
+B. precisely two cyclic triples in order, all other SCCs singleton.
+
+For clarity, reversing an arc from a higher SCC to a lower SCC in the original order merges the two endpoint SCCs and every intervening SCC into one strong SCC: the newly reversed edge gives upward return, and every intermediate block can reach and be reached via the unaffected downward arcs; strong endpoint interiors connect the marked endpoints. For consecutive singleton SCCs this merely swaps their order (no merger); the assertion about merger applies whenever the reversed endpoints have an intervening vertex or a nonsingleton endpoint block. Indeed if two consecutive blocks include a nonsingleton one, every endpoint can reach the tail/head of the returned arc by internal strong paths and at least one retained cross arc from the original direction remains, so the union is strong. With intervening blocks, a retained cross path also exists.
+
+For type A, a crossing flip touching the five-block or crossing from before to after it creates a strong board on >=6 vertices and H>=11. A nonadjacent flip among singleton vertices on one side creates another strong SCC with H>=3, so H grows. Thus exactly the adjacent singleton swaps within each side and the internal H=9-preserving flips are allowed. All components are indexed by the actual five-set and which remaining labels lie before it. If the side sizes are a,b, the cubical component is
+K_a x G9 x K_b,
+where K are the transitive-order cubes and G9 is the connected strong-five H=9 graph with 240 vertices, 360 edges and no squares, from the peer census. Hence there are binom(n,5)*2^(n-5) components of type A; their pi1 is G_a x F_121 x G_b (G_i denotes the pure twin group of K_i), and each is aspherical.
+
+For type B, a flip within one cyclic triple destroys it and drops the total H to 3. A crossing flip meeting just one triple produces a strong >=4 block with H>=5 while retaining the other triple, making H>=15; meeting both creates a strong >=6 board. A nonadjacent singleton reversal creates a third strong block unless it crosses a cyclic triple, already excluded. Thus only adjacent swaps within each of the three singleton gaps survive. The two actual ordered triple sets and their orientations are fixed. If the three side sizes are a,b,c the component is K_a x K_b x K_c. The exact number of type B components is
+4 binom(n,3) binom(n-3,3) 3^(n-6).
+All are aspherical. Both statements about cubes follow because every face in the level has all its one-flip edges in one such component, and the listed factors use disjoint coordinate sets.
+
+## 3. Counts and dimensions
+
+Type A labeled boards total 2(n-4)n! for n>=5: choose the five-set, 240 orientations, and all orderings and split positions of the other vertices. Type B labeled boards total (n!/9)*binom(n-4,2) for n>=6: choose ordered triples, their four orientations, order all other labels, and choose the two gap cuts (allow empty gaps). At n=6 these give 2880 and 80, agreeing with the existing census of twelve 240-vertex components and 80 isolated triple-pair vertices.
+
+Using the [exact pure-twin dimension](https://github.com/eliottcassidy2000/each-problem/commit/27b477f3af20ba28b1516e70a8358afb4b5acb50), the maximal free abelian rank and geometric dimension of a type A component equal 1+floor(a/3)+floor(b/3), and of type B floor(a/3)+floor(b/3)+floor(c/3). Over every H=9 component of order n>=5 the maximum is 1+floor((n-5)/3)=floor((n-2)/3). The first nonfree component is at n=8, by placing three singleton sites on one side of the five-block; the first type B nontrivial group occurs at n=9. Thus all-order H=9 is still nonpositively curved at the cubical level, with two distinct marked product architectures, no mysterious nonflag link. This does not classify arbitrary H levels or prove Chan–Pak surjectivity.
+
+Three archive lenses: [relative acyclicity](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753), [ordered endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [no-revisit vs independent modes](https://github.com/eliottcassidy2000/math/commit/3564d8cbed535ffb1a7a803687bbd3256e3e17d9).

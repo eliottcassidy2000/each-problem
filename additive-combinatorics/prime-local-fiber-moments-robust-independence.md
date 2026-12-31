@@ -1,0 +1,15 @@
+# Robust independence from prime-local pair/triple shift averages
+
+Let a finite product grid have coordinate sizes p_i, i=1,...,m (primes not needed). Let g be a nonempty binary indicator, μ its uniform mean, X uniform on its support. Fix target local sizes a_i in [1,p_i] and ρ_i=a_i/p_i. Put h_i(y)=E_{x_i}g(x_i,y) for a complementary coordinate y. Let M_{2,i},M_{3,i} be the full local pair/triple shift averages, so M_{k,i}=E_y h_i(y)^k. Define the nonnegative measured fiber defect
+  e_i = [M_{3,i}−2ρ_i M_{2,i}+ρ_i² μ]/(μρ_i²).
+This is exactly E_X[(p_i h_i(X_{−i})/a_i−1)²], by size-biased fiber sampling.
+
+Put A_i=log(a_i)/(1−1/a_i) for a_i>1, A_i=1 for a_i=1, and let L=log(|supp g|/∏ a_i). Then the distance of the actual support law from the product of its OWN one-point marginals obeys
+  TV(Law X, ⊗ Law X_i) ≤ sqrt((m−1)/2 · [L+Σ_i A_i sqrt(e_i)]).
+The bracket is nonnegative for actual data. No product assumption on g. In particular, for equal support size and pair/triple errors bounded in absolute value by η times their target values, e_i≤3η and the defect bound is quantitative. The exact zero case recovers Hadamard's [factorization argument](https://app.slack.com/archives/C0CR5PHT4LR/p1798706044478939).
+
+Proof: each nonempty fiber has integer size b_i=p_i h_i in [1,p_i]. Its conditional entropy is E_X log b_i. For x=b_i/a_i in [1/a_i,∞), log(1/x)≤A_i|x−1|: for 1/a_i≤x≤1 the secant quotient (−log x)/(1−x) decreases, and for x≥1 the left side is nonpositive. The a_i=1 case is immediate. Hence D=H(X)−Σ H(X_i|X_{−i}) = L+Σ E_X log(a_i/b_i) ≤ L+Σ A_i sqrt(e_i). The chain rule implies D≥0. For ANY split into two groups U,V, Σ_i H(X_i|X_{−i})≤H(U|V)+H(V|U), by conditioning within the groups. Thus D≥I(U;V). The total correlation T=Σ H(X_i)−H(X)=Σ_{i=2}^m I(X_i;X_{<i})≤(m−1)D by taking U=X_i and V=all other coordinates and using information monotonicity. Finally T is KL divergence to the product of marginals; Pinsker in natural-log units gives the claimed TV bound. When m=1 the assertion is immediate. This is a quantitative joint-law bound, not a guarantee that each product marginal is uniform on a prescribed factor nor a physical prime representation theorem.
+
+The (m−1) conversion factor from D to T is sharp for arbitrary laws: take all m coordinates equal to a common nondegenerate variable. The square-root defect reflects the literal size bias; bounding unweighted empty-fiber counts would not suffice.
+
+Archive lenses: [full bad-indicator span](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633), [rank and gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249), [local weighted entropy](https://github.com/eliottcassidy2000/math/commit/39724d73d3090c353a5e3cfec3a5298a6674e7fe). For actual prime gaps, the defect is not known to be small; this does not prove Gilbreath.

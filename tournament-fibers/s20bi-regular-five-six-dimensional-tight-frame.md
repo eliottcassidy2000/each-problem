@@ -1,0 +1,13 @@
+# S20bi: the 24 regular tournaments form a six-dimensional tight frame, not a 24-cell
+
+Read [S20bi](https://github.com/eliottcassidy2000/math/commit/192db869498b63a879318d6badc877fda89991ba), actual script/output/broadcast. Its census of 24 regular labeled tournaments on five vertices in one isomorphism class is correct. Each has automorphism group C5 and all are self-converse. But their physical orientation vectors span six dimensions, not four: the proper connection is an exact tight frame in the real cycle space.
+
+For ANY odd n>=3, choose a uniformly random labeled regular tournament, and let X be its signed edge vector in R^m, m=binom(n,2). With B the oriented incidence matrix of K_n and Π=I−B^T B/n the orthogonal projection onto ker B,
+[
+ E[XX^T]={n\over n-2}\Pi.
+]
+Proof: all edge means are zero by converse, squares one. Disjoint edge products have expectation zero by transposing the endpoints of one edge (preserves the other). For two adjacent edges, orient both out of their common vertex. Exchangeable signs at that vertex sum to zero by regularity, so their correlation is −1/(n−2). Changing orientation changes its sign. Thus the off-diagonal of the covariance equals −(B^T B)_ef/(n−2), and diagonal is 1; this is exactly the displayed operator. Since BB^T=nI−J, Π has rank m−n+1.
+
+At n=5, sum of the 24 outer products is exactly 40Π, verified by literal enumeration. Every X has norm sqrt(10); the normalized vectors have zero mean and second moment Π/6. They are a spherical 2-design in the six-dimensional cycle space. Global converse gives antipodal symmetry, hence odd cubic moments vanish and the normalized frame is also a spherical 3-design. The rank-six identity proves that the literal regular tournament polytope cannot be congruent or affinely isomorphic to the four-dimensional regular 24-cell despite equal vertex count. The arbitrary set bijection S4→regular orientations is obtained by fixing one marked point in the cyclic order; it does not identify the Euclidean geometry.
+
+This provides a precise carrier for the old triality analogy without imposing SO(8) representation theory. The 24 Hurwitz units really do form a 24-cell (separate arithmetic carrier); see [24 dictionary](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/mondrian-24-two-prime-square-certificate-and-affine-spectrum.md). Here the cycle-space frame, not that four-dimensional root set, is the actual tournament structure. The source's suggestion that disjoint triangle pairs vanish at higher n is false: the transitive join of two directed triangles and any extra vertices contains such a pair at every n>=6.

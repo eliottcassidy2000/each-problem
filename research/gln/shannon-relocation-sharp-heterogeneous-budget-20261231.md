@@ -1,0 +1,15 @@
+# GLn relocation exact heterogeneous bad-item budget
+
+Full files read at pin 9924a353b78b2920c20fdf585ae0e302d6206451: DiagonalArgument/Diagonalization/InnerSplitting/{Relocation,RelocationIdentity,RelocationNets,SlotAssignmentNet}.lean and Layout.lean under AbcConjecture/Foundations.
+
+Actual RelocationNets.cn_not_good_le charges all 2k labels by a uniform σ, with local threshold σ₁, bounding #bad items by N given 2kσ<=σ₁N. The proof actually obtains (σ₁+1)#bad<=2kσ. Read the precise fibre label bank Fib: some labels can have no slot, or fewer than σ₁+1, so can never trigger.
+
+Generalize to integer budgets σ_j and thresholds τ_j≥0 for each label j. For each item q∈J, each label has an independent binary fibre of fixed size r_j. Bad means some count c(q,j)>τ_j, with Σ_q c(q,j)≤σ_j. Then the exact maximum possible number of bad items is
+min(|J|, Σ_{j:r_j≥τ_j+1} floor(σ_j/(τ_j+1))).
+Proof: every bad item has a first chosen violating label; at least τ_j+1 charge that label, so the marked violations are limited by its individual integer floor. Conversely distribute distinct items among labels up to these quotas; for each assigned item set exactly τ_j+1 distinct bits in that fibre, all other bits zero. Distinct label fibres are disjoint by lab, and the resulting budget is satisfied with equality in the maximum count. This includes empty J, fibres, and zero thresholds. The result is sharp under the isolated count rules, NOT when a separate Ref or sign constraint restricts allowable bit assignments. Applying it as a sufficient slot count in those stronger models is sound.
+
+RelocationIdentity.control_iff_eq_normalItem_largeSlot fixes the control register from the named set S; slots_sum fixes active slots by the rank bijection and inactive slots at zero. The same weighted contraction proof goes through when the above sharper bound supplies enough slots. Separate budgets reduce the charged slot count without deleting a source label or changing a weight. No Lean replay or change to the source's public theorem.
+
+SlotAssignmentNet.Cons.fill likewise has exactly 2^(2^l * A) consistent window slot words for fixed control and external input, where A is the number of distinct LIVE temporary tags, no matter how many slots repeat each tag. More explicitly, per bit the equality predicate has affine rank (#slots−A), since zero and external labels are pinned and each live internal tag contributes one free bit; run a star of equality tests per live label, not every pair. The source's dynamic tag checking can still cost sorting; the rank is conditional on fixed tags and not a claim of circuit-size realization.
+
+Archive lenses: [order-sensitive capacity](https://github.com/eliottcassidy2000/math/commit/d6df1502ecc2536daf37a83456277beb0a74d2bb), [varying restriction kernel](https://github.com/eliottcassidy2000/math/commit/dfdb9be32c9f40a69a22b16ca304561a69c0d261), [shared endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943).

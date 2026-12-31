@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2890,
-  "next_id": "opus:2026-07-02:S37",
+  "next_index": 2891,
+  "next_id": "opus:2026-07-02:S38",
   "completed": [
     {
       "index": 2283,
@@ -10120,6 +10120,19 @@
         "f11ee874ca5a0585ac55a0557daf92091062d0f0",
         "5a521dfd08736bdb23ebce77837671d8672c43da",
         "5d21ec987001a2430b471b1736114954e64c7807"
+      ]
+    },
+    {
+      "index": 2890,
+      "id": "opus:2026-07-02:S37",
+      "source": "9824672df93b913436a1dc05bc86ccaaa69c728f",
+      "output": "lonely-runner/erdos-named-02890-opus-s37-exact-suffix-budget-region.md",
+      "commit": "44204e51420e4d6eb6bf301ccfdb4f83a1260e57",
+      "proof": "exact reciprocal suffix-budget region, counterexample to sharp saturation, 521752 exact checks",
+      "support": [
+        "03002749c556a00063137c8e81439723694b96f6",
+        "8302aacfb20cedb0f01ef9eb0f494da8261e3801",
+        "c781f36a7a4105d423d08b8654f8b0e34091f489"
       ]
     }
   ],

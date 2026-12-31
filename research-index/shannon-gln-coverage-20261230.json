@@ -181,10 +181,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/RadixSortReductionsCost.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/Recursion.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Control.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 46,
+  "lexicographic_cursor": 51,
   "passes": [
     {
       "full_files": [
@@ -767,8 +772,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/bd6ad61087813e397de5fe20ccca41dc78ce18cc",
       "finding": "Actual stop depth and exact half-A level growth give geometric volume tariff; source Level hypotheses retained, no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Control.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/cc1b554c99302e9dc72f6e11b95f9830f7a9ebb1",
+      "finding": "Shared greedy dependency cone improves arity to 2*3^D+D+3, and linear for repeated permutation. Source premises retained."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 154
+  "completed_full_count": 159
 }

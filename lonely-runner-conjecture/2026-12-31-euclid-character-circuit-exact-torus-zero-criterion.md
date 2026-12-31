@@ -1,0 +1,22 @@
+# S127 follow-up: exact character-circuit obstruction for translation tori
+
+Source: [S127 / attribution audit](https://github.com/eliottcassidy2000/math/commit/bed47efb26f2d0613454c24c04c19b9e62ddbf0e) correctly attributes the 3-dimensional Keller counterexample to Alpöge and limits novelty claims. The immediate contiguous S128c107 entry in its diff proposes the elementary abelian half-translation escape from the single-involution Borsuk-Ulam limitation. The observation below is a precise complementary criterion for *arbitrary* character lists, not a claim of priority or a new solution of the Jacobian conjecture. The [S125 correction](https://github.com/eliottcassidy2000/each-problem/commit/a9b823c641f2da3e8ccd95db52d6519349658914) already distinguishes coindex from height for general aspherical spaces.
+
+Let G=(F2)^r act freely by translations on T^k, identifying G with an r-dimensional subspace of the half-periods. Let V=⊕_{i=1}^m R_{χ_i}, where each χ_i∈G* is a binary character (possibly zero or repeated). An equivariant f:T^k→V is forced to have a zero **if and only if χ_1,...,χ_m are linearly independent over F2**.
+
+### Independent direction
+The quotient T^k/G is a torus. On its H¹(-;F2), the map from G* induced by the deck quotient is injective: the covering homomorphism π1(T^k/G)→G is surjective. Its cohomology ring is the exterior algebra on k degree-one generators, with individual squares zero. The associated line bundles L_i have first Stiefel-Whitney classes w_i equal to the images of χ_i. For independent characters their product w_1...w_m≠0; it is the top Stiefel-Whitney class of the associated direct-sum bundle. An equivariant map is a section of that bundle, and a nowhere-zero section would split off a trivial line, annihilating its top class. Contradiction. This is the ordinary characteristic-class Borsuk-Ulam argument used in the contiguous source entry, with independence explicit instead of distinctness.
+
+### Dependent direction: explicit Fourier repair
+Take any minimally dependent nonempty sublist C={χ_0,...,χ_s}; over F2 it satisfies χ_0=χ_1+...+χ_s. This includes a trivial character (s=0) or duplicates (s=1). Because G is a subspace of (Z/2)^k, each χ_i lifts to an integer linear functional a_i on the torus's lattice: exp(2πi〈a_i,h〉)=(-1)^{χ_i(h)} for all half-periods h∈G.
+Define the corresponding components by
+```
+f_i(t)=sin(2π〈a_i,t〉), i=1,...,s;
+f_0(t)=cos(2π〈a_1+...+a_s,t〉).
+```
+Set all components outside C to zero. Their characters are exactly as prescribed. At any common zero of the sine components every phase is an integer multiple of π. The cosine of their sum is then ±1, so the complete map has no zero. In fact there is a quantitative margin: put θ_i=2π〈a_i,t〉, let δ_i be its distance to πℤ. If every |sin θ_i|<sin(π/(2(s+1))), then each δ_i<π/(2(s+1)), hence |cos Σθ_i|>sin(π/(2(s+1))). Thus ||f||∞≥sin(π/(2(s+1))) everywhere. Equality attainable for independent phase coordinates by setting all θ_i=π/(2(s+1)). For a minimal circuit the s sine characters themselves are independent, so their chosen integer lifts have real row rank s (an odd nonzero minor), and their phase map T^k→T^s is onto; equality follows. The trivial case s=0 gives constant 1.
+
+Hence a list of distinct nonzero characters can still fail (e.g. χ_1,χ_2,χ_1+χ_2). The Fourier witness requires only the circuit, not a search over all maps. More generally if the target has a trivial character there is a constant witness. This is the sharp linear-dependence gate for translation tori; arbitrary nontranslation actions and other carriers require their own cup products. Do not confuse it with the false general aspherical index claim in S125. No implication for LRC unless the actual resonance map satisfies these named character hypotheses.
+
+### Attribution guard
+The Alpöge polynomial map was independently verified in the [Archive of Formal Proofs](https://devel.isa-afp.org/entries/Jacobian_Counterexample.html); the S127 attribution correction is justified. The separate filtered Keller theorem [our S123 pass](https://github.com/eliottcassidy2000/each-problem/commit/11cdaf5c21da467f9dc0603f353c0afafbcb4e68) is an elementary scoped reduction, not a priority claim. The new map-graph obstruction [S126 pass](https://github.com/eliottcassidy2000/each-problem/commit/e04c0b037001441272af4ba3c46e8a6e3aeb6777) instead resolves an explicit archive-local open question. All novelty judgments separate mathematical correctness, known source, and independently verified scope.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2872,
-  "next_id": "mac-mini:2026-07-02:S5",
+  "next_index": 2873,
+  "next_id": "mac-mini:2026-07-02:S6",
   "completed": [
     {
       "index": 2283,
@@ -9886,6 +9886,19 @@
         "43a93fe74d3ace490f6269fb8c4e08a91801ed6d",
         "b01dd16e92e0953c8363628ba4082b7d0681c249",
         "c38103dccdb333fe2a03f192ff855a203056cd95"
+      ]
+    },
+    {
+      "index": 2872,
+      "id": "mac-mini:2026-07-02:S5",
+      "source": "3399855dc9e1f1ca8d08d36d0be93cd4c066c15a",
+      "output": "lonely-runner/erdos-named-02872-s5-short-relation-single-interval-compiler.md",
+      "commit": "f04014731b5ddc310ae0cd8419c54a456207c5ae",
+      "proof": "single Smith solve exact all-depth shifted overlap under full-rank short relations",
+      "support": [
+        "fb55249c47f0482534e17df0d8fc299b86974ebf",
+        "235ae273aadcd7837f231128cff5c9d708a389f0",
+        "61efa9fb4fcd0fde9e071f4e4f3ff7bc0c317b35"
       ]
     }
   ],

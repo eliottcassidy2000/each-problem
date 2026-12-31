@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2929,
-  "next_id": "mac-mini:2026-07-03:S25",
+  "next_index": 2930,
+  "next_id": "mac-mini:2026-07-03:S26",
   "completed": [
     {
       "index": 2283,
@@ -10523,6 +10523,14 @@
       "output": "lonely-runner/erdos-named-02928-macmini-s24-exact-simultaneous-tooth-cutoff.md",
       "commit": "2efd151fd50c38c4bae5406bd92025df37249c51",
       "proof": "Exact last crossing of p-duty comb envelope gives ratios 13,12,11,20,27,48 for simultaneous tails, 319004 exact arithmetic checks."
+    },
+    {
+      "index": 2929,
+      "id": "mac-mini:2026-07-03:S25",
+      "source": "34ea839764d22d10961cc29a5bc2c9eb68baebb0",
+      "output": "lonely-runner/erdos-named-02929-macmini-s25-harmonic-mean-multitail-witness.md",
+      "commit": "e7d545af4c692ff43bca7fc0db331b122ce72ef9",
+      "proof": "Exact last-tooth multi-tail cutoff with two-largest harmonic mean and bounded rational witness bank; 720 checks."
     }
   ],
   "broad_additional": {

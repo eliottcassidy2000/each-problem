@@ -1,0 +1,5 @@
+# Singleton wheel component renewal law
+
+The [105 span certificate](https://github.com/eliottcassidy2000/each-problem/commit/2650a0fa6a1df9a6e083d5db9970f972c5c32947) has a two-component state model. Of 48 units modulo 105, exactly two (52,53) lie in the short component and 46 in the long component [58,152] lifted. On the uniform unit start the component law is therefore (1/24,23/24). A literal half-gap tape with each step <=4 never switches component. The short component allows at most one step and the only such transition is 52→53 (mod105), corresponding to primes p≡104 mod105 and p+2≡1 mod105, not any other half-gap. Hence a two-or-more-gap singleton collar uniquely identifies the long component even without the individual prime phase. This is a small physical state filter independent of the full cycle-reset check.
+
+In the first 262144 half-gaps, the longest singleton physical span past prime7 is 70 (14713 through14783, 12 gaps), smaller than universal 188. This is sample evidence only. The two-component law is exact for modular unit starts, not a probabilistic model of actual consecutive primes.

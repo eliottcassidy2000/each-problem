@@ -4656,10 +4656,18 @@
       "commit": "2528906a8cf03193e94b280edb148ddd3ce0800c",
       "proof": "Exact noncentral hypergeometric Walsh support defect; Poisson critical degree, larger-degree concentration; corrected fourth-degree support.",
       "raw_index": 274
+    },
+    {
+      "index": 274,
+      "raw_index": 275,
+      "id": "kind-pasteur:2026-03-14:S105b",
+      "output": "research/tournaments/shannon-s105b-real-quadratic-cone-and-spherical-moments.md",
+      "commit": "60cdab2a6d26ba6fee4483dacdc22f4a0fed37af",
+      "proof": "Exact cut/cycle quadratic decomposition, spherical beta law versus cube Walsh moments."
     }
   ],
-  "next_index": 274,
-  "next_id": "kind-pasteur:2026-03-14:S105b",
+  "next_index": 275,
+  "next_id": "kind-pasteur:2026-03-14:S105c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4688,6 +4696,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 275,
+  "raw_next_index": 276,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

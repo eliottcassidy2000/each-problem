@@ -1,0 +1,17 @@
+# S510: logarithmically sharp universal speed-bank construction for the sparse half-turn image
+
+Actual [S510](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59020-L59029) and pinned lrc_a000568_marked_chamber_s510.py estimate the sparse image of selected LRC rows inside A000568. The correct universal target is all nondegenerate half-turn boards, not all tournaments. There is a much smaller explicit universal bank than the previous CRT construction.
+
+For N≥3 including observer, the exact number of NAMED half-turn phase boards without collisions or antipodes is K_N=(N−1)!·2^(N−1). Reduce the nonroot positions modulo half a turn, record their strict named order and hemisphere bits. These data determine all arcs. Conversely the root arcs determine the hemisphere bits; switching the opposite-hemisphere vertices gives a transitive tournament, whose order uniquely recovers the folded order (reverse it for the S510 converse convention). Every order and bit assignment is realizable.
+
+Let V_min(N) be the smallest possible maximum integer speed of one primitive positive speed bank realizing every one of these K_N named boards at nondegenerate times. Then
+ K_N/[N(N−1)] ≤ V_min(N) ≤ (2N)^(N−2).
+Lower bound: each pair of speeds including 0 has at most 2|s_i−s_j| half-turn walls. Their total is at most N(N−1)V, and each open cell has constant named orientation. All K_N boards require at least K_N cells. (Using the exact sum of pair differences gives a slightly sharper constant.)
+
+Upper bound: choose B=2N and speeds s_i=B^(i−1), i=1,…,N−1, a primitive bank. Given any desired named folded rank r_i∈{1,…,N−1} and hemisphere bit w_i, set the digit d_i=r_i+Nw_i and t=Σ_i d_i/B^i. For each i the fractional part of s_i t lies in [d_i/B,(d_i+1)/B), because its first digit is d_i and the lower tail is <1/B. These intervals are pairwise disjoint in folded rank, wholly in the assigned hemisphere, and never meet the root or its antipode. Therefore the physical board is exactly the target board. The integer bank is fixed; only its observing time changes. Exact integer enumeration of all orders and signs for N=3,…,7 yields respectively 8,48,384,3840,46080 boards (50,360 checks).
+
+By Stirling the bounds give log V_min(N)=N log N+O(N). This is a logarithmically sharp asymptotic resource bound for universality of the *named geometric* board image.
+
+Joint mask extension: for N≥5 use B=4N² instead and the same digit method. For any admissible mask of the rooted chart, assign increasing folded rational digits with positive margins in the three regions [0,1/N), (1/N,1/2−1/N), (1/2−1/N,1/2), leaving at least one vacant digit at the boundaries and between chosen sites. The smallest region has ≥ min(B/N,B(1/2−2/N))≥ 4N slots for N≥5, enough for every allocation (and a one-digit tail cannot cross any boundary). Adding hemisphere digits B/2 gives physical target intervals. Thus one explicit power bank of maximum (4N²)^(N−2) realizes every named board/compatible unsafe mask, not merely arbitrary snapshots by an enormous prime product.
+
+No assertion that the smaller bank is optimal to constant factors, that all abstract tournaments are half-turn representable, or that arbitrary speed sets cover their marked chamber fibers. This refines the S510 sparse-image picture and keeps the actual LRC safety register separate.

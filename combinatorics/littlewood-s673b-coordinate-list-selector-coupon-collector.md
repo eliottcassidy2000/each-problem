@@ -1,0 +1,21 @@
+# S673b: coordinate-permutation outside selectors and the coupon-collector transition
+
+[Actual S673b session log, lines 55762–55772](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L55762-L55772) asks to build a coordinate-permutation version of the finite Borel selector model. The preceding [S673 transfer](https://github.com/eliottcassidy2000/proven-conjectures/commit/13022e850e000911ee4cfba2a4d7063d0fda9cfc) resolved the universal subset anchor tax. The finite list model changes that tax substantially.
+
+Let U be an alphabet of q symbols, w a word of length m, and the domain consist of words missing at least one symbol. The group S_m×S_q permutes positions and relabels values; the output transforms only under the value relabeling. Fix b named alphabet symbols pointwise, and optionally any position anchors.
+
+**Exact criterion.** A stabilizer-fixed missing symbol exists iff some named symbol is missing, or there is exactly one missing symbol. Indeed a missing named symbol is fixed by the permitted value relabelings, and uniqueness likewise forces fixation. If two or more symbols are absent and all named symbols appear, every permutation of the absent symbols alone fixes the entire word and all anchored coordinates. No choice among them is fixed. As usual the stabilizer-fixed condition yields a global equivariant selector on the selectable domain by choosing representatives and transporting (cf. S673).
+
+In particular the *universal alphabet-anchor tax* for q≥3,m≥1 is min(m+1,q−1). If b≤m and b≤q−2 choose a word with all named symbols present and at most q−2 distinct symbols (if b=0 choose a constant word). It is blocked. If b≥m+1 some named symbol must be absent; if b≥q−1, any nonempty missing set containing no named symbol is a singleton. Thus the stated minimum follows. Position anchors alone cannot lower it, even if every position is named. q=2,m≥1 has tax0; m=0 has tax1 for q≥2 and tax0 at q=1. For q=1,m≥1 the domain is empty. If only the positions are permuted and the alphabet action is trivial, the least missing value is valid globally without anchors.
+
+**Exact counts.** Let S(m,s) be a Stirling number of the second kind with S(0,0)=1. Blocked words must use all b names and at most q−2 distinct symbols. Their number is
+B(q,m,b)=Σ_{s=b}^{min(m,q−2)} binom(q−b,s−b) s! S(m,s).
+For m≥1, s=0 terms are zero. The number of domain words is q^m−q!S(m,q). The formula is immediate by choosing support and counting onto words. Verified via literal word enumeration q=2..6,m=0..7,b=0..q; 237,071 words with ≥2 missing symbols were checked across all b. A second independent reviewer checked q3..5,m1..6 and all anchors.
+
+**Randomization is a priced repair.** At a blocked word the stabilizer contains the symmetric group on every missing symbol. Every invariant probability assignment to the missing set must therefore be uniform (and this uniform assignment is globally equivariant). The minimum entropy at such a word is exactly log of the missing count. At selectable words the entropy minimum is zero, by deterministic orbitwise choice. This distinguishes an impossible deterministic selector from a valid randomized one, not from a choice that forgets the group action.
+
+**Coupon-collector transition.** Take q→∞, b/q→β∈[0,1], m=floor(q(log q+c)) for fixed real c. Let λ=e^−c. Write X,Y for absent named and absent unnamed counts. For any fixed nonnegative i,j, E[(X)_i(Y)_j]=(b)_i(q−b)_j(1−(i+j)/q)^m→(βλ)^i((1−β)λ)^j. Joint factorial moment convergence gives independent Poisson limits of those means (these laws have determinate moment sequences). Since the missing count is X+Y, conditioning on nonempty absence, the exact limiting fraction of blocked words is
+e^(−βλ) [1−e^(−(1−β)λ)(1+(1−β)λ)] / [1−e^(−λ)].
+The denominator is positive. At β=0 this is the conditional probability of at least two missing symbols. At β=1 it is zero. This is a typical-word asymptotic, not the worst-case universal tax, and it retains whether a missing value is named.
+
+This answers the archived finite-list handoff. It does not extend the argument to infinite sequences or prove Friedman's Borel anti-diagonalization statement or any set-theoretic independence result.

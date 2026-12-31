@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **50/115**. Next **C114**. Continue C114…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **51/115**. Next **C000**. Continue C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -103,3 +103,5 @@
 |C112|[Duration-conditioned winding entropy and sharp lattice](https://github.com/eliottcassidy2000/each-problem/commit/6de4fcbb0d475eddbc51b5727d402bd5e76eff20)|
 
 |C113|[Dual forest is forced by universal face repair](https://github.com/eliottcassidy2000/each-problem/commit/2b6963724df3163f662c8866881d5fb8700f17c3)|
+
+|C114|[Threshold flag trees and sharp marked spanning costs](https://github.com/eliottcassidy2000/each-problem/commit/be4e21e644e26ba075d3ccb928c6bafaf4cca096)|

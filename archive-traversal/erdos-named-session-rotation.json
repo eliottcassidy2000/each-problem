@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2855,
-  "next_id": "klein:2026-07-02:S107",
+  "next_index": 2856,
+  "next_id": "klein:2026-07-02:S108",
   "completed": [
     {
       "index": 2283,
@@ -9665,6 +9665,19 @@
         "c8c7de202f4fc0e39ae9a9fb5b09c0e446f8c5a1",
         "630da2e9e4d4a57d0f42867ac84bc83966f51673",
         "d85b2b49a76f49af45640c46edecd8e7d822a9b9"
+      ]
+    },
+    {
+      "index": 2855,
+      "id": "klein:2026-07-02:S107",
+      "source": "511fad2a8a0ec01860284a00fc9daaf8da7be733",
+      "output": "lonely-runner/erdos-named-02855-s107-finite-page-dispatch-counterexample.md",
+      "commit": "cb41d58b0d05e5ebee442352950ae7958c823786",
+      "proof": "literal finite-page DispatchComplete impossible for any W; missing primitive relative-dilation family is explicitly lonely",
+      "support": [
+        "1fa00a9bc6e283f17f25a840a62bbda9925ae37e",
+        "0928a45e8f71dd74c3a287f0f14338075fa97e7f",
+        "30a2803cbc6b27f62822dcadde335c62e61aa4d9"
       ]
     }
   ],

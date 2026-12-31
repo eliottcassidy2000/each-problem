@@ -1,0 +1,13 @@
+# Three-almost-prime theorem on every fixed squareclass ray
+
+Improve the [unweighted P4 proof](https://github.com/eliottcassidy2000/each-problem/commit/7fa87afb4c8a91613909886b650580c2fe72cd19) using the weighted DHR criterion from [Johnston–Thomas, The sum of a prime power and an almost prime, Lemma 2.5](https://www.degruyterbrill.com/document/doi/10.1515/forum-2025-0172/html). Unlike its Lemma 2.6, which assumes dimension >1, the exact integral in Lemma 2.5 applies to dimension 1.
+
+**Theorem.** Fix any squarefree D≡3 mod8. For all sufficiently large N=Dm² with odd m, in every admissible t mod33, there are >>_D N^.488/(log N log log N) odd a<=N^.49 with P=(N-a²)/2 having at most THREE prime factors counted with multiplicity. This includes 3m² and 11m² for arbitrary odd m. It is not an all-N prime result.
+
+Take the preliminary wheel progression from P4, modulus P0=product odd q<=log(N)/1000, so P0<=N^.002 and physical parameter interval length H>>N^.488. Add gcd(a,N)=1 by inclusion-exclusion of remaining prime factors of N. The expected sequence length X=H prod_(q|N,q not dividing P0)(1-1/q)>> N^.488/log log N. For squarefree d of sieve primes q>log(N)/1000 not dividing N, CRT gives |A_d|=X rho_N(d)/d+O(2^omega(d)2^omega(N)). R0 at X^tau, tau=.99, is o(X/log^A X) for every fixed A: 2^omega(N)=N^o(1) and divisor weights cost polylogarithms. Every P is coprime to omitted primes by construction.
+
+Dimension-one product condition follows from the P4 fixed-character proof. Coprimality to N makes each root mod q² nonsingular, at most two. Thus sum_(z<=q<y,q in sieve)|A_(q²)| << H/z+y << X log X/z+y, giving Q0. M0 bound P<=N/2<=X^(tau mu0) holds eventually for mu0=2.08, because .488*.99*2.08=1.0048896. All constants uniform in m at fixed D.
+
+Use kappa=1, tau=.99, mu0=2.08, u=1.1, v=4. Linear sieve functions F_1(s)=2e^gamma/s for 0<s<=3 and f_1(s)=2e^gamma log(s-1)/s for 2<=s<=4 apply: tau v=3.96, and v(tau-1/s) lies in (0,3] for u<=s<=v. The Lemma 2.5 threshold integrates exactly:
+K=tau*mu0*u-1 + tau/[log(tau v-1)] * [u log(v/u)+(1/tau-u) log((tau v-1)/(tau u-1))].
+Indeed (s-u)/(s(tau s-1))=u/s+(1-tau u)/(tau s-1). Substitution gives K≈2.27323755<3, a strict inequality certifiable by the atanh log expansion with geometric remainder. Also u>1/tau, u<v, tau v>beta_1=2; all assumptions hold. Taking r=3 gives >>_D X V(X^(1/v)) >>_D N^.488/(log N log log N) witnesses. No omitted primes divide P. This yields the theorem from standard weighted sieve, not a parity-breaking result or the full conjecture.

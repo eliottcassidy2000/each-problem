@@ -4907,9 +4907,13 @@
     {
       "session": "opus:2026-03-22:S174",
       "path": "tournaments/class-flip-mixing-quadratic-log-orbit-overlap-bound.md"
+    },
+    {
+      "session": "opus:2026-03-22:S175",
+      "path": "tournaments/score-neutral-flip-variance-and-adjacent-port-asymptotic.md"
     }
   ],
-  "next": "3e6397780eea1406409fb94a60a0810ed2c7483b",
+  "next": "bbf953fb21378a22384bcf2c3a706c4ddb482e36",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4930,7 +4934,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S175",
+  "next_session_id": "opus:2026-03-22:S176",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

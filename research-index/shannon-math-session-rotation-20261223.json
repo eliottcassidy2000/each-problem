@@ -4520,10 +4520,18 @@
       "output": "research/tournaments/shannon-s88-sparse-pascal-fibonacci-clock.md",
       "commit": "26b7e4d3a693157e47f22e4739e3c4af221d5522",
       "proof": "Exact odd Pascal paired locations, mod6 signed Lucas gates and Fibonacci echo; disproves eventual period24, leading phase3."
+    },
+    {
+      "index": 257,
+      "raw_index": 258,
+      "id": "kind-pasteur:2026-03-14:S89",
+      "output": "research/tournaments/shannon-s89-conflict-forest-figurate-intersections.md",
+      "commit": "c760901c75d4097d9f7a2d9cc387dbf720d368b7",
+      "proof": "Exact triangular and Jacobsthal intersections of physical full-conflict forests; Paley11 first-arc normalized endpoint fibers."
     }
   ],
-  "next_index": 257,
-  "next_id": "kind-pasteur:2026-03-14:S89",
+  "next_index": 258,
+  "next_id": "kind-pasteur:2026-03-14:S90",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4552,6 +4560,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 258,
+  "raw_next_index": 259,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

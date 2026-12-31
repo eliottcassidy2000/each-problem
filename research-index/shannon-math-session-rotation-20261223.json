@@ -5000,10 +5000,18 @@
       "output": "chan-pak/shannon-s110f-sharp-scalar-extrapolation-gap.md",
       "commit": "a8ec9f0d9f81822a4b310405eaa79ac6e661ac61",
       "proof": "Exact sharp scalar failure ratio and equality cases by positive coefficients and word injection"
+    },
+    {
+      "index": 317,
+      "raw_index": 318,
+      "id": "kind-pasteur:2026-03-14:S110g",
+      "output": "chan-pak/shannon-s110g-arbitrary-edge-observer-wedge-law.md",
+      "commit": "6441dd0d79585f96021bbef4f62b0f42518355c8",
+      "proof": "Universal wedge variance and exact distributional independence iff matching; gap-diagonal compiler"
     }
   ],
-  "next_index": 317,
-  "next_id": "kind-pasteur:2026-03-14:S110g",
+  "next_index": 318,
+  "next_id": "kind-pasteur:2026-03-14:S110h",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5032,6 +5040,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 318,
+  "raw_next_index": 319,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

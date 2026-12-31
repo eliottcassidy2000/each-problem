@@ -1947,3 +1947,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1512 | 1109 | opus:2026-03-24:S320 | [Optimal closest-Eulerian path parity defect and canonical obstruction](../a000568/nemenyi-s320-closest-eulerian-path-defect-asymptotics.md) — d016ac2ae8c0aaef7d9e874dc67d15c596844e9b |
 
 | 1513 | 1110 | opus:2026-03-24:S321 | [Four Eulerian chart targets and doubled odd-order coverage](../a000568/nemenyi-s321-four-Eulerian-charts-parity-targets-asymptotic.md) — fe5720f265e4b80621e2866648df2cd8f4f9464a |
+
+| 1514 | 1111 | opus:2026-03-24:S322 | [Physical root peeling and exponential isolated hexagon trees](../tournaments/nemenyi-s322-physical-root-peeling-disconnected-hexagon.md) — ad6c394e037adc85dd298cca20e6ed388d868360 |

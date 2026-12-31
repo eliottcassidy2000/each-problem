@@ -7448,7 +7448,8 @@
     },
     {
       "id": "opus:2026-06-02:S564",
-      "commit": "d174275641fcfb0fbd4c5be53a8af4387112b5dd"
+      "commit": "d174275641fcfb0fbd4c5be53a8af4387112b5dd",
+      "supplemental_commit": "41cac2ea5bd64c5fd5dbb700901df66c8888658a"
     }
   ],
   "next_id": "opus:2026-06-02:S565",

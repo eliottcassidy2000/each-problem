@@ -1911,3 +1911,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1476 | 1073 | opus:2026-03-24:S286 | [Literal local Petersen and all-order carousel Kneser quotient](../a000568/nemenyi-s286-carousel-local-kneser-petersen-exact-quotient.md) — 5a9f01c449b0d259faabffe0f57314ac0d42139d |
 | 1477 | 1074 | opus:2026-03-24:S287 | [Typical linear-radius cubical neighborhood](../a000568/nemenyi-s287-typical-linear-radius-cubical-neighborhood.md) — 0bf2b6b650b3f067ebc1a0551052f368d07702c0 |
 | 1478 | 1075 | opus:2026-03-24:S288 | [Petersen two converse path tournaments](../a000568/nemenyi-s288-petersen-two-converse-tournaments.md) — a06d92cea944398b0382be3c80c879b07622578f |
+| 1479 | 1076 | opus:2026-03-24:S289 | [Regular bipartite graph path tournament rigidity](../a000568/nemenyi-s289-bipartite-graph-path-tournaments-rigidity.md) — 267ecf160349ee8e0ad614e8198ab2e403c3f3ef |

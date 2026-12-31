@@ -1,0 +1,35 @@
+# Transfer 1419 — label-invariant Hamilton gradient balance and amber degree
+
+Actual [S236b taxonomy script/output](https://github.com/eliottcassidy2000/math/commit/323ef7db92a058960f73199130661339bb768686). Its claim that 81% of edges are uphill (n6) uses an arbitrary order of the canonical integer class IDs. Reversing their order reverses the verdict. A genuine gradient must retain both directions of each undirected edge, or ask at each vertex how many neighbors have larger or smaller H. We give a typical-class theorem for the latter, and an exact physical interpretation of amber and crossing colors.
+
+Let M=binom(n,2). For an ordinary or converse-merged class T in the simple flip metagraph, let U(T),D(T),L(T) count distinct neighbors with higher, lower, equal Hamilton-path count. A uniform class satisfies
+
+E[ |U/M−1/2| + |D/M−1/2| + L/M ] = O(n^-1/2).
+
+Thus for most dense tournament classes there are approximately as many strictly ascending as descending moves. This does not determine how many vertices are classified as sources by the SIGN of U−D, and does not give a global monotone path to a maximum.
+
+## Proof
+
+Work first on the uniform labelled cube. For any physical arc e initially u→v, let s_i be the signed score (outdegree minus indegree) and S=s_u−s_v−2. Thus S is the exterior signed score difference, a sum of 2(n−2) independent fair signs. The quadratic score term in H/mu has a flip increment with sign sign(S). By the proved and now re-audited [conditional Walsh slice estimate](https://github.com/eliottcassidy2000/each-problem/commit/4a93ad75d27d4e8e1c4453845dd8ffb77531d614), disagreement with the strict Hamilton sign (including ties and S=0) occurs with probability O(n^-1/2) for a uniform arc. Key point: the cubic derivative's second moment stays O(n^-4) conditioned on any central slice S=s, by the exact Krawtchouk recurrence and fixed-degree conditional Gram block bound. Summing error O(1/s²) against the maximum atom O(n^-1/2) gives the desired order; the higher-degree derivative's second moment is O(n^-5), sufficient even at minimum nonzero s. Linearity of expectation bounds the number of bad physical signs by O(M/sqrt n) without assuming independence among arcs.
+
+Except for score differences of absolute value at most 2, the sign of S says exactly whether the current arc points forward or backward in the ordering by decreasing signed score. That exceptional count also has expectation O(M/sqrt n) by the same binomial small-ball estimate. Ties can use any fixed ordering.
+
+The expected maximum absolute signed agreement of ANY ordering with the random board is O(n^(3/2)) (so also for the score ordering). For completeness, pad the size to a power of two N between n and 2n, with phantom edge signs zero. Split any order recursively into balanced halves. At depth j the cross-half signed sum contains at most N²/2^(j+2) independent fair signs (and possibly zeros). There are at most (2^(j+1))^N distinct assignments to that level's blocks, so the Hoeffding exponential-moment bound for the maximum absolute value gives O(N^(3/2) sqrt((j+1)/2^j)). Summing in j yields the assertion. This does not union-bound over n! at every level; no sqrt(log n) loss.
+
+Apply to the score ordering: the net leading score-directed up minus down count is O(n^(3/2)) in L¹. Each mismatched Hamilton sign changes it by at most 2, and all Hamilton-neutral arcs are among sign exceptions. It follows that E|U−D|=O(M/sqrt n), E L=O(M/sqrt n) on the labelled cube. Since U+D+L=M, the displayed estimate follows. To pass to either actual simple quotient, use the [radius-two near-symmetry exception bound](https://github.com/eliottcassidy2000/each-problem/commit/b5f349fc37b5bcaadb0b5a6e091b8a7e2c1c751e). Bad classes and labelled mass are exponentially small including stabilizer weighting; every good class has M distinct one-flip neighbors. The statistics in question are bounded by M and relabelling/converse invariant, so discarding exceptions changes normalized expectations exponentially little.
+
+## Amber and triangle parity: actual arc, not arbitrary representative
+
+A physical flip u→v changes c3 by outdeg(u)−outdeg(v)−1=S/2, using the exact score formula. Consequently it preserves sorted scores iff S=0 (the two degree entries swap). On the random labelled board the marginal probability of this physical amber event is
+p_n=binom(2n−4,n−2)/2^(2n−4) ~ 1/sqrt(pi n).
+The probability of triangle parity crossing is exactly 1/2 for n>=3, since S/2=(n−2) minus a binomial(2n−4,1/2) random variable.
+
+More: if A counts physical amber moves from one board, then E A=M p_n and Var A=O(n²), so A/(M p_n)→1 in probability. To see this, indicators on disjoint endpoint pairs, conditional on the four cross edges, are independent: each residual exterior score difference uses disjoint signs. Its conditional chance of zero is the mass of a fixed bounded shift of a binomial with 2(n−4) trials, hence differs from p_n by O(n^-3/2) uniformly in the cross signs (ratios of neighboring central binomials). Thus the covariance for disjoint pairs is O(n^-3). For overlapping pairs e=uv,f=uw, condition on all arcs at u and the arc vw. The leftover signed sums at v and w involve independent disjoint signs; each required integer target has probability O(n^-1/2), giving joint probability O(n^-1). Summing O(n³) overlapping and O(n⁴) disjoint pairs gives the variance bound, including diagonal O(n^1.5).
+
+Transfer to the simple metagraph is valid on good classes, defining the physical amber mark as equality of scores across an actual one-arc representative lift; that lift's equality is unchanged by simultaneous converse. It is NOT necessarily the test that the two arbitrary selected representatives have identical sorted scores, nor merely that their unordered pair of score sequences matches modulo converse. The latter can have extra matches and would need a separate argument.
+
+## Exact replay
+
+All 33,864 labelled boards through order 6, 502,168 directed physical flips. Confirmed score formula and triangle increment on every flip. For n=3,4,5,6 the physical amber counts are 12,144,3200,134400; crossing counts 12,192,5120,245760; level-H counts 12,144,2240,71040. The latter are NOT identical to amber counts, as the source warns. These are finite physical counts, not the source's arbitrary class-ID orientation.
+
+Three archive lenses: [Landau score read](https://github.com/eliottcassidy2000/math/commit/12de24f9d0d44d083644bb8d4d8cb7e560ff475d), [degree-sensitive moment tail](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033), [Fourier–Toeplitz dual](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L47855-L47865). [Sharp golden-edge moments](https://github.com/eliottcassidy2000/each-problem/commit/ff35db5d6e6a97cfad6c30bde6a2feefda26d0d0) retain a paired chart, whereas almost all ordinary classes have no such involution; the present concentration is over that larger cube. No Hamilton extremal or Chan–Pak conclusion.

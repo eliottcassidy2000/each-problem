@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2835,
-  "next_id": "kind-pasteur:2026-07-02:S20",
+  "next_index": 2836,
+  "next_id": "kind-pasteur:2026-07-02:S21",
   "completed": [
     {
       "index": 2283,
@@ -9405,6 +9405,19 @@
         "f58c391c92f36e34bed91b6beb8af8756fea6840",
         "4fe7d57326b3f0805f96ddceb4b48d3a1f8beaf1",
         "6edfe87edb49c9a5693ada27a747f372fd63f0ef"
+      ]
+    },
+    {
+      "index": 2835,
+      "id": "kind-pasteur:2026-07-02:S20",
+      "source": "4e00ece6c24e15b6ed6e9ce352e33976ea90f0c8",
+      "output": "lonely-runner/erdos-named-02835-s20-exact-gcd-pair-window-tariff.md",
+      "commit": "13cd32a50670af5128c6b6d166c6261b78c9fc50",
+      "proof": "exact gcd pair-window tariff with strict touching; triple output and halve entry, ratio 13/3 instead of 26",
+      "support": [
+        "e89af5ec9fe113a652735599f5f2b884fe56a005",
+        "0c5b1740a34a2fa5e6d9c124aa0fe45beaccdc33",
+        "531f4f67987ed5a2da23691e55c6c81bd35216b2"
       ]
     }
   ],

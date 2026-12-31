@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2823,
-  "next_id": "kind-pasteur:2026-07-02:S8",
+  "next_index": 2824,
+  "next_id": "kind-pasteur:2026-07-02:S9",
   "completed": [
     {
       "index": 2283,
@@ -9258,6 +9258,19 @@
         "439f5aa718184103728ed8525993375cad1ec6da",
         "97f7fb63b999a5cd5005699ff9879ece7eede39f",
         "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f"
+      ]
+    },
+    {
+      "index": 2823,
+      "id": "kind-pasteur:2026-07-02:S8",
+      "source": "f506f055d050c623b8bfaa939c2e8870f8b01470",
+      "output": "lonely-runner/erdos-named-02823-s8-thick-composite-dial-smith.md",
+      "commit": "d4424e82f0430f4b8df232796475c36855488ee8",
+      "proof": "all-thickness composite dial multiplicity, integral Smith form and exact unit width jump",
+      "support": [
+        "bcbdbf95fe64e6974093414dfa7971f7b714932e",
+        "b929bacd9a05f85a87390e8e0bcb197a8696b76b",
+        "6de2886923304c550f9da612ae34d883b1d1b5aa"
       ]
     }
   ],

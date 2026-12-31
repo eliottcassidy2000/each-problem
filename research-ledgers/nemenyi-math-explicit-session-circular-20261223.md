@@ -1879,3 +1879,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1444 | 1041 | opus:2026-03-23:S259 | [Royle even graph isolates and giant component](../a000568/nemenyi-s259-royle-even-graph-giant-and-isolates.md) — 6ef0f4cb3395e70441a7c9ca5e9bdeb1e1c2e025 |
 | 1445 | 1042 | opus:2026-03-23:S260 | [Odd-graph twin boundary asymptotic](../a000568/nemenyi-s260-odd-graph-twin-boundary-asymptotic.md) — 63ad54310b7bfcb4e8c8f3e7f039050c474ed678 |
 | 1446 | 1043 | opus:2026-03-23:S261 | [Marked graph sign and tournament dart conservation](../a000568/nemenyi-s261-marked-graph-parity-tournament-dart-conservation.md) — 112cdb30cd4b78e5ea7005b38ae29cc44ee2a818 |
+| 1447 | 1044 | opus:2026-03-23:S262 | [Apex overlap first failure and four-site carrier](../a000568/nemenyi-s262-apex-overlap-first-failure-and-four-site-carrier.md) — aa0913e0a3e6dd2809e47c8ca57617c2bfa7e94a |

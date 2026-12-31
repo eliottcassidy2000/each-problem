@@ -4899,9 +4899,13 @@
     {
       "session": "opus:2026-03-22:S172",
       "path": "tournaments/hamilton-codec-optimal-score-prediction-exact-six.md"
+    },
+    {
+      "session": "opus:2026-03-22:S173",
+      "path": "tournaments/falling-factorial-colour-versus-packing-truncation-nine.md"
     }
   ],
-  "next": "fe6af725553867e04feaa5405223b201c01683fd",
+  "next": "f8302ff26e40d63826a7dab76638d7818be3b5ee",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4922,7 +4926,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S173",
+  "next_session_id": "opus:2026-03-22:S174",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

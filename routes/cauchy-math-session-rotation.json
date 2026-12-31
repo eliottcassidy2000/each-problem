@@ -8282,11 +8282,15 @@
     {
       "id": "codex:2026-06-05:S676",
       "commit": "7fbdd3828ec189ffd50678a16dc71b21529bc276"
+    },
+    {
+      "id": "claude:2026-06-06:S679",
+      "commit": "a46b709be89c4b952c93b42fd036ae9cf275d936"
     }
   ],
-  "next_id": "claude:2026-06-06:S679",
-  "next_index": 1827,
-  "coverage_note": "2062/5410 verified sessions; S676 wall opening through exact first separation.",
+  "next_id": "claude:2026-06-06:S680",
+  "next_index": 1828,
+  "coverage_note": "2063/5410 verified sessions; prime apex first-lobe certificate.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

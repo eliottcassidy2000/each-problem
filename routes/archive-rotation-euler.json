@@ -4591,9 +4591,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bh",
       "path": "tournament-metagraph/s20bh-orientable-genus-two-embedding-certificate.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20bi",
+      "path": "tournament-fibers/s20bi-regular-five-six-dimensional-tight-frame.md"
     }
   ],
-  "next": "192db869498b63a879318d6badc877fda89991ba",
+  "next": "a41d8b4b6d54a0dc8b1c54b57bab32d4ff1fbfbf",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4614,7 +4618,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20bi",
+  "next_session_id": "kind-pasteur:2026-03-22:S20bj",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

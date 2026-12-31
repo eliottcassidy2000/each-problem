@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2955,
-  "next_id": "opus:2026-07-03:S62",
+  "next_index": 2956,
+  "next_id": "opus:2026-07-03:S63",
   "completed": [
     {
       "index": 2283,
@@ -10739,6 +10739,19 @@
         "b432c9df5bfea9fa22b8f80a87c0b21303e083b4",
         "e19c12415f1d902392224c9125b2396f275cf5f5",
         "6de2886923304c550f9da612ae34d883b1d1b5aa"
+      ]
+    },
+    {
+      "index": 2955,
+      "id": "opus:2026-07-03:S62",
+      "source": "ad7efe1fcd1c67b4d23a500358fb59f0e5a886e3",
+      "output": "lonely-runner/erdos-named-02955-s62-unbounded-primitive-gap-plateaus.md",
+      "commit": "716dd46c0c71f103204f7a0ce450e18883bfd848",
+      "proof": "unbounded primitive tightening-gap plateaus, even gcd(U)=1",
+      "support": [
+        "ea527990b8322a229b4172e00a4cfc023ce7ab9f",
+        "ef15f82a6575f8c2ad51d8022699ca2365f4b06c",
+        "3ace8d0f2f05694ee147510c5a40959323a4dc2b"
       ]
     }
   ],

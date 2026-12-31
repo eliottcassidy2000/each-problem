@@ -1,0 +1,16 @@
+# Sharp moment depth of the averaged skew-shore group decoder
+
+Source [full one-step histogram decoder](https://github.com/eliottcassidy2000/each-problem/commit/bd6113bc2d8f8cbac4e084aae05048fee61dfcbf).
+Fix odd N>1 and write N=∏p^a_p. Define D(N)=max_{p:a_p>=2} p^floor(a_p/2), taking 0 if squarefree. Then the first D(N) ordinary moments of the uniform averaged skew-shore degree determine every abelian group of order N up to isomorphism, and this bound is sharp for each N with a nonsquarefree factor. The order N is assumed known (otherwise first moment suffices to recover it).
+
+Proof: the source's transformed probability polynomial
+F_G(u)=(1+u)^(m-1) P_G((1-u)/(1+u))=Σ_{q|N,q>1} w_q(1-u^q)^((N/q-1)/2)
+with m=(N−1)/2 and w_q exact-order fraction determines w_q for q<N in increasing q by its first nonconstant coefficient −(N/q−1)w_q/2 at u^q after smaller q contributions are removed. This recovery is triangular at any truncated degree d. The first d ordinary moments are equivalent to the first d derivatives of P_G(z) at z=1 via falling factorials, hence to F_G mod u^(d+1) by invertible substitution and the factor with constant 1. Since d<=D(N)<N except the vacuous squarefree case, there is no zero coefficient obstruction.
+
+For each p, the counts of elements of exact order p^j, 1<=j<=t=floor(a_p/2), yield log_p|G[p^j]| and differences b_j, the number of p-primary invariant exponents >=j. These determine the exponent partition through height t. At most one exponent exceeds t, since two would have sum >=2(t+1)>a_p. The residual a_p−Σ_{j<=t} b_j is therefore zero or the excess height of the unique long exponent. This determines the entire p-partition. If a_p=1 the factor is already fixed. Thus moments through D(N) suffice.
+
+For sharpness choose p attaining D(N), t=floor(a/2). Compare exponent partitions (a−t,t) and (a−t+1,t−1), omitting zero; for t=1 this compares two parts with one part. Both have identical b_j for j<t, but different |G[p^t]|. Hold all other primary factors identical. Any integer q<p^t has p-valuation<t, so exact order counts coincide for ALL such q under the direct product. Exact order p^t differs. The transformed laws therefore first differ precisely at u^(p^t), and the invertible formal substitution implies the original first differing ordinary moment is p^t. This proves the minimax depth exactly.
+
+Examples: N=9 requires degree 3; N=81 requires degree 9; N=3^6·5^2 requires degree 27. The familiar universal covariance is just the lowest rung, and deliberately cannot distinguish any two group structures of the same odd order. A degree cutoff polynomial in N is not claimed sharp for computational complexity; this is a moment-information theorem only.
+
+Archive parallels: [two-read Vandermonde](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95), [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). The first-defect triangular moment principle suggests a similar question for finite prime-gap parity observers, but does not solve Gilbreath.

@@ -4608,10 +4608,18 @@
       "output": "research/tournaments/shannon-s99-module-converse-descents-exponential-strong-collisions.md",
       "commit": "fb8534e8da65ead75cc881d3788892e3afe474d6",
       "proof": "Independent module converse preserves entire adjacent-descent polynomial; explicit ternary strong substitution gives exponential converse-merged collision family."
+    },
+    {
+      "index": 268,
+      "id": "kind-pasteur:2026-03-14:S100",
+      "output": "tournament-hamilton-paths/shannon-s100-fano-hamming-repair.md",
+      "commit": "5c027c08b7a5216af0bc704cd112a4f8da60c213",
+      "proof": "128 exact Fano orientations; H=189 perfect [7,4,3] repair code, H=171 outside; all-q Baer decomposition",
+      "raw_index": 269
     }
   ],
-  "next_index": 268,
-  "next_id": "kind-pasteur:2026-03-14:S100",
+  "next_index": 269,
+  "next_id": "kind-pasteur:2026-03-14:S101",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4640,6 +4648,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 269,
+  "raw_next_index": 270,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

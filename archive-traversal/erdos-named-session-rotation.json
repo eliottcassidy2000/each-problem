@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2876,
-  "next_id": "mac-mini:2026-07-02:S9",
+  "next_index": 2877,
+  "next_id": "mac-mini:2026-07-02:S10",
   "completed": [
     {
       "index": 2283,
@@ -9938,6 +9938,19 @@
         "3de4c0522c4bca7044c34b5fce310d6f7cb37d07",
         "207a6160bdf90e8bbce43a092cd8f57739631803",
         "c338d9789112227298e3079690f00ce9aa8ac8cf"
+      ]
+    },
+    {
+      "index": 2876,
+      "id": "mac-mini:2026-07-02:S9",
+      "source": "c8a91b87cc5dbdc2d64b2b632aec0a365fd07c57",
+      "output": "lonely-runner/erdos-named-02876-s9-free-clip-multiplicity-equality.md",
+      "commit": "9c7cfeabb2e25e88558852946526097f50cdef28",
+      "proof": "sharp free-clip invariant equality, discrete loss bound and exact first-failure allocation",
+      "support": [
+        "340c0e940b5b4a56f7fddb8f640abce786c9af42",
+        "a9e101218d270f1f7a01ea734ec698fc9c33f143",
+        "28c41a051291df75e01e9c9652b0a7cbc3e94983"
       ]
     }
   ],

@@ -1,0 +1,15 @@
+# Full two-clock ordinal Fisher curvature and golden boundary threshold
+
+Source: [nonhomogeneous ordinal Fisher matrix](https://github.com/eliottcassidy2000/each-problem/commit/aac2cf7037764221418e255cf91923c1192d2874), Hadamard's [two-clock diagonal curvature](https://app.slack.com/archives/C0CR5PHT4LR/p1798725122633069), and [actual ordinal compiler](https://github.com/eliottcassidy2000/each-problem/commit/63d88d944c1c9cca36fd4cfa58fd75a767e5cdf3). Work on two independent geometric valuations with parameters p,q in (0,1), not a fixed physical orbit.
+
+Write A=1+p(1-q), B=1+q(1-p). Direct two-cut thresholds yield E=g_pp=A/[p(1-p)], G=g_qq=B/[q(1-q)], as Hadamard derived. The entire two-dimensional Gaussian curvature is
+K(p,q) = [q(1-2p)/A + p(1-2q)/B]/(4 A B).
+Proof: for diagonal metric ds²=E dp²+G dq² put W=sqrt(EG). The usual curvature formula is K=-(partial_p(G_p/W)+partial_q(E_q/W))/(2W). Since G_p=-1/(1-q), E_q=-1/(1-p), insert the logarithmic derivatives of W, combine terms, and use (1-q)/A-1/p=-1/(pA), (1-p)/B-1/q=-1/(qB). This gives the display. On p=q=x it reproduces K=x(1-2x)/(2(1+x-x²)^3).
+
+In symmetric coordinates s=p+q, t=pq, its sign is exactly the sign of
+N=p(1-2q)A+q(1-2p)B=s+s²-6t-3st+4t².
+For fixed s in (0,2), dN/dt=-6-3s+8t<0 since t<=s²/4. Therefore at every s<=1 curvature is positive except at p=q=1/2: N is minimized at p=q where the diagonal sign is positive below x=1/2 and zero there. For p,q>=1/2 and unequal or one greater, K<0 directly. In particular the zero locus is NOT merely the line p+q=1, and heterogeneous noise at total p+q=1 gives strictly positive curvature.
+
+**Golden threshold.** At the limiting edge p→1 with q fixed, A→2-q,B→1, so K tends (q²-3q+1)/(2(2-q)²) with a sign transition exactly at q=(3-sqrt5)/2=phi^-2. This is an exact appearance of the golden ratio from the Fisher surface, not a fitted numerical coincidence. For q<phi^-2 the p→1 curvature limit is positive; for q>phi^-2 negative. For every fixed p>phi^-2, N as a function of q is quadratic, with positive coefficient 1-3p+4p² and constant p+p²>0, while N(p,1)=2(p²-3p+1)<0. It follows that exactly one zero occurs in q in (0,1) and sign changes from positive to negative there. For p<=phi^-2 one can also characterize positivity by the same quadratic formula; the edge point itself is outside the parameter domain. This is Gaussian curvature, not curvature of actual Collatz numerical trajectories and no global constant-curvature claim.
+
+Archive lenses: [golden convergents and clock ratios](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/verify_phi2_conv.py), [score-return circle](https://github.com/eliottcassidy2000/math/blob/cb648f61698f5e6b1bd303088244598ca12c708f/07-reflections/why-pi.md), [literal boundary cuts](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). The exact geometric transition is on a statistical observation family; it does not imply any Hardy, Collatz or Fermat-prime theorem.

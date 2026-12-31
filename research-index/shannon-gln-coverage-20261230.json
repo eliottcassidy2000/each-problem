@@ -127,7 +127,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Control.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -503,8 +504,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/8be4872b579182b665e897bec12be579292629c5",
       "finding": "Exact ternary support cone improves dep_fr 2·6^r to 2·3^r and Control arity; balanced ternary sharp syntactic cone, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/e09bd5771bd77b333a4d8ab7072bf324e9793421",
+      "finding": "Exact bivariate inventory for two involutions factoring a permutation, cycle exchange cost +2, optimal per-round balancing; whole source read, no Lean build."
     }
   ],
-  "scope": "100/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 100
+  "scope": "101/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 101
 }

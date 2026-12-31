@@ -1850,3 +1850,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1415 | 1012 | opus:2026-03-23:S235 | [Standard three-color radial polynomials and root squares](../a000568/nemenyi-s235-standard-color-shell-polynomials-20261231.md) — 78407483fc54d33660fc089883289ebc82b64532 |
 | 1416 | 1013 | opus:2026-03-23:S235b | [Logarithmic-to-squared-logarithmic balanced cut bounds](../a000568/nemenyi-s235b-balanced-cut-kk-l-induced-certificate-20261231.md) — c5b3a5c99366364da35262d10d7b85b06659b6c0 |
 | 1417 | 1014 | opus:2026-03-23:S235c | [Sharp symmetric certificate-size barrier](../a000568/nemenyi-s235c-sharp-symmetric-certificate-barrier-20261231.md) — 4d0931218702b2b36ea491a8bb8430c8c1c841cb |
+| 1418 | 1015 | opus:2026-03-23:S236 | [Golden-edge parity and asymptotic degree](../a000568/nemenyi-s236-golden-edge-parity-and-degree-20261231.md) — ff35db5d6e6a97cfad6c30bde6a2feefda26d0d0 |

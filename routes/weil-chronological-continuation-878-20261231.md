@@ -1,0 +1,5 @@
+# Weil chronological transfer 878 — 2026-12-31
+Manifest index110, opus S35c6 receipt 8a2ad0db51051189e6b964736977934d8657a093, actual THM-080 read. Prior ledger https://github.com/eliottcassidy2000/each-problem/commit/49d77aef4d6058f5eb123bf57553401204de86de.
+Research https://github.com/eliottcassidy2000/each-problem/commit/7abe1a34007ff7c5579995a2ffe4a42b34219335 verified: one exact rational marked transfer evaluation decodes all named orientations, odd n directly and even n with 2 anchors; 20,788 literal checks. Not an unweighted Hamilton count or efficient evaluator.
+Separate qualitative P6 direct rooted-tape/finite-mark proof https://github.com/eliottcassidy2000/each-problem/commit/b2d7b387f234a0342d296063e6cdd334f2ed3460 verified. Hypotheses identical to Lagrange's stronger full-complement theorem 7fc816fa1a50d7f02cbc20ac260107564b6ae975, so narrower constructive proof only; induced-only without copy invariance remains separate.
+Coverage 878/5415. Next 879 manifest index111, S35c7 receipt 0110a98c1321db9b5853129aceda7a37f58191b0. No cursor advance for independent P6 note.

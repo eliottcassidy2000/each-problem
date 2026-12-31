@@ -20,3 +20,5 @@ intersected with [0,d-1], discarding empty intervals. Intersect these named inte
 The actual source's multi-sieve remains a heuristic finder, and its mod-p proposal needs a separate lifting argument: residue pair sums are not the actual denominators of the real orbit. Scope: integer speeds, two or more runners besides the observer.
 
 Archive lenses: [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871), [finite height gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). The earlier [S557 unbounded-AP proof](https://github.com/eliottcassidy2000/each-problem/commit/83fa55f8b1164b6fed2a4c0440ad8624d7e38803) used all exact threshold endpoints, so does not inherit this primitive-numerator bug.
+
+Independent integer replay: all 98,256 (d,n,v) cases with 2<=d<=90, 3<=n<=14, and 1<=v<=2d confirm the interval compiler against every literal numerator in the grid.

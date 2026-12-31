@@ -7938,10 +7938,14 @@
     {
       "id": "opus:2026-06-03:s599f",
       "commit": "f9a01fa956d231f35256de05896a5f13ff1ccdc7"
+    },
+    {
+      "id": "opus:2026-06-03:s599g",
+      "commit": "3f6c87be2d4f80abaa66f3ef8661eb284cb11116"
     }
   ],
-  "next_id": "opus:2026-06-03:s599g",
-  "next_index": 1741,
+  "next_id": "opus:2026-06-03:s599h",
+  "next_index": 1742,
   "coverage_note": "1931 of 5411 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -7968,5 +7972,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-974-from-opus-2026-06-03-opus-s599g-lrc-n14-improveme.md"
+  "next_source": "agents/broadcast/MSG-975-from-opus-2026-06-03-opus-s599h-efficient-lrc-pipe.md"
 }

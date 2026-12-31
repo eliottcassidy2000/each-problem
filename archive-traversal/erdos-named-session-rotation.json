@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2864,
-  "next_id": "klein:2026-07-02:S115",
+  "next_index": 2865,
+  "next_id": "klein:2026-07-02:S116",
   "completed": [
     {
       "index": 2283,
@@ -9782,6 +9782,19 @@
         "eac69d51dc181d808e37a87eeca98cc5414fa6b6",
         "f9894935d705d72776cd46e79d36692bebbbfd62",
         "334e2d31a7efeb4da1de82d94e513c6d39976d51"
+      ]
+    },
+    {
+      "index": 2864,
+      "id": "klein:2026-07-02:S115",
+      "source": "d3fce53f96b747e4e0c65ac91c5ed0c54b8b29a7",
+      "output": "lonely-runner/erdos-named-02864-s115-affine-seven-wall-forest-floor.md",
+      "commit": "57f4c92558006121e88a2f9ad034e2c6e38e410c",
+      "proof": "exact strong-pair 1/105 floor, five-clique ratio bound and weighted forest local criterion",
+      "support": [
+        "4a747cf8e3280fc3575607cad515e2dff4e5909d",
+        "a8fb72df18b3c4827ec4bc7ade91ea09f2fa7cf4",
+        "a74d3e01e46170d169d540f6f02e7faf30367419"
       ]
     }
   ],

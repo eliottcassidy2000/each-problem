@@ -6436,5 +6436,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "79b95e41ed9077be8bb29a85ddacf1335f0ec292"
+  "next_source": "79b95e41ed9077be8bb29a85ddacf1335f0ec292",
+  "in_progress": {
+    "id": "codex:2026-05-31:S375",
+    "time": "2026-12-31T00:53:55Z",
+    "run": "continuation 00:53 UTC"
+  }
 }

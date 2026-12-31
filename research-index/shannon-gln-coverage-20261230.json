@@ -220,10 +220,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting/Weight.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/Lookup.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/LookupDigits.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/LookupDigits.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/Relocation.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/RelocationIdentity.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/RelocationNets.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/SlotAssignmentNet.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 91,
+  "lexicographic_cursor": 96,
   "passes": [
     {
       "full_files": [
@@ -905,8 +910,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/03f578ef26ad6d71ac1d301ea881c547b201b87c",
       "finding": "Exact role room, sparse signed digit support norm tariff, balanced share histogram; no dependent Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/Relocation.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/RelocationIdentity.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/RelocationNets.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/InnerSplitting/SlotAssignmentNet.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/d8881462c96dfacc3b173073461fdde96c13853d",
+      "finding": "Sharp heterogeneous bad-item quota with exact isolated attainment and conditional live-fibre rank."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 193
+  "completed_full_count": 198
 }

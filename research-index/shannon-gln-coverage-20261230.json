@@ -148,7 +148,13 @@
     "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedConstraints.lean",
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Gauges.lean",
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Defs.lean",
-    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/ConeDuality.lean"
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/ConeDuality.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Metric.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/OnePointExtension.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/ThreePoints.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Degeneration.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/RandomExtension.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Identities.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -641,8 +647,20 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/eb257b2201e793abd780c05e3f6e25a7e3de7a04",
       "finding": "Exact [1, asymptotic rank] Sp envelope by normalized rank translates, whole-context inequality, cone compactness and source selector; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Metric.lean",
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/OnePointExtension.lean",
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/ThreePoints.lean",
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Degeneration.lean",
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/RandomExtension.lean",
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Identities.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/22a7aa79024c14cd0c805195d1d41fc445f35078",
+      "finding": "Canonical laminar cut expansion; exact sup-norm repair D/2 and sharp logarithmic approximate transitivity tariff; relative restriction exponent equals max spectral ratio by arbitrary-base cone telescoping. No Lean replay."
     }
   ],
-  "scope": "121/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 121
+  "scope": "127/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 127
 }

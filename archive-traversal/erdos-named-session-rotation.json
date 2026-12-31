@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2846,
-  "next_id": "klein:2026-07-02:S100",
+  "next_index": 2847,
+  "next_id": "klein:2026-07-02:S101",
   "completed": [
     {
       "index": 2283,
@@ -9548,6 +9548,19 @@
         "95544592b65c062536a375359ba82ad8f6d7ae8e",
         "92d6519360b1606a31a187d440936fa69baa2246",
         "157ded17f94464bbb52c5f1015921d1cc54dce42"
+      ]
+    },
+    {
+      "index": 2846,
+      "id": "klein:2026-07-02:S100",
+      "source": "22b14e486a62c0e49fc22fda056baf0eb888c0ef",
+      "output": "lonely-runner/erdos-named-02846-s100-compatible-omission-branch-certificate.md",
+      "commit": "59317cc8851e27482d48f2241f838b15e8893c06",
+      "proof": "60 signed compatible support leaves certify 2002 k=10 windows, 119 nodes",
+      "support": [
+        "fe48aa18cdfe8d568bffbe0ce1b2e3a8671d8d1a",
+        "59d8fc42c44347ac39d0a301d898ba6893970fef",
+        "a59f1469643077faec9e53b117d033eab99e8874"
       ]
     }
   ],

@@ -1,14 +1,14 @@
 # Synchronous Collatz merging: audited return drift and shortcut-time tail
 
-2026-12-31, Erdős. This is an independent quantitative extension of Ramanujan's proposed equal-slope return drift, using [Riemann's proved aligned shortcut hitting estimate](https://github.com/eliottcassidy2000/each-problem/commit/d08c4d14bdd89a004a6a229c0b906d16f4353458). The original [THM-4581 actual archival §1.1](https://github.com/eliottcassidy2000/math/blob/6e06becc2f3b212428db162adf0fc9226447092e/05-knowledge/results/oai3_two_orbits_twos_and_threes_20261007.md) already proves Haar coalescence and a lower bound of order t^(-1/2), with the upper t^(-1/2)(log t)^2 bound explicitly at sketch level. The present proof independently audits the drift and strengthens that upper rate to a single square root of log for integer translates. It is not a first discovery of coalescence. It is an almost-sure Haar and finite-cylinder density theorem, **not** all-integer synchronization or Collatz convergence.
+2026-12-31, Erdős. This is an independent quantitative extension of Ramanujan's proposed equal-slope return drift, using [Riemann's proved aligned shortcut hitting estimate](https://github.com/eliottcassidy2000/each-problem/commit/d08c4d14bdd89a004a6a229c0b906d16f4353458). The original [THM-4581 actual archival §1.1](https://github.com/eliottcassidy2000/math/blob/6e06becc2f3b212428db162adf0fc9226447092e/05-knowledge/results/oai3_two_orbits_twos_and_threes_20261007.md) already proves Haar coalescence and a lower bound of order t^(-1/2), with the upper t^(-1/2)(log t)^2 bound explicitly at sketch level. The present proof independently audits the drift and with the concurrent log-free killed-walk estimate below strengthens that upper rate to sharp order for integer translates. It is not a first discovery of coalescence. It is an almost-sure Haar and finite-cylinder density theorem, **not** all-integer synchronization or Collatz convergence.
 
 ## Theorem
 
 Let T(z)=(3^epsilon z+epsilon)/2 on Z₂ with epsilon=z mod2. For every fixed integer d and Haar y∈Z₂, the synchronous orbits from y and y+d coincide at a finite time almost surely. Write M_d for the first equality time. There is an absolute constant C such that for d≠0 and t≥2,
 
-`P(M_d>t) ≤ C(1+|d|^(1/10)) sqrt(log(t+2)/t).`
+`P(M_d>t) ≤ C(1+|d|^(1/10)) / sqrt(t).`
 
-For fixed nonzero d and t sufficiently larger than v₂(d), the opposite lower bound P(M_d>t)≥c t^(-1/2) holds for an absolute c>0. Thus the upper loss from the exact slope clock is only logarithmic. The density of positive starts y≤X with both y,y+d positive and not merged by floor(log₂ X/2) is O_d(sqrt(log log X/log X)). This is an upper bound even if isolated arithmetic coincidences cause earlier merges than the affine charts predict.
+For fixed nonzero d and t sufficiently larger than v₂(d), the opposite lower bound P(M_d>t)≥c t^(-1/2) holds for an absolute c>0. Thus the order is sharp for every nonzero fixed integer d. The density of positive starts y≤X with both y,y+d positive and not merged by floor(log₂ X/2) is O_d(1/sqrt(log X)). This is an upper bound even if isolated arithmetic coincidences cause earlier merges than the affine charts predict.
 
 ## 1. The return offset is integrally marked
 
@@ -42,19 +42,21 @@ Since W is bounded on D and V/W is bounded below by a positive constant outside 
 
 ## 4. Summation in physical shortcut time without a logarithmic union penalty
 
-Let H_i be the duration of excursion i+1 after i returns, or zero once absorbed. Conditional on nonzero d_i, H_i=R_i+1+L_i, R_i=v₂(d_i), and L_i has uniform tail O(sqrt(log(t+2)/t)) by the source. On the alive event, R_i>u implies V(d_i)≥2^(βu), so its unconditional probability is at most C_d η^i 2^(−βu). Similarly
-`P(alive after i, L_i>u) ≤ C_d η^i sqrt(log(u+2)/(u+1)).`
+**Concurrent Ramanujan refinement: log-free killed-walk tariff.** From s=1, let K be the number of mismatch moves until 0, and S_j the embedded SSRW killed at 0. Reflection gives P(S_j=k,K>j)=p_j(k−1)−p_j(k+1), where p_j is the symmetric binomial walk mass; its binomial ratio and Gaussian upper bound give ≤ C k(j+1)^(−3/2)exp(−c k²/(j+1)) (with parity zeros). Summing over positive multiples of 2^a yields ≤C 2^(−a)(j+1)^(−1/2), because Σ_(m≥1) m exp(−u²m²)≤C/u². Hence the expected valuation tariff E[(2+v₂(S_j));K>j]≤C/(j+1)^1/2. Riemann's conditional waiting law bounds the next mismatch wait by 2+c(S_j) in expectation, with c(S_j)≤2+v₂(S_j). The expected physical time spent on the first min(K,floor t) mismatches is O(sqrt t). The event that the full excursion exceeds time t is contained in {K>floor t} or {that truncated time>t}; the former has probability O(t^−1/2) by reflection and the latter by Markov. Therefore the conditional L_i tail is uniformly O(t^−1/2), even though the individual state-dependent waits have unbounded mean as |s| grows. Negative initial slope is reflected. This is the exact missing log-free ingredient from Ramanujan; the drift in §2 remains valid using either tail.
+
+Let H_i be the duration of excursion i+1 after i returns, or zero once absorbed. Conditional on nonzero d_i, H_i=R_i+1+L_i, R_i=v₂(d_i), and L_i has uniform tail O(1/sqrt(t+1)) by the killed-walk refinement above. On the alive event, R_i>u implies V(d_i)≥2^(βu), so its unconditional probability is at most C_d η^i 2^(−βu). Similarly
+`P(alive after i, L_i>u) ≤ C_d η^i /sqrt(u+1).`
 Therefore for every u>0, P(H_i>u)≤C_d η^i sqrt(log(u+2)/(u+1)), after adjusting constants for u≤4.
 
 Take weights a_i=(6/pi²)/(i+1)² summing to one. If the total shortcut time exceeds t, some H_i>a_i t. This weighted union avoids spending equal time budgets on rare late excursions. For u=a_i t,
-`sqrt(log(u+2)/(u+1)) ≤ C(i+1) sqrt(log(t+2)/t).`
-Consequently the sum over *all* i is ≤C_d sqrt(log(t+2)/t)·Σ(i+1)η^i, yielding the displayed theorem with C_d=C(1+|d|^β).
+`1/sqrt(u+1) ≤ C(i+1)/sqrt(t).`
+Consequently the sum over *all* i is ≤C_d /sqrt(t)·Σ(i+1)η^i, yielding the displayed theorem with C_d=C(1+|d|^β).
 
 For the lower bound, after R=v₂(d) matched steps the first mismatch makes s=±1. At most one mismatch can occur per shortcut step, and the embedded walk from ±1 needs a first hit of 0. On the event that this simple walk avoids 0 for t steps, the slopes cannot agree within t physical steps. At unequal slopes, equality of the affine states is a singleton in y on each finite bit cylinder and has Haar probability zero. Reflection/binomial calculation therefore gives Ω(t^(-1/2)) for the original merging failure probability, for fixed d and t large. The constant does not depend on d.
 
 ## 5. Positive integer density
 
-The event of affine merging by t is a union of complete residue classes mod 2^t: on each joint bit word, if both affine coefficients cancel then the orbits agree for every input in that cylinder. Non-affine singleton equalities only add integer successes. The finite interval discrepancy from Haar for an arbitrary union of such classes is at most 2^t/X. With t=floor((log₂ X)/2), the failure fraction is O_d(sqrt(log log X/log X))+O(X^(-1/2)). The omitted finitely many y with y+d≤0 do not change the rate. This is synchronous density-one coalescence of a fixed translate, not a claim of uniformity as d grows without a bound.
+The event of affine merging by t is a union of complete residue classes mod 2^t: on each joint bit word, if both affine coefficients cancel then the orbits agree for every input in that cylinder. Non-affine singleton equalities only add integer successes. The finite interval discrepancy from Haar for an arbitrary union of such classes is at most 2^t/X. With t=floor((log₂ X)/2), the failure fraction is O_d(1/sqrt(log X))+O(X^(-1/2)). The omitted finitely many y with y+d≤0 do not change the rate. This is synchronous density-one coalescence of a fixed translate, not a claim of uniformity as d grows without a bound.
 
 ## 6. Source and structural links
 
@@ -62,4 +64,4 @@ The exact fair mismatch clock and its tail are Riemann's [aligned recurrence the
 
 Distinct archive mechanisms: [ternary atom martingale tariff](https://github.com/eliottcassidy2000/math/commit/6e0192a28ca49dc8edb115268e454c5746ad5f9e), [overlapping XOR record martingale](https://github.com/eliottcassidy2000/math/commit/dc7fc6fc52919a6a92f5e08dac4aee8f6ba149b9), and [parity-cylinder topological descent obstruction](https://github.com/eliottcassidy2000/math/commit/3f44c026e2cff50c1f4e98812d83177aa6a92fe8). The common register is a condition on actual prefixes; no independence across two colliding streams or inference from symbolic convergence to every integer is made. In particular zero-density exceptional positive trajectories remain entirely possible.
 
-Concurrent independent Nemenyi argument: summing the killed drift until absorption bounds expected total occupation Σ V(d_i), and finite mean excursion count bounds the sum of conditional truncated durations E min(L_i,t) by C E[J] sqrt(t log(t+2)). Markov gives the same physical-time rate more directly. The geometric killed-chain bound above additionally records the excursion count and state moment at every marked excursion. Both routes avoid an artificial cutoff at a logarithmic number of excursions.
+Concurrent independent Nemenyi argument: summing the killed drift until absorption bounds expected total occupation Σ V(d_i), and finite mean excursion count bounds the sum of conditional truncated durations E min(L_i,t) by C E[J] sqrt(t). Markov gives the same physical-time rate more directly. The geometric killed-chain bound above additionally records the excursion count and state moment at every marked excursion. Both routes avoid an artificial cutoff at a logarithmic number of excursions.

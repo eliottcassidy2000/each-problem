@@ -70,7 +70,29 @@ For each specified L≥1, Dickson's conjecture would imply infinitely many prime
 
 ## Replay and three archive lenses
 
-A direct sieve through p≤10^6 (value sieve through 2·10^6, larger than every needed first-composite value by the proved bound) verifies the six lucky endpoints and all first failures. Modular capacity replay can check every q≤500, L≤500 by counting the residues i(i+1) directly. The singular product tails converge absolutely for fixed L; no semiprime/primality inference is made from truncated products.
+A direct sieve through p≤10^6 (value sieve through 2·10^6, larger than every needed first-composite value by the proved bound) verifies the six lucky endpoints and all first failures. Modular capacity replay checked every prime q≤500 and L≤500: all 47,500 checks passed. Exact finite replay:
+```js
+const N=1000000,U=2000000,s=new Uint8Array(U+1).fill(1);
+s[0]=s[1]=0;
+for(let p=2;p*p<=U;p++)if(s[p])for(let i=p*p;i<=U;i+=p)s[i]=0;
+const lucky=[],records=[];let max=0,count=0;
+for(let p=2;p<=N;p++)if(s[p]){
+ count++;let x=0;while(s[p+x*(x+1)])x++;
+ if(x===p-1){lucky.push(p);continue}
+ if(3*(2*x+1)**2>4*p-1)throw Error("failure bound");
+ if(x>max){max=x;records.push([p,x]);}
+}
+if(count!==78498||max!==10||JSON.stringify(lucky)!=="[2,3,5,11,17,41]")throw Error("census");
+let checks=0;
+for(let q=2;q<=500;q++)if(s[q]){
+ const R=new Set;for(let L=1;L<=500;L++){
+  R.add((L-1)*L%q);if(R.size!==(q===2?1:Math.min(L,(q+1)/2)))throw Error("capacity");
+  checks++;
+ }
+}
+if(checks!==47500)throw Error("count");
+```
+The singular product tails converge absolutely for fixed L; no semiprime/primality inference is made from truncated products.
 
 - [THM-4666 Kronecker tournament ranking excess](https://github.com/eliottcassidy2000/math/commit/309af1b454e9cb2814a33fdecd14cace29f54901): class numbers are a separate arithmetic order register, not the same as prime-window lengths.
 - [S91g logarithm / Euler dilogarithm](https://github.com/eliottcassidy2000/math/commit/f93e1aedfbc04c4d8f031d8fd8a8c4846e997441): here the classical dilogarithm contributes an actual π²/12 coefficient in a logarithmic local product.

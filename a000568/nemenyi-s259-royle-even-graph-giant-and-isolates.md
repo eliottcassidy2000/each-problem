@@ -31,11 +31,11 @@ n V simpleEdges componentSizes labeledEven
 2 1 0 1 1
 3 2 0 1,1 4
 4 4 1 2,1,1 20
-5 12 18 10,1,1 396
-6 56 222 53,1,1,1 16432
-7 456 3348 453,1,1,1 1312056
+5 12 9 10,1,1 396
+6 56 128 53,1,1,1 16432
+7 456 2363 453,1,1,1 1312056
 ```
-The n=5 simple edge count is 18, not the archive's 16. Isolated masks, lexicographic pair indexing least significant bit first:
+Corrected in an independent S260 replay: the n=5 simple edge count is 9. An earlier implementation incremented counts before deduplicating targets (18 at n=5); the component sizes and isolated masks were already calculated from deduplicated sets and remain valid. Isolated masks, lexicographic pair indexing least significant bit first:
 ```
 3 0,3
 4 0,30

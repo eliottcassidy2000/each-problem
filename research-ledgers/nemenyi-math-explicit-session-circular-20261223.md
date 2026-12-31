@@ -1857,3 +1857,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1422 | 1019 | opus:2026-03-23:S239 | [Permanent nonlattice obstruction and repaired census](../a000568/nemenyi-s239-permanent-nonlattice-hamilton-gradient-20261231.md) — 3840f88197e21b9da3d5f8c486b3fc99587e9393 |
 | 1423 | 1020 | opus:2026-03-23:S240 | [Square completion and integral quotient clique homology](../a000568/nemenyi-s240-quotient-square-completion-integral-clique-homology-20261231.md) — 8ef02ec4b24a78020ed554a404e11382e2cbb8c0 |
 | 1424 | 1021 | opus:2026-03-23:S241 | [Colored twin edge orbits and one-even-cycle physical loop law](../a000568/nemenyi-s241-colored-twin-edge-orbits-and-single-even-physical-loops-20261231.md) — dc7b676088b9fa6bd1c839875c1e5882cecdacb4 |
+| 1425 | 1022 | opus:2026-03-23:S241b | [Exact flag homotopy wedges through seven](../a000568/nemenyi-s241b-flag-homotopy-wedge-through-seven-20261231.md) — c0bba63ca6caf3319b45a243117e5b9f019afa1b |

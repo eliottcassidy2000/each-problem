@@ -1,0 +1,11 @@
+# Rooted unlabelled apex cycle-support bias
+
+Take a uniform rooted isomorphism class of tournaments on n vertices, with root not used in the statistic. Write H for Hamilton paths and Q(t) for the looped-apex permanent with t marking the ordinary vertices in non-apex cycles, as in [Hardy's labelled calculation](https://github.com/eliottcassidy2000/each-problem/commit/02a4c1d42b6769826c00c6a707e7ff51dc480181). For 0<=t<=1 the rooted-unlabelled ratio E Q(t)/E H agrees with the labelled ratio up to O(n^4 2^-n), uniformly in t.
+
+Indeed, use Burnside over permutations of all labels except the root. On rooted isomorphism classes the Burnside measure is a mixture of the uniform labelled model and the models invariant under nonidentity permutations, with weight proportional to the corresponding fixed-tournament counts. This holds because each orbit's vertices times its stabilizer size equals the group size. A stabilizing permutation has only odd cycles: an even cycle reverses the pair of opposite vertices at its half-turn. If it moves k labels, every unordered pair involving a moved vertex is nonfixed, and its orbit has length at least 3. The loss in binary pair-orbits is at least (k/3)(2n-k-1). Summing over nonidentity permutations yields O(n^3 2^(-2n)) relative weight: k=3 leads, k=4 is impossible, 5<=k<=n/2 has deficit at least k(n/2-1/3), and larger k has quadratic deficit. Therefore the change in either expectation is bounded by this weight times the maximum of the statistic. Use H<=n!, Q(t)<=(n+1)!, and E_labelled H=n!2^(1-n). The labelled ratio is O(n), giving the stated uniform ratio error.
+
+Explicitly the labelled ratio is sum_{j=0}^{n-1} p_j t^j+(p_n/2)t^n, where p_j is the chance a uniform permutation of j labels has no cycle of length 1 or 2. Its generating function is exp(-t-t²/2)/(1-t) and p_j -> exp(-3/2). In particular for fixed t<1 this is the limiting rooted-unlabelled ratio as well. For t=1-λ/n and fixed λ>=0,
+```
+(E Q(t)/E H)/n -> exp(-3/2) (1-exp(-λ))/λ,
+```
+with ratio 1 at λ=0 inside the last factor. The limit follows by a Riemann sum; the final p_n/2 term is O(1). This is a ratio of means, not a bound on the mean of Q/H, and the near-unit window does not give a uniform approximation for individual boards.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2926,
-  "next_id": "mac-mini:2026-07-03:S22",
+  "next_index": 2927,
+  "next_id": "mac-mini:2026-07-03:S23",
   "completed": [
     {
       "index": 2283,
@@ -10499,6 +10499,14 @@
       "output": "lonely-runner/erdos-named-02925-macmini-s21-two-consecutive-blocks-equality.md",
       "commit": "a351986114ecb7a7987f66f2140f315e8c723c48",
       "proof": "All-height two balanced consecutive blocks [1,m] and [M,M+m] have clearance >=1/(2m+2), equality only contiguous AP; 40000 weak and 39920 strict rational controls."
+    },
+    {
+      "index": 2926,
+      "id": "mac-mini:2026-07-03:S22",
+      "source": "8b7338adc9de50363fc122ffc82e165f9fa7655b",
+      "output": "lonely-runner/erdos-named-02926-macmini-s22-resonant-lattice-window-capacity.md",
+      "commit": "1927b699493919823b41b3b03803aaa28615c32b",
+      "proof": "Sharp first-window capacity r<=q(b-1)+1 for core [1,b-1] plus stride-b resonant W=bq; off-lattice all r; equality unique time at capacity; 7296 exact intervals and 3120 off-lattice controls."
     }
   ],
   "broad_additional": {

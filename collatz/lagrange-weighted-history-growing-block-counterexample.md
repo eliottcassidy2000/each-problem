@@ -1,0 +1,13 @@
+# The weighted-history remainder cannot be uniform up to one macroscopic block
+
+This is a quantifier guard for the [zero-frequency entropy proof](https://github.com/eliottcassidy2000/each-problem/commit/ecc232872f76ed22d4d6f373cbf46effdc0ded20). [Plasma's weighted inverse block theorem](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/paper/parts/p04_backward_tree/prescribed_histories.tex#L449-L468) fixes the per-block odd-letter cap K before taking its asymptotic limit. The [entropy application](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/paper/parts/p04_backward_tree/prescribed_histories.tex#L1873-L1895) takes K=b. The order of limits matters even for actual shortcuts.
+
+**Exponential example.** At H=2n take all binom(2n,n) shortcut words with n ones. Write c(w)=Σ_{w_j=1} 2^j 3^(#later ones), positions from zero. Their admissible terminal class satisfies 2^H y=c(w) mod 3^n. One class contains at least
+
+    binom(2n,n)/3^n ≥ (4/3)^n/(2n+1)
+
+words. It is a unit class by the last one. Pick any sufficiently large positive odd lift y. All selected words are legal at this same target: strip final bits by doubling for zero or taking (2y−1)/3 for one. The congruence guarantees exact division at each stage, and large y gives positivity. These are ordinary histories allowing earlier visits, not necessarily strict arrivals, exactly the scope of the one-target entropy inequality.
+
+Keep ceil(binom(2n,n)/3^n) of those words. Give weight 1 to each and 0 elsewhere on a single block. This meets the individual upper bound and the entire count-n budget 3^n, since binom(2n,n)≤4^n≤9^n. Yet the normalized weighted-block maximum is at least the displayed exponential quantity (both comparison terms have maximum 1). Equivalently a uniform law on this bank has expected minus-log weight zero and entropy ≥ n log₂(4/3)−log₂(2n+1). Even after the count-list fee log₂(2n+1), the needed error is linear. Thus no uniform o(H) replacement at b=H is possible for arbitrary admissible block weights. This does not refute quantitative results for a narrower product-weight family.
+
+**A second finite-size caution.** Using both zero-padded end scraps for every shifted partition replaces H−b+1 full windows by H+b−1 nonempty windows. In the Cauchy–Parseval step the automatic multiplier in front of the square root is then (1/2)√((H+b−1)/H), not automatically 1/2. It tends to 1/2 at fixed b. The original fixed-b spectral obstruction and its interior-credit refinement survive. A quantitative fast-growing b would require a new error estimate specific to the weights or a different argument.

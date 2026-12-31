@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2943,
-  "next_id": "opus:2026-07-03:S50",
+  "next_index": 2944,
+  "next_id": "opus:2026-07-03:S51",
   "completed": [
     {
       "index": 2283,
@@ -10639,6 +10639,14 @@
       "output": "lonely-runner/erdos-named-02942-s49-crt-canonical-kernel-junction-tree.md",
       "commit": "b77b25797e4cdec8be60cef4ca7eb60f0fe3c326",
       "proof": "Actual S49 far-peel recovered from state receipt; canonical order-independent private prime-power core; exact gcd-lcm separator identity and junction-tree CRT count beyond trees; 100 junction counts, 5000 elimination orders."
+    },
+    {
+      "index": 2943,
+      "id": "opus:2026-07-03:S50",
+      "source": "3e02cffd49647c32b13023004b047bba1c7c290b",
+      "output": "lonely-runner/erdos-named-02943-s50-relative-gap-cell-integer-sweep.md",
+      "commit": "924151c0d2a5aaca735e0f79be4dbebe3dd3df7c",
+      "proof": "Exact relative-order and gap-wall integer sweep for a prescribed base-clear window, independent of common fast magnitude; correct rational witness statement; wide 12-runner cluster one-cell interior witness; 1500 exact local checks."
     }
   ],
   "broad_additional": {

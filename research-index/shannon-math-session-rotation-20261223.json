@@ -4616,10 +4616,18 @@
       "commit": "5c027c08b7a5216af0bc704cd112a4f8da60c213",
       "proof": "128 exact Fano orientations; H=189 perfect [7,4,3] repair code, H=171 outside; all-q Baer decomposition",
       "raw_index": 269
+    },
+    {
+      "index": 269,
+      "id": "kind-pasteur:2026-03-14:S101",
+      "output": "tournament-hamilton-paths/shannon-s101-three-fano-golay-coupling.md",
+      "commit": "bb44c12a88ef00594348de8bdfbbcaebb4fe3e3b",
+      "proof": "Turyn coupling of three Fano registers, exact punctured [21,12,5] covering radius3 with four nearest repairs in all 280 deepest cosets",
+      "raw_index": 270
     }
   ],
-  "next_index": 269,
-  "next_id": "kind-pasteur:2026-03-14:S101",
+  "next_index": 270,
+  "next_id": "kind-pasteur:2026-03-14:S102",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4648,6 +4656,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 270,
+  "raw_next_index": 271,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

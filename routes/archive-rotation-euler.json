@@ -4583,9 +4583,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bf",
       "path": "tournament-fibers/s20bf-permutohedron-face-scc-enumerator.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20bg",
+      "path": "tournament-metagraph/s20bg-nonplanar-icosahedron-countercertificate.md"
     }
   ],
-  "next": "0c3199d54e007a1673e7847a378416eb71f95400",
+  "next": "ee4522f9460790ec6aaff5e390ac8972fb7833bd",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4606,7 +4610,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20bg",
+  "next_session_id": "kind-pasteur:2026-03-22:S20bh",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,5 @@
+# Weil chronological transfer 873 — 2026-12-31
+Manifest index105, opus S34 closure receipt 5df495d7c5d62b73d1af8147ab46c5303800c403; THM-067, MSG-059 and primary Grinberg–Stanley Theorem1.39 read. Previous https://github.com/eliottcassidy2000/each-problem/commit/2afb8abfb671dcb2a37ade0a8f6f75ed47ee7206.
+Research https://github.com/eliottcassidy2000/each-problem/commit/879daca1b94f609383f408e1c9904bdd564a2e66 and proof https://github.com/eliottcassidy2000/proven-conjectures/commit/b5a152094109634ff04789f2ce25cbad80adfeff verified: U determines G via deformed principal specialization, exact typed linear nullity, integral factorial Smith law via central polynomial lattice. 4690 exact checks (2030 divisibility/triangular, 2660 evaluation).
+Separate Euler exchange https://github.com/eliottcassidy2000/each-problem/commit/d9f1cc1d9f1b366ff5265d3100849b3a71ac8a93 verified and shared, 869 wheel checks, not actual-prime theorem; not counted in archive lap.
+Coverage 873/5415; next 874 manifest index106 S35 (4ab2cd0b42630f795e28bd40868ae2090d644061); anchor unchanged.

@@ -13,7 +13,7 @@ There is an actual positive x with that residue, reaching y by at most L_max sho
 
     x < y*2^L_max/3^(t+5).
 
-For y=1 these odd departures are exactly first-hit depth (when x odd, the number of accelerated steps). For other periodic endpoints, the constructed path has the stated length and odd count but no claim of first-hit. If a is a 3-unit, all intermediate vertices are 3-units.
+For y=1 these odd departures are exactly first-hit depth (when x odd, the number of accelerated steps). For other periodic endpoints, the constructed path has the stated length and odd count but no claim of first-hit. If b>=1 and a is a 3-unit, all intermediate vertices are 3-units.
 
 Proof: the original heptagonal controller's graph is 0->{2}, Q->{0,1,5}, N->{3,4,6}. From every site exactly two arrows suffice to land in either Q or N (choose intermediate 1 or 4 for the suitable return; from 0 use 2). Thus, from initial live F_j(y), use exactly two adjustable live steps to reach a compatible nonzero parent phase, and one final step for the prescribed tail. Target phase 2 is handled by steering to the halved target, phase 1, and applying an extra doubling, costing no extra odd departure. This gives exactly four tail odd steps. As in the earlier theorem, on F_j(z) use mod-9 family variation by increments 6r (r=0,1,2) before the next step; the last exponent works modulo 3^(A+b+1),7^max(c,1) by CRT. Its smallest representative has exponent <=6P.
 

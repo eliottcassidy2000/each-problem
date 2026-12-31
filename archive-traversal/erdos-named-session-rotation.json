@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2849,
-  "next_id": "klein:2026-07-02:S102",
+  "next_index": 2850,
+  "next_id": "klein:2026-07-02:S102b",
   "completed": [
     {
       "index": 2283,
@@ -9587,6 +9587,19 @@
         "45c5a01a2fed48cd149fc3ce08e77ec224508a3b",
         "713dd9e9b62732f59550e36a83c19fa418f8a886",
         "93986a085ee29f08ee76c5ab4afb7c38bf2c4d77"
+      ]
+    },
+    {
+      "index": 2849,
+      "id": "klein:2026-07-02:S102",
+      "source": "726df1f5d28f11758b373818c3b165677d0e7afd",
+      "output": "lonely-runner/erdos-named-02849-s102-joint-translate-CRT-cursor.md",
+      "commit": "0b94a7baebfe71cdd0e4d68fa59b57d668d481cf",
+      "proof": "rational half-open multigate CRT translate count; 198744 exact pair checks",
+      "support": [
+        "f5f09f2a359f011b8ccb52f383bb95050dffc5d8",
+        "f996cf91f2cc0ca9f4e3c6b84f2a200fe5a78a31",
+        "8186b42ce45bc4d067a8f949906022b706465ae5"
       ]
     }
   ],

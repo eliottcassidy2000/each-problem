@@ -27,7 +27,7 @@ Taking r=2^i shows that every Fermat prime itself is a realized Chan–Pak atom 
 
 For r≥5, put h=7(1+2^r), so u=(h−1)/2=7·2^(r−1)+3≡3 mod16. The genuine shortcut parity word is OOEE on u, with exact affine output
   T^4(u)=(9u+5)/16=63·2^(r−5)+2.
-In particular the conjugate count h descends to h'=63·2^(r−4)+5, with h' < h. This holds uniformly for all Fermat exponents r=2^i≥8, regardless of primality. The guard u≡3 mod16 proves the four-step itinerary physically; it is not a chosen residue walk. For the small Fermat atom at r=2 the target is 35, and r=4 gives 119; those require finite count witnesses or separate gates, not this macro.
+In particular the conjugate count h descends to h'=63·2^(r−4)+5, with h' < h. This holds uniformly for all Fermat exponents r=2^i≥8, regardless of primality. The guard u≡3 mod16 proves the four-step itinerary physically; it is not a chosen residue walk. For the small Fermat atoms at r=2 and r=4, the targets 35 and 119 are realized explicitly in Section 6; they do not use this macro.
 
 Consequently any proof of a PHYSICAL backward count lift along this one named OOEE macro for the 7F_i bank, together with realization of the smaller endpoint counts, suffices for those remaining Fermat-related Chan–Pak atoms. The arithmetic macro alone does not supply the tournament construction. It isolates a strictly descending map on a sparse family of the difficult gate bank, rather than assuming that every congruence lift is physically attainable. There is no claim that the smaller endpoints are all already realized.
 
@@ -37,3 +37,39 @@ The Boolean before-set family has a finite poset rank (cardinality) and a recurs
 Summary: the 2-to-3 affine completion and CRT rail decomposition are unconditional, the Boolean poset realizes the Fermat counts, and the OOEE macro strictly decreases the physical integer count-axis on every large 7F_i. The missing arrow is a physical tournament backward lift (and the remaining prime-bank counts). No Collatz, Chan–Pak, Fermat-prime infinitude or Platonic classification follows from the finite Moore argument.
 
 Three archive lenses: [separate Lucas/Mersenne return rails](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac), [two-ended ballot clocks](https://github.com/eliottcassidy2000/math/commit/e303faf91e8170b088ac8f66f585106c0f4a830d), [clopen address language](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352).
+
+## 6. Every atom associated with the five classical Fermat primes now has a literal witness
+
+For F_0=3, the count 21=7·3 is excluded from the Chan–Pak conjecture itself. For F_1=5,F_2=17,F_3=257,F_4=65537, the corresponding 7p atoms have these verified constructions:
+
+| target | actual tournament |
+|---:|---|
+|35|ascending seven-site strict spine, reverse chord mask 59 (lexicographic chord order, low bit first)|
+|119|ascending eight-site strict spine, reverse chord mask 164|
+|1799|transitive base with one apex, binary contact word 100110100010 (1 means apex beats named base vertex)|
+|458759|12-site transitive base, two apices A→B, contact digits (3,3,3,1,1,3,0,2,1,2,0,0), where bit 0 means A beats the base vertex and bit 1 means B beats it|
+
+The last construction has 14 vertices and is strongly connected. Its literal Hamilton endpoint-count vector, base sites in order followed by A,B, is
+  (2737,3926,5529,7596,11499,17606,24455,38101,56923,85361,86317,112876,2776,3057),
+which sums exactly to 458759. All strict masks are on the free arcs (nonadjacent pairs) of the named ascending spine. The one-apex word gives exactly 1799 by the weighted inversion scan in the cited earlier theorem. For all four one may independently use the subset recurrence D({i},i)=1, D(S,j)=Σ_(i in S-j) 1_(i→j)D(S-j,i) and sum the final endpoints; the last witness was verified in this way independently of its discovery by a two-apex meet-in-the-middle transfer.
+
+There is also a sharp carrier obstruction at the last prime: the count 458759 does **not** occur in a tournament with a transitive base plus only one apex. In the inversion formula trim all leading zeros and trailing ones from the contact word, which do not affect the count. A nonempty trimmed word starts with 1 and ends with 0, so at base length m its extreme inversion alone gives H≥1+2^(m−2) whenever m≥3. For target 458759 this forces m≤20. Exhaust all 2^19−1=524287 trimmed words of lengths 2,…,20 by the literal weighted inversion scan; none gives the target. Reproducible exact code:
+```js
+let count=0,hit=false;
+for(let m=2;m<=20;m++)for(let z=0;z<1<<(m-2);z++){
+ const word=1+(z<<1); // internal choices only
+ // append the final 0 at its implicit most significant place
+ let a=0,h=1,last=0;
+ for(let i=0;i<m;i++){
+  let b=word>>i&1;
+  if(!b)h+=a+last;
+  a=2*a+b; last=b;
+ }
+ if(h===458759)hit=true;
+ count++;
+}
+console.log(count,hit); // 524287 false
+```
+Thus a two-apex strong witness is materially stronger than the obvious one-apex route for this atom.
+
+Every odd prime p with p−1 a power of 2 is a Fermat prime, because if p=2^k+1 and k has an odd divisor >1, the sum-of-odd-powers factorization makes p composite. Consequently, **conditional on the conjecture that the five classical Fermat primes are the only Fermat primes**, no atom remaining in the Chan–Pak multiplicative reduction can be one of those power-of-two prime-period species (all p=F_i themselves have the general Boolean before-set construction above, and all admissible 7F_i in the finite classical list are now explicitly realized). This is a genuine conditional reduction of the unsolved atom bank, not a proof of Fermat-prime finiteness or Chan–Pak.

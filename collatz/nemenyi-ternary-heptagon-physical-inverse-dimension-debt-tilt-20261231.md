@@ -94,3 +94,7 @@ console.log(check(10,7505,10000,1,1,false,0.7504,1,200));
 console.log(check(7,161,200,53,50,true,0.805,1.06,140));
 
 ```
+
+## Full arithmetic cluster subset
+
+The lower-bound measure above also assigns each live macro exit probability at least eta>0: r^6 min(w)/(3 max(w)) is a sufficient lower bound. At a partial macro prefix, each feasible next live raw edge retains at least one candidate macro exit and its conditional probability is still at least eta, after normalization. Apply the uniform physical steering compiler in [Hardy's proof](https://github.com/eliottcassidy2000/each-problem/commit/19a4fefdf44aaba93c94efd59a0060bc9b325f14), building on [Cauchy's joint-density theorem](https://github.com/eliottcassidy2000/each-problem/commit/a6d305aec4be46bb5651c84f3e555a455c68acc4). Each fixed unit target cylinder modulo 2^m3^b7^c is reachable in a uniformly bounded raw clock from every live prefix. Thus its absence through r disjoint clock blocks has exponentially small probability. Countably many cylinders and start times give full arithmetic cluster space almost surely for this measure. The dimension lower bound 0.414076023... holds even for this full-cluster subset, improving the earlier 0.4114262457 floor, while the universal upper bound 0.416384643... still applies. This does not depend on the Gibbs tilted measure or identify it with the potential-normalized measure.

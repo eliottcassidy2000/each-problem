@@ -161,10 +161,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/PairConditions.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/AllPasses.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/OnePass.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/OnePass.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/Reduction.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/SortedConsistency.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/StableSortComplexity.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/StableSort.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 26,
+  "lexicographic_cursor": 31,
   "passes": [
     {
       "full_files": [
@@ -703,8 +708,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/219a2e512019d14b0e54355373aadf9541685a2b",
       "finding": "Exact bit-repair median; random adjacent test expected tariff D to (2−2/m)D and exact binary variance; deterministic expander graph robust tariff; pair control exact fixed-key survivor count. No independent Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/Reduction.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/SortedConsistency.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/StableSortComplexity.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/StableSort.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/SurvivingTerms.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/f9390958f817de1644e8da88cc4a471a73da5809",
+      "finding": "Actual signed pairCheck reduction: exact witness defect polynomial 2^(ks)(1−z)^s, identically zero for hard same-direction/payload collisions; marked derivative detects literal singleton keys. Source budget/adjacency/padding hypotheses kept. Not Lean replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 134
+  "completed_full_count": 139
 }

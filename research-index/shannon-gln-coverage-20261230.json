@@ -678,6 +678,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/de8878e6ff800d73f04d58b1db2fc0f17efbaada",
       "finding": "Unit determinant halves bilateral sparse clock bank to floor(n/2), sharp; verifies reciprocal-conjugate symmetry via same half-bank; integral normalized gap transfers. Actual source partial read, no Lean replay."
+    },
+    {
+      "partial_file": "Challenge.lean",
+      "lines": [
+        15461,
+        15660
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/d6d1246b970e4da6adcf3fec0369a88ff2a13f96",
+      "finding": "Exact determinant zeta on integral square-matrix ball with trivial coefficient and full-rank trace character; conductor reduction, Gaussian-binomial collapse and 128 exact rational checks. No global theorem or Lean replay."
     }
   ],
   "scope": "129/129497 complete files read; partial scans excluded. No kernel replay.",

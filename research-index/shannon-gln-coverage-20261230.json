@@ -211,10 +211,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/LabelMap.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/SortedDealing.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/WindowAssignment.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/CellRewriting.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/CellRewriting.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/CenterLineForm.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/Inputs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/RankBound.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 76,
+  "lexicographic_cursor": 81,
   "passes": [
     {
       "full_files": [
@@ -863,8 +868,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/31b2d7aff49a0a300b67e0b74d3a91beb158e0a3",
       "finding": "Sharp sorted dealing discrepancy by column, paired-tag capacity identity and actual constrained advice count."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/CenterLineForm.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/Inputs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/RankBound.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/a8c642636f5d6ff2162749acd107510882bf2972",
+      "finding": "Heterogeneous line norm bound and logarithmic entry exponent refinement in isolated conclusion rank contradiction; no replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 184
+  "completed_full_count": 189
 }

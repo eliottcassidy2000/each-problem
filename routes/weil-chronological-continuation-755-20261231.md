@@ -1,0 +1,4 @@
+# Weil chronological continuation 755 (2026-12-31)
+After [754](https://github.com/eliottcassidy2000/each-problem/blob/1f315fce1fbb22a17c1a3445683fd35c166a54cd/routes/weil-chronological-continuation-754-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 755/5415 contiguous transfers.
+- 755 index5402 dated-2026-12-22_alternating_repunit_even_binary_threshold [all-even central maximum and first-excess clock](https://github.com/eliottcassidy2000/each-problem/commit/06d4eb02680ecd1f8f1ad02e7d0391cdf8e0358c): unique center via Fourier positivity, integer anti-trace independent of lane count, exact eigenvalue formula first even excess. 308 checks and 28 first-excess checks. Odd post-plateau and pi remain open.
+- Next index5403 dated-2026-12-22_coordinate_cube_anisotropy_threshold, folder sessions/2026-12-22_coordinate_cube_anisotropy_threshold, manifest line759.

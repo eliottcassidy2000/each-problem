@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 513,
+  "next_index": 514,
   "completed": [
     {
       "index": 5227,
@@ -4317,6 +4317,13 @@
       "source_commit": "112f4611f5826e0e5b14c8f00f1243926e087426",
       "commit": "e62ca326539b1b908a4debe30f9d55a2a2b5cf6f",
       "path": "research/number-theory/hardy-math-lap-699-s90ap-knacci-dyadic-clock.md"
+    },
+    {
+      "index": 513,
+      "id": "opus:2026-03-16:S90aq",
+      "source_commit": "1efff7e7572b90573a3471f19840f9c61a608f5a",
+      "commit": "a885fcd2ad1c3eb6f76523c958c615f0a5d7c46f",
+      "path": "research/number-theory/hardy-math-lap-700-s90aq-knacci-cayley-root-circle.md"
     }
   ],
   "initial_manifest": {

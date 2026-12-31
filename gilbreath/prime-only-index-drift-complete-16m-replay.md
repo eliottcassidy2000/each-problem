@@ -59,3 +59,7 @@ if(n!==P.length)throw Error("sieve");
 Then use the original recurrence and count hist by maximum live age. Exact mid-scan values: tr9684305, births1120822, pins7310898, maxAge8, maxStates9, maxSkip15, final midpoint index8388608 alone. The final counts above were produced by the same complete run.
 
 Related current [Cauchy 19-extra row238 scan](https://github.com/eliottcassidy2000/each-problem/commit/995c6f03b752166366f6d946d3e74c92cb179643) and [new lower clause](https://github.com/eliottcassidy2000/each-problem/commit/e88c21f928a513ffe937bf7d7081286d6f5cc501) concern different guard relaxations, not the prime-only state recursion.
+
+## Terminal collar closure (independent trial division)
+
+The terminal ambiguity at exactly N closes after ONE more physical gap. Consecutive primes at the collar are 310248343, 310248347, 310248361, 310248377. The actual next half-gap is 2, whose bucket is the singleton {2}. An alternative at 310248347 would require the next endpoint 310248351, divisible by 3. Thus only the genuine index N+1 at 310248347 survives, with no endpoint pin. This shows that the N-terminal ambiguity is transient; it does not undo the age-ten witness or the infinite drift question.

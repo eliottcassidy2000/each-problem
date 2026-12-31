@@ -1863,3 +1863,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1428 | 1025 | opus:2026-03-23:S243b | [All-distance signed return polynomial and third-defect switch](../a000568/nemenyi-s243b-all-defect-return-polynomial-20261231.md) — 1bc0d05b8dd1b10f1fde92211a9fac289ce39121 |
 | 1429 | 1026 | opus:2026-03-23:S244 | [Three-scale labeled self-flip and staircase regions](../a000568/nemenyi-s244-three-scale-labelled-self-flip-and-staircase-regions-20261231.md) — 463602cff32482effe76164fac8ac6f2433118b2 |
 | 1430 | 1027 | opus:2026-03-23:S245 | [Exact ordinary loop-orbit expansion through nine](../a000568/nemenyi-s245-loop-orbit-four-carrier-exact-through-nine-20261231.md) — 5825a0e66a8831006c2bf70f6df374c789a12716 |
+| 1430 | 1027 | opus:2026-03-23:S245 | [Exact loop orbit expansion through nine and four-color carrier](../a000568/nemenyi-s245-loop-orbit-four-carrier-exact-through-nine-20261231.md) — 5825a0e66a8831006c2bf70f6df374c789a12716 |

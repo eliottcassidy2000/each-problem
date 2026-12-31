@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2936,
-  "next_id": "mac-mini:2026-07-03:S32",
+  "next_index": 2937,
+  "next_id": "mac-mini:2026-07-03:S33",
   "completed": [
     {
       "index": 2283,
@@ -10579,6 +10579,14 @@
       "output": "lonely-runner/erdos-named-02935-macmini-s31-critical-saturation-switch-clock.md",
       "commit": "9c749f578d7ee7c7765c4443df3613af56e2bad6",
       "proof": "Exact saturated orbit capacity either all noncritical or seven all-critical; critical isolated-switch Jacobsthal bound mW|I|<=178 or334; 40000 exact checks."
+    },
+    {
+      "index": 2936,
+      "id": "mac-mini:2026-07-03:S32",
+      "source": "579b93677b354f00e910e576f4c88dc35a6cf910",
+      "output": "lonely-runner/erdos-named-02936-s32-signed-parity-lift-component-spectrum.md",
+      "commit": "16de25fd01eb9548702cc82966d01511a336a8e1",
+      "proof": "Exact signed residue correction to parity-lift mass, all component lengths, sharp second and third mass values and finite four-ratio aperture above 1/21; 183933 interval checks."
     }
   ],
   "broad_additional": {

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2915,
-  "next_id": "kind-pasteur:2026-07-03:S37",
+  "next_index": 2916,
+  "next_id": "kind-pasteur:2026-07-03:S38",
   "completed": [
     {
       "index": 2283,
@@ -10411,6 +10411,14 @@
       "output": "lonely-runner/erdos-named-02914-kps-s36-critical-six-dependent-torus-overlap.md",
       "commit": "e26c7e3e4acae1da94ce654ddbbc288f8722ddee",
       "proof": "Critical codimension overlap lemma proves strict safety at h=1/(2(k+1)); explicit uniform overlap c=1/(13*50000^7) in codim6, Fourier bound yields seven independent exact short relations near tightness, random prime cover O(q^-7)"
+    },
+    {
+      "index": 2915,
+      "id": "kind-pasteur:2026-07-03:S37",
+      "source": "27b4570a7485baf83b1a45d694f7840052dfd4e3",
+      "output": "lonely-runner/erdos-named-02915-kps-s37-affine-offset-floor-integral-compiler.md",
+      "commit": "7bc34c5acc8763d4f8038642d0dc34bde5a8465f",
+      "proof": "Affine-offset banks: exact full safe mass via marked Farey gaps and floor-integral antiderivative; at most 12 integer candidates per gap for a longest cell-local physical witness; 5080 + 930 exact comparisons and 160-bit stress."
     }
   ],
   "broad_additional": {

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2818,
-  "next_id": "kind-pasteur:2026-07-02:S3",
+  "next_index": 2819,
+  "next_id": "kind-pasteur:2026-07-02:S4",
   "completed": [
     {
       "index": 2283,
@@ -9193,6 +9193,19 @@
         "5f1f16b8c3f3e43eca69ae608d954a940086eb63",
         "fb716dd6e1c29984817edeb27e5583d8fc1ea42d",
         "572182fe2ac12eb611305b61dd380e9575fba742"
+      ]
+    },
+    {
+      "index": 2818,
+      "id": "kind-pasteur:2026-07-02:S3",
+      "source": "41be1887bf36c5329dcee1aa8d58fbe22d476c4b",
+      "output": "lonely-runner/erdos-named-02818-s3-full-window14-star-census.md",
+      "commit": "eb3fc04787d63f4a40c17a9accbc9cc5db9c9ea8",
+      "proof": "exact all 17,383,860 star window-14 shape pairs covered by common mask rectangles; unbounded tails",
+      "support": [
+        "9a647ad975c0873ce7e33345c029310d4ec6164a",
+        "ed872c637b78742321dcb0589cc25c5680458e74",
+        "8cc0640c7dcdc19bfbb97b7f9f18e69df2fab139"
       ]
     }
   ],

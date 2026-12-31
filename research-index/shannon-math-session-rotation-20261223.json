@@ -4736,10 +4736,18 @@
       "output": "research/tournaments/shannon-s106d-prime-valuation-hamilton-fiber-degree.md",
       "commit": "fe4d7c444a57e7fde2f9986af12877f37c360133",
       "proof": "Exact polynomial degree and leading core multiset coefficient for all 43-smooth odd heights; literal prime and seven-product witness bank."
+    },
+    {
+      "index": 284,
+      "raw_index": 285,
+      "id": "kind-pasteur:2026-03-14:S106e",
+      "output": "research/finite-geometry/shannon-s106e-baer-determinant-golay-three-marks.md",
+      "commit": "a86308d51d62ff10eb88c128574ac2a0c9c7bc76",
+      "proof": "General quadratic-chart intersection census; exact determinant parity, three-mark Golay code, Steiner system and geometric octad split; 60480 projectivities."
     }
   ],
-  "next_index": 284,
-  "next_id": "kind-pasteur:2026-03-14:S106e",
+  "next_index": 285,
+  "next_id": "kind-pasteur:2026-03-14:S106f",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4768,6 +4776,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 285,
+  "raw_next_index": 286,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

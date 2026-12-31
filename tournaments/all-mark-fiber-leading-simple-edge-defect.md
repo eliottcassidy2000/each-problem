@@ -21,8 +21,10 @@ E_internal(A) = m*2^(m-1) A^r/r!
 E_cube(k,A) = k*2^(m-1) A^r/(r-1)!
               + 0*k*A^(r-1) + O_r(k*A^(r-2)).
 ```
-The leading cube correction cancels since sum_{j=2}^r j=(r-1)(r+2)/2. The internal A^(r-1) deficiency is a real loop deletion cost, rather than a stabilizer count. In particular the mean degree is rk+m - [r(r-1)/2^r]/A + O_r((k+1)/A²). Here the internal first correction is negative and no cube term of the same order can compensate it.
+The leading cube correction cancels since sum_{j=2}^r j=(r-1)(r+2)/2. The internal A^(r-1) deficiency is a real loop deletion cost, rather than a stabilizer count. In particular the mean degree is rk+m - [r(r-1)/2^(r-1)]/A + O_r((k+1)/A²). Here the internal first correction is negative and no cube term of the same order can compensate it.
 
 The vertex term one degree further also comes directly from Burnside:
 F_r(A) = (1/r!) sum_{sigma odd-cycle permutation} 2^E A^c.
 Only a unique three-cycle and otherwise fixed points gives c=r-2; its E=m-2r+4 from the fixed-tournament orbit formula. Consequently the exact coefficient of A^(r-2) is 2^(m-2r+4)/(3*(r-3)!). For r=4 this reads (8A^4+4A²)/3 and the edge A³ deficiency is -2A³, agreeing with the [four-mark census](https://app.slack.com/archives/C0CR5PHT4LR/p1798709827205939). No general formula for lower simple-edge coefficients is claimed.
+
+The peer's subsequent five-mark replay gives v4=2048, e4=10112, c5=3584, precisely the formulas above at r=5,m=10.

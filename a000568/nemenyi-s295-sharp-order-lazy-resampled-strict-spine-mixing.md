@@ -1,0 +1,25 @@
+# S295: sharp mixing-time order for the lazy resampled strict-spine chain
+
+[Actual S295](https://github.com/eliottcassidy2000/math/commit/cdcc21c0b91e0fce3081fe6fe8845a5dde1486c5) reports detailed balance and extrapolates the Hamilton eigenvector, gap and cubic mixing scale. The physical strict-spine class process is [not Markov](https://github.com/eliottcassidy2000/each-problem/commit/506d1673263815efc105307572054b4044cb907d) without a fresh chart selection. Here the actual reversible *resampled* class chain has mixing time Θ(n² log n) after lazification, with a lower bound from a genuine physical triangle statistic rather than Hamilton-path eigenvector conjectures.
+
+Let m=binom(n−1,2). A chart is a tournament on [n] with all successive arcs forward; its m remaining arc signs are arbitrary bits. Let P be the following Markov chain on ordinary or converse-merged classes represented by these charts. Given the class choose a uniform chart in its fibre, choose a uniform chord, and replace its bit by an independent fair bit (equivalently hold with probability 1/2, otherwise flip a random chord). Return the resulting class. The stationary law π is the pushforward of the uniform cube. For fixed total-variation tolerance ε∈(0,1), t_mix(ε)=Θ(m log n). We neither claim this for the unresampled observed physical process nor claim finite exact OU dynamics.
+
+## Upper bound by entropy contraction
+
+Lift probabilities on classes to distributions constant inside each fibre. Their relative entropy from uniform cube equals relative entropy from π. A uniform coordinate resampling on the cube contracts relative entropy by at least factor 1−1/m: by convexity, the entropy of the mixture is no greater than the mean entropy of distributions obtained by resampling a named coordinate. For the latter, entropy from uniform is the relative entropy of the other m−1 coordinates. The chain rule (equivalently the inequality Σ_i H(X_{−i})≥(m−1)H(X) by conditional entropy monotonicity) bounds their mean relative entropy by (1−1/m)D(X||uniform). Uniform re-selection within each fibre can only further decrease entropy by conditional averaging, and it leaves the resulting class law unchanged. Thus
+  D(P^t(C,·)||π)≤(1−1/m)^t log(1/π(C))≤e^(−t/m)m log 2.
+Pinsker gives an upper bound O(m log(m/ε)) for fixed ε. This argument never assumes that the original class process is lumpable.
+
+## Matching-order lower bound via triangle drift
+
+Let c(T) count directed triangles, and Q=binom(n,3). On the full board the sum over all physical single flips of Δc equals Q−4c: each transitive triple gives +1 from one of its edges, and each cyclic triple gives −1 from each of its three edges. In a strict-spine chart the excluded n−1 edges each have |Δc|≤n−2. Since this bound holds in every chart, after resampling and lazy chord selection the class-invariant deficit D_t=Q/4−c(T_t) obeys
+  E[D_(t+1)|T_t class]=(1−2/m) D_t+e_t,  |e_t|≤(n−1)(n−2)/(2m).
+Here e_t may vary with the class, but its absolute bound is uniform. Let a=1−2/m and write the actual recursion as D_(t+1)=aD_t+e_t+Z_(t+1), where Z is a conditional mean-zero innovation. Every step changes c by at most n−2, hence |Z|≤2(n−2). Iteration gives
+  D_t=a^t D_0+Σ a^(t−1−j)e_j+Σ a^(t−j)Z_j.
+The deterministic absolute bound on the middle sum is O(m)=O(n²). Martingale orthogonality bounds the last sum's variance by 4(n−2)^2/(1−a²)=O(n^4), uniformly in t. These are bounds on actual trajectories, not only their conditional mean.
+
+Start at the transitive class, where D_0=Q/4. At t=floor[(m/2)(log n−log log n)], one has a^t D_0 asymptotic to n² log n/24. Consequently D_t≥c₀ n² log n with probability tending to one for any fixed c₀<1/24. The error terms are O(n²) deterministically and O_P(n²) by the variance bound.
+
+Under π choose a uniform chart. On a uniformly random full tournament E c=Q/4; fixing the n−1 spine arcs changes only triples touching one of those arcs, at most (n−1)(n−2) triples. Thus E_π D=O(n²). As a function of independent chord signs, c has bounded differences n−2, so Var_π D≤m(n−2)^2/4=O(n^4) by the independent-coordinate variance inequality. Therefore under π the event D≥c₀ n² log n has probability tending to zero. This yields total variation distance tending to one at the indicated time, proving the lower bound Ω(m log n) for every fixed ε<1. Combining with entropy contraction gives the asserted order. It improves the cubic extrapolation in one direction and disproves relaxation-time-as-mixing-time in the other. We have not located the exact cutoff constant.
+
+Three archive lenses: [S295 actual reversible profile](https://github.com/eliottcassidy2000/math/commit/cdcc21c0b91e0fce3081fe6fe8845a5dde1486c5), [finite score corrections](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8), [degree-sensitive tail](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033). Scope: lazy reversible resampled chart chain, not the full physical edge walk or a Markov approximation to the hidden process.

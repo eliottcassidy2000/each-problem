@@ -4664,10 +4664,18 @@
       "output": "research/tournaments/shannon-s105b-real-quadratic-cone-and-spherical-moments.md",
       "commit": "60cdab2a6d26ba6fee4483dacdc22f4a0fed37af",
       "proof": "Exact cut/cycle quadratic decomposition, spherical beta law versus cube Walsh moments."
+    },
+    {
+      "index": 275,
+      "raw_index": 276,
+      "id": "kind-pasteur:2026-03-14:S105c",
+      "output": "research/number-theory/shannon-s105c-cyclotomic-gcd-ferrers-tower.md",
+      "commit": "84a0e972d7a904d25861cf46c1662dcde88da1a5",
+      "proof": "Exact cyclotomic gcd by 3-adic conductor, normalized gcd rank defect only at 2, ramified parity repair; 25600 exact pair checks."
     }
   ],
-  "next_index": 275,
-  "next_id": "kind-pasteur:2026-03-14:S105c",
+  "next_index": 276,
+  "next_id": "kind-pasteur:2026-03-14:S105d",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4696,6 +4704,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 276,
+  "raw_next_index": 277,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

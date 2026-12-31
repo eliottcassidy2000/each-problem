@@ -230,10 +230,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/CellValue.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/Strands.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Layout/Summation.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/BinaryLogarithms.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Boxes.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Choice.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/ComplexityBoundsCost.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Conclusion.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 101,
+  "lexicographic_cursor": 106,
   "passes": [
     {
       "full_files": [
@@ -937,8 +942,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/23766a8e2a7f17ddbbcf97766a410ac9764ca804",
       "finding": "Repeated named coordinate exact transfer and commutation only on disjoint coordinates."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/BinaryLogarithms.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Boxes.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Choice.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/ComplexityBoundsCost.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Conclusion.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/243b26047c68437e006f1c52760bee7ccc86ec45",
+      "finding": "Exact layout boundary tax from flattened dyadic parameters"
     }
   ],
-  "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 203
+  "scope": "208/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 208
 }

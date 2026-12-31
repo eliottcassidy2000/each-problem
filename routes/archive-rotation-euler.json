@@ -4943,9 +4943,13 @@
     {
       "session": "opus:2026-03-22:S183",
       "path": "tournaments/blue-degree-self-converse-mass-s183-20261231.md"
+    },
+    {
+      "session": "opus:2026-03-22:S184",
+      "path": "tournaments/orbit-markov-spectral-gap-and-near-max-degree-s184-20261231.md"
     }
   ],
-  "next": "81f9d14c7ee79472cddcf10466c4bc6130b5a38f",
+  "next": "bdb1566fa8436f4d06c814df65fd219b96a05b0c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4966,7 +4970,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S184",
+  "next_session_id": "opus:2026-03-22:S185",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

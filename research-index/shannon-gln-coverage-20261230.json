@@ -250,10 +250,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Expansion.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Expansion/HeavyUseCount.lean",
     "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/DroppedParts.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/DroppedParts.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/RankBounds.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Main.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 121,
+  "lexicographic_cursor": 124,
   "passes": [
     {
       "full_files": [
@@ -1001,8 +1003,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/3111b623bc77466c351920e76e7da4c58f8618b5",
       "finding": "Exact signed overflow supremum by binomial alternating subset expansion; separate stronger p-adic excessive-true tariff."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/RankBounds.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Indicators.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Main.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/7434a4bc4e649195ed480da27501129a64bb1df7",
+      "finding": "Signed sparse Newton moment finite-group rank register, optimal variable-count exponent for fixed total degree."
     }
   ],
-  "scope": "223/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 223
+  "scope": "225/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 225
 }

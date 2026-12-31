@@ -4952,10 +4952,18 @@
       "output": "research/tournaments/shannon-s109c-hamilton-tv-quarter-exact-range.md",
       "commit": "dd8d23e206b553169c810c6c114054bb677ac6ba",
       "proof": "Quarter-TV iff n=3,4,5, exact n<=7 augmentation and uniform Walsh upper bound for n>=8."
+    },
+    {
+      "index": 311,
+      "raw_index": 312,
+      "id": "kind-pasteur:2026-03-14:S110",
+      "output": "research/tournaments/shannon-s110-near-top-walsh-component-poisson.md",
+      "commit": "5f5d6110a41d2342b9e0e816bd12e4430d4c96d0",
+      "proof": "Exact weighted-composition support and square-root Poisson component deficit."
     }
   ],
-  "next_index": 311,
-  "next_id": "kind-pasteur:2026-03-14:S110",
+  "next_index": 312,
+  "next_id": "kind-pasteur:2026-03-14:S110b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4984,6 +4992,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 312,
+  "raw_next_index": 313,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,21 @@
+# S684 — alternating-group graph: exact spectral floor and logarithmic two-port coloring
+
+Source [S684](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L69064-L69069) has a greedy color count, which is NOT a lower bound on the true chromatic number. Here is an all-order structural correction and coloring compiler.
+
+Let AG_n=Cay(A_n,{(1 2 i),(1 i 2):3≤i≤n}), right multiplication convention, n≥3. Its vertices are even permutations p. The two-port graph Q_n has ordered distinct symbol pairs (a,b), adjacent to (b,c) and (c,a) for c distinct from a,b (undirected edges). The map p→(p(1),p(2)) is a graph homomorphism: every generator cyclically rearranges the ordered triple occupying positions 1,2,i. For n≥4 every ordered pair occurs.
+
+## Exact spectral minimum, all n
+Each named generator pair is a disjoint union of triangles (cosets of its order-three subgroup). Its adjacency plus I is positive semidefinite, so the full adjacency plus (n−2)I is positive semidefinite. For any nonconstant real symbol weights u, define f(p)=u(p(1))−u(p(2)). Its sum on every generator triangle is zero, and f is nonzero. It therefore has full adjacency eigenvalue exactly −(n−2). As degree=2(n−2), the Hoffman bound is EXACTLY 3 for every n. This is an all-order simultaneous telescoping witness, not an extrapolation from n≤7.
+
+On the two-port subspace, for n≥5 these gradients are the entire minimum eigenspace. Indeed a function f(a,b) in the minimum eigenspace must have f(a,b)+f(b,c)+f(c,a)=0 for each distinct triple (sum of positive semidefinite terms is zero). Applying the relation in both orders, its symmetric part w_ab=f(a,b)+f(b,a) has zero sum on each triangle. For distinct c,d, comparisons of triangles abc and abd give (w_ac−w_ad)+(w_bc−w_bd)=0 for every distinct a,b outside {c,d}. With ≥3 outside symbols these differences are all zero. Thus w is constant on all edges (symmetry), hence zero since triple sums vanish. The original function is skew with zero triangle sums, so is a gradient u(a)−u(b). This gives dimension n−1. The assertion is about the marked two-port subspace, not the entire graph eigenspace.
+
+## Logarithmic coloring upper bound
+Choose q minimal with binom(q,floor(q/2))≥n, and assign distinct equal-weight subsets S_a⊂[q] to the n symbols. Color (a,b) by ANY coordinate in S_a\S_b, e.g. the least. This is defined by the antichain property. Adjacent pairs (a,b),(b,c) cannot share the same color: in one it is absent from S_b, in the other present. Hence
+
+    chi(AG_n) ≤ chi(Q_n) ≤ min{q: binom(q,floor(q/2))≥n}.
+
+For example n=7 gives an explicit 5-color upper bound instead of the source's greedy count 7. This does not show that 5 is minimal.
+
+The marked quotient has a matching asymptotic lower bound: chi(Q_n)≥ceil(log2 n). Proof for any proper q-coloring of all ordered pairs: view each color's pairs as directed arcs on the n symbols. No monochromatic directed 2-path with three distinct names exists. Thus a vertex with both incoming and outgoing arcs of that color must belong to an isolated reciprocal pair of that color; otherwise the monochromatic two-path obstruction occurs. The remaining non-isolated arcs are from source-only to sink-only vertices. Assign a binary bit for this color to every symbol, 1 on sources and 0 on sinks; give the two vertices of each isolated reciprocal pair opposite bits; isolated vertices arbitrary. Each color's edges have opposite endpoint bits, so each distinct unordered pair (some arc between it is colored) differs in at least one of the q bits. Hence there are at most 2^q symbols. Together with the antichain construction and the elementary central binomial bound binom(q,floor(q/2))≥2^q/(q+1), chi(Q_n)=(1+o(1))log2 n. This is a genuine lower bound only for pair-dependent colorings, not for arbitrary colorings of AG_n.
+
+Thus the source's "spectral floor versus growing chromatic number" narrative must distinguish the marked quotient, where growth is now proved, from arbitrary full permutation colorings, where greedy results provide no growth lower bound. The 3-colorability of the full graph has a [separate public research discussion](https://mathoverflow.net/questions/425403/3-coloring-the-alternating-group-graph); we do not resolve it.

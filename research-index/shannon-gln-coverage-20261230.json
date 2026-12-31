@@ -125,7 +125,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/NetSize.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/SecondExpansion.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Control.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,

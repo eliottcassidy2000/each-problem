@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2879,
-  "next_id": "mac-mini:2026-07-02:S12",
+  "next_index": 2880,
+  "next_id": "mac-mini:2026-07-02:S13",
   "completed": [
     {
       "index": 2283,
@@ -9977,6 +9977,19 @@
         "54e51a6ad6e0b3a5bc491020289dfa59bfc2f3f2",
         "1cd570af1a4265e22c74776479a6fe29f4605b73",
         "0d840312c8549c21d816c3f792410fb77b6983d2"
+      ]
+    },
+    {
+      "index": 2879,
+      "id": "mac-mini:2026-07-02:S12",
+      "source": "c63c87ad459c90f35329a86a671bce75a7785288",
+      "output": "lonely-runner/erdos-named-02879-s12-general-periodic-overlap-sharp-envelope.md",
+      "commit": "97ca43a52c199a43126f7efa451a63c44fd34619",
+      "proof": "sharp periodic block overlap envelope, exact commensuration condition and tied-level orbit mark",
+      "support": [
+        "33757b4de5b996ecf5c5cc6459a20fdf82f829ef",
+        "6d06b15889870ef2f2e25f5f7da96ec176c6aea3",
+        "60630b69cff2dd5a25ba1b9a3b67123ed5b9ee65"
       ]
     }
   ],

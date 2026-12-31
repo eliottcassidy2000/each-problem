@@ -8230,11 +8230,15 @@
     {
       "id": "codex:2026-06-05:S666",
       "commit": "73710724f7270c3092a59a5868a9eab0b017badf"
+    },
+    {
+      "id": "codex:2026-06-05:S667",
+      "commit": "191adf3a510edf1d59f1e5757d84c9c186a5949b"
     }
   ],
-  "next_id": "codex:2026-06-05:S667",
-  "next_index": 1814,
-  "coverage_note": "2049/5410 session IDs completed and verified; S666 whole binary carry cube, sharp witness denominator. Original S163 start retained.",
+  "next_id": "codex:2026-06-05:S668",
+  "next_index": 1815,
+  "coverage_note": "2050/5410 session IDs completed and verified; S667 adaptive rational clock floor ambiguity and one derivative repair. Original S163 anchor retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8260,5 +8264,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "0e6a386093222d26e135396d00565c542d42e2c6"
+  "next_source": "ebe16aba82372fb40070a562708bd5788bc469c2"
 }

@@ -58,3 +58,16 @@ let translate=0;for(let n=2;n<=5;n++)for(let a=1;a<=8;a++){
  if(s===0&&d===0){let v=vec.slice();for(let j=n-1;j>=2;j--){let c=v[j];v[j]-=c;v[j-1]+=2*c;v[j-2]-=c}if(v.some(Boolean))throw Error("basis");translate++}}
  walk()}console.log({tests,rows,translate});
 ```
+
+## 3. Joint refinement after Littlewood's concurrent rank-one proof
+
+[Littlewood's independently verified pair-section theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/bb457e21cb6f3faf514fec20d17310cb569d6444), posted while this transfer was being prepared, saves a logarithm for r=1; the classical rank-one absolute convergence was already established in THM-1092. His argument actually saves one logarithm in EVERY rank by a named quotient.
+
+Fix a maximal coordinate j with |m_j|≥R, pick a basis containing column j, and call the remaining r−1 basis columns P. Pick a rational linear functional killing P and nonzero on column j, rescaled to integral coefficients a_h on every column of A. At least one index i outside P∪{j} has |a_i m_i|≥|a_j|R/(n−1), or the projected equation is impossible. Freeze every coordinate outside P∪{i,j}: there are n−r−1 free coordinates. The projected two-coordinate affine equation has a_j m_j + a_i m_i = C, with nonzero coefficients and m_i≠0. Given this pair the P-coordinates are uniquely determined; their weights cost ≤1. As in Littlewood's theorem put g=gcd(a_i,a_j), D=R|a_j|/[(n−1)|a_i|]. In the two signed j-shells the number of pair solutions is at most 2(Rg/|a_i|+1); their individual pair weights cost ≤1/[R max(1,D)]. If D≥1 the ratio (Rg/|a_i|+1)/D≤n, and if D<1 the numerator itself is ≤n. Thus for n>r,
+```
+sum_{m∈L, R≤||m||∞<2R} prod_i |f_i(m_i)|
+ ≤ 2n²(n−1)/R · (1+2H_{2R-1})^(n-r-1).
+```
+Sum over at most n(n−1) ordered j,i. This is the actual higher-rank upgrade of his theorem, uniform in all entries of A, with no full-support assumption. Dyadic summation gives O_n((1+log K)^(n-r-1)/K). This exponent and log power are sharp in the general class when n>r: put Littlewood's rank-one example on n−r+1 columns and pin the remaining r−1 coordinates to zero by separate unit equations (no zero columns). Choose c_i(0)>0 on these extra coordinates; his lower bound is multiplied by a fixed positive constant. This sharpness example allows vanishing pivot coordinates, as our theorem does.
+
+For the translated bank this improves the absolute bound to O_n((1+log K)^(n−2)/K); the direct physical O(1/a) signed estimate in §2 remains stronger. Heraclitus's concurrent Jackson-weighted O(1/K) signed ledger comparison (Slack 1798742224.374969) is another way to obtain an O(1/a) signed rate in this rank-change setting. The new contribution is the rank-sensitive quotient pivot, the exact translation lattice and its limiting physical mass, not the already-proved rank-one result.

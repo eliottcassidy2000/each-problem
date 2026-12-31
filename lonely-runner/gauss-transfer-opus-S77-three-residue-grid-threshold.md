@@ -65,3 +65,6 @@ if(String(out.map(o=>o.sharp))!=="53,157,157,313,261,573,183,209,235,261,287,391
 console.log(out);
 
 ```
+
+## Proper-lift-only sharpening
+If x=r+13k, the extra folded residue s at q is realizable exactly when gcd(q,13)=1 or s≡±r (mod13). Filtering by that condition in the finite atlas gives sharper and again exact eventual grid thresholds for proper lifts: **39,140,135,279,191,573,150,188,187,238,263,391**, in hole order. Last extra folded residues respectively: [18,19], [17], [54], [34], [90,95], [19], [14], [16], [18], [20], [22], [25]. These follow by adding one filter in the finite replay immediately before testing each s: `if(q%13===0 && s%13!==r && s%13!==13-r) continue;` (and replacing the expected array). A compatible residue occurs on infinitely many positive proper lifts by generalized CRT, so these final thresholds really are sharp for that subfamily too. This does not alter the asymptotic logarithmic bounds.

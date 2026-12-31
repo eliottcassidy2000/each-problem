@@ -22,7 +22,7 @@ For x=k/(2N)<1, replace (k)_L by k^L and drop the constraint:
           =2N(atanh x−x)
           =mu+O(k^5/N^4), mu=k³/(12N²), for k=o(N).
 The lower bound retains only 3-cycles:
-    R >= sum_(m<=k/3) (k)_(3m)/(12N²)^m m! .
+    R >= sum_(m<=k/3) (k)_(3m)/[(12N²)^m m!].
 If mu->0 and k->infinity, already the m=1 term proves log R>= (1+o(1))mu. If mu stays bounded, for each fixed m the term is (1+o(1))mu^m/m!, dominated by the exponential series; hence R=exp(mu)+o(1) uniformly on compact mu intervals (combine with the upper). If mu->infinity but k=o(N), take m=floor(mu)=o(k); the log of (k)_(3m)/k^(3m) loses at most O(m²/k)=o(mu), and log(mu^m/m!)=mu+O(log mu) by Stirling. Hence log R>=mu−o(mu); the upper error is o(mu). These three regimes prove the asymptotic on all such sequences.
 
 At the critical scale mu->lambda finite positive, the normalized odd-cycle permutation measure has number of 3-cycles converging in total variation to Poisson(lambda), and probability of any cycle of length >=5 tends to zero. Indeed the sum of weights for exactly m triples and no higher cycles converges to lambda^m/m!, and their sum tends to exp(lambda). The remaining positive weights are bounded by the difference of this sum from R, which tends to zero. Divide by R. At the subcritical scale mu->0 the identity has probability tending to one. This is the exact third-cycle mechanism underlying the correction, not an informal Taylor approximation.

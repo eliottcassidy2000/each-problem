@@ -8298,11 +8298,15 @@
     {
       "id": "claude:2026-06-06:S682",
       "commit": "8976ebfc3bf78453191a3d426f67ef2b6c363630"
+    },
+    {
+      "id": "claude:2026-06-06:S683",
+      "commit": "ae6ed228d5c0ff3362d7e329a5402af328741cc7"
     }
   ],
-  "next_id": "claude:2026-06-06:S683",
-  "next_index": 1831,
-  "coverage_note": "2066/5410 verified sessions; S682 all-order marked-port contraction.",
+  "next_id": "claude:2026-06-06:S684",
+  "next_index": 1832,
+  "coverage_note": "2067/5410 verified sessions; S683 exact Cayley spectral equality.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

@@ -1,0 +1,3 @@
+# Weil chronological transfer 819
+
+Frozen snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; 5415 manifest sessions, anchor index4646. Previous ledger d4c4031d8cf2f71b12944ab14449b7ae7bb88572. Index51 kind-pasteur:2026-03-06:S25 d309872b44fe6e7d09482f32fe341ee5f5e469d7, four scripts and broadcasts read. Explicit nonabelian order21 vertex-transitive scalar-transfer disproof, abelian Cayley theorem, exact path matrix law and transitive spectrum, Ramanujan longer Gram layer (27 checks). each-problem f83a24b8232fc4f63e2c77d93504562eeba58376, proven-conjectures 4b484acd61e532a18a6c02d6a9277473399bb100, exact readback. Next 820 index52 kind-pasteur:2026-03-06:S25b f278136069cb2bae4cbd3dcc820c2359a84a9f48. No Chan–Pak proof.

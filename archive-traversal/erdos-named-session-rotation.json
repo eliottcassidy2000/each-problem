@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2920,
-  "next_id": "klein:2026-07-03:S120",
+  "next_index": 2921,
+  "next_id": "klein:2026-07-03:S121",
   "completed": [
     {
       "index": 2283,
@@ -10451,6 +10451,14 @@
       "output": "lonely-runner/erdos-named-02919-klein-s119b-two-outsider-crt-floor-overlap.md",
       "commit": "a7fdcf2a61b1a8bf666a443848eee54a1d937041",
       "proof": "Exact two-outsider CRT overlap on scaled-core translates: common-modulus quotient rows and two Euclidean floor sums; conditional covariance m²/(4q1q2) and exact rational wall integration; 84375 pointwise and 420 integrated checks."
+    },
+    {
+      "index": 2920,
+      "id": "klein:2026-07-03:S120",
+      "source": "0dc1ea01ed2780a1239b18b68f44964670d0b9a5",
+      "output": "lonely-runner/erdos-named-02920-klein-s120-height-free-margin-measure-equivalence.md",
+      "commit": "0f655becfc61602cec36bef3985bb960b9014de8",
+      "proof": "Height-independent compact Haar safe-mass band (M-h)^r ≤ μ ≤ 2r(M-h); anisotropic product and positive relation-sinc bonus via box recurrence, exponent sharp across thresholds, 3185+20 exact checks."
     }
   ],
   "broad_additional": {

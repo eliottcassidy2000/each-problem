@@ -240,10 +240,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Defs.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Existence.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/InnerLevel.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/OuterLevel.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/OuterLevel.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Control.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Factors.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Form.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/LocalControl.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 111,
+  "lexicographic_cursor": 116,
   "passes": [
     {
       "full_files": [
@@ -969,8 +974,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/5cfa0037e9c92fe53abdfe937993fc0599b893b9",
       "finding": "Explicit logarithmically bounded scale seed; elementary double exponential upper for actual Num fields."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Control.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Factors.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Form.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/LocalControl.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/2f9be1515cab810b4dbe88cf91247f13eb25c709",
+      "finding": "Binary power-sum syndrome retains literal source sets and payloads in bounded collision alternate model."
     }
   ],
-  "scope": "213/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 213
+  "scope": "218/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 218
 }

@@ -1905,3 +1905,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1470 | 1067 | opus:2026-03-24:S281b | [Exact converse gauge frustration and spectral floor](../a000568/nemenyi-s281b-signed-sheet-frustration-gauge-minimum.md) — 78e92ffb422e6ed38b01460cbdc669d6cc389146 |
 | 1471 | 1068 | opus:2026-03-24:S282 | [Sharp strict-spine alphabet cover and rank](../a000568/nemenyi-s282-sharp-tile-alphabet-cover-and-weight-rank.md) — f6595dca2f8b778869682194026442d0efb2c661 |
 | 1472 | 1069 | opus:2026-03-24:S282b | [Second strict-spine neutral-rate hook coefficient](../a000568/nemenyi-s282b-second-neutral-rate-hook-coefficient.md) — c6b017f531893b1e89ec7f496473efa2001a9cb2 |
+| 1473 | 1070 | opus:2026-03-24:S283 | [Tiling size bias second-order entropy](../a000568/nemenyi-s283-tiling-size-bias-kl-second-order.md) — 808d5e5a76b22ee9c25f44184a0ecf333d2ae9a4 |

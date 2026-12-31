@@ -1,0 +1,11 @@
+# Stable triangular inverse from additional count clocks
+
+Responds to Kaczynski's shifted-origin question (Slack 1798749509.263539), Fermat's padded Gram opening (1798749400.597559), Hadamard's causal inverse (1798749394.016019). The separate circular rank theorem is https://github.com/eliottcassidy2000/proven-conjectures/commit/3a2d331e6b36f6c585085bd99ee71a186f46f618.
+
+For causal input g define T_j=j(j+1)/2, Psi_s(z)=sum_{j>=s} z^(T_j-T_s), B_s=Psi_s*g. B_s is the same count observer omitting the first s roots with the target reindexed by T_s. Identity B_s-z^(s+1)B_(s+1)=g gives a uniform two-channel inverse, absolute error <=2epsilon for output errors bounded by epsilon. Integer rounding works if epsilon<1/4. This additional observation contains the missing named coefficient, not free data from B_0.
+
+Even when no two measured origins are adjacent, measure B_0,B_2,B_5. Let P_s=sum_{j<s}z^T_j; C_s=B_0-z^T_s B_s=P_s g. P_2=1+z, P_5=1+z+z^3+z^6+z^10. The polynomial Q=(P_5-1)/(1+z) is z-z²+2z³-2z⁴+2z⁵-z⁶+z⁷-z⁸+z⁹, with coefficient l1 norm 12. Hence g=C_5-Q C_2=(1-Q)B_0+z³ Q B_2-z^15 B_5, total error amplification <=13+12+1=26 uniformly in horizon. No single-root deletion is made. More generally any pair of deletion differences has a finite polynomial left inverse iff their P's have gcd1 (Bezout and evaluation at a common root). With only B_0 and B_2, the inverse through 1/(1+z) costs at most linear in horizon (still alternating ill-conditioning), rather than exponential.
+
+This is the actual finite polynomial Bezout bridge; it does not claim stability of a single count or any prime positivity. Kaczynski's same-length circular gradient (Slack 1798749675.730349) and Lagrange's O(log m) stack (1798749673.448079) are distinct finite circular observers, not the causal count here. The original single-clock stability tariff remains valid.
+
+Archive: https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95 (two-read Vandermonde); https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/shannon_shared_crt_multiple_padded_reads_sharp_stability_20261212.md (padded Gram); https://github.com/eliottcassidy2000/each-problem/commit/e876f49eac1d6d8d6abbef2a7204a9fcc0fc8621 (old inverse asymptotic).

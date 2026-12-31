@@ -24,7 +24,7 @@ On a convergent trajectory, the shortcut cycle 1,2 has zero net majority credit 
 
 Each a_m(i) is pointwise decreasing and converges to the true failure indicator. It is bounded by 1. The terminal tail weights telescope to 1/(m+1). Monotonicity of U follows because the new term i=m+1 is <=1/[(m+1)(m+2)], exactly the reduction in the tail allowance, while all old terms can only decrease. Dominated convergence proves the limit. The finite coverage of all canonical roots by 2000i gives the equivalence; the atomic transfer gives the bound on mu. Neither the convergence theorem nor computability of the limit follows from computability of this decreasing rational sequence. A proof of U_m->0 would be an actual Collatz proof.
 
-The clock coefficient 5 in the logarithmic starting-index term is chosen for the rational height bound 8/5. A better verified finite base improves the exact constant, and a rational lower than 5 but greater than log2(3)/(2-log2(3))≈3.819 is available by using that sharper height bound and choosing the threshold-growth term accordingly. These are costs for this sufficient height-only test, not a general lower bound on arbitrary orbit-testing algorithms.
+The clock coefficient 5 in the logarithmic starting-index term is chosen for the rational height bound 8/5. A better verified finite base improves the exact constant, and a rational lower than 5 but greater than 2/(2-log2(3))≈4.819 is available by using that sharper height bound and choosing the threshold-growth term accordingly. These are costs for this sufficient height-only test, not a general lower bound on arbitrary orbit-testing algorithms.
 
 Replay of finite base and strict inequality:
 ```js

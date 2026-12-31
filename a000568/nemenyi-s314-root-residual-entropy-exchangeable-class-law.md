@@ -41,3 +41,24 @@ Thus class information about a named root residual not just a vanishing fraction
 Finally H(raw|C)=E log_2(n!/|Aut(T)|) exactly under uniform labelling within each class. In particular H(raw|C)<=log_2(n!), which is o(n^2); not an asymptotic half of the raw arc information. No identification with the Cartan decomposition is necessary.
 
 Three archive lenses: [rooted Burnside counts](https://github.com/eliottcassidy2000/math/commit/a1e827f618dd6850052af16d097fe3044eed9bb3), [two root-system registers](https://github.com/eliottcassidy2000/math/commit/045b0b21798078fce55bd453b35ec412721545aa), [finite invariants](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95). The actual high-order principle is the stabilizer of the named root acting transitively on a weight layer.
+
+## Sharp asymptotic: the entropy frontier has a universal constant
+
+Under uniform labelled tournaments, in fact
+```
+I(r;C) ~ [1/(2 ln 2)] sqrt(ln n/n) bits.
+```
+Write p=p_k, N=N_k, mu=np, and phi(N,mu)=N ln(N/mu)−N+mu (0 ln0=0). Then I(r;C)=(n ln 2)^−1 sum_k E phi(N_k,mu_k). Each expected summand is nonnegative and <=Var(N_k)/mu_k<=1.
+
+Fix epsilon in (0,1) and write b=(1/2)sqrt(n ln n). On the interior |k−(n−1)/2|<=(1−epsilon)b, uniform local Stirling gives mu>=n^delta for some delta>0 and p<=C/sqrt(n). We show uniformly there that E phi(N,mu)=1/2+o(1). The pair covariance formula above, together with the adjacent binomial probability ratio, gives Var(N)/mu=1+o(1): the pair-covariance correction divided by mu is O(p ln n). To control Taylor errors, center each score indicator by p. For r<=4 distinct vertices, condition on their whole internal tournament. Their external scores are independent Bin(n−r,1/2), and changing the at most r−1 internal score offsets changes conditional probabilities relative to p by O(sqrt(ln n/n)) uniformly in this interior (from adjacent binomial ratios, or averaging over the internal degree). Hence expanding the fourth centered moment yields:
+- four distinct indices: O(n^4 p^4 (ln n/n)^2);
+- three distinct, one repeated: O(n^3 p^3 ln n/n);
+- two distinct: O(n^2 p^2);
+- one distinct: O(np).
+All are O(mu^2), because p<=C/sqrt(n) and mu>=1. For the term with one repeated index use the conditional centered-indicator second moment O(p); for the two distinct indices use O(p) for each positive power, or the sharper centered first moment. No assumption of independent complete vertex scores is used.
+
+With Z=N−mu, on |Z|<=mu/2 the third-order Taylor remainder is O(|Z|^3/mu^2), whose mean is O(mu^-1/2) by the fourth moment. On the complement, 0<=phi<=Z^2/mu and E[Z^2/mu; |Z|>mu/2]<=4 E Z^4/mu^3=O(1/mu). This gives E phi=Var(N)/(2mu)+o(1)=1/2+o(1) uniformly on the interior. There are (1−epsilon)sqrt(n ln n)+O(1) such bins.
+
+The transition bank from (1−epsilon)b to (1+epsilon)b contributes O(epsilon sqrt(n ln n)) by the universal bound 1 per bin. Outside (1+epsilon)b we have mu=o(1). Since integer N ln N<=N(N−1), the nonpositive pair covariance gives E phi=E[N ln N]−mu ln mu<=mu^2+mu ln(1/mu). For any fixed 0<r<1 the latter is O_r(mu^r). In |k−center|<=n/4, uniform Stirling and the binomial entropy bound give mu<=C sqrt(n) exp(−2(k−center)^2/(n−1)). Summing its r-power beyond (1+epsilon)b gives O(n^{r/2} sqrt(n)/(sqrt(ln n)) * n^{−r(1+epsilon)^2/2+o(1)})=o(sqrt(n ln n)). Beyond n/4 the tails are exponentially small by Hoeffding. The full sum of expected phi therefore has leading term (1/2)sqrt(n ln n) by taking epsilon down to zero. Divide by n ln 2.
+
+This proof uses the internal-arc conditioning of the fourth moment to make the moderate-score front rigorous; it is not a Poissonization assumption. The finite root-stabilizer identity remains exact for every isomorphism-invariant prior, but this asymptotic constant is specific to the uniform labelled model.

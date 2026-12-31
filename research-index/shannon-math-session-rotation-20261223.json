@@ -5072,10 +5072,18 @@
       "output": "chan-pak/shannon-opus-s71d-six-site-complement-triangle-gap.md",
       "commit": "b90d763def32781ae17a13bb77946647d97ed126",
       "proof": "All near-regular 6-tournaments have 1,2 or4 complementary triangle pairs, structural exact census"
+    },
+    {
+      "index": 326,
+      "raw_index": 327,
+      "id": "opus:2026-03-14:S71e",
+      "output": "chan-pak/shannon-opus-s71e-all-order-three-odd-cycle-gap.md",
+      "commit": "117cedc576013bf6287e0f886da999fb886efb5f",
+      "proof": "All-order three odd-cycle exact classification and bounded strong-core dictionary through six cycles"
     }
   ],
-  "next_index": 326,
-  "next_id": "opus:2026-03-14:S71e",
+  "next_index": 327,
+  "next_id": "opus:2026-03-14:S71f",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5104,6 +5112,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 327,
+  "raw_next_index": 328,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

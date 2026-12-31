@@ -29,3 +29,16 @@ Finally the AP-killer radius equals θ by the preceding Farey upper and lower wi
 ## Archive connections
 
 [S598 integral arc-cover](https://github.com/eliottcassidy2000/math/blob/51d3452475699373fb0315837fca381cd3d7af1f/agents/broadcast/MSG-963-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s598.md), [S46 physical singleton force](https://github.com/eliottcassidy2000/each-problem/commit/e71754af870de0017574c513ce3cd8296e24fd9e), [fixed +11 all-order theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/6d4ee75b079c86a3fbf68848cebea4965f7bbbd3). The key upgrade is one-sided avoidance by arithmetic unit selection instead of a single pair of sign choices. Retaining actual mod-j residues is the same information principle as the finite marked CRT and Weyl-mask examples, not an assertion that their conjectures are equivalent.
+
+## Sharper explicit quarter cutoff: n≥2000
+
+Ramanujan's follow-up (Slack 1798677369.309159) sharpens the finite constants without changing the mechanism. Set L=floor(n/12), not floor(n/100); the nearest bound is .76B+.52L≤(149/150)n<Q for n≥2000. At w≤62 the forbidden signed v interval has length 2θj<2, hence at most two possible nonzero signed integers, each |v|<34. Solutions of bv≡−X mod j are spaced j/gcd(v,j) around the actual circular interval of L sites, so at most 1+L gcd(v,j)/j candidates per v. Thus there are at most 2+68L/j<18 forbidden candidate residues because j>3n/8−6. (The interval does not wrap more than once; the spacing argument works under a wrap.) The following elementary lower unit-count table uses j≤5n/8 and the products of the smallest primes:
+
+|n range| upper ω(j)| lower φ(j)/j | lower L |
+|---|---:|---:|---:|
+|2000..3695|4|8/35|166|
+|3696..48047|5|1/5|308|
+|48048..399999|6|19/100|4004|
+|400000..2^30|9|16/100|33333|
+
+In every row Lφ(j)/j−2^ω(j)>18, verified by exact products: primorials of 5,6,7,10 exceed the respective j bounds, and the first 4,5,6,9-prime totient ratios are at least the displayed fractions. Above 2^30 the earlier power bounds with L≥n/13 readily exceed 18. The other Region I/III inequalities hold already at n≥2000. Hence the full sharp quarter-collar conclusion holds for every n≥2000, not merely n≥2^30. This bound is an explicit sufficient threshold, not claimed sharp.

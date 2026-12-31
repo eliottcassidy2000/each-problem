@@ -5032,10 +5032,18 @@
       "output": "chan-pak/shannon-s111-even-support-gram-geometry.md",
       "commit": "2cdbc639d86b74325b7826b580eb2ed85f2f1c3f",
       "proof": "Exact common-run Gram and sharp nearest distance for Hamilton even-support rows"
+    },
+    {
+      "index": 321,
+      "raw_index": 322,
+      "id": "kind-pasteur:2026-03-14:S111b",
+      "output": "chan-pak/shannon-s111b-top-gram-parity-components.md",
+      "commit": "6f6014c009edacb9c49bc1f81b3b052eb321ec9d",
+      "proof": "Exact Gram connected components, parity-block decomposition and Perron multiplicity"
     }
   ],
-  "next_index": 321,
-  "next_id": "kind-pasteur:2026-03-14:S111b",
+  "next_index": 322,
+  "next_id": "kind-pasteur:2026-03-14:S111c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5064,6 +5072,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 322,
+  "raw_next_index": 323,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

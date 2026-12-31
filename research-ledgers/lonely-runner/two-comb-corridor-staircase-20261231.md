@@ -1,0 +1,25 @@
+# Exact two-comb corridor staircase, phase-free and physical
+Transfer July 5 S8 (HYP-4117), [actual LRCPairWalk.lean](https://github.com/eliottcassidy2000/math/blob/e19c12415f1d902392224c9125b2396f275cf5f5/04-computation/lean/TournamentH7/TournamentH7/LRCPairWalk.lean) read through EOF (340 lines). Source bounds the three-tooth boundary walk by 12/(25 min speed) at h=2/25, giving 22B compression. Here the entire two-speed corridor is explicit. No Lean replay.
+
+Let 0<h<1/4, a=2h, 0<u<=v; put x=a v/u. Normalize length in units of the faster period 1/v. A slow bad tooth has length x, a fast tooth length a. A connected component has at most one slow tooth: the slow gap (1-a)v/u >=1-a>a cannot be crossed by a single fast tooth. With just two colors a bridge across a slow gap would have to lie in one fast tooth. Thus every component is either an isolated fast tooth, or one slow tooth plus the extensions from the fast teeth containing its two endpoints.
+
+## Exact arbitrary-offset supremum
+Fix the slow tooth at (0,x). If its left endpoint is inside a fast tooth and p is its distance from that tooth's lower end (0<p<a), the right endpoint lies in a fast tooth iff 0<{p+x}<a. If both extend, the component length is
+x+p+a-{p+x}=floor(p+x)+a.
+If only one end extends, length <=x+a, and the supremum x+a is approachable by placing the fast tooth nearly flush at one end. Let r={x}. For both extending, floor(p+x) equals floor(x) or floor(x)+1. The latter occurs precisely when r>1-a, because we need 1-r<p<a. In the no-wrap case floor(x)+a<=x+a. Therefore the sharp supremum over affine offsets, in physical time, is
+  L*(u,v)=(x+a)/v if {x}<=1-a;
+  L*(u,v)=(floor(x)+1+a)/v if {x}>1-a.
+In particular the jump threshold is STRICT for open combs. Interior fast teeth and their number are irrelevant; there are at most two extensions. The supremum is attained on the jump intervals. The argument includes isolated fast teeth (never larger than a slow component).
+
+## Sharp uniform and spread ratio bounds
+Normalize by the slower speed: u L* = a times the normalized length divided by x. For no-wrap, this is a+a^2/x<=2a (x>=a). For the wrap branch, supremum over all ratios occurs as x decreases to 1-a from above, yielding a(1+a)/(1-a). Thus the sharp scale-invariant universal supremum is max(2a,a(1+a)/(1-a)). For h<=1/6 it is 4h, approached by distinct speeds of almost equal size. For h>1/6 it comes from a near-critical repeated-fast block instead. At h=2/25 the uniform sharp factor is 8/25, not 12/25. On the spread branch v/u>21/4 it improves to the sharp supremum 116/525 (strictly unattained as a ratio-limit). Given the ten-runner citation window 6/(275 B), a hypothetical no-2/25 set must obey min(u,v)<44B/3, and if max/min>21/4 then min(u,v)<638B/63. This uses the smaller-runner citation, not a universal rigidity proof.
+
+## Physical unshifted exact register
+For integer u,v, slow tooth m centered at m/u. The fractional endpoint offset in fast-period units is
+p_m={v m/u + h(1-v/u)}, q_m={p_m+x}.
+Then the actual component length is [x + (p_m if 0<p_m<a else 0) + (a-q_m if 0<q_m<a else 0)]/v. A boundary equality gives NO extension (two open teeth touching are not connected). Maximize over m=0,...,u/gcd(u,v)-1; include isolated fast teeth a/v if desired. For arbitrary offsets add the corresponding constant to p_m. This exact periodic register allows the sharp phase-free bound to be replaced by actual discrete relative phases.
+
+## Exact replay at h=2/25
+All 3160 integer pairs 1<=u<v<=80, 217936 physical components. Compare endpoint formula on denominator 25uv to direct sorted open-interval union on [-1,2], keeping components intersecting [0,1]. All match. 135 pairs fall in the jump ratio branch, 3081 pairs have physical maximum strictly below the arbitrary-phase supremum. Examples u=1,v=12 gives length 54/300, with both extensions at the phase-free bound. Highest observed u L=0.31684210526315787, below the sharp limiting .32. Replay: xNum=4v, aNum=4u, den=25u; pNum=mod(25mv+2u-2v,den), qNum=mod(pNum+xNum,den); take xNum+conditional left and right additions, divide by 25uv. Direct comb endpoints are (25m±2)v for slow, (25k±2)u for fast, on that denominator. Merge strictly overlapping intervals only.
+
+Three archive lenses: [S8's boundary walk](https://github.com/eliottcassidy2000/math/commit/e19c12415f1d902392224c9125b2396f275cf5f5), [shared endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [ratio-three corridor](https://github.com/eliottcassidy2000/math/commit/62e08b43340be8db4919fb94b245e4db20d69744). [Peer conditional spectator grid](https://github.com/eliottcassidy2000/each-problem/commit/d362e63f7204c2aae3c36f52633144c7f243782a) uses an analogous exact unit grid. This is a full two-comb interval geometry theorem, not a three-comb or global LRC result.

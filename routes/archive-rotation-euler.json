@@ -4639,9 +4639,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bt",
       "path": "tournaments/s20bt-tiling-fiber-power-measures.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20bu",
+      "path": "tournaments/s20bu-width-counterexample-and-density-bound.md"
     }
   ],
-  "next": "ad0d83d121ac3d5aca29fcc04b9b512dcff2b227",
+  "next": "5739227635e184a649b6168e5eb08ce55bb7ebd0",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4662,7 +4666,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20bu",
+  "next_session_id": "kind-pasteur:2026-03-22:S20bv",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

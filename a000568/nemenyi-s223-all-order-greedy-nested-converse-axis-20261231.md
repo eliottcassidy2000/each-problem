@@ -69,6 +69,10 @@ for(const {n,F0,r} of test()) {
   console.log(n,F0,r.length);
 }
 for(const r of bank(13))if(r.next!==r.want||r.want!==null&&r.flips.length!==1)throw Error("greedy");
+
+// Independent four-port inventory replay: bits a,c,d,b, z-degree t.
+function inventory(A){let P=Array.from({length:16},()=>Array(6).fill(0));function f(mask,last,t){if(mask||t)P[mask][t]++;for(let j=0;j<4;j++)if(!(mask>>j&1)&&(last==-1||last==4&&(j>=2)||last<4&&A[last][j]))f(mask|1<<j,j,t);if(t<5&&(last==-1||last<2&&last>=0))f(mask,4,t+1)}f(0,-1,0);return P}
+let A=trans(4);A[0][3]=0;A[3][0]=1;A[1][2]=0;A[2][1]=1;let P0=inventory(A);A[0][1]=0;A[1][0]=1;let Q0=inventory(A);for(let m=0;m<16;m++)for(let t=0;t<6;t++){let want=m===7?(-[2,2,1][t]||0):m===11?([2,2,1][t]||0):m===15?([0,2,1][t]||0):0;if(P0[m][t]-Q0[m][t]!==want)throw Error("ports")}
 ```
 
 ## Connections and scope

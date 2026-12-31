@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 507,
+  "next_index": 508,
   "completed": [
     {
       "index": 5227,
@@ -4275,6 +4275,13 @@
       "source_commit": "911b38b027a723149b8d81b229918bf500f65884",
       "commit": "02a4c1d42b6769826c00c6a707e7ff51dc480181",
       "path": "research/tournaments/hardy-math-lap-693-s90ai-rooted-permanent-bias.md"
+    },
+    {
+      "index": 507,
+      "id": "opus:2026-03-16:S90aj",
+      "source_commit": "16c66594011ca06e4b59d3c11b9d93b116f8b1a7",
+      "commit": "63105da3fdce745f66e94fefc67f9022005c7846",
+      "path": "research/tournaments/hardy-math-lap-694-s90aj-ocf-depth-collision.md"
     }
   ],
   "initial_manifest": {

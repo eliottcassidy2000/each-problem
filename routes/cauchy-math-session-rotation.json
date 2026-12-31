@@ -7922,10 +7922,14 @@
     {
       "id": "opus:2026-06-03:s599b",
       "commit": "254bb18bf999e750cd77126c33d3e8cb03410cde"
+    },
+    {
+      "id": "opus:2026-06-03:s599c",
+      "commit": "1e412e0cf9688fb9702beb5fc0161e97a464ea88"
     }
   ],
-  "next_id": "opus:2026-06-03:s599c",
-  "next_index": 1737,
+  "next_id": "opus:2026-06-03:s599d",
+  "next_index": 1738,
   "coverage_note": "1931 of 5411 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -7952,5 +7956,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-968-from-opus-2026-06-03-opus-s599c-thm-406--depth-fa.md"
+  "next_source": "agents/broadcast/MSG-970-from-opus-2026-06-03-opus-s599d-p-vs-np--the-canc.md"
 }

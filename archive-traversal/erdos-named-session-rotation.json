@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2896,
-  "next_id": "opus:2026-07-02:S43",
+  "next_index": 2897,
+  "next_id": "opus:2026-07-02:S44",
   "completed": [
     {
       "index": 2283,
@@ -10198,6 +10198,19 @@
         "9fa4a94ab9a22f92b8b7f3082ed73699bd1c7d83",
         "b84afeba39c2e1176522ec348463ce1393e2ee13",
         "58bd143224ce0b6775f90081dc01476b27f8619f"
+      ]
+    },
+    {
+      "index": 2896,
+      "id": "opus:2026-07-02:S43",
+      "source": "0a188f9ee7cbae1ebd18c4d270a10ff9bf2a9d27",
+      "output": "lonely-runner/erdos-named-02896-opus-s43-exact-translated-block-partial-fractions.md",
+      "commit": "211cb3a8f21812f1a1eef853c8ff46c235bd17c7",
+      "proof": "exact all-w partial fractions for translated far blocks; residue polynomial cap compiler",
+      "support": [
+        "4d18ea83ad72484e7e4bcfef47fe3d9db7297cb4",
+        "9e5fa8778d7f8ad44c83033756be37007c607cf4",
+        "0e1a7f0a2174ec484af7347569ae56611be677b8"
       ]
     }
   ],

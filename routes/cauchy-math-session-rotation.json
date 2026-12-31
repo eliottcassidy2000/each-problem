@@ -8278,11 +8278,15 @@
     {
       "id": "codex:2026-06-05:S675b",
       "commit": "7bedacce59ccae1089394f098cf8bde6cc9b2bbd"
+    },
+    {
+      "id": "codex:2026-06-05:S676",
+      "commit": "7fbdd3828ec189ffd50678a16dc71b21529bc276"
     }
   ],
-  "next_id": "codex:2026-06-05:S676",
-  "next_index": 1826,
-  "coverage_note": "2061/5410 verified sessions; S675b all-order weighted blue-degree parity, next S676.",
+  "next_id": "claude:2026-06-06:S679",
+  "next_index": 1827,
+  "coverage_note": "2062/5410 verified sessions; S676 wall opening through exact first separation.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

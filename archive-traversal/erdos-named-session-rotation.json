@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2893,
-  "next_id": "opus:2026-07-02:S40",
+  "next_index": 2894,
+  "next_id": "opus:2026-07-02:S41",
   "completed": [
     {
       "index": 2283,
@@ -10159,6 +10159,19 @@
         "331358d79ee540cbfc7f2d690f35b789878b123c",
         "69fd2276e3c3ace3a19bdf11f24846bd06646d90",
         "9933ef59e4bff7159869564eaffd6ef373212da5"
+      ]
+    },
+    {
+      "index": 2893,
+      "id": "opus:2026-07-02:S40",
+      "source": "d8ace6c299aeb23b843a4f7efbddc2855edafdcf",
+      "output": "lonely-runner/erdos-named-02893-opus-s40-affine-window-elimination.md",
+      "commit": "b4fc347e36c8321ca8536127ae6ce973043197d8",
+      "proof": "exact affine moving-window elimination, strict 178 reference example",
+      "support": [
+        "179a881595ec28cb50754af0164438873622b551",
+        "27e1711a65e5cad9cddff0a90bb725ee1a0182de",
+        "7907cd9a2f78a0148d3e1d9083f0176bce7e9510"
       ]
     }
   ],

@@ -1,0 +1,15 @@
+# Layout.lean: exact named flag fibers and shared-factor information
+
+Complete source read: [AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Layout.lean](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Layout.lean). No independent Lean kernel build.
+
+The file defines the two disjoint flag places and two exact auxiliary expansion lemmas. In fl1 the two bits for a site j are x_j=m_(j,0)c_j and y_j=m_(j,1)c_j. The inactive transfer-place branch is zero. In fl2 every transfer flag is a product of two distinctly indexed bits of Y; the first-place branch is zero. The indicators ok1 and LL enforce these named equations. name_fixes uses equality on nmI-labelled bits to fix the selected true column of rr and both literal flag arrays, not simply their weights.
+
+**Exact unconstrained first-flag fiber.** Given N sites and named flag arrays x,y with union size u, the number of assignments to c,m0,m1 is 5^(N-u). Every nonzero flag pair forces c=1 and the corresponding two masks; an all-zero pair has four c=0 mask assignments and one c=1 assignment. If the support size of c is required to be k, exactly binom(N-u,k-u)4^(N-k) assignments remain (0 outside u<=k<=N). Hence equal marginal flag weights can hide different fiber cardinalities: two singletons on different sites give u=2 versus u=1 on the same site, a factor 5 without the weight restriction. The joint ordinary counting polynomial is (5+X+Y+XY)^N.
+
+If the masks themselves are fixed, let n_ab count sites with (m0,m1)=(a,b). The exact joint count polynomial tracking |c|, |x|, |y| is
+  (1+Z)^n00 (1+ZX)^n10 (1+ZY)^n01 (1+ZXY)^n11.
+A requested triple of counts (k,a,b) is possible iff some integer r satisfies 0<=r<=n11, 0<=a-r<=n10, 0<=b-r<=n01, 0<=k-a-b+r<=n00. The number is the sum of the four corresponding binomial coefficient products. In particular the exact common interval for r has lower endpoint max(0,a-n10,b-n01,a+b-k) and upper endpoint min(n11,a,b,n00+a+b-k). This is the minimal joint feasibility test with all four cell sizes retained.
+
+**Second flags.** On M distinct pairs the unrestricted fixed flag array of support f has 3^(M-f) preimages. Per pair the joint weight polynomial for two inputs and product is 1+X+Y+XYZ. Unlike the two first flags it has no shared input factor. These are counts of the naked flag constraints; Net, PairCheck and numerical source hypotheses can remove arbitrary additional assignments, so neither counts nor sufficiency are asserted for the full LL support. This makes a useful distinction for the GLN conductor/coherent-code project: recovering named flag arrays is stronger than recovering their counts, but does not recover all auxiliary input labels.
+
+The peer [literal symbol-bank meet-in-middle replay](https://github.com/eliottcassidy2000/each-problem/commit/0b92a737b3f37bbc682d98eebf33b3244eb2d58c) has the same need to preserve actual shared-variable incidences; the four-cell partition supplies an exact count in this specific AND model. No arithmetic geometry or reciprocity claim follows.

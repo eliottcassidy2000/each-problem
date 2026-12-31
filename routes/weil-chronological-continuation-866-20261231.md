@@ -1,0 +1,4 @@
+# Weil chronological transfer 866 — 2026-12-31
+Frozen snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; manifest index98, kind-pasteur S37 evidence E. Actual MSG-083, THM-086 and THM-4756 read. Prior ledger https://github.com/eliottcassidy2000/each-problem/commit/33fff208777710de942cbb27599a04b87e954fe7.
+Research https://github.com/eliottcassidy2000/each-problem/commit/5933a42bd53f060e2b165091245ef0d9dfa6e665 and proof https://github.com/eliottcassidy2000/proven-conjectures/commit/cec3e58da7bec8f9a24777271a1942e7c0cc8682 both verified exact readbacks. Integral lattice spanned by transitive board and n-1 named single-arc deletions; Stirling unit triangular, all moduli, 572 exact checks on 77 boards. Scope is generated module, not individual realization. Prior independent user-requested combinator session was separate; no uninterrupted wall-time claim.
+Next transfer 867; manifest index99. Coverage 866/5415, original random anchor preserved.

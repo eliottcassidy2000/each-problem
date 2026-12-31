@@ -4847,9 +4847,13 @@
     {
       "session": "opus:2026-03-22:S159",
       "path": "tournaments/five-site-hamilton-level-cubical-topology.md"
+    },
+    {
+      "session": "opus:2026-03-22:S160",
+      "path": "tournaments/sharp-one-arc-flip-two-cover-bound.md"
     }
   ],
-  "next": "71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88",
+  "next": "70d4b05b00844a636f527cafd22a38d151cd4988",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4870,7 +4874,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S160",
+  "next_session_id": "opus:2026-03-22:S161",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

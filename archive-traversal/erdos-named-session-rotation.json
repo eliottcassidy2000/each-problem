@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2819,
-  "next_id": "kind-pasteur:2026-07-02:S4",
+  "next_index": 2820,
+  "next_id": "kind-pasteur:2026-07-02:S5",
   "completed": [
     {
       "index": 2283,
@@ -9206,6 +9206,19 @@
         "9a647ad975c0873ce7e33345c029310d4ec6164a",
         "ed872c637b78742321dcb0589cc25c5680458e74",
         "8cc0640c7dcdc19bfbb97b7f9f18e69df2fab139"
+      ]
+    },
+    {
+      "index": 2819,
+      "id": "kind-pasteur:2026-07-02:S4",
+      "source": "960f3ed729d1c0a7f6467744eafcb43b1ed29fad",
+      "output": "lonely-runner/erdos-named-02819-s4-multiplicity-profile-endpoint-atoms.md",
+      "commit": "05154c0dee25cee527f79d08ef0c5fae340b403d",
+      "proof": "sharp multiplicity norm and minimal horizontal layer representation; isolated closed endpoint bits and all consecutive witnesses",
+      "support": [
+        "d5545210bc3a6220563e8e0c7fac19029f3ec92e",
+        "a4004ac93aaa1ff04413eef6dda9b39ab68be83c",
+        "81e248d9c83de660ea84bd35066c9bd6bcd55873"
       ]
     }
   ],

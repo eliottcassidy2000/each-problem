@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2930,
-  "next_id": "mac-mini:2026-07-03:S26",
+  "next_index": 2931,
+  "next_id": "mac-mini:2026-07-03:S27",
   "completed": [
     {
       "index": 2283,
@@ -10531,6 +10531,14 @@
       "output": "lonely-runner/erdos-named-02929-macmini-s25-harmonic-mean-multitail-witness.md",
       "commit": "e7d545af4c692ff43bca7fc0db331b122ce72ef9",
       "proof": "Exact last-tooth multi-tail cutoff with two-largest harmonic mean and bounded rational witness bank; 720 checks."
+    },
+    {
+      "index": 2930,
+      "id": "mac-mini:2026-07-03:S26",
+      "source": "07374b0042ccd0f7bfe072dfcd3a9827f12929fb",
+      "output": "lonely-runner/erdos-named-02930-macmini-s26-localized-prime-witness-margin.md",
+      "commit": "c1571f239eb1bed2380894e5d07471ed60936d3a",
+      "proof": "Localized powered Fejer guard yields explicit shrinking-margin prime witness O_r(epsilon^-r log^r(2/epsilon) log(2M/epsilon)); 5970 coefficient checks and deep-well first denominator 27."
     }
   ],
   "broad_additional": {

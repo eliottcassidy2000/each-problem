@@ -4824,10 +4824,18 @@
       "output": "research/tournaments/shannon-s107e-critical-backward-heat-lognormal-hermite.md",
       "commit": "0eba6ac4fcec64a09458571a6b26d94874b13ad4",
       "proof": "Fixed-degree disjoint-wedge Hermite recurrence and all-level hypercontractive tail give critical inverse-noise lognormal limit."
+    },
+    {
+      "index": 295,
+      "raw_index": 296,
+      "id": "kind-pasteur:2026-03-14:S107f",
+      "output": "research/tournaments/shannon-s107f-mesoscopic-walsh-energy-cubic-threshold.md",
+      "commit": "0347b09e510f22430e674ce1918005d0e3a16df5",
+      "proof": "Proved mesoscopic Fourier energy exp(-7a^3/12) at k~a n^(2/3), and Poisson defect in total variation."
     }
   ],
-  "next_index": 295,
-  "next_id": "kind-pasteur:2026-03-14:S107f",
+  "next_index": 296,
+  "next_id": "kind-pasteur:2026-03-14:S107g",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4856,6 +4864,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 296,
+  "raw_next_index": 297,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

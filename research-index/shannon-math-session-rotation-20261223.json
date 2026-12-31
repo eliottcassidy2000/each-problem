@@ -4792,10 +4792,18 @@
       "output": "research/tournaments/shannon-s107-signed-permutation-adjacency-and-newton-trace.md",
       "commit": "e80f914089f7ef851f51c9c61e24b28746a3c588",
       "proof": "Exact bivariate signed overlap PGF, compact-uniform second-order expansion, 200 exhaustive checks; cyclic/linear tribonacci seam."
+    },
+    {
+      "index": 291,
+      "raw_index": 292,
+      "id": "kind-pasteur:2026-03-14:S107b",
+      "output": "research/tournaments/shannon-s107b-log-hamilton-variance-second-order.md",
+      "commit": "58eb56a47e4cf24179ec3d42488d941621dab588",
+      "proof": "All fixed-p Walsh tails and log CLT/moment convergence; exact signed wedge cube; log mean and variance second-order expansions."
     }
   ],
-  "next_index": 291,
-  "next_id": "kind-pasteur:2026-03-14:S107b",
+  "next_index": 292,
+  "next_id": "kind-pasteur:2026-03-14:S107c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4824,6 +4832,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 292,
+  "raw_next_index": 293,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

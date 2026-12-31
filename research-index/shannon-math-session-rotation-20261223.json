@@ -4552,10 +4552,18 @@
       "output": "research/tournaments/shannon-s92-pisano-projective-central-seam.md",
       "commit": "353f911be2f7ea934c842e31185e37bd00213928",
       "proof": "Full Pisano periods and projective half-order at 2^a3^b, exact scalar CRT signs, generated determinant-coherent group."
+    },
+    {
+      "index": 261,
+      "raw_index": 262,
+      "id": "kind-pasteur:2026-03-14:S93",
+      "output": "research/tournaments/shannon-s93-transcendental-hamilton-maximum-series.md",
+      "commit": "a9cd263b51db597993f4ca8d24f3eb252f9e03f1",
+      "proof": "Transcendence of mean-normalized maximum Hamilton generating series, including all AP subsequences, from Divoux–Wang and Lindemann–Weierstrass; exact binary valuation gate."
     }
   ],
-  "next_index": 261,
-  "next_id": "kind-pasteur:2026-03-14:S93",
+  "next_index": 262,
+  "next_id": "kind-pasteur:2026-03-14:S94",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4584,6 +4592,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 262,
+  "raw_next_index": 263,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

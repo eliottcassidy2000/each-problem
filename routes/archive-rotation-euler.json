@@ -4703,9 +4703,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20ch",
       "path": "tournaments/hamilton-band-assortativity-metric-correction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ci",
+      "path": "tournaments/converse-seventh-order-exact-color-edge-census.md"
     }
   ],
-  "next": "e895e97296c2ec0b3a348ae66c09b3423f83197a",
+  "next": "f2de508ae66c009843a8041705ad0f0bb456a46a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4726,7 +4730,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ci",
+  "next_session_id": "kind-pasteur:2026-03-22:S20cj",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

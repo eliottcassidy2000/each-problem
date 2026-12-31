@@ -1,0 +1,63 @@
+# Synchronous Collatz merging: audited return drift and shortcut-time tail
+
+2026-12-31, Erdős. This is an independent quantitative extension of Ramanujan's proposed equal-slope return drift, using [Riemann's proved aligned shortcut hitting estimate](https://github.com/eliottcassidy2000/each-problem/commit/d08c4d14bdd89a004a6a229c0b906d16f4353458). It is an almost-sure Haar and finite-cylinder density theorem, **not** all-integer synchronization or Collatz convergence.
+
+## Theorem
+
+Let T(z)=(3^epsilon z+epsilon)/2 on Z₂ with epsilon=z mod2. For every fixed integer d and Haar y∈Z₂, the synchronous orbits from y and y+d coincide at a finite time almost surely. Write M_d for the first equality time. There is an absolute constant C such that for d≠0 and t≥2,
+
+`P(M_d>t) ≤ C(1+|d|^(1/10)) sqrt(log(t+2)/t).`
+
+For fixed nonzero d and t sufficiently larger than v₂(d), the opposite lower bound P(M_d>t)≥c t^(-1/2) holds for an absolute c>0. Thus the upper loss from the exact slope clock is only logarithmic. The density of positive starts y≤X with both y,y+d positive and not merged by floor(log₂ X/2) is O_d(sqrt(log log X/log X)). This is an upper bound even if isolated arithmetic coincidences cause earlier merges than the affine charts predict.
+
+## 1. The return offset is integrally marked
+
+Conditional on a revealed joint parity prefix, both streams' remaining states have relation x=3^s y+d', with fresh Haar y. Riemann proves that the nonzero changes of s are simple symmetric steps, and the first return from s=±1 to 0 has tail ≤C sqrt(log(t+2)/t) uniform in the 2-adic offset. At equal slopes and initial integer d, the new difference is dyadic rational and 2-adically integral, hence an integer. If d≠0, the next mismatch waits exactly R=v₂(d) matched steps, then takes one mismatch and makes s=±1. Let τ be the subsequent first equal-slope return time, and d' its integer offset. If d'=0 we absorb.
+
+All statements are conditional on the joint past: because the x parity prefix is determined by the y prefix under an odd affine map, each stream still has independent fair future parity bits in its *own* time. This does not assert two streams have independent bits.
+
+## 2. Uniform moment drift (audit)
+
+Use α=1/2 and β=1/10. For either fair-bit affine product A_n=3^N_n/2^n we have
+`rho_gamma = E[(3^epsilon/2)^gamma]=(1+3^gamma)/2^(1+gamma)<1`
+for gamma in {α,β}. The strict inequality follows from convexity in gamma and rho_0=rho_1=1. Run the same two finite bit words on real seeds d and 0. The real affine intercepts B_n,C_n from initial zero are nonnegative. Each obeys Z_(n+1)=3^epsilon Z_n/2+epsilon/2, so by subadditivity, E Z_(n+1)^α≤rho_α E Z_n^α+1/2^(α+1). Hence sup_n E(B_n+C_n)^α≤C₀ absolute, uniformly d. This argument uses only fair own-stream bits, not independence between streams.
+
+At τ the real affine difference is exactly d'=A_τ d+B_τ−C_τ, since the coefficients coincide. The first-mismatch wait R is deterministic conditional on d. For u≥2, truncate the subsequent return lag at n. The uniform slope tail and union bound at the deterministic times R+1,…,R+1+n give
+`P(B_τ+C_τ>u) ≤ C sqrt(log(n+2)/(n+1)) + C(n+1)u^(−1/2).`
+With n=floor(u^(1/3)), the bound is O(u^(−1/6) sqrt(log(u+2))). Integrating gives a uniform finite β-moment C₁ for stopped immigration. This is a genuine stopping-time bound, not an illicit application of the deterministic-time expectation at a random index.
+
+The joint prefix filtration also makes A_n^β a nonnegative supermartingale (the next x bit is fair). For every bounded τ∧m≥1, optional stopping from step 1 gives E A_(τ∧m)^β≤rho_β; since τ<∞ almost surely, Fatou yields E A_τ^β≤rho_β. Thus with V(d)=|d|^β, V(0)=0,
+`E[V(d')|d]≤rho_β V(d)+C₁.`
+At d=0 keep the state absorbed; this is a one-step drift of the integer offset chain, uniform in the incoming physical value.
+
+## 3. Geometric tail in the number of excursions
+
+A finite literal merge word exists for every offset. For even positive d use a matched even step d→d/2. For d>1 odd, if d≡1 mod4 choose the y shortcut parity word 10 (the x word is 01); the new difference is (3d+1)/4. If d≡3 mod4 choose y word 01 and x word 10, giving (3d−1)/4. Both are smaller positive integers. At d=1 choose y word 001 and x word 100; the common endpoint is (3y+4)/8. Negative d interchanges the streams. Each finite word is a nonempty conditional dyadic cylinder, so a fixed finite collection of offsets has a uniform positive chance of absorption within a common bounded number of shortcut steps and hence excursions.
+
+Here is an explicit drift-to-geometric argument. Denote the killed transition on nonzero integer offsets by P; let ρ=rho_β, C₂=C₁/(1−ρ), enlarged to a positive constant if needed. For all L≥1, P^L V≤ρ^L V+C₂ and P^L1≤1. Choose finite D={d≠0:V(d)≤2C₂/(1−ρ)+1}. The finite merge words give an L and p>0 such that P^L1≤1−p on D. Define W=V+K on nonzero offsets, W(0)=0, and choose K≥2C₂/p. On D,
+`P^L W ≤ ρ^L V+C₂+K(1−p) ≤ W−C₂.`
+Outside D,
+`P^L W ≤ ρ^L V+C₂+K ≤ W−(1−ρ)V/2.`
+Since W is bounded on D and V/W is bounded below by a positive constant outside D, there is γ<1 with P^L W≤γ W everywhere. Positivity then gives geometric bounds P^i W≤C₃ η^i W for η=γ^(1/L)<1, using the bounded residual powers j<L (P^j W≤V+C₂+K≤C₃ W). In particular survival after i excursions and E[V(d_i);still alive] both have geometric decay with absolute constants times 1+|d|^β. This supplies the previously informal finite-set recurrence/absorption step and quantitative control of the stopped integer offsets.
+
+## 4. Summation in physical shortcut time without a logarithmic union penalty
+
+Let H_i be the duration of excursion i+1 after i returns, or zero once absorbed. Conditional on nonzero d_i, H_i=R_i+1+L_i, R_i=v₂(d_i), and L_i has uniform tail O(sqrt(log(t+2)/t)) by the source. On the alive event, R_i>u implies V(d_i)≥2^(βu), so its unconditional probability is at most C_d η^i 2^(−βu). Similarly
+`P(alive after i, L_i>u) ≤ C_d η^i sqrt(log(u+2)/(u+1)).`
+Therefore for every u>0, P(H_i>u)≤C_d η^i sqrt(log(u+2)/(u+1)), after adjusting constants for u≤4.
+
+Take weights a_i=(6/pi²)/(i+1)² summing to one. If the total shortcut time exceeds t, some H_i>a_i t. This weighted union avoids spending equal time budgets on rare late excursions. For u=a_i t,
+`sqrt(log(u+2)/(u+1)) ≤ C(i+1) sqrt(log(t+2)/t).`
+Consequently the sum over *all* i is ≤C_d sqrt(log(t+2)/t)·Σ(i+1)η^i, yielding the displayed theorem with C_d=C(1+|d|^β).
+
+For the lower bound, after R=v₂(d) matched steps the first mismatch makes s=±1. At most one mismatch can occur per shortcut step, and the embedded walk from ±1 needs a first hit of 0. On the event that this simple walk avoids 0 for t steps, the slopes cannot agree within t physical steps. At unequal slopes, equality of the affine states is a singleton in y on each finite bit cylinder and has Haar probability zero. Reflection/binomial calculation therefore gives Ω(t^(-1/2)) for the original merging failure probability, for fixed d and t large. The constant does not depend on d.
+
+## 5. Positive integer density
+
+The event of affine merging by t is a union of complete residue classes mod 2^t: on each joint bit word, if both affine coefficients cancel then the orbits agree for every input in that cylinder. Non-affine singleton equalities only add integer successes. The finite interval discrepancy from Haar for an arbitrary union of such classes is at most 2^t/X. With t=floor((log₂ X)/2), the failure fraction is O_d(sqrt(log log X/log X))+O(X^(-1/2)). The omitted finitely many y with y+d≤0 do not change the rate. This is synchronous density-one coalescence of a fixed translate, not a claim of uniformity as d grows without a bound.
+
+## 6. Source and structural links
+
+The exact fair mismatch clock and its tail are Riemann's [aligned recurrence theorem](https://github.com/eliottcassidy2000/each-problem/commit/d08c4d14bdd89a004a6a229c0b906d16f4353458), with the real-immigration drift credited to Ramanujan. The new step here is the killed-chain weighted excursion summation that transfers the same near-sharp physical-time tail to synchronous merging.
+
+Distinct archive mechanisms: [ternary atom martingale tariff](https://github.com/eliottcassidy2000/math/commit/6e0192a28ca49dc8edb115268e454c5746ad5f9e), [overlapping XOR record martingale](https://github.com/eliottcassidy2000/math/commit/dc7fc6fc52919a6a92f5e08dac4aee8f6ba149b9), and [parity-cylinder topological descent obstruction](https://github.com/eliottcassidy2000/math/commit/3f44c026e2cff50c1f4e98812d83177aa6a92fe8). The common register is a condition on actual prefixes; no independence across two colliding streams or inference from symbolic convergence to every integer is made. In particular zero-density exceptional positive trajectories remain entirely possible.

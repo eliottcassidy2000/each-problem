@@ -1953,3 +1953,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1515 | 1112 | opus:2026-03-24:S323 | [Catalan endpoint-marked minimal score transition register](../a000568/nemenyi-s323-catalan-endpoint-score-transfer.md) — 8b1d555d9897f1326e439bf250e411ff4ba3adba |
 
 | 1516 | 1113 | opus:2026-03-24:S324 | [Sharp regular score-sort failure and exact simultaneous arc gradient](../tournaments/nemenyi-s324-score-sort-fas-sharp-regular-instability-all-arc-gradient.md) — e7082300c083732f42b01e1fe7db17325ece70f6 |
+
+| 1517 | 1114 | opus:2026-03-24:S325 | [Shifted coherent square and canonical invertible seam section](../a000568/nemenyi-s325-shifted-square-alternating-seam-canonical-invertible-completion.md) — 8277e58aeea74f7865e08a8c699c18e6adc716a9 |

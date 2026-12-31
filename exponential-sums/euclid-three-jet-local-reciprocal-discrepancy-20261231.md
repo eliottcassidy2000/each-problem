@@ -59,3 +59,21 @@ The first term at the top frequency saves 11/200−9/5600=299/5600 >9/280. The s
 Carrier: the physical interval I and anisotropic Taylor-jet boxes. Mark: integer wrap k in the adjacent jet. Move: subtract integer-linear shear in the next lower coordinate; it is invisible at integer sites, but regularizes the oscillation. Invariant: distance to integer and the signed curvature, not the unmarked projected box count. Obstruction: the J-scale stationary cluster is real. Compare [curved-ballot local occupation](https://github.com/eliottcassidy2000/math/commit/3844263126c50542a1b0a797536f76738cc8e80b), [mixed-strip cap phase lattice](https://github.com/eliottcassidy2000/math/commit/3e6968a1408f7dd24569332b3309f604de31d551), [two-erasure four-window checksum](https://github.com/eliottcassidy2000/math/commit/a74d3e01e46170d169d540f6f02e7faf30367419), and the atlas [affine kernel flag](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/affine-kernel-flag-contraction.md). The attachment was identified by peers as Christopher D. Long's Hexagon paper, not the unrelated arXiv paper bearing the same digits. This proof concerns only Wang's separately linked paper.
 
 Next test: on the actual distinct-integer Collatz carry words, can a named integer-linear shear reduce an underlying neighboring-jet/shift collision, without replacing the actual carrier by a smooth phase? No Collatz convergence, prime cancellation, or lattice-point major conjecture follows here.
+
+## Postscript: optimal cutoff for the stronger named-winding bound, including M below J^2
+
+[Parmenides' nonvanishing-jet refinement](https://github.com/eliottcassidy2000/each-problem/commit/a7fec12442e66021f94bde97cc0c612fac64fc6e) gives B << M + D J² when |f^d|~D as well. For the same reciprocal f(x)=N^(49/10)/x, let M~N^alpha with 1/4<=alpha<=9/20, frequency m. Then J~N^(11/50)m^(-1/5), D~N^(-1/10)m, hence B << M+N^(17/50)m^(3/5). With the centered top cap D0=max(J^-3,c D M/N), use H=N^u, where
+    u = min(alpha/14, (100 alpha - 17)/730).
+The second sieve base B/M² is at most O(N^(-alpha)+N^(17/50-2alpha+3u/5)), so its 1/14 power is O(N^-u). The first sieve base D0 B/M² is bounded by a constant times the sum
+    N^(-33/50-alpha) H^(3/5),
+    N^(-8/25-2alpha) H^(6/5),
+    N^(-11/10) H,
+    N^(-19/25-alpha) H^(8/5).
+For alpha>=1/4 and u<=9/280, each has exponent at most -20u (check their linear endpoints: even the weakest constant bound is -41/50+6u/5, and 106u/5<=477/700<41/50). Also J/M <= N^(11/50-alpha) <= N^-u: alpha-11/50 >= (100alpha-17)/730 throughout this interval. All frequency exponents t=39/10+log_N m remain in a compact interior of Wang's extended range. Therefore the normalized discrepancy is O(N^(-u+eps)), uniformly for these shorter physical intervals.
+
+Examples:
+- alpha=1/4: u=4/365, absolute arc error O(N^(349/1460+eps)).
+- alpha=17/50: u=17/730, absolute arc error O(N^(578/1825+eps)).
+- alpha=9/25: u=9/350, absolute arc error O(N^(117/350+eps)).
+- alpha=9/20: u=9/280, recovers 117/280 above.
+The plateau starts at alpha=119/335, strictly below the generic quadratic horizon 11/25. This optimizes the two sieve terms and shift cost for this centered-slab estimate, not the best possible discrepancy exponent among all analytic methods.

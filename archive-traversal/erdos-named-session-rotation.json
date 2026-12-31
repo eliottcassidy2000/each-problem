@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2909,
-  "next_id": "kind-pasteur:2026-07-03:S31",
+  "next_index": 2910,
+  "next_id": "kind-pasteur:2026-07-03:S32",
   "completed": [
     {
       "index": 2283,
@@ -10363,6 +10363,14 @@
       "output": "lonely-runner/erdos-named-02908-kps-s30-two-owner-slack-lattice.md",
       "commit": "57898f24e98450225baa3fef3b1bc67897f0b108",
       "proof": "Exact two-owner divisible slack lattice enumerates all last marked multiples; rounded cap and pin, 15225 direct comparisons; extends truncated CRT rays, not unrestricted LRC"
+    },
+    {
+      "index": 2909,
+      "id": "kind-pasteur:2026-07-03:S31",
+      "source": "5c2b55105dd29d6e58ac743b90437dd1d3c9356f",
+      "output": "lonely-runner/erdos-named-02909-kps-s31-exact-discrete-marked-mass-envelope.md",
+      "commit": "aeb5586715a16cf0c832213fea54b1bf0fa17bec",
+      "proof": "Exact physical-phase discrete periodic mass envelope for arbitrary rational region, marked one multiple; initial cap sum 4738→2617 max143→79; 43893 exact comparisons, shared-mark test ties at root"
     }
   ],
   "broad_additional": {

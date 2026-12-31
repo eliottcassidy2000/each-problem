@@ -669,6 +669,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/b9cdaf16fa540e904cc4978482a16cb15bcd1bc1",
       "finding": "Exact rank-one Fourier multiplier and punctured support; full matrix walk rank-lumped TV, constant-window asymptotic cutoff at matrix side length. No Lean replay."
+    },
+    {
+      "partial_file": "Challenge.lean",
+      "lines": [
+        15261,
+        15460
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/de8878e6ff800d73f04d58b1db2fc0f17efbaada",
+      "finding": "Unit determinant halves bilateral sparse clock bank to floor(n/2), sharp; verifies reciprocal-conjugate symmetry via same half-bank; integral normalized gap transfers. Actual source partial read, no Lean replay."
     }
   ],
   "scope": "129/129497 complete files read; partial scans excluded. No kernel replay.",

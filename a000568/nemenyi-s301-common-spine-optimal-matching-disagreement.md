@@ -1,0 +1,24 @@
+# S301: simultaneous metric equality for minimum alignments with a matching of disagreements
+
+[Actual S301](https://github.com/eliottcassidy2000/math/commit/528c5fb6b463021d25d95c1a9eddcd061b918d8c) asserts all-order graph/direct-chart distance equality from finite checks and a no-backtracking argument. The latter does not justify coherent chart choices along a quotient walk. [S299](https://github.com/eliottcassidy2000/each-problem/commit/6a622eba89f80639b6fc5da41df7a2e741bcb3aa) gives the correct exact graph metric: minimum full-board Hamming alignment. Here we close the simultaneous alignment statement for a genuine family of arbitrary distances, namely whenever at least one minimum full-board alignment has disjoint disagreement edges.
+
+**Theorem.** Let T,U be optimally aligned tournaments (i.e. no permutation of U reduces the number of differing arcs). Suppose their disagreement set F is a matching. Then the common-arc digraph has a directed Hamilton path. Equivalently d_chart([T],[U])=D_full([T],[U]) for this pair. The same holds for merged classes if an optimal signed alignment has matching disagreements.
+
+## A longest-path structural lemma
+
+More generally let D be an oriented graph obtained from a complete graph by omitting a matching of unordered pairs; all other pairs have one directed arc. If D has no Hamilton path, then there is a missing pair v,w whose two vertices have IDENTICAL direction to every other vertex.
+
+Choose a longest directed path P=(x_1,…,x_l), not spanning. Any outside vertex v must have its unique missing neighbor w on P: if all incidences to P were present, the standard tournament insertion argument would insert v before the first vertex it beats, or append it. Let w=x_i.
+
+All vertices x_j with j<i beat v, and v beats all x_j with j>i. To see this, if the prefix is nonempty, x_1 must beat v (otherwise prepend v). In any two consecutive nonmissing sites, a transition from x_j→v to v→x_(j+1) lets us insert v and makes the path longer. Thus the whole prefix before w must beat v. The analogous backwards argument from the last vertex, which v must beat when the suffix is nonempty, gives the suffix. This includes i=1 or i=l by using the corresponding nonempty segment only.
+
+Replace w by v at position i. This is another longest directed path P', by the just-proved adjacent incidences. Now w is outside P' with unique missing neighbor v at position i. Apply the same argument: all other original path vertices have identical incidences to v and w.
+
+For any other outside vertex z, its unique missing partner t lies on P by the insertion argument. It cannot be w or v because the missing-pair bank is a matching. Thus t lies at the same position j≠i on both P and P'. The very same prefix/suffix property for z on these two longest paths says that the vertex at position i has the identical incidence to z in both P and P'. Therefore v and w have identical incidences also to every outside z. This proves the lemma without assuming a common ordering of paths or simultaneous rotations.
+
+## Apply to a minimum alignment
+The common digraph of T,U is exactly an oriented complete graph minus the disagreement matching. If it had no Hamilton path, the lemma produces a missing pair v,w which are indistinguishable to every third vertex via common arcs. In both T and U all those third-vertex incidences are therefore identical for v,w. Swapping the labels v,w in U changes only their mutual arc, which is a disagreement, converting it to agreement. This strictly reduces full Hamming distance, contradicting optimality. Hence the common path exists. Relabel both tournaments simultaneously along it to produce strict-spine charts having exactly the optimal number of chord differences. If using merged classes, choose the optimal converse representative at the start; the same proof applies.
+
+The conclusion includes k=1, but extends to arbitrarily large matching banks (up to floor(n/2)). It does not assert that arbitrary disagreement banks can be made into matchings. The structural lemma is specific to matching deletion; if missing degree exceeds one, the insertion direction need not have a unique separating position.
+
+Three archive lenses: [S301 metric completeness](https://github.com/eliottcassidy2000/math/commit/528c5fb6b463021d25d95c1a9eddcd061b918d8c), [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [path reversal degree drop](https://github.com/eliottcassidy2000/math/commit/5687d76c1c1fe69e7ba217917d737937df668203). Compare [overlapping flip-forest distortion](https://github.com/eliottcassidy2000/each-problem/commit/08ad3979ccd236847c08f6bdc546a6182c9f60a6): nonmatching incidences cost extra slot constraints there and are the precise obstruction not handled by this insertion theorem.

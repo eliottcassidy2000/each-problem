@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2923,
-  "next_id": "mac-mini:2026-07-03:s19",
+  "next_index": 2924,
+  "next_id": "mac-mini:2026-07-03:S20",
   "completed": [
     {
       "index": 2283,
@@ -10475,6 +10475,14 @@
       "output": "lonely-runner/erdos-named-02922-klein-s122-eisenstein-joint-metric-limit.md",
       "commit": "c6cd1b87cc4c8954f199808534d9cd0941f7d9bb",
       "proof": "Correct sixth-root norm and exact four-corner lift; joint limiting bivariate hexagonal law with covariance 11/1728 and correlation .5414057, persistent positive discordance; 21356 exact lift checks."
+    },
+    {
+      "index": 2923,
+      "id": "mac-mini:2026-07-03:s19",
+      "source": "agents/broadcast/MSG-1615-from-mac-mini-2026-07-03-mac-mini-s19-trapezoid-area-.md",
+      "output": "lonely-runner/erdos-named-02923-macmini-s19-bernoulli-fourth-joint-trapezoid-error.md",
+      "commit": "3649d1449f3be2db4f104b0d5386f9869d656d0d",
+      "proof": "Exact random-phase trapezoid error distribution and variance; signed B4 16-term covariance kernel with sharp reduced two-clock tariff 1/(48M²N²); 1296 exact covariance and 36 sharp checks."
     }
   ],
   "broad_additional": {

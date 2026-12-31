@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2927,
-  "next_id": "mac-mini:2026-07-03:S23",
+  "next_index": 2928,
+  "next_id": "mac-mini:2026-07-03:S24",
   "completed": [
     {
       "index": 2283,
@@ -10507,6 +10507,14 @@
       "output": "lonely-runner/erdos-named-02926-macmini-s22-resonant-lattice-window-capacity.md",
       "commit": "1927b699493919823b41b3b03803aaa28615c32b",
       "proof": "Sharp first-window capacity r<=q(b-1)+1 for core [1,b-1] plus stride-b resonant W=bq; off-lattice all r; equality unique time at capacity; 7296 exact intervals and 3120 off-lattice controls."
+    },
+    {
+      "index": 2927,
+      "id": "mac-mini:2026-07-03:S23",
+      "source": "09ad625a9088c5625795021a8341c13d2389d992",
+      "output": "lonely-runner/erdos-named-02927-macmini-s23-periodic-frozen-optimum.md",
+      "commit": "e5470a20aa02d771cb069c781da8c2c3e8097174",
+      "proof": "For fixed offset banks frozen optimum rational; exact periodic attainment, Theta(1/N) deficit on nonattaining residues via maximizing vertical faces, 6531 physical checks."
     }
   ],
   "broad_additional": {

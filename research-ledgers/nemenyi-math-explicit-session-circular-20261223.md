@@ -1923,3 +1923,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1488 | 1085 | opus:2026-03-24:S297 | [Uniform-center half-distance concentration for waggly filtration](../a000568/nemenyi-s297-uniform-center-waggly-distance-concentration.md) — 0b317381fdfbd05d186968b157f50af50f7e43cc |
 | 1489 | 1086 | opus:2026-03-24:S298 | [Exponential chart-fibre parity bridge and two-flip gap](../a000568/nemenyi-s298-waggly-two-resampled-parity-bridge-gap.md) — 39e0fcc31ad46256e57d935130ed875f69390d89 |
 | 1490 | 1087 | opus:2026-03-24:S299 | [Exact wiggly shortest-path orbit metric and asymptotic diameter](../a000568/nemenyi-s299-wiggly-shortest-distance-full-orbit-metric.md) — 6a622eba89f80639b6fc5da41df7a2e741bcb3aa |
+| 1491 | 1088 | opus:2026-03-24:S300 | [Uniform Hamilton intervention energy from crossing wedge boundary](../a000568/nemenyi-s300-uniform-flip-bank-wedge-boundary-energy.md) — ad50590c96c82b71b5865ed1c6cf1ec0e858dd18 |

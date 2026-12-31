@@ -1,0 +1,35 @@
+# S635: Classification of homogeneous algebraic shadows of a transcendental pair
+
+Source [HYP-2211](https://github.com/eliottcassidy2000/math/blob/721895edb272791747889cd8802a729486d60e9b/05-knowledge/hypotheses/HYP-2211-rational-shadow-carrier-obstruction.md) and [reflection](https://github.com/eliottcassidy2000/math/blob/721895edb272791747889cd8802a729486d60e9b/07-reflections/rational-shadow-carriers-s635.md). It correctly replaces the assertion "exactly one of e+π and eπ is rational" by the Vieta obstruction that they cannot both be algebraic. We extend this obstruction to a classification across all positive homogeneous degrees, without asserting which of these particular values is algebraic or proving algebraic independence of e and π.
+
+Let K=Qbar, x,y nonzero complex numbers, y transcendental over K, t=x/y. Consider all nonzero homogeneous forms P∈K[X,Y] of positive degree whose evaluated value P(x,y) belongs to K.
+
+## Exact classification
+
+1. If t∈K, every such evaluated value is zero. The qualifying forms are exactly the homogeneous forms divisible by X−tY.
+2. If t is transcendental over K, there are no homogeneous null forms. Either there are no positive-degree qualifying forms, or there is a single primitive homogeneous form H (up to a nonzero scalar) such that the entire set of qualifying forms consists exactly of cH^j, c∈K*, j≥1. Here primitive means the gcd of its irreducible-factor multiplicities over K is 1. In the second case H(x,y)∈K*.
+3. If the latter family contains any symmetric form, H(Y,X)=±H(X,Y). For a symmetric H all powers qualify symmetrically; for antisymmetric H exactly even powers do. If H's swapped form is not proportional to it, the symmetric qualifying family is empty.
+
+Proof. If t∈K, P(x,y)=y^a P(t,1) with a=deg P; if P(t,1)≠0 were algebraic after multiplication by y^a, y would be algebraic (K is algebraically closed), contradiction. Thus precisely the linear-factor condition. If t is transcendental, P(t,1) never vanishes for a nonzero homogeneous form.
+
+Take two qualifying forms P,Q of degrees a,b. Their nonzero algebraic values imply
+P(t,1)^b/Q(t,1)^a ∈ K.
+A nonconstant rational function over K cannot take an algebraic value at a transcendental t: subtract that value after clearing its denominator to get a nonzero polynomial vanishing at t. Thus this rational function must be identically constant. Homogenize at common degree ab to get P^b=cQ^a for c∈K*. Unique factorization forces their irreducible exponent vectors to be proportional. Given any qualifying P, divide its exponent vector by its positive gcd, obtaining a primitive homogeneous H. Since H(x,y)^d is algebraic and nonzero, H(x,y) is itself algebraic and nonzero. Every other qualifying form lies on that same primitive exponent ray with an integer multiplier (gcd=1); all positive powers of H qualify. This proves 2, including uniqueness. If a scalar times H^j is symmetric under swap, the same UFD reasoning forces swap(H)=ζH, ζ^j=1. Applying swap twice gives ζ²=1. This proves 3.
+
+## Application to e, π and pure powers
+
+Both e, π are positive transcendental. If their ratio is algebraic, all nonzero homogeneous evaluations with algebraic coefficients are transcendental, including every positive power sum. Otherwise, each algebraic homogeneous expression lives on ONE primitive form ray. In particular **at most one of the numbers e^j+π^j (j=1,2,...) can be algebraic**, because X^j+Y^j is squarefree over K and has degree j, hence the forms at distinct j are not scalar powers on one primitive ray. Thus all but at most one member of this explicitly indexed family are transcendental. No individual new transcendence assertion follows.
+
+If e+π is algebraic, then every algebraic-valued positive-degree homogeneous form must be a scalar power of X+Y; in particular eπ, e−π, and every higher power sum are transcendental. If eπ is algebraic, every such form must be a scalar power of XY, so all positive power sums are transcendental. These alternatives do not imply either premise is true. For another pair (C,80C) with C transcendental (as in the proposed tournament-angle scaling), the ratio is algebraic and the first case applies: the only algebraic homogeneous evaluations of positive degree are the zero evaluations on X−Y/80=0. A rational multiple does not supply independent projective data.
+
+## Positive pair reconstruction and quantitative boundary
+
+For positive real x,y, ANY two distinct positive power sums S=x^a+y^a, T=x^b+y^b (0<a<b) determine the unordered pair uniquely even before asking about algebraicity. Set r=b/a>1, u=max(x^a,y^a)∈[S/2,S], so T=f(u)=u^r+(S−u)^r. f is strictly increasing on [S/2,S] because f'(u)=r(u^{r−1}−(S−u)^{r−1})>0 for u>S/2. Once u is known, the second coordinate is S−u. This injectivity is for positive reals; complex or finite-field powers need not have it.
+
+The inverse has a sharp square-root modulus at fixed S. For u,v∈[S/2,S], f''≥c=r(r−1)min{(S/2)^{r−2},S^{r−2}}>0 in the interior (use the contribution from u itself). Since f'(S/2)=0, integration gives |f(u)−f(v)|≥c |u−v|²/2. Consequently
+|u−v|≤sqrt(2 |ΔT|/c).
+At u=S/2+h, h→0, the exact expansion is f(u)−f(S/2)=r(r−1)(S/2)^{r−2}h²+O(h⁴), so exponent 1/2 cannot be improved uniformly at the balanced pair. Away from that diagonal ordinary local inverse Lipschitz bounds follow from f'>0. This explicitly separates recovery of the pair from robust recovery of the pair. No claim of robust inversion with independently perturbed S is made here.
+
+## Archive lenses and scope
+
+[The operation digraph collapse](https://github.com/eliottcassidy2000/math/blob/721895edb272791747889cd8802a729486d60e9b/07-reflections/natural-operation-digraphs-and-product-sum-s365.md) distinguishes two-input gates from an additive simple shadow. [The named LRC summand-pinch denominator](https://github.com/eliottcassidy2000/math/blob/721895edb272791747889cd8802a729486d60e9b/07-reflections/the-summand-graph-node-is-the-lrc-pinch-denominator-addition-and-multiplication-shadows-s559o.md) motivates retaining the pair rather than a denominator alone (no general equivalence between pinch and sieve is assumed here). [Fourier homogeneous shells](https://github.com/eliottcassidy2000/math/commit/4241bc0092a19fe10cb688d1576f92b0175c482c) separate degrees before evaluation. Compare [Weil's projective observer collision](https://github.com/eliottcassidy2000/each-problem/commit/d4eb9a86967ea698f5a44c545e66b2b4080969e2): even a complete cycle index can forget the physical action; here two genuinely inequivalent homogeneous forms constrain a transcendental pair because their ratio is a nonconstant projective rational function. The classification assumes only two variables; higher-dimensional projective fibers can remain positive-dimensional. Independent audit checked UFD primitive-ray argument, both ratio cases, symmetric/antisymmetric distinction, and inverse modulus. These exact assertions make no claim of settling e/π, e+π, eπ, algebraic independence, or the general Lonely Runner Conjecture.

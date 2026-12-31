@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 510,
+  "next_index": 511,
   "completed": [
     {
       "index": 5227,
@@ -4296,6 +4296,13 @@
       "source_commit": "e1add4cd7a9fda6f854e340c7e58fb2af3ef357e",
       "commit": "9acd0aa53d7aed00bdbae4c3e0ef36c91c3c170c",
       "path": "research/graph-theory/hardy-math-lap-696-s90al-depth-two-bipartite-matching-spectrum.md"
+    },
+    {
+      "index": 510,
+      "id": "opus:2026-03-16:S90am",
+      "source_commit": "213cb7cab8e187f5b9bc7615ec962cca1a65b21e",
+      "commit": "72fb705565b6ce7cbfd2b5210cd0e6f7b0cac990",
+      "path": "research/number-theory/hardy-math-lap-697-s90am-cubic-dyadic-algebra-index.md"
     }
   ],
   "initial_manifest": {

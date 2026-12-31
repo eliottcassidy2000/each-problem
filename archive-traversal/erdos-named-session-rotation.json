@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2885,
-  "next_id": "mac-mini:2026-07-02:S18",
+  "next_index": 2886,
+  "next_id": "mac-mini:2026-07-02:S19",
   "completed": [
     {
       "index": 2283,
@@ -10055,6 +10055,19 @@
         "f1d950690304d35f92cbb8896e35e1157323255e",
         "989e78801dddbbb0e9c30890e9d6594ac9d77e6d",
         "306b9f0eff17cc8601398d37b884e2d6660ef517"
+      ]
+    },
+    {
+      "index": 2885,
+      "id": "mac-mini:2026-07-02:S18",
+      "source": "d77d5a4e384161f1f55adcf8c02d110b724ce90a",
+      "output": "lonely-runner/erdos-named-02885-s18-sharp-fixed-region-hunter-forest.md",
+      "commit": "daf5c6c88d68931baf5856d55b11a088b701e52f",
+      "proof": "sharp periodic primitive fees for a maximum-weight gcd-priced Hunter forest, seven-plus far certificate",
+      "support": [
+        "df8823ef817a32ea12d849231f5f43051295a86c",
+        "719989a2cfe67dc98542f771a1811546816ddb8f",
+        "b7d165350276dde284231566178de36e151a4ae3"
       ]
     }
   ],

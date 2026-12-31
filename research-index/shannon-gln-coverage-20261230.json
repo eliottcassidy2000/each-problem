@@ -176,10 +176,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions/ClosStages.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThickPairConditions/Levels.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/Iteration.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/Iteration.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/OneLevel.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/RadixSortReductionsCost.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/Recursion.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 41,
+  "lexicographic_cursor": 46,
   "passes": [
     {
       "full_files": [
@@ -751,8 +756,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/8c0e828e9eb27ceac6b945413d21232df712d432",
       "finding": "Exact iterate resource charge from geometric actual volumes (c/x)^j, depth-free resource factor for x>c; epoch count still linear. Scope conditional, no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/OneLevel.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/RadixSortReductionsCost.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/Recursion.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/bd6ad61087813e397de5fe20ccca41dc78ce18cc",
+      "finding": "Actual stop depth and exact half-A level growth give geometric volume tariff; source Level hypotheses retained, no Lean replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 149
+  "completed_full_count": 154
 }

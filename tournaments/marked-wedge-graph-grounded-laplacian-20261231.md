@@ -1,0 +1,9 @@
+# Exact marked graph wedge decoder
+
+Following [Hadamard's adaptive wedge decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1798752319463969), let H≠0 in R^D be fixed, with support S. A named graph G gives physical wedge observations w_ij=H_i C_j-H_j C_i on its edges, alongside H·C. Then exact recovery is possible iff G[S] is connected and every zero-coordinate vertex is adjacent to S. For i,j in S put x_i=C_i/H_i. Each observed edge is H_iH_j(x_j-x_i), so graph connectivity recovers x up to one constant, fixed by the scalar. For a zero vertex j, any edge to S gives H_i C_j, whereas edges between zeros carry no information. This also proves necessity by taking constant x on each support component with weighted global mean zero, or varying an unconnected zero coordinate.
+
+The squared joint observation norm on scalar-preserving errors is
+sum_{ij in G[S]} H_i^2 H_j^2 (x_j-x_i)^2 + sum_{j outside S} C_j^2 sum_{i in N(j) intersect S} H_i^2,
+with domain norm sum_{i in S}H_i^2 x_i^2+sum_{j outside S}C_j^2 and constraint sum_{i in S}H_i^2 x_i=0. Hence the exact Euclidean gain is reciprocal square root of the minimum of the weighted support-Laplacian spectral gap and all zero-vertex incident squared masses. Omit an empty sector. This gives a full exact tradeoff for fixed sparse physical charts.
+
+For |H_i|=r/sqrt(D) on full support, the gain is sqrt(D)/(r sqrt(lambda_2(G))). Among graphs with D-1 edges and connected, i.e. trees, lambda_2<=1 for D>=3 (remove a vertex separating two nonempty components, choose vector constant on each with zero global sum; Rayleigh quotient <=1 using the fact each component attaches by one edge). The star attains equality. Therefore the worst-case sqrt(D)/r tariff is sharp among all minimum-size physical graphs, even adapting the physical edge choices to H. D=2 has gap 2 and gain 1/r. This is a graph-Laplacian frame comparison, not a claim about recovering unknown H.

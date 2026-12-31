@@ -4584,10 +4584,18 @@
       "output": "research/tournaments/shannon-s96-eulerian-cyclotomic-growth-separation.md",
       "commit": "9555869de6e4365d965a3b987d1bb9edd97487f7",
       "proof": "Eulerian cube-root pole growth exceeds elementary all-tournament Hamilton upper bound at both n and n+1 for n≥21; exact recurrence n=21..29."
+    },
+    {
+      "index": 265,
+      "raw_index": 266,
+      "id": "kind-pasteur:2026-03-14:S97",
+      "output": "research/tournaments/shannon-s97-fano-affine-hamilton-stabilizer.md",
+      "commit": "1883f3b3b930d1a61029e92af8accd1841aaee22",
+      "proof": "Exact F2^3 affine Hamilton stabilizer C2×S4, Hamming intersection C2×S3, 168/48/12 exact checks; lex product associativity and Fano distinction."
     }
   ],
-  "next_index": 265,
-  "next_id": "kind-pasteur:2026-03-14:S97",
+  "next_index": 266,
+  "next_id": "kind-pasteur:2026-03-14:S98",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4616,6 +4624,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 266,
+  "raw_next_index": 267,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -138,10 +138,10 @@
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus/Factors.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean"
   ],
   "priority_next": [
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean"
   ],
@@ -583,8 +583,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/cd6d528200b6130d0d14fd83dd7b96c781179baf",
       "finding": "4n ripple addition and 4J+7 ceil(log2(J+1)) terminal count comparator via carry-save, 131070 exact cases. Complete source read, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/d8fe730d7191c7243718920e6cbd690443afdafa",
+      "finding": "Factor advice 24→16 by removing identity flags, optimal raw 13 bits, existing 6n+1 adder credited. Actual full source read, no Lean build."
     }
   ],
-  "scope": "111/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 111
+  "scope": "112/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 112
 }

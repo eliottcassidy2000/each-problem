@@ -1,0 +1,39 @@
+# Transfer monad-compute 2026-06-04 S1: exact unlabelled H-spectrum from five small Burnside banks
+
+Actual source [2^28 labelled order-eight census](https://github.com/eliottcassidy2000/math/commit/6b22accff9c1313438201400d051e25dd33ffe0e), [complete output](https://github.com/eliottcassidy2000/math/blob/6b22accff9c1313438201400d051e25dd33ffe0e/05-knowledge/results/h_spectrum_n8_exhaustive_monad.out). It did not enumerate the isomorphism-class histogram. We recover that exact histogram without recursively classifying all tournaments: only 66848 nonidentity invariant labelled tournaments across five representative permutations are needed.
+
+Let L_h be the archived labelled count, U_h the unlabelled class count with H=h. Burnside applied separately to every H fiber gives
+
+    8! U_h = L_h + sum_{nonidentity types t} classsize(t) F_t(h),
+
+where F_t(h) counts tournaments fixed by a representative. A fixing permutation cannot have an even cycle: a suitable power interchanges an opposite pair on that cycle, reversing its tournament arc. Thus all nonidentity relevant types at order eight are the following. Within each type, every orbit of unordered pairs may be oriented independently, since an odd-order permutation never reverses a pair. Literal permutation transport gives one consistent orientation per choice. Count H by ordinary Held–Karp in each such fixed board.
+
+|Type|Conjugacy class size|Pair orbits|Fixed boards|Distinct H|
+|---|---:|---:|---:|---:|
+|3+1+1+1+1+1|112|16|65536|67|
+|3+3+1+1|1120|10|1024|19|
+|5+1+1+1|1344|8|256|5|
+|5+3|2688|4|16|1|
+|7+1|5760|4|16|2|
+
+The computed sum is exactly U_total=6880, the number of order-eight tournament isomorphism classes. All 320 labelled support values survive unchanged, while 75 H bins require a nonzero Burnside correction. Examples U_1=1, U_3=6, U_5=5, U_9=14, U_11=4, U_13=4, U_35=4, U_63=2, U_621=2, U_633=2, U_661=6. In particular labelled frequencies are not simply interchangeable with class frequencies. An automorphism acts freely on the named Hamilton paths, so gcd(H,8!)=1 forces trivial stabilizer; for such bins the identity term alone is indeed sufficient. The computed gaps 7 and 21 remain finite order-eight facts.
+
+## Exact fixed-permutation banks
+
+```json
+[{"t":[3,1,1,1,1,1],"mult":112,"orbits":16,"counts":[[3,1440],[9,960],[15,2400],[27,2400],[33,1920],[39,480],[45,1376],[51,1440],[57,960],[69,2880],[75,1440],[81,960],[87,480],[99,2720],[105,480],[111,1440],[117,960],[123,1920],[135,1440],[141,1920],[147,1440],[153,1120],[159,960],[165,480],[177,1920],[195,960],[201,960],[207,640],[213,480],[219,960],[231,480],[237,960],[243,1440],[249,480],[255,960],[273,1440],[279,960],[291,1440],[309,480],[315,480],[321,480],[327,960],[333,480],[339,480],[351,960],[357,960],[369,480],[375,480],[381,480],[387,960],[393,960],[399,480],[405,480],[411,960],[429,480],[435,480],[465,960],[471,960],[477,480],[483,480],[489,480],[513,480],[543,480],[549,480],[555,480],[561,480],[621,160]]},{"t":[3,3,1,1],"mult":1120,"orbits":10,"counts":[[9,96],[45,176],[99,32],[129,48],[135,48],[153,16],[171,48],[189,48],[207,64],[327,48],[333,48],[381,24],[393,24],[405,48],[423,48],[477,48],[621,40],[633,48],[657,72]]},{"t":[5,1,1,1],"mult":1344,"orbits":8,"counts":[[15,96],[45,16],[135,48],[255,48],[345,48]]},{"t":[5,3],"mult":2688,"orbits":4,"counts":[[45,16]]},{"t":[7,1],"mult":5760,"orbits":4,"counts":[[175,12],[189,4]]}]
+```
+
+## Unlabelled complete histogram (H,count)
+
+```json
+[[1,1],[3,6],[5,5],[9,14],[11,4],[13,4],[15,20],[17,6],[19,6],[23,12],[25,9],[27,16],[29,16],[31,10],[33,23],[35,4],[37,19],[39,6],[41,13],[43,10],[45,25],[47,4],[49,15],[51,20],[53,14],[55,8],[57,11],[59,20],[61,6],[63,2],[65,25],[67,12],[69,30],[71,18],[73,27],[75,16],[77,26],[79,16],[81,32],[83,18],[85,7],[87,8],[89,35],[91,42],[93,18],[95,20],[97,22],[99,22],[101,24],[103,24],[105,19],[107,10],[109,36],[111,32],[113,16],[115,28],[117,29],[119,12],[121,12],[123,34],[125,12],[127,10],[129,40],[131,24],[133,29],[135,30],[137,26],[139,30],[141,24],[143,20],[145,12],[147,12],[149,14],[151,16],[153,27],[155,28],[157,16],[159,28],[161,12],[163,20],[165,17],[167,8],[169,19],[171,24],[173,30],[175,18],[177,35],[179,26],[181,18],[183,14],[185,18],[187,24],[189,22],[191,22],[193,21],[195,14],[197,40],[199,24],[201,15],[203,26],[205,18],[207,28],[209,16],[211,20],[213,28],[215,20],[217,22],[219,42],[221,29],[223,18],[225,15],[227,16],[229,38],[231,40],[233,34],[235,14],[237,36],[239,42],[241,22],[243,30],[245,25],[247,28],[249,24],[251,22],[253,27],[255,28],[257,30],[259,34],[261,24],[263,22],[265,26],[267,44],[269,29],[271,32],[273,30],[275,38],[277,27],[279,24],[281,48],[283,32],[285,34],[287,34],[289,28],[291,40],[293,42],[295,34],[297,20],[299,22],[301,20],[303,30],[305,28],[307,36],[309,30],[311,26],[313,24],[315,30],[317,42],[319,26],[321,40],[323,32],[325,27],[327,28],[329,35],[331,16],[333,39],[335,38],[337,28],[339,36],[341,26],[343,12],[345,49],[347,38],[349,38],[351,46],[353,33],[355,24],[357,33],[359,34],[361,31],[363,10],[365,34],[367,22],[369,39],[371,32],[373,35],[375,40],[377,20],[379,28],[381,25],[383,36],[385,20],[387,22],[389,29],[391,20],[393,33],[395,8],[397,25],[399,30],[401,43],[403,28],[405,22],[407,46],[409,36],[411,26],[413,29],[415,26],[417,39],[419,20],[421,34],[423,32],[425,42],[427,28],[429,23],[431,20],[433,19],[435,20],[437,20],[439,22],[441,31],[443,14],[445,27],[447,18],[449,36],[451,28],[453,14],[455,18],[457,17],[459,30],[461,20],[463,32],[465,22],[467,34],[469,33],[471,26],[473,26],[475,24],[477,27],[479,14],[481,21],[483,16],[485,12],[487,10],[489,18],[491,24],[493,18],[495,22],[497,33],[499,20],[501,15],[503,28],[505,18],[507,18],[509,35],[511,32],[513,35],[515,12],[517,21],[519,24],[521,17],[523,38],[525,10],[527,22],[529,19],[531,16],[533,24],[535,10],[537,12],[539,16],[541,10],[543,8],[545,20],[547,22],[549,8],[551,16],[553,11],[555,12],[557,6],[559,6],[561,15],[563,12],[565,7],[567,6],[569,14],[571,10],[573,20],[575,8],[577,7],[579,14],[581,12],[583,20],[585,18],[587,10],[589,16],[591,12],[593,22],[595,14],[597,12],[599,8],[601,2],[603,2],[605,4],[607,2],[609,2],[613,2],[621,2],[627,2],[629,1],[631,4],[633,2],[637,1],[639,4],[641,8],[643,6],[645,4],[649,4],[651,10],[653,12],[657,15],[659,4],[661,6]]
+```
+
+## Replay
+
+Read lines matching H=integer: integer from the linked source output into a map labelled. For each of the five cycle types above build its standard permutation p by consecutive disjoint cycles. For every unvisited unordered pair {i,j}, append (i,j),(p(i),p(j)),... until its unordered pair repeats, marking the whole orbit. Each bit of an orbit-mask chooses the orientation of all listed ordered pairs or their reverses. Run Held-Karp to count H for each mask. Multiply the fixed-boards histogram by 8!/prod_l l^(m_l) m_l!, and add to the labelled histogram. Each resulting count is exactly divisible by 40320; the full sum and every bin in the output are recorded above.
+
+This independently verifies the nonidentity correction, not the 2^28 identity-term census itself, which is reused explicitly. It provides the full isomorphism-class spectrum with a fixed-permutation bank approximately four thousand times smaller than the labelled census. The next n=9 identity-term remains a separate computation.
+
+Cross-repo lenses: [oriented tournament orbit quotient](https://github.com/eliottcassidy2000/each-problem/commit/d8f7926203c799caa19327ff2722bf106035df6a), [fixed planted path fiber](https://github.com/eliottcassidy2000/each-problem/commit/67a098c13dbfb721ea4478153b91d1e1c66733c3), and [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943). The odd automorphism order and marked Hamilton path action are the relevant exact constraints, not a claim that the scalar H count determines a tournament.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2938,
-  "next_id": "mac-mini:2026-07-03:S34",
+  "next_index": 2939,
+  "next_id": "mac-mini:2026-07-03:S35",
   "completed": [
     {
       "index": 2283,
@@ -10595,6 +10595,14 @@
       "output": "lonely-runner/erdos-named-02937-s33-complementary-tightener-signature-graph.md",
       "commit": "66d8ae50b164885dc6cbad11fe46d7463ec8fa9e",
       "proof": "Exact O(WJ) complementary signature graph; every 11-core subset of [18] has empty individual eligible bank; 31824 largest census and 345840 endpoint checks."
+    },
+    {
+      "index": 2938,
+      "id": "mac-mini:2026-07-03:S34",
+      "source": "c3496918c1855b1695bea27b502a13d31838f480",
+      "output": "lonely-runner/erdos-named-02938-s34-unit-orbit-tightener-rejection.md",
+      "commit": "73e8f8f65d36942b74cbf5e93c0d4595f56c032e",
+      "proof": "Full unit-orbit test eliminates all two odd tighteners, even core must cover 2..13, O(log q) unit witness bank; 162319 of 167960 cores in [20] pass; earliest/latest counterexample."
     }
   ],
   "broad_additional": {

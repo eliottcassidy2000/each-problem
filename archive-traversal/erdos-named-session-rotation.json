@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2883,
-  "next_id": "mac-mini:2026-07-02:S16",
+  "next_index": 2884,
+  "next_id": "mac-mini:2026-07-02:S17",
   "completed": [
     {
       "index": 2283,
@@ -10029,6 +10029,19 @@
         "4b4812db8a5bca9b3e5ac6c14ca6a4afa3d9e2c9",
         "32e3c1de5b5e0ca74d9b852d341ab3c69db11937",
         "042b97efa4bc8d4ea55d854cf52119cd620f5146"
+      ]
+    },
+    {
+      "index": 2883,
+      "id": "mac-mini:2026-07-02:S16",
+      "source": "3a1b24f0b89da8c6ba59178a929a722f32219c4e",
+      "output": "lonely-runner/erdos-named-02883-s16-optimal-nested-safe-interval-peel.md",
+      "commit": "429bf00da95d619c604096214cbefd4e5d992c56",
+      "proof": "sharp single-runner safe-component length envelope and optimal ascending-order nested peel",
+      "support": [
+        "252b28ce157e115c135196e14d8f21d4d309c826",
+        "3e2daea6ef925fe8cff7bd21aadbdef1b670540d",
+        "b40225d4d19e4a1d1e6fa0037f564089e2140181"
       ]
     }
   ],

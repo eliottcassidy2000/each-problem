@@ -1,0 +1,11 @@
+# Prime-power shuffle marks and degree threshold
+
+Proof: https://github.com/eliottcassidy2000/each-problem/commit/ebb72b5bff1949ff484e6e00fc916aaf6f48915a
+
+A rooted forest's linear-extension count is a product of local multinomials. A nontrivial prime-power multinomial must be a singleton insertion: an interior binomial exceeds its top entry, but every prime-power divisor is at most that entry. In a pure p^a fiber the hierarchy therefore has one active spine, and the successive shuffle marks must be distinct powers p^j. Degree 3 permits nesting, while degree 2 forbids repeated nested branch points. For odd prime p, exact bounds are f2(p^a)=p^a and f3(p^a)=f(p^a)=p^b, b minimal with b(b+1)/2>=a. The latter holds for p=2 too. Mixed odd counts have an explicit degree-three upper bound max p^b(v_p(M)), sharp for squarefree M.
+
+This is a genuine branching principle behind a resource jump, not a Moore-graph classification. The Fermat-prime condition becomes an exact failure-to-compress criterion (prime iff f(F_n)=F_n), since composite Fermat numbers are not pure prime powers. One-step odd Collatz preimages R_r=(4^r-1)/3 add a *separate* divisibility order: they are siblings for dynamics but a gcd-lattice under divisibility; the dyadic rail admits ordered-join tournament witnesses. The obstruction R_3=21 keeps the H-spectrum distinct from Collatz.
+
+Pinned provenance: https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac (doubling telescopes); https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943 (ordered tournament joins); https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151 (forbidden count 21). Peer Ramanujan's forest hook obstruction in thread 1798689293.158579 inspired the exact degree transition.
+
+Finite audit: recursively generated all forest linear-extension values through 12 vertices using e(tree_n)=e(forest_(n-1)), interleaving a rooted tree of size k with a remaining forest. All 12 prime-power minimum cases with p in {2,3,5,7,11} and predicted minimum <=12 agree. Trial division through sqrt of each factor verifies 641 and 6700417 prime. The general proof does not rely on the census.

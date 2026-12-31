@@ -1878,3 +1878,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1443 | 1040 | opus:2026-03-23:S258 | [Parity-dependent 2-adic twin defect](../a000568/nemenyi-s258-edge-orbit-2adic-twin-defect.md) — 3659c571ba7fa4fcc13c78de81e3975469415be6 |
 | 1444 | 1041 | opus:2026-03-23:S259 | [Royle even graph isolates and giant component](../a000568/nemenyi-s259-royle-even-graph-giant-and-isolates.md) — 6ef0f4cb3395e70441a7c9ca5e9bdeb1e1c2e025 |
 | 1445 | 1042 | opus:2026-03-23:S260 | [Odd-graph twin boundary asymptotic](../a000568/nemenyi-s260-odd-graph-twin-boundary-asymptotic.md) — 63ad54310b7bfcb4e8c8f3e7f039050c474ed678 |
+| 1446 | 1043 | opus:2026-03-23:S261 | [Marked graph sign and tournament dart conservation](../a000568/nemenyi-s261-marked-graph-parity-tournament-dart-conservation.md) — 112cdb30cd4b78e5ea7005b38ae29cc44ee2a818 |

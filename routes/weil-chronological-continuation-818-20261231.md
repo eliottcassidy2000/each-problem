@@ -1,0 +1,3 @@
+# Weil chronological transfer 818
+
+Frozen math snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; anchor index 4646; 5,415 manifest sessions. Previous ledger 0759164599619a69f89e72f276e0f44fc75a8326. Index 50 kind-pasteur:2026-03-06:S24 source 6928755c7af86695f08f476e50063dbba2f12de9, both actual scripts read. Exact sparse nonzero-even classification and offset versus endpoint symmetry distinction; 16,932 masks, 200 offset coefficients, 150 root-offset comparisons. each-problem defcd59c8df432635f69f5e9fdcaa60248de1025, proven-conjectures b88d6b08f7380fe5d33d04be44775275b645c772, exact readback. Next 819 index 51 kind-pasteur:2026-03-06:S25 d309872b44fe6e7d09482f32fe341ee5f5e469d7. No Chan–Pak proof.

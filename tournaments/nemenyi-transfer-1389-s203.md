@@ -54,3 +54,35 @@ The archived blue triangles 0,0,3,87,809 agree. At five the all-SC triangle coun
 
 Historical joins: [metagraph adjacency](https://github.com/eliottcassidy2000/math/commit/42bb46635330c2340d72cf7c815b5e9fe3387fc0), [flip-rank orbit covering](https://github.com/eliottcassidy2000/math/commit/41e5f8f818c11b768be7b38b8f44444c1b06fef6), [role-preserving median map](https://github.com/eliottcassidy2000/math/commit/bfd5de60c36de2195de66b58a7e42aece72f4973). Compare peer's [all-length overlap correction](https://github.com/eliottcassidy2000/each-problem/commit/61e49d7b61ee41164093f687265656efde3d9117): named local seam charts, rather than the mean number of edge slots, account for the first nontrivial cycle signal. This is a graph quotient triangle asymptotic, not Hamilton count or a topological classification of the tiling blue graph.
 
+
+## JS replay
+
+```js
+let out=[];
+for(let n=3;n<=7;n++){
+ let m=n*(n-1)/2,N=2**m,mask=N-1,e=[],idx=Array.from({length:n},()=>Array(n).fill(-1));
+ for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){idx[i][j]=idx[j][i]=e.length;e.push([i,j])}
+ let perms=[];
+ function rec(p,b){
+  if(p.length===n){
+   let k=[],s=0;for(let l=0;l<m;l++){let [i,j]=e[l];k.push(1<<idx[p[i]][p[j]]);if(p[i]>p[j])s^=k[l]}
+   perms.push([k,s]);return
+  }
+  for(let j=0;j<n;j++)if(!(b>>j&1))rec([...p,j],b|1<<j)
+ }
+ rec([],0);
+ let cls=new Int32Array(N).fill(-1),sc=[],rep=[];
+ for(let b=0;b<N;b++)if(cls[b]<0){
+  let id=rep.length,seen=new Set;
+  for(let [k,s] of perms){let x=s;for(let l=0;l<m;l++)if(b>>l&1)x^=k[l];seen.add(x)}
+  sc.push(seen.has(b^mask));for(let x of seen)cls[x]=cls[x^mask]=id;rep.push(b)
+ }
+ let adj=rep.map((b,id)=>new Set(e.map((_,i)=>cls[b^1<<i]).filter(x=>x!==id)));
+ let tri=0,blue=0,black=0,edge=0,types=[0,0,0,0];
+ for(let i=0;i<adj.length;i++)for(let j of adj[i])if(j>i){
+  edge++;if(sc[i]!==sc[j])black++;else blue++;
+  for(let k of adj[j])if(k>j&&adj[i].has(k)){tri++;types[+sc[i]+ +sc[j]+ +sc[k]]++}
+ }
+ out.push({n,classes:rep.length,SC:sc.filter(Boolean).length,edge,blue,black,tri,types})
+}
+```

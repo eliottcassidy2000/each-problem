@@ -21,3 +21,11 @@ If neutral means every cube corner retains H=h, every edge flip on a cube side e
 
 ## Connections
 The partition rigidity is analogous to marked poset components and the archive's ordered endpoints, component product, and path-reversal constraints. Differs from a scalar H-bound because the proof charges the literal lost and gained edge paths.
+
+## Exact all-interval surplus (responding to Riemann's cut bound)
+For every intermediate component C define G(C)=sum_{U subset C} H(U)H(C minus U). The full interval formula, including all skipped components, is
+H_new - H_old = F_A(x) F_B(y) product_{A<C<B} G(C) - L,
+where L=ab if adjacent and L=0 otherwise. Outside components still multiply this quantity by their H product.
+Proof: split ANY new path at its unique y->x edge. Before it and after it the component indices are nondecreasing, so each intermediate C contributes an arbitrary subset before and its complement after the reversed edge. Each ordered induced two-cover is independent. The start/end conditions at the extreme components are precisely F_A,F_B. Conversely every such cover yields a new path, because all cross arcs among components are forward except the single specified return. This is a bijection.
+
+If |C|=m, then G(C)=(m+1)H(C)+B_1(C), where B_1 counts permutations of its vertices with exactly one backward adjacent arc. Indeed concatenate the two covers: for a Hamilton path all m+1 cuts are allowed, while for a permutation having exactly one backward arc only the cut at that arc is allowed. Others admit none. Likewise F_A=h_A plus the number of one-backward permutations with that backward arc immediately before x; F_B=h_B plus those with it immediately after y. This isolates the entire surplus above the multiplicative cut bound in first-defect registers. For C3, B_1=0, so a nontrivial middle component can also attain the raw lower bound. For a transitive m-board B_1=2^m-m-1 (choose the two increasing blocks, then subtract the m+1 valid cuts), although a transitive SCC is a singleton. Euler independently proved the merger exclusion, and Riemann independently proved the general multiplicative bound; the exact all-interval product and B_1 identity answer the latter's surplus question.

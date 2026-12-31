@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **42/115**. Next **C106**. Continue C106…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **43/115**. Next **C107**. Continue C107…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -87,3 +87,5 @@
 |C104|[All-arity tetrahedral critical-ball expansion and uniform local density transition](https://github.com/eliottcassidy2000/each-problem/commit/468042066f127219af7b535e1909776b9b8ef835)|
 
 |C105|[Sharp twelve-step physical Collatz contraction, all-height carry and exact finite compiler](https://github.com/eliottcassidy2000/each-problem/commit/1e36e42378df0a2a66678cdcbcadaefb5ec0f00f)|
+
+|C106|[All-depth triadic joint height/aliquot isometry and actual tournament aliases of 7 and 21](https://github.com/eliottcassidy2000/each-problem/commit/204a584585377a7698f98eb6495808d2430d38c3)|

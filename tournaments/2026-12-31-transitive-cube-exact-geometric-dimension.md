@@ -1,0 +1,21 @@
+# Exact geometric dimension and abelian rank of transitive-order cubes and H=5 components
+
+2026-12-31, extends [the nonfree threshold](https://github.com/eliottcassidy2000/each-problem/commit/4b6e7b96cc3b3453a849153c45e5a591ab613b7a) and [the strong-four/truncated-octahedron isomorphism](https://github.com/eliottcassidy2000/each-problem/commit/0993cb62a7580295907c3884cd88d55be3144824).
+
+Let W_n be the right-angled Coxeter group on generators s_1,...,s_(n-1) with s_i^2=1 and s_i,s_j commuting for |i-j|>=2. Let G_n=ker(W_n->S_n) sending each s_i to the adjacent transposition. The transitive-order cube K_n is a finite aspherical complex with this fundamental group. We prove directly that
+cd_Z G_n = gd G_n = max{r: Z^r embeds in G_n}=floor(n/3).
+Here gd is the minimum dimension of an aspherical classifying CW complex, not the maximum dimension of the original cube complex, which is floor(n/2).
+
+**Sharp upper recursion.** Split the commuting graph at vertex s_(n-2), n>=3. Its deletion has vertices 1,...,n-3 and n-1; the latter commutes with all others, so its group is W_(n-2) x C2. Its star has vertices 1,...,n-4 and n-2, giving W_(n-3) x C2. Their intersection is the link W_(n-3). The defining presentations are exactly their union, hence
+W_n=(W_(n-2) x C2) *_{W_(n-3)} (W_(n-3) x C2),
+with W_0,W_1 trivial where necessary. In the maps to S_n, each additional C2 is a transposition disjoint from the letters moved by the smaller group. Thus the kernel on each vertex factor is respectively G_(n-2), G_(n-3), and on their intersection G_(n-3). The Bass–Serre tree action restricted to G_n has these vertex and edge stabilizers up to conjugacy; quotient is finite since index n!.
+
+The tree's cellular exact sequence of induced stabilizer modules, or a graph-of-spaces model for the induced graph of groups, gives
+cd G_n <= max(cd G_(n-2),1+cd G_(n-3)).
+The same geometric-dimension inequality follows constructively: replace each vertex group by a minimum-dimensional classifying space and each edge group by its classifying space times an interval, attaching by maps realizing the injective edge homomorphisms. The universal cover is a tree of contractible spaces and hence contractible. Base groups G_0,G_1,G_2 are trivial. Induction gives both upper bounds floor(n/3).
+
+**Exact lower rank.** Choose disjoint adjacent noncommuting generator pairs (s_1,s_2),(s_4,s_5),...,(s_(3r-2),s_(3r-1)), r=floor(n/3). Every generator from different pairs commutes, and the subgroup on the chosen generators is (C2*C2)^r, as witnessed by the retraction killing all other generators and the induced presentation. In each pair (s_i s_(i+1))^3 maps to identity in S_n and has infinite order in the dihedral factor. These independent elements generate Z^r in G_n. Restriction of any free resolution gives cd(G_n)>=cd(Z^r)=r, and any aspherical model also has dimension at least cd. Moreover no larger Z^s embeds by the same monotonicity of cd. This proves all equalities.
+
+**H=5 marked component.** Given side sizes a,b with a+b=n-4, the component is K_a x K_4 x K_b. The preceding explicit graph-of-spaces construction gives an aspherical model of dimension floor(a/3)+1+floor(b/3); the product of the explicit abelian subgroups attains this dimension. Hence its exact cd, gd and maximal free abelian rank all equal that expression. Maximizing across side sizes gives floor((n-4)/3)+1=floor((n-1)/3), attained for a=n-4,b=0. In particular the nonfree threshold at order seven is the first occurrence of rank two, but another commuting rank is available at orders 10,13,... . This is the actual independent three-vertex block principle behind the topology; it is not an arbitrary 3-to-5 numerical coincidence. No assertion about the cohomological dimension of a union of different Hamilton levels or general Chan–Pak realizability is made.
+
+Three archive lenses: [hidden cyclic lifts](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05), [relative acyclicity](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753), [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943).

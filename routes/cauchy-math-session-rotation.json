@@ -6424,5 +6424,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "5c5056f3eef2f4f583e77bb55fae58a9537661f7"
+  "next_source": "5c5056f3eef2f4f583e77bb55fae58a9537661f7",
+  "claim": {
+    "id": "codex:2026-05-31:S372",
+    "started_at": "2026-12-31T00:04:50Z",
+    "worker": "Cauchy"
+  }
 }

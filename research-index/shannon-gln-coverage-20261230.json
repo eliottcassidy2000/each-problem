@@ -137,9 +137,14 @@
     "AbcConjecture/Foundations/Statement/RingIdentity.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus/Factors.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus/Factors.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean"
   ],
-  "priority_next": [],
+  "priority_next": [
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean"
+  ],
   "lexicographic_cursor": 21,
   "passes": [
     {
@@ -571,8 +576,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/1094d851def1f24d1a573e3a6960c7e8eb3f30a2",
       "finding": "Direct table common arity max essential support; size-free plain, cover, advice transport with phase marks. Complete Factors source, no kernel replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/cd6d528200b6130d0d14fd83dd7b96c781179baf",
+      "finding": "4n ripple addition and 4J+7 ceil(log2(J+1)) terminal count comparator via carry-save, 131070 exact cases. Complete source read, no Lean build."
     }
   ],
-  "scope": "110/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 110
+  "scope": "111/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 111
 }

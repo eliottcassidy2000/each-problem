@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2919,
-  "next_id": "klein:2026-07-03:S119b",
+  "next_index": 2920,
+  "next_id": "klein:2026-07-03:S120",
   "completed": [
     {
       "index": 2283,
@@ -10443,6 +10443,14 @@
       "output": "lonely-runner/erdos-named-02918-klein-s119-aligned-farey-aperture-deck.md",
       "commit": "dbeb506f23a32b60de7ccc05a08cd03ca3e6d850",
       "proof": "Exact core Farey tent; common tail aperture reduces all aligned mediants to principal side; deep-well high-clearance mass and closed harmonic totative value 4637/194040; exact 100 comparisons."
+    },
+    {
+      "index": 2919,
+      "id": "klein:2026-07-03:S119b",
+      "source": "1134107f3092e863eac936186568aacca407f22e",
+      "output": "lonely-runner/erdos-named-02919-klein-s119b-two-outsider-crt-floor-overlap.md",
+      "commit": "a7fdcf2a61b1a8bf666a443848eee54a1d937041",
+      "proof": "Exact two-outsider CRT overlap on scaled-core translates: common-modulus quotient rows and two Euclidean floor sums; conditional covariance m²/(4q1q2) and exact rational wall integration; 84375 pointwise and 420 integrated checks."
     }
   ],
   "broad_additional": {

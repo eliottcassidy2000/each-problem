@@ -132,7 +132,9 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean",
     "AbcConjecture/Foundations/DiagonalArgument/WeightAlgebraDigits.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Indicators.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Weights.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Weights.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/RatedStatements.lean",
+    "AbcConjecture/Foundations/Statement/RingIdentity.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -543,8 +545,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/3f85c24c8464425c137b2f774edaf2485e953874",
       "finding": "Exact ideal of contextual half-evaluation; separate coordinate versus joint collapse product/sum ideals; complete source read, no Lean kernel replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/RatedStatements.lean",
+        "AbcConjecture/Foundations/Statement/RingIdentity.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/a8773ce5ebfb22771a7a003f7a94cc5dda30bc2d",
+      "finding": "Exact fixed-parameter normal form equivalence to negation of NoRingIdentity; β=4 via dyadic cutoff; uniform cubic onset remains distinct. No kernel replay."
     }
   ],
   "scope": "105/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 105
+  "completed_full_count": 107
 }

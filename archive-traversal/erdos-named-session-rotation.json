@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2878,
-  "next_id": "mac-mini:2026-07-02:S11",
+  "next_index": 2879,
+  "next_id": "mac-mini:2026-07-02:S12",
   "completed": [
     {
       "index": 2283,
@@ -9964,6 +9964,19 @@
         "395c489b105398e75d04f3e093781210ba013990",
         "1473f5253256ffc6590668887a095e0d90f337a8",
         "337a419b1407e25f33f996ba584646dbd220185a"
+      ]
+    },
+    {
+      "index": 2878,
+      "id": "mac-mini:2026-07-02:S11",
+      "source": "86f91a733b87605f2156567276827931fc575e0f",
+      "output": "lonely-runner/erdos-named-02878-s11-three-comb-quotient-covering-radius.md",
+      "commit": "4fee27985382dcda4ebaf47c4379528acc97e767",
+      "proof": "correct forced-witness floor and exact heterogeneous phase quotient with sharp 1/4 triple covering radius",
+      "support": [
+        "54e51a6ad6e0b3a5bc491020289dfa59bfc2f3f2",
+        "1cd570af1a4265e22c74776479a6fe29f4605b73",
+        "0d840312c8549c21d816c3f792410fb77b6983d2"
       ]
     }
   ],

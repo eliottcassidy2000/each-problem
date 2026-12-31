@@ -20,4 +20,4 @@ let found=rec(D,clauses);return {B,Q,L,clauses:clauses.length,nodes,leaf,found,f
 console.log(solve(133,50,6))
 ```
 
-Combining with the checked all-height one-through-five lift results gives the 2/25 floor for the entire primitive positive-lift box (including zero-lift AP, which has clearance 1/13 **below** 2/25; exclude zero lifts from this combined statement). More precisely the combined theorem is every primitive vector in the box with at least one positive lift has M>=2/25. No claim of all-height six-lift closure or fixed Q50 for arbitrary vectors. 
+Combining with the checked all-height one-through-five lift results gives the 2/25 floor for the entire primitive positive-lift box: every primitive vector in the box with at least one positive lift has M>=2/25. No claim of all-height six-lift closure or fixed Q50 for arbitrary vectors. 

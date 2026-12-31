@@ -4827,9 +4827,13 @@
     {
       "session": "opus:2026-03-22:S154",
       "path": "tournaments/paley-factor-census-and-dyadic-variance-denominator.md"
+    },
+    {
+      "session": "opus:2026-03-22:S155",
+      "path": "tournaments/seven-site-ocr-prime-ownership.md"
     }
   ],
-  "next": "b1dda3c6395cc2e21897d607f4a66b5be471be05",
+  "next": "486932e800b1cb1d3aefcab481c9e735c00ad0ab",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4850,7 +4854,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S155",
+  "next_session_id": "opus:2026-03-22:S156",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

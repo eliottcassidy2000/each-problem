@@ -31,11 +31,11 @@ For odd p choose 1<=t<=p-1 satisfying t^2≡-d mod p (a finite search); for p=2 
 
 in lowest terms, B positive. The trace numerator is a p-unit for odd p, whereas p divides its denominator. At p=2, the numerator has valuation exactly 2, but t^2+d has valuation >=3. In both cases p|B.
 
-Choose integers X,Y with XA+YB=1, |X|<=B/2 (with an allowed choice of representative; necessarily B>=2). Then
+Choose an integer X with XA≡1 mod p and |X|<=p/2. Then
 
-    1/p = (B/p) [ X u + X bar u + Y*1 ].
+    1/p = X(B/p)(u+bar u) + (1-XA)/p.
 
-This is a literal integer linear combination of unit directions, not merely a proof of existence of an inverse. Signs are absorbed by -u,-bar u,-1. Since |A|<=2B, |Y|<=|A|/2+1<=B+1, the total number of unit summands is at most (B/p)(2B+1), hence at most (t^2+d)(2(t^2+d)+1)/p. This is a coarse explicit size budget in terms of a marked squareclass and residue, not a sharp cycle or chromatic-number bound.
+This is a literal integer linear combination of unit directions, not merely existence of an inverse. Signs are absorbed by -u,-bar u,-1. Since |A|<=2B, the number L of signed unit terms is (2|X|B+|1-XA|)/p <= 2B+1/p, hence L<=2B<=2(t^2+d). This linear bound improves the full-denominator Bezout construction by solving only the mod-p congruence; at p=3 it agrees in method with Ramanujan's sharper [explicit diamond certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1798720423438419). The result here is for arbitrary p. It is not a sharp odd-cycle or chromatic-number bound.
 
 For p=3 and K containing ζ_6 this makes 1/(1+ζ_6)=(1+bar ζ_6)/3 an explicit unit-span element, completing the forced-diamond obstruction. For p=2 the existence of such an inverse also obstructs any ring homomorphism S->F_2 sending all unit directions to 1, hence obstructs the parity coloring construction. The absence of a stable dyadic prime is sufficient to obstruct bipartiteness, while stable prime with nontrivial residue conjugation can also be nonbipartite; do not conflate these two boundaries.
 

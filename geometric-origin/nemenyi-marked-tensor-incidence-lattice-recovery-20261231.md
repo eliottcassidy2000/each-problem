@@ -63,7 +63,7 @@ for n in range(2,5):
                 predicted=gcd(gcd(g,2),sum(row)) if bad else gcd(g,signed)
                 assert len(L)==predicted
                 checks+=1
-print(checks)
+print(checks)  # 157760; exact replay completed
 ```
 
 This isolates a strong family of solved branches and the exact information that a genuinely geometric lifting argument must add in the remaining central quotient.

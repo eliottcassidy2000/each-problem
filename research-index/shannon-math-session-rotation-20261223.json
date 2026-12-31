@@ -4704,10 +4704,18 @@
       "output": "research/tournaments/shannon-s105j-walsh-deletion-component-tomography.md",
       "commit": "82047ba66e83546e54acce7712cb1c03a37f61bd",
       "proof": "Signed all-degree component tomography by exact normalized deletion cards and binomial inversion, linear read minimum."
+    },
+    {
+      "index": 280,
+      "raw_index": 281,
+      "id": "kind-pasteur:2026-03-14:S106",
+      "output": "research/tournaments/shannon-s106-grand-energy-valley-word-bound.md",
+      "commit": "82c852ebf333b953deff13b5e6631102215d00fa",
+      "proof": "Archived grand formula is a sharp upper bound with literal valley-run word interpretation; equality criterion and corrected n8 shell."
     }
   ],
-  "next_index": 280,
-  "next_id": "kind-pasteur:2026-03-14:S106",
+  "next_index": 281,
+  "next_id": "kind-pasteur:2026-03-14:S106b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4736,6 +4744,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 281,
+  "raw_next_index": 282,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

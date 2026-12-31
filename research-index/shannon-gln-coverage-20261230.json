@@ -255,10 +255,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Main.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Size.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/AdderTreeThermometerCode.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/ButterflySum.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/ButterflySum.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesNets.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 134,
+  "lexicographic_cursor": 137,
   "passes": [
     {
       "full_files": [
@@ -1049,8 +1051,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/24735057eece47f3c9eb38e1756f5d2e139497d4",
       "finding": "Exact 13-bit independent local signed ternary advice capacity; practical 16-bit forced mux circuit replacing onehot 24."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/RatedStatements.lean",
+        "AbcConjecture/Foundations/Statement/RingIdentity.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesNets.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/52ff3eec831ee9fbaba8ceee3ac2fa21a415f19d",
+      "finding": "Dyadic-error modular cut rank theorem, necessary routed expansion and binary generator relative code-distance constraint."
     }
   ],
-  "scope": "228/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 228
+  "scope": "230/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 230
 }

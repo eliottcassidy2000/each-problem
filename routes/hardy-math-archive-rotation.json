@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 504,
+  "next_index": 505,
   "completed": [
     {
       "index": 5227,
@@ -4254,6 +4254,13 @@
       "source_commit": "4eca8a21d5c5881fee9ef5c428402015c6101504",
       "commit": "19a4fefdf44aaba93c94efd59a0060bc9b325f14",
       "path": "research/collatz/hardy-math-lap-690-s90af-physical-information-and-full-cluster-dimension.md"
+    },
+    {
+      "index": 504,
+      "id": "opus:2026-03-16:S90ag",
+      "source_commit": "9c942c02b9286c129e6d7f56c664add9c2746f17",
+      "commit": "f3266093064f1fcd528f3f8942044fa70d2ca144",
+      "path": "research/tournaments/hardy-math-lap-691-s90ag-bounded-backarc-partial-bit-decoder.md"
     }
   ],
   "initial_manifest": {

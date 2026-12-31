@@ -1,0 +1,15 @@
+# Conclusion line: heterogeneous norm charges and logarithmic entry exponent
+
+Pinned GLn source 9924a353b78b2920c20fdf585ae0e302d6206451: full Cells.lean, Conclusion.lean, Conclusion/CenterLineForm.lean, Conclusion/Inputs.lean, Conclusion/RankBound.lean read. The conclusion is conditional on the stated Par/Level crossing and outer hypotheses; we are auditing the actual numerical ledger, not proving its hypotheses.
+
+In RankBound.line_nrm, B cells are connected by B+1 summed strand states, with one common gamma bank. If |Gamma|<=2^a, |Sg|<=2^b, left and right ends bounded in norm by 2^u and 2^v, and cell j bounded by 2^m_j, the exact triangle/product estimate is
+ ||line|| <= 2^[a+(B+1)b+u+v+sum_j m_j].
+Proof termwise multiply bounds, then sum over |Gamma|*|Sg|^(B+1) assignments. The source relaxes to (B+2)(g+m) using a,b<=g and u,v,m_j<=m. The heterogeneous formula is sharp for arbitrary positive constant independent tables, not necessarily the actual program. In CenterLineForm's real use, rightEnd is sign-or-zero, v=0; u=h/D+1 suffices (integer division); and card_Gm, card_strandState give a=(k0+|Bus|2^(l+1))*2^T, b=|StrandWordIndex|2^l*2^T. Thus the source's uniform norm estimate can save the entire right-end m charge and the distinction between state and common registers. The separate rewrite-context hypothesis must retain its own cost until it is independently audited.
+
+In half_id_near, actual entry bound on the summed correction matrix D1+D2 is
+ |A_xy| <= (k1+k2) 2^(h+1),
+prior to replacing k1+k2 by 2^r. Let L=ceil(log2(max(1,k1+k2))). Then |A_xy|<=2^(h+1+L). Since not_half_id applies rank_of_odd using only this entry bound and the congruence error, the scalar coefficient h+r+n+9 in the resulting inequality can be replaced at that step by h+L+n+9. Keep rank bound R*2^n/2^Delta, acc (64*r*2^n<=2^s), and congruence unchanged. Hence the gain condition for this local contradiction becomes R*(h+L+n+9)<2^Delta. This is the same source lemma applied with the smaller entry exponent, NOT a relaxation of the global stage count r or the dependence of R on r.
+
+Conclusion.Inputs factors twin test and independent advice bits; for each fixed advice the strand equality still uses every named state, so no unjustified quotient of the identity matrix. Cells.lean combines two thick boxes and one thin box, and uses sequential rewrites; the change of norm/entry bounds above does not alter the crossing requirement.
+
+Archive connections: [degree-sensitive detection](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033), [literal boundary](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871), [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f). Related prior [exact sorted dealing budget](https://github.com/eliottcassidy2000/each-problem/commit/31b2d7aff49a0a300b67e0b74d3a91beb158e0a3) separates named costs before relaxation. No Lean replay, no new global theorem.

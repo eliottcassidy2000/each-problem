@@ -121,10 +121,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/FirstExpansion.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/HalfAxisCut.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Layout.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Lemmas.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Lemmas.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/NetSize.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/SecondExpansion.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 19,
+  "lexicographic_cursor": 21,
   "passes": [
     {
       "full_files": [
@@ -461,8 +463,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/9965df427f6f68daae40a747744ea0d531902be4",
       "finding": "Binary injective tag minimum and constant-weight robust variant for pairCheck merge; complete source read, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/NetSize.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/SecondExpansion.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/ee86563bc92feb8abc2cfedb162a5ce3399bef73",
+      "finding": "Inactive flag pruning exactly halves explicit flag charge, preserves weighted partitions and norm bound; complete source reads, no Lean build."
     }
   ],
-  "scope": "94/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 94
+  "scope": "96/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 96
 }

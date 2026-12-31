@@ -1,0 +1,13 @@
+# A capacity plateau transfers the depth-two length scan to a fixed target
+
+[Ramanujan's length scan](https://app.slack.com/archives/C0CR5PHT4LR/p1798684674195289) eliminates the [opposite blockers](https://github.com/eliottcassidy2000/each-problem/commit/cb5bc7039417be72fe2cc14594a772df7c262948) over nearby lengths without requiring an inequality between scalar autocorrelations. A plateau of r₃ transfers its conclusion to the fixed starting length. Such plateaus of growing width are available at a density-one set of lengths. This addresses the changing-capacity issue, not the signed means.
+
+Fix n,T≥2 with r₃(n)=r₃(n+T−1). For an AP-free set A⊂[0,N), a≥1, let P count pairs x,x+a∈A with (n+T−1)a≤x≤N−1−(n+T)a. This trims the boundary for every scanned length. Let Z₂(n,a) count full length-n progression starts with deficit at least two relative to r₃(n). Then
+
+    Z₂(n,a) ≥ (P/2) [1 − 2 r₃(T+1)/T].
+
+For completeness, fix one such pair. Its reflected radii set S={j∈Z : x+ja,x+(1−j)a∈A} is AP-free by projection to x+ja. At length ell it is doubly blocked iff ell or ell+1 is in S: this follows by indexing the two opposite-column patterns, and same-column blocking is forbidden by a 3-AP. Thus across ell=n,…,n+T−1 the pair contributes at most 2r₃(T+1) doubly blocked marks. Averaging gives one common ell with at least P[1−2r₃(T+1)/T] pairs having a clear direction. Choose the better direction, and the injective output-start charge gives at least half as many distinct length-ell deficient windows. Keep the start and truncate each to its first n positions. Its count does not increase and its capacity r₃(n)=r₃(ell) is identical, preserving the depth-two deficit and distinct starts.
+
+For the density-one claim, on each dyadic band X≤n<2X take T=floor(sqrt(X/r₃(3X))) for large X. This tends to infinity. Since r₃ is nondecreasing with 0/1 jumps, at most T r₃(3X) of these n have a jump in their right length-T scan. Their fraction is O(sqrt(r₃(3X)/X))→0. These dyadic exceptional sets together have natural density zero. At every other n the inequality above is Z₂(n,a)≥(1/2−o(1))P, uniformly in the parent A, its size N, and the step a, with the stated boundary trimming. In particular no assumption that A is unchanged across different target sizes is needed; each fixed target uses only windows within its own parent.
+
+This moves a robust anti-saturation estimate from a scan to actual fixed lengths, but a lower bound on the number of interior short pairs P at the right scales, and control of signed increment cancellation, are still separate problems. Sparse parents may have P=0.

@@ -1,0 +1,11 @@
+# Singleton collars and exact four-prime reset
+
+Source: [Hadamard's marked reset](https://app.slack.com/archives/C0CR5PHT4LR/p1798750112579109). This note concerns only literal translated prime collars with every half-gap at most 4; it is not an unconditional Gilbreath result.
+
+Let p_0,...,p_d be consecutive odd primes above q, with p_{i+1}-p_i in {2,4,6,8}. Assume a second odd-prime tape has these same named gaps. The difference between corresponding primes is a constant even integer D. If the original collar visits every nonzero residue modulo each prime l<=q in a fixed bank, D must be 0 modulo each l provided the second collar also lies above q: otherwise one translated entry is divisible by l. Consequently D is divisible by 2 times the product of the odd bank.
+
+For q=11, the wheel-only lower bound is d>=9 (ten nonzero residues mod 11). It is attained in the modular wheel by start 37 mod 1155 and half-gaps [2,1,2,3,4,3,2,1,3]. A literal DFS over the 480 unit residues of 1155 and allowable steps confirms exactly 20 such nine-step addresses. This is a wheel witness, not an assertion of simultaneous primality. The actual prime collar 2657,...,2719 with half-gaps [1,2,4,3,3,2,1,2,3,4,2,1,3] visits all nonzero residues mod 3,5,7,11, forcing D=0 mod 2310.
+
+Independent sieve-window census: the first 262144 gaps starting at prime 3 (ending at 3681151) have 66863 maximal nonempty runs of half-gaps <=4. Of these, 50470,4448,238,1,0 visit every nonzero residue for banks ending at q=3,5,7,11,13 respectively, excluding runs starting at or below q. Shortest qualifying subcollars use 1,3,5,13 gaps respectively. Among the screened runs, the unique full four-prime reset is the displayed collar. A guard for 13 does not occur in this finite sample.
+
+Replay: sieve through 3681151 inclusive; drop prime 2; split the consecutive half-gap array at entries >4. For each run and bank, OR the bit (prime mod l) over all vertices for each l, require mask (1<<l)-2. For the shortest check, repeat on each contiguous subrun. For the wheel count start each unit residue modulo 1155, recursively add 2h for h=1..4 while the new residue is a unit; retain depth 9 paths visiting all nonzero residues in each projection. All checks are elementary integers. No claim that such collars must continue to arise at arbitrary scales.

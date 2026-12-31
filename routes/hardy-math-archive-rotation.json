@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 503,
+  "next_index": 504,
   "completed": [
     {
       "index": 5227,
@@ -4247,6 +4247,13 @@
       "source_commit": "66c22075347055f50c321101bf0d1547b02aaf32",
       "commit": "67b3fe89f456953876de14d4e256faacb8b4b609",
       "path": "research/abstract-structures/hardy-math-lap-689-s90ae-integral-hidden-memory.md"
+    },
+    {
+      "index": 503,
+      "id": "opus:2026-03-16:S90af",
+      "source_commit": "4eca8a21d5c5881fee9ef5c428402015c6101504",
+      "commit": "19a4fefdf44aaba93c94efd59a0060bc9b325f14",
+      "path": "research/collatz/hardy-math-lap-690-s90af-physical-information-and-full-cluster-dimension.md"
     }
   ],
   "initial_manifest": {

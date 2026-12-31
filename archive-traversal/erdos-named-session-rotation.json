@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2897,
-  "next_id": "opus:2026-07-02:S44",
+  "next_index": 2898,
+  "next_id": "opus:2026-07-02:S45",
   "completed": [
     {
       "index": 2283,
@@ -10211,6 +10211,19 @@
         "4d18ea83ad72484e7e4bcfef47fe3d9db7297cb4",
         "9e5fa8778d7f8ad44c83033756be37007c607cf4",
         "0e1a7f0a2174ec484af7347569ae56611be677b8"
+      ]
+    },
+    {
+      "index": 2897,
+      "id": "opus:2026-07-02:S44",
+      "source": "dfbe142bfd20b4dbf031a47b454f05c1993fee89",
+      "output": "lonely-runner/erdos-named-02897-opus-s44-sharp-partial-cell-envelope.md",
+      "commit": "027dbb235aa1e2543c13900a2bffb68c9846e0df",
+      "proof": "sharp hpartial inequality and fixed-covered-length two-cell maximum; source instance exact",
+      "support": [
+        "2d6d6de533058930de152794bca33c92ce012de7",
+        "e13c4223c944e5a7c8c9e542522393d0ea2d20d9",
+        "53a2ae41afdbd705d6232117ec14f28be9f3e179"
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2874,
-  "next_id": "mac-mini:2026-07-02:S7",
+  "next_index": 2875,
+  "next_id": "mac-mini:2026-07-02:S8",
   "completed": [
     {
       "index": 2283,
@@ -9912,6 +9912,19 @@
         "63f7b9f03cc32885d49cfff0aed862e87d9ce611",
         "721afae065fe3d5331f817db68c3c2571632a0e3",
         "0e58d9c1594c6c7bd70de9a1394a66cba6b8e5c9"
+      ]
+    },
+    {
+      "index": 2874,
+      "id": "mac-mini:2026-07-02:S7",
+      "source": "eca2912a0c7f8e8f16d3977bf908762e3eacee72",
+      "output": "lonely-runner/erdos-named-02874-s7-rational-universal-phase-certificate.md",
+      "commit": "35514ac0aa8b216175d09b565932f4dfc5ef1949",
+      "proof": "bounded rational minimax phase certificate via full marked affine candidate arrangement",
+      "support": [
+        "58ef3967b451589ea4ab9e1d5140b5dbc6099114",
+        "b67453a68541666c28f95f8f9d297c67a23d3738",
+        "39724d73d3090c353a5e3cfec3a5298a6674e7fe"
       ]
     }
   ],

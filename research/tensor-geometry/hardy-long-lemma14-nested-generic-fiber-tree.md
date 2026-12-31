@@ -1,0 +1,32 @@
+# Nested generic-fiber support tree (Long, Lemma 14)
+
+The actual owner-supplied PDF is Christopher D. Long, *Geometric Origin of Tensor Factors on Smooth Quasi-Projective Varieties*, Hexagon 2612.12768v1, 43 pp., SHA256 f814392943c7b22b7ce70ecb86e56e0f005f4c77ca324e3af2b4b2add75b858e; https://hexagonmath.org/abs/2612.12768v1. This is not the same-number arXiv article. The main theorem is explicitly proposed. Read Proposition 8 (actual endomorphism multiplication), Lemma 14 (countable derived-fiber detection) and the extraction in §9. Heraclitus's one-coordinate dichotomy in Slack 1798684183.676469 suggests the following multi-coordinate refinement. This is an elementary statement about parameter complexes only; it does not verify the global Hecke comparison or the proposed theorem.
+
+## Theorem
+
+Let A=C[t1,...,tq] and N be an arbitrary complex of A-modules with total cohomology of countable C-dimension. Define S = {c in C^q : k(c) tensor^L_A N is nonzero}. Exactly one of the following generic-fiber cases holds:
+
+1. If Frac(A) tensor_A N is zero, S is contained in a countable union of proper algebraic hypersurfaces.
+2. If Frac(A) tensor_A N is nonzero, for every chosen ordering of the q coordinates S contains a rooted depth-q tree of assignments in which each node has all but countably many complex values as children. In particular S meets every product of q uncountable subsets of C. The exclusions may depend on the full preceding coordinate prefix.
+
+The theorem is about containment, not claiming S itself is constructible or giving an effective countable choice. Generic means at the fraction field, not "all complex points". No boundedness or perfection of N is assumed.
+
+## Proof
+
+In case 1 every element of every H^j(N) is A-torsion, by flat localization at the complement of zero. Choose countable C-bases across all the H^j and choose one nonzero polynomial annihilating each basis element. Outside the union of their zero sets all those elements become zero on localizing at the point. Flatness gives N_m=0 in the derived category, so its derived residue fiber is zero.
+
+For case 2 suppose a prefix has already been fixed and the resulting complex M over C[t_i,...,t_q] has nonzero generic fiber and countable total cohomology dimension over C. Initially this is N with empty prefix. Put F=C(t_{i+1},...,t_q), localize those remaining coordinates (F=C at the final step), and view M_F as an F[t_i]-complex. Its total cohomology dimension over F is at most countable, since the C-spanning vectors of M's cohomology still span after scalar extension. Flat localization gives a nontorsion vector v in some H^j(M_F).
+
+For c in C, if v=(t_i-c)w_c choose such a w_c. For finitely many distinct c, a relation sum a_c w_c=0 over F implies [sum a_c product_{b != c}(t_i-b)]v=0 after multiplying by product_b(t_i-b). Nontorsion forces the polynomial to vanish, and evaluation at each c forces a_c=0. Thus at most countably many c admit a w_c. For the other c, v has nonzero image in H^j(M_F)/(t_i-c)H^j(M_F). The long exact sequence of the multiplication cone injects that quotient into cohomology of the derived fiber (with the usual two-term resolution in degrees -1,0). Therefore M tensor^L C[t_{i+1},...,t_q] retains nonzero generic fiber. It also retains countable-dimensional total cohomology: in each degree the same cone exact sequence is a subquotient/extension of two prior countable vector spaces, and there are countably many integer degrees. This proves the induction through all q coordinates. At the leaf the generic fiber is the actual closed fiber. To hit a product of uncountable subsets, choose one value at each node outside its countable exception set.
+
+## Strictness and relation to marked coordinates
+
+Case 2 does not imply S contains a product of co-countable sets. Let N=C[x,y,1/(x-y)] in degree zero. This is countable dimensional (spanned by x^a y^b (x-y)^(-k), a,b,k>=0); it is flat over C[x,y]. The closed-fiber support is exactly x != y, while the generic fiber is nonzero. Any two co-countable sets intersect, so any co-countable product includes a diagonal point. The nested exclusions are intrinsic, and this two-stage example also disproves a claim of merely countably many missing closed points. Conversely, C[x,y]/(x-y) is torsion and has closed-fiber support exactly the diagonal, despite having a projection onto each coordinate axis. The projection alone loses the crucial joint mark.
+
+The dimension threshold can be sharpened: replace countable by any fixed infinite cardinal kappa < |C|, with total vector-space dimension <=kappa. The proof uses at most kappa basis vectors and independent reciprocal witnesses; cones in finitely many coordinates preserve that cardinal bound. At dimension |C| the field C(t) in degree zero is nonzero yet invisible at every closed point. This already appears in the source's one-variable discussion.
+
+## Application scope
+
+Long's localizing-category test forms a cone of an evaluation built from a compact flat-bundle generator. When the resulting parameter complex over a polynomial parameter chart has the stated dimension bound, the theorem supplies the stronger description of where a nonzero generic defect must be detectable. It does not determine whether that defect is zero. For a quotient parameter ring, retaining the chosen component or chart and applying the theorem to an actual polynomial parameter ring is essential: passing to a larger presentation makes everything supported on a proper subvariety and loses the generic case. The result therefore complements rather than replaces Long's actual algebra multiplication and central-character tests.
+
+Three cross-lane readings: [marked mixed-bank gluing](https://github.com/eliottcassidy2000/math/blob/d233e33351004d7d41b65602b8c523fdd0f29a4f/research/hardy-mixed-triangle-sharp-shore-extension.md) retains the boundary prefix; [Kummer finite ghosts](https://github.com/eliottcassidy2000/math/commit/0c5b1740a34a2fa5e6d9c124aa0fe45beaccdc33) separates finite read and genuine lifting; [S90ak free packing factors](https://github.com/eliottcassidy2000/each-problem/commit/2102c3a7f2fc2999804cff3a11d92df81fda07bb) identifies a regime where a factor inventory really is recovered. None of these implies geometric origin. The next test is to derive a componentwise version using Noether normalization and examine when finite morphisms permit a named lift of the generic witness.

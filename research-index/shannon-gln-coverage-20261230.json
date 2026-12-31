@@ -235,10 +235,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Boxes.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Choice.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/ComplexityBoundsCost.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Conclusion.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Conclusion.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Constants.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Defs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Existence.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/InnerLevel.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/OuterLevel.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 106,
+  "lexicographic_cursor": 111,
   "passes": [
     {
       "full_files": [
@@ -953,8 +958,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/243b26047c68437e006f1c52760bee7ccc86ec45",
       "finding": "Exact layout boundary tax from flattened dyadic parameters"
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Constants.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Defs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Existence.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/InnerLevel.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/OuterLevel.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/5cfa0037e9c92fe53abdfe937993fc0599b893b9",
+      "finding": "Explicit logarithmically bounded scale seed; elementary double exponential upper for actual Num fields."
     }
   ],
-  "scope": "208/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 208
+  "scope": "213/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 213
 }

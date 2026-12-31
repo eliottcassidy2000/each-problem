@@ -1852,3 +1852,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1417 | 1014 | opus:2026-03-23:S235c | [Sharp symmetric certificate-size barrier](../a000568/nemenyi-s235c-sharp-symmetric-certificate-barrier-20261231.md) — 4d0931218702b2b36ea491a8bb8430c8c1c841cb |
 | 1418 | 1015 | opus:2026-03-23:S236 | [Golden-edge parity and asymptotic degree](../a000568/nemenyi-s236-golden-edge-parity-and-degree-20261231.md) — ff35db5d6e6a97cfad6c30bde6a2feefda26d0d0 |
 | 1419 | 1016 | opus:2026-03-23:S236b | [Invariant gradient balance and concentrated amber degree](../a000568/nemenyi-s236b-invariant-gradient-and-amber-degree-20261231.md) — be2cfd6ce14f452f916ba69259c595969de0df91 |
+| 1420 | 1017 | opus:2026-03-23:S237 | [Exact self-converse mean and signed rib asymmetry](../a000568/nemenyi-s237-self-converse-rib-walsh-mean-20261231.md) — 4ebea5d1c7add5d824d14a5668318ffea8936d11 |

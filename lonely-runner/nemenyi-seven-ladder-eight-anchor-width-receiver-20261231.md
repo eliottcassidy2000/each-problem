@@ -51,7 +51,7 @@ A generic u in a core-safe interval has eight labels. If all seven lifts are blo
 
 ## 5. Exact replay
 
-All core endpoints use D=lcm(14c:c in A)=5045040. Integer midpoint tests give elementary safe masks. The following was run by independent integer JS enumeration for all 4095 nonempty subsets and all 792 five-subsets on 58 finite grids.
+All core endpoints use D=lcm(14c:c in A)=5045040. Integer midpoint tests give elementary safe masks. The following was run by independent integer JS enumeration for all 4095 nonempty subsets and all 792 five-subsets on 60 finite grids.
 ```js
 const A=[1,2,3,4,5,7,8,9,10,11,12,13];
 const gcd=(a,b)=>b?gcd(b,a%b):a,lcm=(a,b)=>a/gcd(a,b)*b;

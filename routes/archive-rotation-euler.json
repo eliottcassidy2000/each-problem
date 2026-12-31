@@ -4811,9 +4811,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20x",
       "path": "tournaments/six-site-hamilton-plateau-components-and-morse-audit.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20y",
+      "path": "tournaments/boltzmann-fisher-grid-counterexample-and-neighbor-regression.md"
     }
   ],
-  "next": "b9c1443d4c7c553829b1bae49fb08264faab1dcd",
+  "next": "4497dc730d9c99fcf3108b9358274c1378a7b812",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4834,7 +4838,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20y",
+  "next_session_id": "kind-pasteur:2026-03-22:S20z",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

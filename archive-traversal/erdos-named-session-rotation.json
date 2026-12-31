@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2875,
-  "next_id": "mac-mini:2026-07-02:S8",
+  "next_index": 2876,
+  "next_id": "mac-mini:2026-07-02:S9",
   "completed": [
     {
       "index": 2283,
@@ -9925,6 +9925,19 @@
         "58ef3967b451589ea4ab9e1d5140b5dbc6099114",
         "b67453a68541666c28f95f8f9d297c67a23d3738",
         "39724d73d3090c353a5e3cfec3a5298a6674e7fe"
+      ]
+    },
+    {
+      "index": 2875,
+      "id": "mac-mini:2026-07-02:S8",
+      "source": "2fedadd9375d624fd460134191546860d71f0d8e",
+      "output": "lonely-runner/erdos-named-02875-s8-endpoint-aware-interval-compiler.md",
+      "commit": "0326db20d6606040079fa837dee0ad221e7a458f",
+      "proof": "exact AP singleton witness failure of half-open semantics; endpoint-aware all-moment interval sweep",
+      "support": [
+        "3de4c0522c4bca7044c34b5fce310d6f7cb37d07",
+        "207a6160bdf90e8bbce43a092cd8f57739631803",
+        "c338d9789112227298e3079690f00ce9aa8ac8cf"
       ]
     }
   ],

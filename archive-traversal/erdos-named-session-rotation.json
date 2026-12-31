@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2904,
-  "next_id": "kind-pasteur:2026-07-03:S26",
+  "next_index": 2905,
+  "next_id": "kind-pasteur:2026-07-03:S27",
   "completed": [
     {
       "index": 2283,
@@ -10302,6 +10302,19 @@
         "f22f76c31092bfbf790d177a1c96917ef4ba75c6",
         "e303faf91e8170b088ac8f66f585106c0f4a830d",
         "965d37bb734f2472487d073f35611043c7065b37"
+      ]
+    },
+    {
+      "index": 2904,
+      "id": "kind-pasteur:2026-07-03:S26",
+      "source": "32f01b2914c58367fdd86a41d7ebf1d780c5da70",
+      "output": "lonely-runner/erdos-named-02904-kps-s26-primitive-wall-star-positivity.md",
+      "commit": "8bd846694639b37d537f364c12119daada9fac7d",
+      "proof": "unshifted odd-q star positive strict measure for q+1 labels via primitive boundary; explicit 1/(2q V²) floor; 4541 CRT wall checks",
+      "support": [
+        "d1060649fc18cde951d480c5a8f62e1e398fdda3",
+        "96ae08da9cb52def75b801d17f7f3baef5a841da",
+        "eb365f33823562e249ac53b0e32b43e9775f7301"
       ]
     }
   ],

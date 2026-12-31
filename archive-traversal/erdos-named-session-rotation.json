@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2822,
-  "next_id": "kind-pasteur:2026-07-02:S7",
+  "next_index": 2823,
+  "next_id": "kind-pasteur:2026-07-02:S8",
   "completed": [
     {
       "index": 2283,
@@ -9245,6 +9245,19 @@
         "16680730fa33bb2d682c0e24ed3397c37291dc3f",
         "108fce0be584f0748e86bd984298f41f6f7bb453",
         "19dc73b8ef3ac30386d12252bc3296a3433c4874"
+      ]
+    },
+    {
+      "index": 2822,
+      "id": "kind-pasteur:2026-07-02:S7",
+      "source": "1c20c0d6d63079247a884367f25aa8552cb62509",
+      "output": "lonely-runner/erdos-named-02822-s7-sharp-two-ended-rectangle-ladder.md",
+      "commit": "36f9c26e7973b1a50e26dfc0b2ae4d423c493634",
+      "proof": "sharp two-ended interval-length operator and explicit all-height factor-two three-cluster family",
+      "support": [
+        "439f5aa718184103728ed8525993375cad1ec6da",
+        "97f7fb63b999a5cd5005699ff9879ece7eede39f",
+        "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f"
       ]
     }
   ],

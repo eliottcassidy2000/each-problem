@@ -1,0 +1,5 @@
+# Weil chronological transfer 795 — 2026-12-31
+Frozen 5415 named sessions at 7aa86d85a019c1b5744e217af7c38e608234b470; original random anchor index4646 S124, historical offset retained.
+Previous [794](https://github.com/eliottcassidy2000/each-problem/blob/7f81b207b8408e1c59bfb402d7bfdd7ec7b58d86/routes/weil-chronological-continuation-794-20261231.md).
+Index27 opus S7 grouped [perfectness receipt](https://github.com/eliottcassidy2000/math/commit/f3a02a719c899c5d52ea60c684c5944133a95fee), [endpoint decomposition](https://github.com/eliottcassidy2000/math/commit/f536e0ccbbff234606f248def85bdf35f60dfc85). [Seven-site Omega imperfection census](https://github.com/eliottcassidy2000/each-problem/commit/bc636adabb6db50ae1d9196087566f31745b1619): 2^21 boards, 104880 imperfect, 13440 without C7 in triangle-disjointness, explicit induced C9 witness and seven-cycle exact certificate. Correct weighted vs unweighted G sum. Does not classify all-order forbidden deck.
+Next index28 / transfer796 [opus S8](https://github.com/eliottcassidy2000/math/commit/52bf123639ae9c6a9c58fce9c62a5ba9f07f3050), actual manifest verified. Continue rotation.

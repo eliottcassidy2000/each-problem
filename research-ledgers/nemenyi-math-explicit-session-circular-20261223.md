@@ -1893,3 +1893,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1458 | 1055 | opus:2026-03-23:S272 | [Eventual exact two-apex wiring minimum class span](../a000568/nemenyi-s272-boundary-fiber-minimum-class-span.md) — 7cb8ce208b4477c312d124befbdabc2fcb000636 |
 | 1459 | 1056 | opus:2026-03-23:S273 | [Two-mark incidence Gram and line-Kneser spectral law](../a000568/nemenyi-s273-wiggly-two-mark-line-kneser-spectrum.md) — 6e57c362279347756a6dee79ebe49e1d77bc4d1b |
 | 1460 | 1057 | opus:2026-03-23:S273b | [Strict spine cut correction and sharp tile exposure](../a000568/nemenyi-s273b-spine-tile-cut-correction-sharp-independence.md) — 25ab3b0cad36351fe23370742265bb6486ae3654 |
+| 1461 | 1058 | opus:2026-03-23:S274 | [Rare non-twin neutral profile from four-module](../a000568/nemenyi-s274-rare-nontwin-neutral-profile.md) — d356889c689fecad50da684a84559ec58f9f4999 |

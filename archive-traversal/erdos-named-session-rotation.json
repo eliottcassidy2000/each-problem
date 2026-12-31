@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2895,
-  "next_id": "opus:2026-07-02:S42",
+  "next_index": 2896,
+  "next_id": "opus:2026-07-02:S43",
   "completed": [
     {
       "index": 2283,
@@ -10185,6 +10185,19 @@
         "41e5f8f818c11b768be7b38b8f44444c1b06fef6",
         "a1726ae866e7a4cd0ab333cd6e79ba5476029d64",
         "5e0928ac361017654c36e0c0ac3be97d58840c47"
+      ]
+    },
+    {
+      "index": 2895,
+      "id": "opus:2026-07-02:S42",
+      "source": "850c857640d08ccddf3ccf2fad575034aee5face",
+      "output": "lonely-runner/erdos-named-02895-opus-s42-fixed-shape-affine-gap-compiler.md",
+      "commit": "bafce9e8549352fec1acade41fd753f97ec5c6e7",
+      "proof": "exact fixed-shape affine gap compiler via integer interval projection; explicit tail and zero-domain guard audit",
+      "support": [
+        "9fa4a94ab9a22f92b8b7f3082ed73699bd1c7d83",
+        "b84afeba39c2e1176522ec348463ce1393e2ee13",
+        "58bd143224ce0b6775f90081dc01476b27f8619f"
       ]
     }
   ],

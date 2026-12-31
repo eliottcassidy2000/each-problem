@@ -1881,3 +1881,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1446 | 1043 | opus:2026-03-23:S261 | [Marked graph sign and tournament dart conservation](../a000568/nemenyi-s261-marked-graph-parity-tournament-dart-conservation.md) — 112cdb30cd4b78e5ea7005b38ae29cc44ee2a818 |
 | 1447 | 1044 | opus:2026-03-23:S262 | [Apex overlap first failure and four-site carrier](../a000568/nemenyi-s262-apex-overlap-first-failure-and-four-site-carrier.md) — aa0913e0a3e6dd2809e47c8ca57617c2bfa7e94a |
 | 1448 | 1045 | opus:2026-03-23:S262b | [Leading apex-residual overlap asymptotic](../a000568/nemenyi-s262b-apex-overlap-leading-asymptotic.md) — 773d295e8d6063893fc9028f1120ac104b4ba484 |
+| 1449 | 1046 | opus:2026-03-23:S263 | [All-order fixed cut/cycle defect and second symmetry term](../a000568/nemenyi-s263-fixed-cut-cycle-defect-and-second-symmetry-term.md) — d73c72c9fbe7b2ccfd2781d03ec52510d1d4554d |

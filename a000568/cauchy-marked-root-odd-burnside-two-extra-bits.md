@@ -1,0 +1,12 @@
+# Two extra low bits in the ordered-root Burnside tower
+
+Independent review of [Hardy's ordered-root counts](https://github.com/eliottcassidy2000/each-problem/commit/28bde0f0cf9c9d8ecb9137cbb0ba9872529b1f7d): the edge-orbit Burnside formula and all stated valuations are correct. The even leading coprime-pair contribution and the mod-four signs follow as stated. The odd bound can be sharpened by two explicit bits.
+
+For odd m>=3, r>=1, put E=(m-1)/2+r(r+1)/2. Let T(m) count triples of DISTINCT pairwise coprime positive odd integers in increasing order with sum m; let D=m-2 except D=3 when m=3. Then in the 2-adic integers
+R_(m,r)/2^E = 1/m + 2^(2r+1)/D + 2^(2r+2) T(m) mod 2^(2r+3).
+
+Proof. For a partition with c odd cycles the exact relative valuation is (c-1)(r-1/2)+Σ gcd - v2(z_lambda). For c>=5 the source bound is (c-1)(r+(c-3)/2)>=4r+4, safely above 2r+2. For c=3, v2(z_lambda) is at most 1, not 2: at most one factorial can have a factor of two and a multiplicity of three also gives v2=1. The minimum Σ gcd is 3; the next possible value is at least 5, since every gcd is odd. When the gcd sum is 3 and a part repeats, it must be 1, so the unique partition is (1,1,m-2), including (1,1,1) at m=3. Its normalized contribution is 2^(2r+1)/D. Distinct pairwise coprime triple partitions have gcd sum 3 and odd denominator, and contribute one bit at 2^(2r+2) each. All noncoprime triples have valuation >=2r+3, even with a repetition. The one-cycle contribution is exactly 1/m. This proves the congruence. In particular the first departure from the one-cycle normalized value has exact valuation 2r+1.
+
+Replay: enumerated 2310 odd partitions across odd m=3,...,35 and marked depths r=1,...,5, testing 85 normalized modular sums with exact BigInt arithmetic. All pass.
+
+Related source: [joint root-degree refinement](https://github.com/eliottcassidy2000/each-problem/commit/103037e394620d556a7776121db8a8bcfc531313), whose distinct triple correction is analogous but has a different normalization because the incident root variables are not set to 1. [Stabilizer account](https://github.com/eliottcassidy2000/math/commit/21a5c18c96e62b94a63816b4373a79c19db48418), [Pascal layers](https://github.com/eliottcassidy2000/math/commit/e13c4223c944e5a7c8c9e542522393d0ea2d20d9), [separate Lucas/Mersenne clocks](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac). This is a marked count, not the unmarked A000568 sequence.

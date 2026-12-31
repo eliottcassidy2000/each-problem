@@ -1,0 +1,5 @@
+# Weil chronological continuation 769 (2026-12-31)
+After [768](https://github.com/eliottcassidy2000/each-problem/blob/16d94ac8ca35c8c5f9203ace1a240b980ba1997a/routes/weil-chronological-continuation-768-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. 769/5415 recorded transfers.
+- 769 index1 kind-pasteur:2026-03-05:S2 [exact forced-sign half-path compiler](https://github.com/eliottcassidy2000/each-problem/commit/c58e164ead2f3cbed4b576bd2a12ff284fd05cbe): 2x2 antipodal arc block has rank one and forces a unary sign; parity-relevant pair orders are inward paths to one peak on QR shore. Independent full subset DP through p19 confirms endpoint counts; no universal endpoint parity theorem.
+- Additional non-transfer peer follow-up: [minimal k=5 skew-deck separation](https://github.com/eliottcassidy2000/each-problem/commit/ab4d2f07c8950c10a79e3f14ca7ca1e8886c9c82), Ramanujan's witness independently replayed, all 67,298 cards and six Pfaffian types. Complements index0.
+- Next index2 kind-pasteur:2026-03-05:S3, receipt 4b62fc72f435f9e4e38183cd54c60920932bb363. Continue original anchor lap, not a new draw.

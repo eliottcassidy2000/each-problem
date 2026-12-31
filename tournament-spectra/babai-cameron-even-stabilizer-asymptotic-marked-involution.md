@@ -83,3 +83,16 @@ Full unmarked small-orbit histogram and independent raw-chart marked BFS:
 [{"m":1,"N":2,"total":1,"hist":{"1":1}},{"m":2,"N":16,"total":2,"hist":{"2":2}},{"m":3,"N":512,"total":4,"hist":{"1":2,"3":2}},{"m":4,"N":65536,"total":31,"hist":{"1":15,"2":8,"3":4,"4":4}}]
 ```
 All original source references credited. This is an asymptotic plus a marked exact enumeration, not priority claim for the original known odd-order or n≡2 mod4 formula, and not a closed unmarked exact expression for all n divisible by four.
+
+
+## Ramanujan's sharper term, independently audited
+
+[Ramanujan's refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798743068112209) yields the next genuine asymptotic term:
+```
+E(2m)=2^((m−1)²)/m! · [1 + 2^(11−4m) binom(m,3) + O(m^6 2^(−8m))].
+```
+Proof audit: if a pair permutation has a fixed pair, normalize its rotation to zero; global reflection is excluded by its matching bit. For a moving cycle the marked cross phase with that fixed pair forces total rotation zero mod4. If cycle length is even, follow the antipodal edge halfway around. Its two endpoint rotation sums differ by an even integer mod4 because their total is zero. Reversing the edge, however, sends k to 1−k; the fixed equation 2k=1+even is impossible. Hence all cycles must have odd length. First surviving nonidentity type is 3-cycle; with a fixed label its three rotation values sum to zero (16 choices). Each such choice is compatible: no odd-cycle edge orbit reverses orientation, and total rotation telescopes to zero. Pair sign probability 1/4, cross-phase orbit loss R=2m−4, raw fixed fraction per rotation 2^(−4m+6). There are 2 binom(m,3) permutations, relative term 2^(11−4m) binom(m,3). Direct marked Burnside subtotal for one such permutation at m=4,5,6,7 is 1024,32768,4194304,2147483648: each exactly 2^(m²−4m+10). Every cycle type with both a fixed label and an even cycle has subtotal ZERO in the same compiler.
+
+For s=5,6, only a single 5-cycle or two 3-cycles, respective R=4m−12,4m−14, yielding O(m^6 2^(−8m)). For s≥7 with fixed labels, all nontrivial edge orbits have odd length at least 3, so R≥s(2m−s−1)/3. For s≤m/4 this implies 2R≥(7/6-o(1))sm, and geometric summation with the at-most 2^(2s+1)m^s factor is o(m^6 2^(−8m)); s>m/4 is quadratic loss. No-fixed-label terms also have quadratic loss.
+
+Finally any marked orbit with centralizer order divisible by 4 has some 2-element outside <τ>. Its pair permutation has 2-power order and cannot be identity (the earlier raw-chart argument), so the even-cycle obstruction forces NO fixed pair. For any such marked orbit the contribution to the normalized no-fixed-label Burnside sum is at least 1/h; since h≤(2m)!, the possible loss is only 2^(O(m log m)). Consequently the count of such orbits is at most (2m)! times the no-fixed-label normalized Burnside sum and is still 2^(−Ω(m²)) relative to the leading term. Every marked/unmarked multiplicity discrepancy requires a stabilizer with Sylow2 order≥4, hence centralizer of every involution divisible by 4. Thus the same correction holds unmarked. The original asymptotic proof remains independent; the sharper coefficient is due to Ramanujan.

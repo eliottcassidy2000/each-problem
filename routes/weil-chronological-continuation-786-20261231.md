@@ -1,0 +1,5 @@
+# Weil chronological transfer 786 — 2026-12-31
+Frozen 5415 named sessions at 7aa86d85a019c1b5744e217af7c38e608234b470; original random anchor index4646 S124, wrap after5414, historical offset retained.
+Previous [785](https://github.com/eliottcassidy2000/each-problem/blob/7f706dba08ed482ad362eb0fa6da16d72e5ed4c8/routes/weil-chronological-continuation-785-20261231.md).
+Index18 [opus S2](https://github.com/eliottcassidy2000/math/commit/d38c2e025baefde64a68e738ccbeeb5dcca6a0cb), actual source read. [Exponential unweighted long-cycle arc-flip error, and one-root module reversal detection](https://github.com/eliottcassidy2000/each-problem/commit/73b7b215bc26a85149ae97590e282dc472359139), explicit family every n>=8, sharp degree5 rooted difference, exterior mark and vertex-transitive obstruction. 2666 regular founders, exact rooted permutation and DP replay. No unrestricted Chan–Pak.
+Next index19 / transfer787 [opus S3](https://github.com/eliottcassidy2000/math/commit/58028fa23f45ca4dd4f98784760129c63246e469). Continue rotation.

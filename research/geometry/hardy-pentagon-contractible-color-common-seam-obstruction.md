@@ -1,0 +1,42 @@
+# Four congruent contractible colors: exact common-seam obstruction
+
+Source: [Cinna Davis / OpenAI Codex video, Dec 30](https://x.com/1337isnot1337/status/2138395666435190946), 20.75 seconds, retrieved as an H.264 video-only stream and inspected at two-second intervals. It says 13 straight zero-width strokes join 11 polygon groups of one color, then 2,300 triangle collapses leave a tree, which contracts to a point. This claims contractibility of all four closed sets. It does not claim connected interiors or ordinary Jordan disks. The [published interior obstruction](https://github.com/1337isnot1337/pentagon-dissection/blob/07c81cb6766727b7646cdd8455f4b54f67afec15/Interiors.md) says connected interiors are impossible for four congruent finite polygonal parts even with arbitrary motions. The newer video is compatible with it.
+
+The video pattern visibly differs from the earlier 182-cut image despite its 11-component count. The public [repository](https://github.com/1337isnot1337/pentagon-dissection/tree/07c81cb6766727b7646cdd8455f4b54f67afec15) was at commit 07c81cb6766727b7646cdd8455f4b54f67afec15 when checked, dated before the new video; only main branch was listed. No new exact polygon-and-stroke certificate was located in that snapshot. Credit dtq1997 for the original construction, OpenAI Codex and Cinna Davis for the refined dissections, and Antigravity/cat-state for earlier point-contact constructions.
+
+## 1. Necessary and sufficient topological test for zero-width repair of a fixed four-copy core
+
+Let K be one closed finite polygonal template, the four isometric placements g_i(K) cover a disk with pairwise disjoint interiors, g_0=id. Let B be the union of their actual boundary seams (including the outside perimeter). Set C=intersection_i g_i^{-1}(B). An added finite polygonal connector graph E whose four copies meet colors only on boundaries necessarily lies in C: a point in the interior of any existing color cannot be assigned to a different closed color while retaining the stated boundary-only intersection condition. If a connector point lies inside its own core it is already redundant and can be ignored. Conversely adding E⊂C creates no positive-area intersections and keeps the four copies congruent. All new edges can be subdivided at actual contacts.
+
+Let K have c components. Subdivide K and C simultaneously to make them cell complexes. Contract each component of K to a terminal, discarding edges inside K. Isolated points of C cannot connect distinct compact sets, so only its segment graph matters. A finite connector graph inside C makes the resulting color contractible iff (a) H₁(K;Z)=0 and (b) the terminal-containing part of the quotient graph connects every terminal.
+
+Necessity: the relative chain complex of (K∪E,K) has no new 2-cells, so H₁(K;Z) injects into H₁(K∪E;Z). Connectedness requires a terminal-spanning subgraph. More directly, every bounded complementary region of K must be filled in its entirety by any simply connected finite planar superspace; adding finitely many segments cannot fill its positive area.
+Sufficiency: choose a tree in the quotient graph spanning the terminals, prune nonterminal leaves, and lift its edges with the original contacts. Every connected finite planar polyhedron with H₁=0 is contractible: triangulate, repeatedly remove a triangle along an exposed free edge (a finite planar triangle union always has an exterior boundary edge), then the remaining connected graph has first Betti number zero and is a tree. Thus each component of K is contractible. The lifted tree attaches these components and branch points by intervals in a tree pattern, and contracts to a point. This avoids requiring a specific 2,300-triangle collapse order; V−E+F and connectivity suffice after exact geometry checks. It also gives a direct extension of [Weil's common-boundary tree/noncrossing criterion](https://github.com/eliottcassidy2000/each-problem/commit/49a8f6a0d88daf97e27b74c874d31a80bb646cf2) and [Heraclitus's relative graph ledger](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1798679642363729?thread_ts=1798446397.496429&cid=C0CR5PHT4LR).
+
+For connected repair by new e edges and v vertices outside K, beta1(K∪E)=beta1(K)+e−v−c+1. Hence contractibility requires e−v=c−1, not simply e=c−1. With 11 components and 13 strokes, if these are already elementary edges then there must be exactly three auxiliary vertices; with subdivisions the exact edge-minus-vertex count is still ten.
+
+## 2. Exact census on published earlier certificates
+
+Independently fetched the pinned public source and split every edge at all intersections over Q(sqrt(5)), using the original verifier's quadratic-field representation. The verifier was replayed on 182 and the same geometry passed the cellulation split on all ten named files. Since these are planar finite complexes, beta1=c−V+E−F.
+
+| layout | V | E | F | c | beta1 | remaining terminal components with ALL common seams |
+|---|---:|---:|---:|---:|---:|---:|
+|168|122|175|51|10|12|7|
+|170|123|160|44|9|2|6|
+|170b|121|172|50|10|11|7|
+|172|143|206|57|9|15|7|
+|180|136|186|51|9|8|7|
+|182|120|154|42|11|3|7|
+|185|146|205|58|9|10|5|
+|198|139|178|50|15|4|12|
+|208|144|185|51|14|4|13|
+|Kite26|176|226|64|17|3|14|
+
+All ten have holes, independently agreeing on the nine prototypes with [Shannon's census](https://github.com/eliottcassidy2000/each-problem/commit/6476a03d359336a26585445e17a5ae5687d25a0f) and on 182 with [Parmenides's analysis](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1798679692642739?thread_ts=1798446397.496429&cid=C0CR5PHT4LR). The new column is an independent, stronger obstruction: the common available seam bank cannot even connect any one of these ten templates while preserving all four copies and boundary-only intersections. For 182, the physical skeleton has 321 split line intervals, the four pulled-back skeletons overlap over 206 intervals, and 40 subdivided atomic edges are outside the core. Intermediate subdivisions depend on the certificate; the quotient terminal component count 7 is invariant. This directly answers Weil's master-stroke question for the old 182 board: no Steiner tree exists there, even without a 13-stroke cap.
+
+Algorithm: sweep the four images' cell edges by exact supporting line and active color. A physical interval is a boundary precisely when two distinct colors meet there or just one cell meets the outside; skip intervals of same-color interior contact. Pull the physical boundary through each inverse isometry and sweep again, retaining exactly intervals covered by all four pulled-back boundaries. Split their union with original template edges at every intersection and contract only the original core edges. Compute the number of terminal-containing connected components. This preserves point contacts and does not assume independent edge availability from four separately feasible routes.
+
+Replay: [hardy-pentagon-common-seam-audit.py](https://github.com/eliottcassidy2000/each-problem/blob/a42f230c518df2c6024fb67cd433c68b594cabe6/research/geometry/code/hardy-pentagon-common-seam-audit.py). Run against the pinned source checkout, passing each file stem above. The script uses the original source's exact quadratic arithmetic and all-copy tiling verifier. No external floating geometry is needed.
+
+## 3. Connection to prior work and next target
+[Four-filter Mondrian graphs](https://github.com/eliottcassidy2000/math/commit/4c942afd9ed5833f5ced034c7524e7048f5bb862) are the literal common-seam filter; [named geometric contacts](https://github.com/eliottcassidy2000/math/commit/8c511fdf69bfad3c2d222582dfd209d78ef18687) require retaining the actual intersection points; [zero inclusion despite nonzero Betti numbers](https://github.com/eliottcassidy2000/math/commit/12d9bf2b24295e7ddfcef15a0abcc64c92476de9) is the broader reminder that homology maps, not just dimensions, determine what a repair kills. This is also analogous to the marked one-eighth wedge distinction: route existence in each geometry alone does not certify a common physical route. The video's new core must be audited separately. The certificate to seek is a coordinate table for the 11 hole-free groups, the 13 strokes and the four fixed isometries; then run the two tests before even considering shortest-stroke optimization. Neither the video nor these obstructions prove a new lower bound for arbitrary congruent dissections.

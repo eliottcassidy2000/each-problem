@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2917,
-  "next_id": "kind-pasteur:2026-07-03:S39",
+  "next_index": 2918,
+  "next_id": "klein:2026-07-03:S119",
   "completed": [
     {
       "index": 2283,
@@ -10427,6 +10427,14 @@
       "output": "lonely-runner/erdos-named-02916-kps-s38-conditional-multi-clock-far-peel.md",
       "commit": "cbea90e6aed00b1f23058093f857029ff01eead2",
       "proof": "Exact conditional multi-clock far-peel with shifted-grid arc-count error sum C_j/N_j; fixed low clock and translated pair have nonindependent limit 121/196; 288 exact validations; source corrects S37 missed GW family."
+    },
+    {
+      "index": 2917,
+      "id": "kind-pasteur:2026-07-03:S39",
+      "source": "8b8d12649b98f39b07709ca8ea5e471de2cddf36",
+      "output": "lonely-runner/erdos-named-02917-kps-s39-rational-far-cluster-residue-correction.md",
+      "commit": "cd4d09b7513808b396f100620490a7ad90683137",
+      "proof": "Exact multi-offset residue correction F(N)=F_inf+Σ C_e(N mod Q)/(N+e) at every positive height via signed Bernoulli endpoint antiderivative; Vandermonde moments detect all cancellation; 480 masses +1050 periodic comparisons."
     }
   ],
   "broad_additional": {

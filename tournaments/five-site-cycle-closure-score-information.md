@@ -1,0 +1,7 @@
+# S20v: closure and nonclosure score information
+
+[Actual S20v](https://github.com/eliottcassidy2000/math/commit/5349da9117bff5586190fb981af1f5fde7c65c32), script/output and both message files read. The complete labeled n=5 replay gives the precise ratios Var(E[X|sorted scores])/Var(X): H=129/133, HC=17/21, L=H−5HC=41/77. The first two match the source's rounded values; L explains a little over half its variance by scores, and is the least score-determined of the three. L is not new information independent of (H,HC): it is their exact linear combination.
+
+The source's own table contradicts “HC determines H except H=15”: HC=0 occurs at H=1,3,5; HC=1 at H=9,11; HC=2 at H=13,15; HC=3 only at H=15. Only H→HC is unique except H=15. The verified strong class count 544 agrees with Camion's theorem (Hamilton cycle iff strong, n>=3), not an additional general theorem first obtained from this census. The absent L=2 at order five follows from H odd and the finite H gap set exactly as the source notes, not a global closure gap.
+
+Exact replay enumerate all 1024 labeled masks, count all directed Hamilton permutations and closed ones beginning at root0, record each score-class multiplicity and sums of H,HC,L. Ratio for any coordinate X is (NΣ S_b²/N_b−S²)/(NΣX²−S²), N=1024. The finite H=15 collision and the [true extreme closure identity](https://github.com/eliottcassidy2000/each-problem/commit/7a9e87a690e014c8f1c09fb92aac0654e222404f) show that no cusp-form or regular-score extremum follows from this split.

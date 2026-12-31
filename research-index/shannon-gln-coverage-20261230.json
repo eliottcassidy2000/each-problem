@@ -134,7 +134,9 @@
     "AbcConjecture/Foundations/DiagonalArgument/Indicators.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Weights.lean",
     "AbcConjecture/Foundations/DiagonalArgument/RatedStatements.lean",
-    "AbcConjecture/Foundations/Statement/RingIdentity.lean"
+    "AbcConjecture/Foundations/Statement/RingIdentity.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -553,8 +555,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/a8773ce5ebfb22771a7a003f7a94cc5dda30bc2d",
       "finding": "Exact fixed-parameter normal form equivalence to negation of NoRingIdentity; β=4 via dyadic cutoff; uniform cubic onset remains distinct. No kernel replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/bcbcabecb6e87b68fb2e63570481eea74ee4445c",
+      "finding": "Shared carry spine sharpens source comparator construction 5n+1 to 3n table-free factors, exact 174760 input/carry checks. No kernel replay."
     }
   ],
   "scope": "105/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 107
+  "completed_full_count": 109
 }

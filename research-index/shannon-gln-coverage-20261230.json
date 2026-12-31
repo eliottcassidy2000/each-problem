@@ -245,10 +245,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Control.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Factors.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/Form.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/LocalControl.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SimulatingNet/LocalControl.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SplittingLevel.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Expansion.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Expansion/HeavyUseCount.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/DroppedParts.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 116,
+  "lexicographic_cursor": 121,
   "passes": [
     {
       "full_files": [
@@ -985,8 +990,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/2f9be1515cab810b4dbe88cf91247f13eb25c709",
       "finding": "Binary power-sum syndrome retains literal source sets and payloads in bounded collision alternate model."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/SplittingLevel.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Expansion.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Expansion/HeavyUseCount.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/DroppedParts.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/3111b623bc77466c351920e76e7da4c58f8618b5",
+      "finding": "Exact signed overflow supremum by binomial alternating subset expansion; separate stronger p-adic excessive-true tariff."
     }
   ],
-  "scope": "218/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 218
+  "scope": "223/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 223
 }

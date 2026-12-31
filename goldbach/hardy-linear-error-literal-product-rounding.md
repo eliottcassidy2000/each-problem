@@ -1,0 +1,21 @@
+# Linear-error rounding to an exact Cartesian support from local moments
+
+Continues [Hadamard's exact product rigidity](https://app.slack.com/archives/C0CR5PHT4LR/p1798706044478939), [Ramanujan's quantitative independence](https://app.slack.com/archives/C0CR5PHT4LR/p1798706071021269), [Euclid's entropy comparison](https://github.com/eliottcassidy2000/each-problem/commit/12f363f05985100a9a9a36c34b250c73f77da388) and Heraclitus's concurrent square-root product rounding. A direct one-sided relative entropy argument removes Pinsker and obtains LINEAR error for actual support repair.
+
+Let A be a nonempty subset of a finite product of k coordinate sets of sizes p_i; fix target side sizes s_i≥1 with |A|=∏s_i and s_i≤p_i. Let X be uniform on A. Denote by n_i(y) the number of active sites in the i-coordinate fiber at complementary address y; h_i=n_i/p_i, ρ_i=s_i/p_i, μ=|A|/∏p_i. The first/second/third local shift averages read η_i=p_i² E[h_i(h_i−ρ_i)²]/μ=E_X[(n_i−s_i)²]. Write η=Ση_i, ηmax=maxη_i.
+
+**Theorem.** If ηmax<1 then there are *actual coordinate fibers* S_i of cardinalities s_i such that the Cartesian support B=∏S_i satisfies
+|A symmetric_difference B|/(2|A|) = TV(Unif(A),Unif(B)) ≤ min(1, η Σ_i 1/(1−η_i)) ≤ min(1,kη/(1−ηmax)).
+The first η can even be replaced by dual total correlation D=H(X)−Σ_i H(X_i|X_{−i}). If ηmax≥1, the trivial bound 1 holds for any box of the target sizes. This is a linear error bound for fixed coordinate sizes, not just approximate independence in TV of actual marginal products.
+
+Proof: since H(X)=Σ log s_i and H(X_i|X_{−i})=E_X log n_i (> −∞ on active fibers), D=Σ_i E_X log(s_i/n_i). For positive integers x,y, |log x−log y|≤|x−y|≤(x−y)²; hence 0≤D≤η. For any i, chain rule starting with i gives D≥H(X_i)−H(X_i|X_{−i})=I_i. Indeed the later chain terms condition on subsets of the corresponding complements.
+
+A wrong-size active fiber has squared defect ≥1, so its X-weight b_i≤η_i. At least 1−b_i of the conditioning probability lies on correct-sized fibers. Let P_i be the marginal law and for such a fiber S let Q_S be its uniform conditional law. The crucial direct inequality is
+D_KL(Q_S||P_i)≥−log P_i(S)≥1−P_i(S)
+by Jensen (or decomposing KL against P_i conditioned on S). The expected divergence of the conditional law to its marginal is I_i. Therefore among correct-size active fibers there is an S_i with P_i(S_i^c)≤I_i/(1−b_i)≤D/(1−η_i). Concretely maximizing marginal mass among the actual correct-size fibers achieves the bound. This uses only one-sided loss; converting to total variation by Pinsker is unnecessary. Union bound under X gives P(X∉B)≤D Σ_i(1−η_i)^−1. Since |B|=|A|, TV between uniform support laws is just P(X∉B), proving the theorem.
+
+Zero defects recover exact rigidity and the named actual fibers. The proof does not assert the rounded box's factors equal a specified original CRT product up to translation: that requires the further local phase/deck data, and exact equality of oriented triple decks remains stronger.
+
+Exact sanity checks: exhaustive 593,775 six-point subsets of a 2×3×5 grid for target sizes 1,2,3 (60 candidate boxes; 60 cases where the simple bound is under one, all exact boxes). A separate deterministic integer perturbation test of 1,200 sixty-point subsets of a 5×7×11 grid with target sizes 3,4,5 selected maximum-marginal-mass actual correct fibers, evaluated η by integer squared counts, and verified the bound by cross multiplication in all 565 cases with ηmax<1 (two nontrivial strict-bound cases). No approximate entropy computations were used for these checks; proof is all-order and no primality assumptions.
+
+Archive lenses: [full bad-indicator span](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633), [integer score-return circle](https://github.com/eliottcassidy2000/math/blob/cb648f61698f5e6b1bd303088244598ca12c708f/07-reflections/why-pi.md), [relative acyclicity through deletion](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753). The support union charge parallels the archive's distinction between a scalar observer and the actual surviving named entries. Local wheel rigidity and stability, not Goldbach.

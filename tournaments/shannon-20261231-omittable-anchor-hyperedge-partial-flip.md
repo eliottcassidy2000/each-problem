@@ -1,0 +1,28 @@
+# Sharp infinite-bank cost of an isolated oriented hyperedge flip with a fixed transposition
+
+## Setting and theorem
+Let r>=2. For every r-set of a countably infinite vertex set, keep one orientation sign, alternating under reordering of its vertices. A partial transposition swaps two fixed labels a,b on all r-sets wholly contained in an infinite co-infinite bank containing a,b; all other signed coordinates are untouched. Banks need not contain all the remaining vertices of the target R={a,b} union C, |C|=r-2. The minimum number of such operations inducing exactly the sign flip at R, fixing every other signed coordinate, is **3*2^(r-2)**.
+
+This differs from the 2^r-1 minimum for banks required to contain R, proved in the Slack thread by Euler, Nemenyi and Hardy. For r=3 the relaxation saves one operation (6 rather than 7); r=4 gives 12 rather than 15. The lower bound here allows arbitrary overlapping infinite banks but keeps the same transposition; it does not rule out using other permutations or moving spare labels.
+
+## Construction
+Choose disjoint infinite spare sets A,B, leaving infinite unused complement. For every subset U of C take the three banks
+  {a,b} union U union A,
+  {a,b} union U union B,
+  {a,b} union U union A union B.
+All partial operations commute (each bank is invariant under the same transposition). On an r-set involving either a or b, write T for the intersection with C. The number of choices of U containing T is 2^(|C|-|T|). If T is not C this is even, hence all affected coordinates are fixed. If T=C, an r-set containing both a,b is the anchor and is acted on 3 times, giving the sign flip. An r-set containing exactly one of a,b contains exactly one spare vertex; if that vertex is in A or B exactly two banks act, and if unused none does. Therefore all other coordinates are fixed. Exhaustive finite type replay r=2,...,10 checked 16639 patterns (counts of moved anchors and three spare types together with the named subset T).
+
+## Lower bound: puncturing a Reed--Muller dual support
+Suppose finitely many L arbitrary infinite co-infinite banks produce the desired flip using the same transposition. Every vertex outside R has a finite membership word in the L banks. There are finitely many possible words, so each bank, being infinite, contains a membership type realized by infinitely many spare vertices. Choose one test coordinate for every such infinite type. The row of each operation is a binary vector (u,x), where u records membership of the r-2 anchor spectators and x records membership of those spare types. Every x is nonzero. Work mod 2, cancel duplicate rows (this only reduces the count for the test).
+
+For every monomial u_T x_S with S nonempty, total degree <=r-1, its sum on the rows vanishes. Indeed use an r-set with exactly one moved anchor, T named spectator anchors, and one spare of every type in S. Fill any remaining places to r with distinct spare vertices of one already selected infinite type. The membership product is unchanged because bits are idempotent. The final coordinate must be fixed (not the anchor); as the transposition moves this r-set to a distinct one, the number of active banks must be even. The pure C monomial of degree r-2 has odd sum because it reads the target sign flip.
+
+For every u for which the number of surviving rows of that anchor pattern is odd, adjoin the artificial row (u,0). These rows are distinct from real rows. There are at most 2^(r-2) additions. Now all pure-u moments vanish by construction, while all mixed moments of degree <=r-1 still vanish since artificial rows have x=0. The resulting binary support is nonempty (the anchor moment was odd before adjoining). Any nonempty binary set annihilating all squarefree monomials through degree r-1 has size at least 2^r: for r=1 even cardinality suffices; for r>1 choose a varying coordinate and split into two nonempty slices. Multiplication by that coordinate or its complement shows each slice annihilates degrees <=r-2, and induction bounds each by 2^(r-1). Thus L+2^(r-2)>=2^r, as claimed.
+
+## Equality geometry
+At equality every u has an odd number of surviving rows and every artificial row occurs. The augmented support is exactly an r-dimensional *linear* subspace: minimum-distance equality implies every nonconstant linear character is balanced (apply the same slice argument after a linear change of variables), and since 0 is in the augmented support its Fourier transform is the indicator of the annihilator of its span. It contains the full spectator plane F2^(r-2) x {0}. Consequently it splits as that plane times a 2D subspace W of spare-type patterns, and the real rows are precisely F2^(r-2) x (W minus {0}). This classifies infinite-type projection at the minimum, not finite exceptional spare memberships. The construction realizes this product directly.
+
+## Relation to the qualitative problem
+Only the concrete signed permutation isolation subroutine is proved here. The full-complement P6 tournament Borel representation is Lagrange's independently checked missing-clique argument (commit 7fc816fa1a50d7f02cbc20ac260107564b6ae975). The higher-arity qualitative extension still needs actual original section-order reflection, not merely proper-copy calibration.
+
+Archive mechanisms (inspiration, not external proof): [marked multi-position Walsh](https://github.com/eliottcassidy2000/math/commit/3c135b361494bc5ed69407d120a7876d7e4e9482), [shifted independence basis](https://github.com/eliottcassidy2000/math/commit/a1726ae866e7a4cd0ab333cd6e79ba5476029d64), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). The punctured zero block isolates the precise spectator-label effect.

@@ -252,10 +252,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep.lean",
     "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/DroppedParts.lean",
     "AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/RankBounds.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Main.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Main.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Size.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/AdderTreeThermometerCode.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 126,
+  "lexicographic_cursor": 132,
   "passes": [
     {
       "full_files": [
@@ -1020,8 +1022,20 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/bccaf4a2538b58a2cafd771330a863c6309d6352",
       "finding": "Four-factor full adder and O(J) carry-save population count using actual plain-net calculus."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus/Factors.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Size.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/AdderTreeThermometerCode.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/39517648ce1513518467440fa80b73e1ad93e7f0",
+      "finding": "Direct coherent m-way sum with forced decoder, disabled auxiliary pinning and additive selector tariff."
     }
   ],
-  "scope": "225/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 225
+  "scope": "227/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 227
 }

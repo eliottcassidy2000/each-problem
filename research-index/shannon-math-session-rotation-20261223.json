@@ -4888,10 +4888,18 @@
       "output": "research/tournaments/shannon-s108c-hamilton-planted-pair-overlap-second-order.md",
       "commit": "64b60dcfd42829092c58888c43881b4982c4d7c6",
       "proof": "Relative permutation invariance and second-order H²-planted overlap law, total variation remainder O(n^-3)."
+    },
+    {
+      "index": 303,
+      "raw_index": 304,
+      "id": "kind-pasteur:2026-03-14:S108d",
+      "output": "research/tournaments/shannon-s108d-signed-run-involution-grand-formula-error.md",
+      "commit": "04d51b5ef5ac6e0654dbd6633933aa4b95480044",
+      "proof": "Sign-reversing odd-run cancellation, exact B_k coefficient and strict old-formula overcount every n>=8."
     }
   ],
-  "next_index": 303,
-  "next_id": "kind-pasteur:2026-03-14:S108d",
+  "next_index": 304,
+  "next_id": "kind-pasteur:2026-03-14:S108e",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4920,6 +4928,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 304,
+  "raw_next_index": 305,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

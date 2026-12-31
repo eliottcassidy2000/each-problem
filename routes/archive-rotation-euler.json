@@ -4775,9 +4775,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20o",
       "path": "tournaments/odd-almost-source-sink-regularity-port-criterion.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20p",
+      "path": "tournaments/staircase-interface-noninjectivity-and-reversal.md"
     }
   ],
-  "next": "d7ee095875dc7a316e9c82be19e0a99e9a1dd1fb",
+  "next": "c6ffc9f53d4bcb2928aa6665f51bbe5545f7429b",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4798,7 +4802,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20p",
+  "next_session_id": "kind-pasteur:2026-03-22:S20q",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1891,3 +1891,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1456 | 1053 | opus:2026-03-23:S270 | [Connected even-carousel neutral Cayley fibers](../a000568/nemenyi-s270-connected-neutral-fibers-even-carousel.md) — 91f5ae1884f24667cd239065c8e720139a8f72cd |
 | 1457 | 1054 | opus:2026-03-23:S271 | [Neutral Cayley girth and genus obstruction](../a000568/nemenyi-s271-neutral-fiber-girth-and-nonpolytopality.md) — 60d37aa05c5ac020a8a85a84c8c21f4ae111834d |
 | 1458 | 1055 | opus:2026-03-23:S272 | [Eventual exact two-apex wiring minimum class span](../a000568/nemenyi-s272-boundary-fiber-minimum-class-span.md) — 7cb8ce208b4477c312d124befbdabc2fcb000636 |
+| 1459 | 1056 | opus:2026-03-23:S273 | [Two-mark incidence Gram and line-Kneser spectral law](../a000568/nemenyi-s273-wiggly-two-mark-line-kneser-spectrum.md) — 6e57c362279347756a6dee79ebe49e1d77bc4d1b |

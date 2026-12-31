@@ -4880,10 +4880,18 @@
       "output": "research/tournaments/shannon-s108b-corrected-global-walsh-fraction-minimum.md",
       "commit": "f988d8afce5bc5deded6a1b273ea6b346d2e8d1a",
       "proof": "Exact corrected degree-two variance fraction global minimum 120/131 at n7 and n8 via 61 rational tests plus analytic tail."
+    },
+    {
+      "index": 302,
+      "raw_index": 303,
+      "id": "kind-pasteur:2026-03-14:S108c",
+      "output": "research/tournaments/shannon-s108c-hamilton-planted-pair-overlap-second-order.md",
+      "commit": "64b60dcfd42829092c58888c43881b4982c4d7c6",
+      "proof": "Relative permutation invariance and second-order H²-planted overlap law, total variation remainder O(n^-3)."
     }
   ],
-  "next_index": 302,
-  "next_id": "kind-pasteur:2026-03-14:S108c",
+  "next_index": 303,
+  "next_id": "kind-pasteur:2026-03-14:S108d",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4912,6 +4920,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 303,
+  "raw_next_index": 304,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

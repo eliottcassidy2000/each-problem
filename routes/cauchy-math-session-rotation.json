@@ -8306,11 +8306,15 @@
     {
       "id": "claude:2026-06-06:S684",
       "commit": "868ae2c64d00e1dab2c72815a02df157ac381edd"
+    },
+    {
+      "id": "claude:2026-06-06:S686",
+      "commit": "7accc3b735ec8eaaae91587d2ed73b506cd9f11b"
     }
   ],
-  "next_id": "claude:2026-06-06:S686",
-  "next_index": 1833,
-  "coverage_note": "2068/5410 verified sessions; S684 marked two-port coloring.",
+  "next_id": "claude:2026-06-06:S687",
+  "next_index": 1834,
+  "coverage_note": "2069/5410 verified sessions; S686 sharing arc Hessian.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

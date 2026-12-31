@@ -1816,3 +1816,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1381 | 978 | opus:2026-03-23:S195 | [Both tournament flip-quotient diameters have sharp quadratic leading order](../tournaments/nemenyi-transfer-1381-s195.md) — 64b7f017f50edca1b627734e5fa7d347df5b36d5 |
 | 1382 | 979 | opus:2026-03-23:S196 | [Exact Markov spectral gap of the orbit-lumped tournament flip chain](../tournaments/nemenyi-transfer-1382-s196.md) — 27276061fd7a393cc74c5fa52cef3ab32b118b2e |
 | 1383 | 980 | opus:2026-03-23:S197 | [Sealed self-converse cubes and component growth](../tournaments/nemenyi-transfer-1383-s197.md) — 004dec9ae55a4da36b7461e0b81ffa9dfb6c2543 |
+| 1384 | 981 | opus:2026-03-23:S198 | [Palindromic score graphs first lose medianity at eight; strong at ten](../tournaments/nemenyi-transfer-1384-s198.md) — 0b5ffec3abf20dcb66ed805d44c07544958ee781 |
+| 1385 | 982 | opus:2026-03-23:S199 | [Corrected GS average and second Burnside corrections](../tournaments/nemenyi-transfer-1385-s199.md) — e2925413d91b96fbf1d7ab6fcf8f563e097a2e76 |
+| 1386 | 983 | opus:2026-03-23:S200 | [Marked extrema-deletion fiber stalls first nonregular at eight](../tournaments/nemenyi-transfer-1386-s200.md) — df148c7cce7d66f305e324b625741ac98c43d483 |

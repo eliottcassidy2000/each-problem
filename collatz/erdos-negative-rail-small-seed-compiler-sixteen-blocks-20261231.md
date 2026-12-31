@@ -2,7 +2,7 @@
 
 This complements, rather than supersedes, the stronger [Lagrange ranked-height, 45-block classification](https://github.com/eliottcassidy2000/each-problem/commit/bc3d634e7127d161cca2e6de8f833f34eab9ca3d). The novelty is a small direct physical seed bank instead of enumerating block words or verifying every start through 2^36. This independently classifies the ≤16-long-valuation regime using only 2,202,361 as the largest candidate start. No claim on unrestricted cycles or divergence.
 
-For the notation and exact transfer see [two-sided wedge cylinders](https://github.com/eliottcassidy2000/each-problem/commit/84e5284e869ec5cd4b8054cebc19ffac8826218e). If a nontrivial cycle contains k blocks with total m odd steps and L exponents, put α=log₂3 and S_k=Σ_{j<k}α^j. At ANY block start x, set z=log₂(x−1). The block recurrence gives z' < αz−b<αz, and r≤z. Thus m<S_k z for each start, yielding the fixed-k exponential height bound x−1>2^(m/S_k). Conversely the exact telescoped multiplier gives
+For the notation and exact transfer see [two-sided wedge cylinders](https://github.com/eliottcassidy2000/each-problem/commit/84e5284e869ec5cd4b8054cebc19ffac8826218e). If a nontrivial cycle contains k blocks with total m odd steps and L exponents, put α=log₂3 and S_k=Σ_{j<k}α^j. At ANY block start x, set z=log₂(x−1). The block recurrence gives z' < αz−b<αz, and r≤z. Thus m≤S_k z for each start, yielding the fixed-k exponential height bound x−1≥2^(m/S_k). Conversely the exact telescoped multiplier gives
 
     0<Λ=m log3−L log2<Σ_i 1/(x_i−1)≤k/(x_min−1)
     and Λ≤k log(9/8)<k/8.
@@ -17,7 +17,7 @@ For any fixed k with S an integer ≥S_k, the exponential bound gives Λ<k·2^(�
 
 Choose T=eS with integer e so that 2Tk·2^(−e)<log2. For m≥T, monotonicity of m·2^(−m/S) ensures Legendre's condition |α−L/m|<1/(2m²), hence the reduced L/m is a continued-fraction convergent p/q lying below α. Exact rational interval computation checks all convergents through 10^16 (first beyond: 206745572560704147/130441933147714940). For each below convergent, λ_q=q log3−p log2 > k·2^(−floor(max(T,q)/S)), with a conservative cap at exponent 140. A multiple of the convergent has Λ≥λ_q and m≥max(T,q); hence impossible. All arithmetic in the finite screening code below uses outward rational bounds. No floating point gap comparisons.
 
-For m<T, let a=floor(mα). The exact Λ<k/8 implies L≥a−k (a conservative range), and L≥m+k. Use the lower enclosure for Λ to filter with the coarser k·2^(−floor(m/S)) and the k/8 bound and safely cap x_min. A further coarse feasibility test uses the lower bound 2^floor(m/S). Replay ALL minimum seeds up to the maximum of the pairwise caps. A cycle of exactly k blocks must return within the largest surviving m. The six output fields below are k, S, T, surviving pairs, largest m, largest seed; the other two are counts of seeds and accelerated steps.
+For m<T, let a=floor(mα). The exact Λ<k/8 implies L≥a−k (a conservative range), and L≥m+k. Use the lower enclosure for Λ to filter with the coarser k·2^(−floor(m/S)) and the k/8 bound and safely cap x_min. A further coarse feasibility test uses x_min≥1+2^(m/S), hence x_min>2^floor(m/S). Replay ALL minimum seeds up to the maximum of the pairwise caps. A cycle of exactly k blocks must return within the largest surviving m. The six output fields below are k, S, T, surviving pairs, largest m, largest seed; the other two are counts of seeds and accelerated steps.
 
 ## Runnable independent certificate
 

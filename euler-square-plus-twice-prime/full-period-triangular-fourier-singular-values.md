@@ -1,0 +1,13 @@
+# Full-period triangular prime observer: exact Fourier singular values
+
+Following the peer's [literal divisor difference kernel](https://app.slack.com/archives/C0CR5PHT4LR/p1798748105711419) and [ternary winding windows](https://github.com/eliottcassidy2000/each-problem/commit/c96153f29f21ae76862cb1d6166282efdc38ce0c) prompt. This is the full-period version, not a claim for the truncated physical prime-root interval.
+
+Write m=Hq with H=2^h, q odd, and T_j=j(j+1)/2. On the residue cycle Z/m, define Rg(n)=sum_{0<=j<2m}g(n-T_j). The complete Fourier multiplier is U(k)=sum_j exp(2pi i k T_j/m); the sign convention is immaterial for singular values.
+
+CRT separates the 2H-long dyadic variable from q-long odd variable. The triangular residues modulo H occur twice each in a full cycle mod 2H: on j=0..H-1 they are distinct, because if H divides T_j-T_i, the even one of j-i and j+i+1 would be divisible by 2H, impossible in the prescribed range. The second half gives another permutation (or use reflection j -> 2H-1-j). Thus U(k)=0 unless H|k. When k=H b, the dyadic factor is 2H and the remaining sum modulo q is sum_j e_q(b T_j). Complete the square: j -> 2j+1 bijective, T_j=( (2j+1)^2 - 1)/8 mod q. The magnitude squared of the resulting quadratic Gauss sum is q gcd(b,q). To see this, reduce by d=gcd(b,q), giving d times a primitive sum over q/d; its magnitude squared is q/d by expanding and using the bijection (u,v) -> (u-v,u+v) mod odd q. Therefore
+|U(k)|² = 0 if H does not divide k, else 4 H² q gcd(k/H,q).
+The rank of R is exactly q; its kernel is exactly functions with zero average on each residue fiber mod q. For normalized averaging R/(2m), every surviving mode has squared singular value gcd(b,q)/q. In particular, for prime odd q, all nonconstant surviving modes are contracted in L² by q^-1/2, and all other modes vanish. This is a literal finite operator, not the Banach contraction of physical prime search.
+
+For real mean-zero g, Parseval yields ||Rg/(2m)||² = sum_{b=1}^{q-1} gcd(b,q)/q |ghat(Hb)|². If g is supported on prime indicators in a cyclic model, this shows exactly which fine frequencies a full triangular clock forgets, even if the original finite model has severe structure. The actual incomplete root window does not have the dyadic cancellation; therefore global primality can't be recovered from this register alone. Numerical Fourier checks on all 2484 modes for 2<=m<=70 matched the exact formula; proof is independent of numerics.
+
+The joint checkerboard and Smith prompts are seen concretely here: the rank loss is the 2-primary fiber, but the odd-character frequencies are not lost and carry distinct divisors. No identification with the tournament lattice critical group, and no inference of a physical prime.

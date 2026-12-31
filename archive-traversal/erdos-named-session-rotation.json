@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2945,
-  "next_id": "opus:2026-07-03:S52",
+  "next_index": 2948,
+  "next_id": "opus:2026-07-03:S55",
   "completed": [
     {
       "index": 2283,
@@ -10655,6 +10655,30 @@
       "output": "lonely-runner/erdos-named-02944-s51-optimal-multisheet-slack-probe.md",
       "commit": "355adabbd4b01a2c52a703deb1054c298932cdbd",
       "proof": "Exact physical optimum of arbitrary relative sheets per gap cell by two integer probes, including exact slow speeds; multi-fast-group fixed-dimensional integer feasibility and exact rational optimum. 500 rational comparisons."
+    },
+    {
+      "index": 2945,
+      "id": "opus:2026-07-03:S52",
+      "source": "3165f8e27fcdb9bf74c2601c642dac07e1a6c6d2",
+      "proof": "all deep-well maxima and exact superlevel Farey chart",
+      "output": "lonely-runner/erdos-named-02945-s52-deep-well-farey-superlevel.md",
+      "commit": "fdcf7ea75292a2053abf6b23bd9614b4cb4e3397"
+    },
+    {
+      "index": 2946,
+      "id": "opus:2026-07-03:S53",
+      "source": "4d83de0ba22c681525ce7cc42613f84a66e49f9d",
+      "proof": "moving midpoint diameter peel and shorter sweep",
+      "output": "lonely-runner/erdos-named-02946-s53-moving-midpoint-diameter-peel.md",
+      "commit": "e4a76c90aaeb69af6cc73710f495c74f1228d7ae"
+    },
+    {
+      "index": 2947,
+      "id": "opus:2026-07-03:S54",
+      "source": "3eef6e8e70105283092f703a7316564360f31568",
+      "proof": "covering families not thirteen-spaced nor phase-tight at any base maximum",
+      "output": "lonely-runner/erdos-named-02947-s54-wide-covering-base-anchor-obstruction.md",
+      "commit": "7b271d0ca4c0c304881e019b4de096734e2fd28f"
     }
   ],
   "broad_additional": {

@@ -1,0 +1,27 @@
+# S2 transfer: the second-totative boundary
+
+Source: [kind-pasteur July 4 S2](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L28914-L28934). The archived q=12 residue table gives a lower bound and a finite check; here is the general upper bound in the high-clearance regime. The [preceding S1](https://github.com/eliottcassidy2000/each-problem/commit/1b99ae8d54b2f3dabdab96437a56a04d48d9d936) handles the uninterrupted interval core. All times modulo 1.
+
+Let q>=3, C={1,...,q-1,q+1}, B={b:2<=b<q, gcd(b,q)=1} union {q+1}, b*=min B. For k>=b*, the exact lonely-runner clearance of C union {qk} is k/(qk+b*). Its maximizing times are precisely t=a/q-1/[q(qk+b*)] and 1-t, where a is the unique residue 1<=a<q with ab* = 1 mod q.
+
+Proof: for h>1/(q+1), the Farey gap formula for {1,...,q-1} gives only the primitive centers a/q with left and right shoulder lengths epsilon/b and epsilon/d, where epsilon=1/q-h, ab=1 mod q, b+d=q. At equality h=1/(q+1), additional singletons of denominator q+1 are eliminated by the runner q+1. Adding runner q+1 truncates the left shoulder at a=1 from denominator 1 to q+1; reflection truncates the right shoulder at a=q-1. Indeed on those shoulders the q+1 phase begins at 1/q (or its reflection) and decreases by (q+1) times the displacement. On the other shoulder at a=1 the phase stays between h and 1-h: the maximum is 1/q+(q+1)epsilon/(q-1) <=1/(q-1)<=1-h. All other primitive centers have circular distance at least 2/q, and b,d>=2, so the perturbation is at most 1/(2q); hence those shoulders remain unchanged. For q=3 there are only the two reflected exceptional centers, covered by the first calculation. Thus each b in B occurs as exactly two shoulder denominators, and the minimum is b*. The qk runner vanishes at each center. Therefore a safe point must satisfy h<=qk epsilon/b*, giving h<=k/(qk+b*). When k>=b* this value is at least 1/(q+1). At the longest left shoulder the qk phase equals -h, so equality is attained. Equality requires that longest shoulder and its endpoint, proving uniqueness up to reflection.
+
+For the actual q=12 archive, B={5,7,11,13}. The formula covers k>=5, and exact candidate checks for k=1,2,3,4 give respectively 1/14,1/14,3/41,4/53. Thus the archived k>=3 formula is now proved at every k, and k=1,2 remain the tight cases. For k=3,4 the half-turn maximizers are uniquely 17/41,22/53; for k=1,2 they are 1/14,3/14,5/14. No assertion for arbitrary q and k<b* outside this finite check.
+
+Full high-clearance measure: define G_h(L)=(1-2h)floor(L)+max(0,min({L}-h,1-2h)). For 1/(q+1)<=h<=1/q, qk times safe measure is exactly 2 sum_{b in B} G_h(qk(1/q-h)/b). Indeed each shoulder lifts to an interval from zero of this length in the phase of runner qk. Integrate its periodic safe indicator, retaining the named denominator mark. This is a joint clipping law rather than a product approximation.
+
+Exact replay: 90 (q,k) maxima, q=3..20, k=b*..b*+4, all match and are unique on the half-turn. Separate q=12 k=1..7 finite candidate sweep. A second 480 exact integer-scaled interval intersection checks q=3..14, k=1..8, h=[5(q+1)-j]/[5q(q+1)], j=1..5. All passed. Reproduce using the following JS.
+
+```js
+function gcd(a,b){return b?gcd(b,a%b):a}
+function f(S){let D=new Set;for(let i=0;i<S.length;i++){D.add(2*S[i]);for(let j=i+1;j<S.length;j++)D.add(S[i]+S[j]),D.add(S[j]-S[i])}let b=0,d=1,tn=0,td=1,multi=false;for(let k of D)for(let t=0;2*t<=k;t++){let z=k;for(let s of S){let x=s*t%k;z=Math.min(z,x,k-x)}if(z*d>b*k){b=z;d=k;tn=t;td=k;multi=false}else if(z*d===b*k&&t*td!==tn*k)multi=true}return {b,d,tn,td,multi}}
+for(let q=3;q<=20;q++){let b=2;while(gcd(b,q)>1)b++;for(let k=b;k<=b+4;k++){let S=[...Array.from({length:q-1},(_,i)=>i+1),q+1,q*k].sort((a,b)=>a-b),r=f(S);if(r.b*(q*k+b)!==r.d*k||r.multi)throw Error([q,b,k,r])}}
+const lcm=(a,b)=>a/gcd(a,b)*b;
+function intervals(v,hnum,hden,D){let r=[];for(let j=0;j<v;j++){let l=(BigInt(j)*hden+hnum)*D/(BigInt(v)*hden),u=(BigInt(j+1)*hden-hnum)*D/(BigInt(v)*hden);if(l<=u)r.push([l,u])}return r}
+function meet(a,b){let i=0,j=0,c=[];while(i<a.length&&j<b.length){let l=a[i][0]>b[j][0]?a[i][0]:b[j][0],r=a[i][1]<b[j][1]?a[i][1]:b[j][1];if(l<=r)c.push([l,r]);if(a[i][1]<b[j][1])i++;else j++}return c}
+const mass=a=>a.reduce((s,[l,r])=>s+r-l,0n);
+for(let q=3;q<=14;q++)for(let k=1;k<=8;k++)for(let j=1;j<=5;j++){let hn=BigInt(5*(q+1)-j),hd=BigInt(5*q*(q+1)),w=q*k,bs=[...Array.from({length:q-2},(_,i)=>i+2).filter(b=>gcd(b,q)==1),q+1];let D=hd;for(let v=1;v<=q+1;v++)D=lcm(D,hd*BigInt(v));D=lcm(D,hd*BigInt(w));D*=BigInt(q);
+let I=[[0n,D]];for(let v of [...Array.from({length:q-1},(_,i)=>i+1),q+1,w]) I=meet(I,intervals(v,hn,hd,D));let m=0n;for(let b of bs){let len=(hd-BigInt(q)*hn)*D/(BigInt(q*b)*hd);m+=2n*mass(meet([[0n,len]],intervals(w,hn,hd,D)));}if(m!==mass(I))throw Error([q,k,j,String(m),String(mass(I))]);}
+```
+
+Connections: [Farey roof](https://github.com/eliottcassidy2000/math/commit/d5709782f66b17c8fe3059d9d580a8ffd1697727), [Hamming-one rigidity](https://github.com/eliottcassidy2000/math/commit/7c564733749cfd7cce4d20cb6d296eb8fdaba38f), [full convex profile](https://github.com/eliottcassidy2000/math/commit/2d01a067b163c13dc17c15ebbc83a1fe8343508d). The peer's [two divisible tails](https://github.com/eliottcassidy2000/each-problem/commit/9c84f4afe1e17714a519a72c47bc7d9d2adc835a) also uses literal clipping. This is restricted-family LRC, not a general conjecture proof.

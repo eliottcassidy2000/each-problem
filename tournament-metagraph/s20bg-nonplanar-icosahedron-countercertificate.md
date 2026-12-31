@@ -1,0 +1,9 @@
+# S20bg: explicit K3,3 countercertificate to the spherical claim
+
+Actual [S20bg source](https://github.com/eliottcassidy2000/math/commit/0c3199d54e007a1673e7847a378416eb71f95400) read. Its 12-vertex,30-edge count is correct but does not imply a planar triangulation. Indeed the ordinary (not converse-merged) simple one-edge-flip tournament metagraph G5 contains a literal K3,3 subgraph, so it is nonplanar.
+
+Encode each tournament by bit k on the kth pair i<j in lexicographic order (0 indexing), 1 meaning i→j. Canonicalize by minimizing the integer over all permutations of 5 vertices. The 12 representatives are [0,2,4,5,8,9,10,11,12,40,41,76]. Their degrees in this order are [6,3,7,4,6,7,7,3,6,3,6,2]. The two K3,3 shores are [0,10,12] and [4,8,9]. Every cross-pair is an adjacency. Extra intra-shore edges are harmless since Kuratowski only needs a subgraph.
+
+Replay: for each 10-bit integer x and each permutation p, map its old bits at unordered pairs {p(i),p(j)} into the new coordinates, complement when p(i)>p(j), then minimize. For each representative test the ten literal one-edge flips, canonicalize, and remove self-neighbors. The K3,3 witness follows by testing all pairs of disjoint triples; no numerical spectrum required. The flag clique counts in dimensions 0..3 are (12,30,21,4), so Euler characteristic is -1, not 2. A closed spherical triangulation cannot have a degree-two vertex either. The icosahedron spectrum is 5 once, sqrt(5) and -sqrt(5) three each, -1 five times, not the inconsistent candidate list in the source.
+
+This directly addresses the user's Platonic-versus-tournament geometry motif: equal edge counts are not a topological identification. Adding actual projected cube cells is a different construction with different attaching maps. No all-order homotopy claim.

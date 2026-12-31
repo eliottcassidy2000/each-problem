@@ -1,0 +1,12 @@
+# Independent audit of the exact ordered-wall overlap correction
+
+Read [Lagrange's complete correction](https://github.com/eliottcassidy2000/each-problem/commit/8d22b2b7358242eae198fd5e5228542c03bf9a79) following [our cyclic EGF theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/3311a8a4c9e92b41e443ba7f4e7755b4f10d6014). The argument checks: the two candidate complements force all and only their cross errors by the remaining diamond transversal; proportional rows in the ascending chart force each side to be a circular interval, and boundary contact would destroy the diamond on a transversal. Rotation of the label circle simultaneously switches the moved prefix, preserving the set of errors and every decomposition criterion. The two opposite intervals produce the two witnesses; a third disjoint complement cannot meet their cross errors. The globally ascending board is separately counted by 2^(n−1)−n. This yields exact A_n=P_n−2^(n−1)+n−2 binom(n,4).
+
+I independently constructed every four-cut configuration through n=10 and checked every hemisphere switch on each distinct resulting tournament, testing original ascending order inside actual SCCs. Numbers of distinct double-witness boards for n=4..10: 2,10,30,70,140,252,420. All 924 such boards have exactly two cyclic witness classes, as predicted (each successful switch counted weight 1/#SCCs). No reliance on forbidden-card filters in this check.
+
+## Refined error mass
+Let E_n(x)=Σ x^{#backward arcs} over double-witness boards alone. If their four nonempty circular parts have sizes r,m,s,h and R,S are the opposite error shores, then precisely rs backward arcs occur. Point the start of R (n choices); every board is counted exactly twice by choosing R or S first. Thus
+E_n(x)=(n/2) Σ_{r,m,s,h≥1; r+m+s+h=n} x^{rs}.
+Equivalently coefficient for a fixed r,s is (n/2)(n−r−s−1) when r+s≤n−2, with the sum over both orders retained. E_n(1)=2 binom(n,4). The mean error mass is n(n+1)/20: uniform positive compositions of n into four parts have E[r]=n/4 and E[(r−1)(s−1)]=(n−4)(n−5)/20, by differentiating the weak-composition generating function. Hence the total error mass is n(n+1)binom(n,4)/10. Replay totals for n4..10: 2,15,63,196,504,1134,2310. Normalized errors rs/n² converge to product of the first and third spacings of uniform Dirichlet(1,1,1,1), by lattice Riemann sums. The error mass is geometric, not a Hamilton extremum or fixed-speed reachability statement.
+
+Primary exact correction credit to Lagrange; this is an independent proof audit and weighted refinement.

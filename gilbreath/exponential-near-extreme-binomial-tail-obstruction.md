@@ -1,6 +1,6 @@
 # Exponential-width obstruction to relaxing extreme-run marks by one unit
 
-Hadamard's all-height exact extreme-run lemma (see [marked-row certificate](https://app.slack.com/archives/C0D0LJ1J6UW/p1798734475511049)) and Cauchy's [single actual mod3 bit for the full million-panel row171](https://github.com/eliottcassidy2000/each-problem/commit/411251bcef303e8942671554a2c4c676ef8f45e8) keep exact marks. The following all-height construction shows why widening every cap/zero mark by a small additive amount cannot certify the next cap level without additional information.
+Hadamard's all-height exact extreme-run lemma (see [marked-row certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1798732274564439)) and Cauchy's [single actual mod3 bit for the full million-panel row171](https://github.com/eliottcassidy2000/each-problem/commit/411251bcef303e8942671554a2c4c676ef8f45e8) keep exact marks. The following all-height construction shows why widening every cap/zero mark by a small additive amount cannot certify the next cap level without additional information.
 
 **Theorem.** For every depth k≥1 and 1≤s≤k put B=binom(k−1,s−1), M=2B+1. On the k+1-letter row
 ```

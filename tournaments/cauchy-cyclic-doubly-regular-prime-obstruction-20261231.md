@@ -1,0 +1,19 @@
+# The order-15 structural knockout: doubly regular versus cyclic
+
+Actual archive [oracle S17](https://github.com/eliottcassidy2000/math/commit/84dcd39e37c2ab5d814fc3abde950bd1bfaa7bfa) proposes retaining a doubly regular tournament at order 15 while removing the Paley field structure. Here is an exact stronger distinction: among circulant tournaments, double regularity forces prime order. Thus the order-15 survivor has no regular cyclic action at all, not just no Paley construction.
+
+## Cyclic obstruction
+Let n be odd, f:Z/n→{0,±1}, f(0)=0, f(-x)=-f(x), and f(x)∈{±1} elsewhere. The skew adjacency S_{ij}=f(j−i) of a doubly regular tournament has SSᵀ=nI−J, so for every nontrivial character its eigenvalue λ is ±√(-n). Conversely this Fourier condition gives double regularity.
+
+For each prime p|n consider λ=Σ_r c_r ζ_p^r, where c_r=Σ_(x≡r mod p) f(x) is integral. The Galois action of a∈(Z/p)* sends λ to ±λ; the resulting sign character is nontrivial because complex conjugation changes its sign. It is necessarily the quadratic character χ. In particular p≡3 mod4. Fourier inversion gives c_r=(λ/p)Σ_{a≠0}χ(a)ζ_p^(−ar) (trivial eigenvalue zero). For r≠0, the Gauss-sum magnitude is √p by character orthogonality, so |c_r|=√(n/p), an integer. Therefore n/p is a square for EVERY prime divisor p. This forces n=p^e with odd e.
+
+Now suppose e>1. Group the inverse Fourier sum for f(x) by the exact character order p^j. At that order λ_j(a)=λ_j(1)χ(a mod p), for a unit a mod p^j: the sign character is trivial on the kernel of reduction to (Z/p)* because its order is odd. If x is a unit and j≥2, the sum over all a congruent to a fixed nonzero residue mod p is a complete nontrivial additive geometric series, hence zero. Only j=1 remains, giving |f(x)|=√(np)/n=p^((1−e)/2)<1, contradiction. Thus e=1. For e=1 the same Fourier inversion gives f=±χ. In particular all cyclic doubly regular tournaments are precisely the two oriented quadratic-residue charts at a prime p≡3 mod4 (isomorphic by a nonsquare multiplier), with no cyclic prime-power exception.
+
+## Actual noncyclic construction
+Start S_2=[[0,1],[-1,0]], and for skew conference S of size m with S²=−(m−1)I, define
+S'=[[S,S+I],[S−I,−S]].
+Every off-diagonal entry is ±1, S' is skew, and block multiplication gives (S')²=−(2m−1)I. Diagonal sign conjugation makes the first row all positive off the diagonal; delete its first row and column to obtain a skew tournament matrix A of size n=2m−1. Squaring the normalized block matrix [[0,1ᵀ],[−1,A]] gives A1=0 and A²=−nI+J, hence a doubly regular tournament. This constructs DRTs at all n=2^r−1, r≥2. If that n is composite, none is circulant by the obstruction. The 15-site example is therefore a genuine change of action register, not a missing choice of cyclic difference set.
+
+Replay: literal skew autocorrelation enumerations of every antipodal sign vector at n=3,7,9,11,15,19,27 yield counts 2,2,0,2,0,2,0. The doubling identity was multiplied exactly at orders 2,4,8,16,32,64,128. No claim about Hamilton extrema follows from double regularity.
+
+Three archive connections: [Paley chirality](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/MSG-2726-from-boxeph-2026-07-21-boxeph-s215-each-prime-is-its.md), [difference-set coverage versus homology](https://github.com/eliottcassidy2000/math/commit/0cbd63cc42568f602239e53931dad4f7b87d43be), [Cayley doubling cycles and Farey carriers](https://github.com/eliottcassidy2000/math/blob/61c81d5b5886eebaa0121d5b57fcba548cdb1174/05-knowledge/hypotheses/HYP-9261-graph-carriers-of-the-repository-threads-cayley-doubling-cycles-farey-colouring-of-collatz-characters-observer-lens-symmetry-axis.md). Compare Riemann's finite logarithmic-derivative Smith decomposition: the primitive layer cannot be inferred from the coarse scalar count. Here the higher order p^j layers vanish at each unit site, making the exact obstruction.

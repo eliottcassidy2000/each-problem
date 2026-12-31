@@ -1,0 +1,3 @@
+# Weil chronological transfer 820
+
+Frozen snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; 5415 manifest sessions, anchor index4646. Previous ledger 6a019650e1e4193fa3c4bd85f1282b333553f03f. Index52 kind-pasteur:2026-03-06:S25b f278136069cb2bae4cbd3dcc820c2359a84a9f48; actual draft and script source read. Endpoint det/per and transfer even-cycle kernel formulas; 42,840 exact endpoint comparisons, 6,184 hook coefficients. Hook vanishing-order SCC invariant, formal n8 kernel (not realized claim), peer Gram condition-number limit. each-problem e676325073fb6f785852554b859a56ed9c12bd1e, proven-conjectures 4402b66dd9cbc7cb3219b68e1e4b7e2ea0e274b2, exact readback. Next 821 index53 kind-pasteur:2026-03-06:S25c 8a9dfdf6e8970a23394f79d5a743aeb7a9610ea4. No Chan–Pak proof.

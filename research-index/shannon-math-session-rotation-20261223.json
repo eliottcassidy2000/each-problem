@@ -4752,10 +4752,18 @@
       "output": "research/tournaments/shannon-s106f-tribonacci-unit-prime-clock-and-rational-gap.md",
       "commit": "78472c13fbbacbda9ec1eeae813878c7d7d55273",
       "proof": "Exact 9τ³−56=τ^−13; first better denominators 1381/2749, lifted clock orders all powers 2,3,7; minimal real Laurent windows."
+    },
+    {
+      "index": 286,
+      "raw_index": 287,
+      "id": "kind-pasteur:2026-03-14:S106g",
+      "output": "research/tournaments/shannon-s106g-strong-fixed-order-height-log-density.md",
+      "commit": "38fdcd59d640cfd380585d348ae830159b1cebc9",
+      "proof": "Exact fixed-degree smooth height count and phase equidistribution; strong fixed-order product bank with O(1/log N) log gaps; 729 integer macro checks."
     }
   ],
-  "next_index": 286,
-  "next_id": "kind-pasteur:2026-03-14:S106g",
+  "next_index": 287,
+  "next_id": "kind-pasteur:2026-03-14:S106h",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4784,6 +4792,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 287,
+  "raw_next_index": 288,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

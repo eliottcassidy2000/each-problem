@@ -136,7 +136,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/RatedStatements.lean",
     "AbcConjecture/Foundations/Statement/RingIdentity.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus/Factors.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -563,8 +564,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/bcbcabecb6e87b68fb2e63570481eea74ee4445c",
       "finding": "Shared carry spine sharpens source comparator construction 5n+1 to 3n table-free factors, exact 174760 input/carry checks. No kernel replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus/Factors.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/1094d851def1f24d1a573e3a6960c7e8eb3f30a2",
+      "finding": "Direct table common arity max essential support; size-free plain, cover, advice transport with phase marks. Complete Factors source, no kernel replay."
     }
   ],
-  "scope": "105/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 109
+  "scope": "110/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 110
 }

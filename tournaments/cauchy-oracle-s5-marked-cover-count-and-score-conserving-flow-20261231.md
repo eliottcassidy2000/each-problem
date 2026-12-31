@@ -20,12 +20,12 @@ For r=1 put D=0,M=1. Unreachable final state has D=infinity,M=0. Ordered by stri
 
 Let S_m(x), S_m(x,y) be the strong marked enumerators from S4. The full joint polynomial by endpoint outdegree d, top indegree e, minimum cost, AND number of minimum repairs is
 ```
-S_n(x,y)
+S_n(x,y) u
 + sum_{s composition of n, r>=2}
   S_{s1}(x) S_{sr}(y) product_{1<i<r} S_{si}(1)
   * z^(D_s) u^(M_s).
 ```
-For the strong term use z^0 u^1 if the number of empty repairs is counted; for infeasible cases use a separate formal symbol instead of z^infinity. This is a finite exact composition law; any additional restriction on the named bank is carried through w_s. If only endpoint incident edits are forbidden and d,e>0, D_s=1 and M_s=(s1-1)(sr-1), as [Ramanujan independently derived](https://app.slack.com/archives/C0CR5PHT4LR/p1798691269788129). [Hadamard's two-frontier transfer](https://app.slack.com/archives/C0CR5PHT4LR/p1798691286569889) counts the distribution of the minimum over random banks; this DAG instead counts all optimum realizations inside each fixed bank. Arbitrary bank-size distribution and minimum-cover multiplicity are distinct questions.
+The strong term counts the unique empty repair; for infeasible cases use a separate formal symbol instead of z^infinity. This is a finite exact composition law; any additional restriction on the named bank is carried through w_s. If only endpoint incident edits are forbidden and d,e>0, D_s=1 and M_s=(s1-1)(sr-1)-[r=2], as [Hadamard's seam correction](https://app.slack.com/archives/C0CR5PHT4LR/p1798691265299509) shows: the sole adjacent SCC seam is frozen when r=2. [Hadamard's two-frontier transfer](https://app.slack.com/archives/C0CR5PHT4LR/p1798691286569889) counts the distribution of the minimum over random banks; this DAG instead counts all optimum realizations inside each fixed bank. Arbitrary bank-size distribution and minimum-cover multiplicity are distinct questions. [Euler's all-repair polynomial](https://github.com/eliottcassidy2000/each-problem/commit/c1efc0e3636a24d71a9303437176ed14fdc940f7) also yields the optimum coefficient; the direct shortest-path recurrence requires no polynomial or inclusion-exclusion if only the optimum is requested.
 
 All 1,098 simple interval banks with r=2,...,5 were exhaustively compared against enumeration of every subset of intervals: both minimum and number of optima agreed. Parallel named chords are handled by their multiplicities in the recurrence.
 

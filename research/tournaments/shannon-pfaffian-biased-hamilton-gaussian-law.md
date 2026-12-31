@@ -39,4 +39,4 @@ The first absolute moment also vanishes by the second. Transfer the distribution
 
 ## Exact checks and scope
 
-Using a_k above, the first values of E D² for n=2,4,6 are 1,7/3,19/5 respectively. They can be checked directly by the matching expansion; the asymptotic is a separate claim. The result holds in the labelled determinant-weighted measure. It is not an unlabelled-class tilt, a maximal determinant or Hamilton bound, or a realization theorem for the integer Hamilton spectrum.
+Using a_k above, the first values of E D² for n=2,4,6 are 1,7/3,43/15 respectively. All labelled boards at n=2,4,6 were independently enumerated using recursive signed Pfaffians and exact sums; the asymptotic is a separate claim. The result holds in the labelled determinant-weighted measure. It is not an unlabelled-class tilt, a maximal determinant or Hamilton bound, or a realization theorem for the integer Hamilton spectrum.

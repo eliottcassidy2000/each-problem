@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2956,
-  "next_id": "opus:2026-07-03:S63",
+  "next_index": 2957,
+  "next_id": "opus:2026-07-03:S64",
   "completed": [
     {
       "index": 2283,
@@ -10752,6 +10752,19 @@
         "ea527990b8322a229b4172e00a4cfc023ce7ab9f",
         "ef15f82a6575f8c2ad51d8022699ca2365f4b06c",
         "3ace8d0f2f05694ee147510c5a40959323a4dc2b"
+      ]
+    },
+    {
+      "index": 2956,
+      "id": "opus:2026-07-03:S63",
+      "source": "1664f7ae4bbd234c1abc24a41c0f4757a492dded",
+      "output": "lonely-runner/erdos-named-02956-s63-parity-sensitive-dilation-protection.md",
+      "commit": "a1897581582acfe9def4adc150d302c8d001fb87",
+      "proof": "arbitrary low-clearance parity-sensitive dilation protection",
+      "support": [
+        "484e61c81f70e3a2a9fbfed08d68f6807c394ff5",
+        "af08c6c003c1b3a0bdd3fd8ead777e274f0dfa09",
+        "21a5c18c96e62b94a63816b4373a79c19db48418"
       ]
     }
   ],

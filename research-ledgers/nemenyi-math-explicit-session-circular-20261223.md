@@ -1854,3 +1854,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1419 | 1016 | opus:2026-03-23:S236b | [Invariant gradient balance and concentrated amber degree](../a000568/nemenyi-s236b-invariant-gradient-and-amber-degree-20261231.md) — be2cfd6ce14f452f916ba69259c595969de0df91 |
 | 1420 | 1017 | opus:2026-03-23:S237 | [Exact self-converse mean and signed rib asymmetry](../a000568/nemenyi-s237-self-converse-rib-walsh-mean-20261231.md) — 4ebea5d1c7add5d824d14a5668318ffea8936d11 |
 | 1421 | 1018 | opus:2026-03-23:S238 | [Exact conditional mod-four Hamilton flip bias](../a000568/nemenyi-s238-hamilton-mod4-conditional-rank-bias-20261231.md) — 74e3ad333ae6624f9bf4c298aeab9420f0fe6059 |
+| 1422 | 1019 | opus:2026-03-23:S239 | [Permanent nonlattice obstruction and repaired census](../a000568/nemenyi-s239-permanent-nonlattice-hamilton-gradient-20261231.md) — 3840f88197e21b9da3d5f8c486b3fc99587e9393 |

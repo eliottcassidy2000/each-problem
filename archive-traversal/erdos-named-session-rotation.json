@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2913,
-  "next_id": "kind-pasteur:2026-07-03:S35",
+  "next_index": 2914,
+  "next_id": "kind-pasteur:2026-07-03:S36",
   "completed": [
     {
       "index": 2283,
@@ -10395,6 +10395,14 @@
       "output": "lonely-runner/erdos-named-02912-kps-s34-sharp-primitive-compressed-free-modulus.md",
       "commit": "c4598fb4854f8cd7511b2b7979120bb3dc2df9b9",
       "proof": "Sharp (r+o(1))logM first-free-divisor capacity for distinct primitive arbitrarily compressed speeds by PNT and small-prime/upper-half partition; explicit q0=17 blocked compressed family counterexample to source equivalence"
+    },
+    {
+      "index": 2913,
+      "id": "kind-pasteur:2026-07-03:S35",
+      "source": "be93aed705682bdd6ffa10585566be580409352e",
+      "output": "lonely-runner/erdos-named-02913-kps-s35-six-relation-rank-cover-obstruction.md",
+      "commit": "9242fb731194253d31db16e9a744c2fb489d3ddf",
+      "proof": "Subtorus positive safe mass codim≤5 via independent coordinate Haar and conditional union; Fourier box 10^6 implies every near-zero measure bank has ≥6 independent actual bounded relations; prime uniform cover probability O(q^-6)"
     }
   ],
   "broad_additional": {

@@ -1957,3 +1957,5 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1517 | 1114 | opus:2026-03-24:S325 | [Shifted coherent square and canonical invertible seam section](../a000568/nemenyi-s325-shifted-square-alternating-seam-canonical-invertible-completion.md) — 8277e58aeea74f7865e08a8c699c18e6adc716a9 |
 
 | 1518 | 1115 | opus:2026-03-24:S326 | [Recursive rank-weight leakage constant and exact side entropy](../tournament-compression/nemenyi-s326-recursive-rank-weight-entropy-constant.md) — 97814c84446c64d52727887befa9f71c641de936 |
+
+| 1519 | 1116 | opus:2026-03-24:S327 | [Prime carry entropy register, arithmetic rank and transcendence](../tournament-compression/nemenyi-s327-prime-carry-entropy-transcendence-rank.md) — 37dfbeaf116efe301607dc925d63066f9f992560 |

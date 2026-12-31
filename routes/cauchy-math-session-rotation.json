@@ -8246,11 +8246,15 @@
     {
       "id": "codex:2026-06-05:S670",
       "commit": "89f309f1fab2f3989fd7e4d9d685e7d8069e9b08"
+    },
+    {
+      "id": "codex:2026-06-05:S671",
+      "commit": "03beef373fa77624e739386953ac2de935fc3e1a"
     }
   ],
-  "next_id": "codex:2026-06-05:S671",
-  "next_index": 1818,
-  "coverage_note": "2053/5410 unique sessions verified; S670 all-order tiling affine-character obstruction; S163 retained.",
+  "next_id": "codex:2026-06-05:S672",
+  "next_index": 1819,
+  "coverage_note": "2054/5410 unique sessions verified; S671 exact unary and pair Paris-Harrington miniature; S163 retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8276,5 +8280,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "25d2504e23ea60a14620658361cf7dbddbf0bd0c"
+  "next_source": "53e7178ed3d7ff144bd8fe1b242fc0ee984c82f1"
 }

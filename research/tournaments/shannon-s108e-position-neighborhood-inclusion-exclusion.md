@@ -1,0 +1,17 @@
+# S108e: corrected position-based inclusion-exclusion, exact conditional law, and quadratic transfer
+
+Actual [S108e](https://github.com/eliottcassidy2000/math/commit/cdbfc513b6d131b09aea288a098a772bf2a4ea40) script/output: unrestricted G(n)=sum_k binom(n-1,k)(n-k)! is correct, but the proposed restricted IE using only nonadjacent anti-successions and G(n-a) fails already n=3 (5 rather than 8). The output's hard-coded closing claim contradicts its own table. Here is the exact position-based replacement.
+
+Positions are chronological adjacent slots 1..n-1. Fix an arbitrary set A of forced anti-successions, a=|A|. Ascending adjacencies cannot be selected at a slot in A or at any immediate neighbor of A: opposite adjacent signs would repeat a label in the permutation. Put f=n-1-|A union (A+1) union (A-1)|, intersecting the union with 1..n-1. For any selected asc subset S of those f sites, all marked runs of A union S are monochromatic. Each run forces a contiguous interval of consecutive VALUES with its assigned orientation. Every chronological block has a named length; order these n-a-|S| distinct blocks arbitrarily by their minimum value, and tile [n] in that order with the named lengths. This is a bijection, yielding (n-a-|S|)! permutations; no assumption of isolated anti-successions. In particular count forced A is (n-a)!.
+
+Thus for D_n(u)=sum_{permutations with O=0} u^S,
+D_n(u)=sum_{A subset [n-1]}(-1)^a sum_{j=0}^f binom(f,j)(u-1)^j(n-a-j)! .
+The exact conditional ascending-count PGF given all A forced is inner sum divided by (n-a)!, not G(n-a). Its jth factorial moment is (f)_j/(n-a)_j; its mean f/(n-a), and it depends on A ONLY through the pair (a,f), not full run geometry. If N=n-a->infty, f/N->theta, this law converges to Poisson(theta). Indeed factorial moments plus the bound binom(f,j)/(N)_j<=1/j! ensure compact uniform PGF convergence; in fact it differs in total variation by O(1/N) from Poisson(f/N), uniformly in 0<=f<=N-1. To see the rate, compare coefficient binom(f,j)/(N)_j with (f/N)^j/j!: for j<=sqrt(N)/2, product of fractions (f-i)/(N-i) lies between 0 and (f/N)^j, and telescoping bounds the difference <=sum_i i/(N-i) <=j²/N (with factors truncated at zero when i>=f). For j larger, factorial tails beat 1/N on each compact disk. Apply Cauchy on fixed |u|=R>1 and sum coefficients. This is a conditional mark law, not the planted-pair tilt.
+
+**Quadratic transfer avoiding all 2^(n-1) masks.** Let z mark total selected constraints. Maintain three polynomials B,P,M for last position blank, ascending mark, descending mark, initialized B=1,P=M=0. At each next position simultaneously update
+B'=B+P+M, P'=(u-1)z(B+P), M'=-z(B+M).
+The forbidden opposite adjacencies are exactly the two missing transitions. After n-1 steps,
+D_n(u)=Σ_{r=0}^{n-1} [z^r](B+P+M) (n-r)!.
+For numerical u this takes O(n²) arithmetic operations and O(n) polynomial storage. Full u-coefficient array yields a polynomial-time exact compiler as well. In the special u=2 cancellation perspective this is the transfer version of [S108d's signed run involution](https://github.com/eliottcassidy2000/each-problem/commit/04d51b5ef5ac6e0654dbd6633933aa4b95480044).
+
+Exhaustive permutations through n=9, 32 direct exact integer comparisons at u=0,1,2,3 passed. For n=8 the four evaluations are 5242,16687,49752,138067; for n=9 they are 47622,148329,439670,1234233. No general Hamilton count realization follows.

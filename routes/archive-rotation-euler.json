@@ -4663,9 +4663,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20by-final",
       "path": "tournaments/s20by-final-weighted-quotient-spectrum.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20bz",
+      "path": "tournaments/s20bz-transition-orbit-correction-and-balance.md"
     }
   ],
-  "next": "1c30146188ba6968ab7438022fb8cf2bd9fa2975",
+  "next": "9a8fdee6d9b1a19376e7ab5827db9eaed5a47795",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4686,7 +4690,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20bz",
+  "next_session_id": "kind-pasteur:2026-03-22:S20c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

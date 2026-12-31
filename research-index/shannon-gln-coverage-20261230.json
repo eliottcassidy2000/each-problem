@@ -201,10 +201,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/Defs.lean",
     "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/ExactLengthCrossing.lean",
     "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/IterationNets.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/Masks.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/Masks.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/StrandExchange.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/WireRemoval.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/Control.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/ControlSizes.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 66,
+  "lexicographic_cursor": 71,
   "passes": [
     {
       "full_files": [
@@ -831,8 +836,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/b4c7a38543e1e8d068c288af8ae68eb953cf5a4c",
       "finding": "Exact running-bit one-hot selection identity replaces quadratic all-pair predicate with linear local tests; not formal Lean budget replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/StrandExchange.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/WireRemoval.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/Control.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Balancing/ControlSizes.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/bcf4b3b5b5504548a5aab3ff15837e489687c9ba",
+      "finding": "Exact abstract crossing cut rank ceiling attainable by named equality routing; exact share cardinality, scalar control relax 10Nq^4; no replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 174
+  "completed_full_count": 179
 }

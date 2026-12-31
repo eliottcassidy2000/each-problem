@@ -4835,9 +4835,13 @@
     {
       "session": "opus:2026-03-22:S156",
       "path": "tournaments/independence-susceptibility-first-order-six-reversal.md"
+    },
+    {
+      "session": "opus:2026-03-22:S157",
+      "path": "tournaments/score-baseline-mean-share-vanishes.md"
     }
   ],
-  "next": "dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8",
+  "next": "6100d096c67a3148fb49ef19197d8701447dac1a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4858,7 +4862,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S157",
+  "next_session_id": "opus:2026-03-22:S158",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

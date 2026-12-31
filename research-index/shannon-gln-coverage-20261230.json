@@ -180,12 +180,6 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/OneLevel.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/RadixSortReductionsCost.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/ThinConsistency/Recursion.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Assembly.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Control.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationExpansion.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/ProductOverPairsKey.lean",
@@ -216,10 +210,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/CenterLineForm.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/Inputs.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/RankBound.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Conclusion/RankBound.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Defs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting/CountingNet.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting/GroupedLookup.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting/Sums.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 81,
+  "lexicographic_cursor": 86,
   "passes": [
     {
       "full_files": [
@@ -879,8 +878,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/a8c642636f5d6ff2162749acd107510882bf2972",
       "finding": "Heterogeneous line norm bound and logarithmic entry exponent refinement in isolated conclusion rank contradiction; no replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Defs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting/CountingNet.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting/GroupedLookup.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/ExponentCounting/Sums.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/31039544d7db9e2b7d7b0a6424d48a1deea1b7ec",
+      "finding": "Shared linear prefix adder constraint and unique witness; no Lean replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 189
+  "completed_full_count": 188
 }

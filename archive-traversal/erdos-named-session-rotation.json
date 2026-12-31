@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2889,
-  "next_id": "opus:2026-07-02:S36",
+  "next_index": 2890,
+  "next_id": "opus:2026-07-02:S37",
   "completed": [
     {
       "index": 2283,
@@ -10107,6 +10107,19 @@
         "0ae8a65623cd56f989396f63bd69878b273cb913",
         "f97ad5adc01c656267625307bb65e1a3c95cec81",
         "8c5fd7d49462a48d2fa82d42c58f7898306851d0"
+      ]
+    },
+    {
+      "index": 2889,
+      "id": "opus:2026-07-02:S36",
+      "source": "d31c841c585c3901c8f10f8c25c05caa57f30c52",
+      "output": "lonely-runner/erdos-named-02889-opus-s36-phase-erosion-ladder.md",
+      "commit": "7c948d29025163070c343ad9bb62619c93564381",
+      "proof": "exact minimal phase-uniform nested erosion ladder, fivefold improvement on source example (source mathematical companion 89c439390753e2f8010222ae8a70342ff21a6e66)",
+      "support": [
+        "f11ee874ca5a0585ac55a0557daf92091062d0f0",
+        "5a521dfd08736bdb23ebce77837671d8672c43da",
+        "5d21ec987001a2430b471b1736114954e64c7807"
       ]
     }
   ],

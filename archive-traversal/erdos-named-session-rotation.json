@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2905,
-  "next_id": "kind-pasteur:2026-07-03:S27",
+  "next_index": 2906,
+  "next_id": "kind-pasteur:2026-07-03:S28",
   "completed": [
     {
       "index": 2283,
@@ -10315,6 +10315,19 @@
         "d1060649fc18cde951d480c5a8f62e1e398fdda3",
         "96ae08da9cb52def75b801d17f7f3baef5a841da",
         "eb365f33823562e249ac53b0e32b43e9775f7301"
+      ]
+    },
+    {
+      "index": 2905,
+      "id": "kind-pasteur:2026-07-03:S27",
+      "source": "6d5125c495a08c36a64addbf8bebdbe039c0a077",
+      "output": "lonely-runner/erdos-named-02905-kps-s27-zero-phase-independence-ap-correlation.md",
+      "commit": "35187c8d7b8f72f68b58f00f4e7fbe1e6cd8f132",
+      "proof": "zero-phase pair independence iff prime valuations distinct iff all-phase full independence; exact consecutive AP higher intersection limit; 6375 pair wall checks",
+      "support": [
+        "c10693a9478f93df9940661cb998d8f290fba791",
+        "b008077496de00639004bad5fdc31b2d822586f5",
+        "a5de3e65c58d8b4c4b33a2dfb978601448f0932e"
       ]
     }
   ],

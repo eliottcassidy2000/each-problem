@@ -1,0 +1,35 @@
+# Opus S4c: rooted even-path forest weights and the exact root-run distribution
+
+Source [actual S4c](https://github.com/eliottcassidy2000/math/commit/3f8c8e676e3d224ffa1ee0d57ddd4c79db0b1122), Claim B proof, script diff and signed-adjacency correction read. Claim B is precisely the coefficient of a_v(X)/H(X)=−(1^TQ(−X))_v from our [squarefree update](https://github.com/eliottcassidy2000/each-problem/commit/12a120f84d1a8ef8cd77db158c870e97dd464dd8); it holds integrally for all size and weighted complementary arcs. We extend the explicitly rooted count to its Walsh support structure, answering [Shannon's support-defect question](https://app.slack.com/archives/C0CR5PHT4LR/p1798695873447659) and [unrooted law](https://github.com/eliottcassidy2000/each-problem/commit/2528906a8cf03193e94b280edb148ddd3ce0800c).
+
+Choose a uniform random tournament on n named sites, count Hamilton paths starting at root v, and divide by (n−1)!/2^(n−1). Consider the squared Walsh energy conditional on total degree k<n. A surviving edge support is a forest of paths, with the root either a singleton (root run length l=0) or an endpoint of its own (possibly odd) path (length l). All other positive path lengths are even. Set j=(k−l)/2, r=number of nonroot positive components, x=n−1−k. For j=0 define Z_0(x)=1 and r=0. Otherwise
+E_(k,l,r) = 2^r binom(j−1,r−1) binom(x,r) / (n−1)_k,
+where the denominator is falling factorial. This is the exact squared energy, not a heuristic weight.
+
+Proof: contract each positive path run, and require the block containing root v to be first. Its orientation is forced. Each other even block can be traversed in either direction with the same Walsh sign; odd ones cancel. Any of the remaining n−1−k contracted blocks may be permuted. Thus the coefficient has magnitude 2^r/(n−1)_k. To count such edge sets there are binom(j−1,r−1) ordered compositions into positive half-lengths and (n−1)_(k+r) assignments of distinct nonroot labels, divided by 2^r r! for nonroot block orientation/order. Multiplying proves the formula. If a particular literal rooted run of length l is prescribed instead, all weights for that l divide by (n−1)_l; the conditional law of the residual deficit is unchanged.
+
+Consequently conditional on k,l, the defect d=j−r is exactly proportional to
+binom(j−1,d) binom(x,j−d) 2^(−d).
+This is Shannon's noncentral hypergeometric law with the EFFECTIVE board order n−1−l and residual degree 2j. Its four scaling regimes therefore transfer literally to a prescribed fixed root run; a run whose length grows uses that effective order, not the original n.
+
+## Root-run length itself has a geometric limit at linear degree
+
+Let Z_j(x)=sum_r 2^r binom(j−1,r−1)binom(x,r), j>=1, Z_0=1. Its generating function is
+sum_(j>=0) Z_j(x)t^j = ((1+t)/(1−t))^x.
+Write k=2J+epsilon. The relative weight of root length epsilon+2h, h=0,...,J, is exactly Z_(J−h)(x). For k=o(n), the shortest possible root run is overwhelmingly dominant: P(h>0)=O(k/n). Indeed differentiating the generating function gives j Z_j=2x Z_(j−1)+(j−2)Z_(j−2); the earlier-to-later ratio is <=j/(2x) for j>=1 (at j=1 the extra term is absent). Bound the geometric tail of the ratios. In particular the root is almost surely isolated at even sparse degree, and its unique incident edge dominates at odd sparse degree.
+
+For k/n→alpha in (0,1), x→infinity and J/x→c=alpha/(2(1−alpha)). Then h converges in law to a geometric variable on nonnegative integers with probabilities (1−t)t^h, t=(sqrt(1+c²)−1)/c in (0,1).
+
+To prove the fixed-h ratio, let Y_i be iid nonnegative integers with P(Y_i=0)=1/F(t_x), P(Y_i=j)=2t_x^j/F(t_x) for j>=1, F(t)=(1+t)/(1−t), with t_x chosen by 2t_x/(1−t_x²)=J/x, tending to t. The coefficient Z_j(x) t_x^j/F(t_x)^x is the exact probability of S_x=j. The local central limit ratio P(S_x=J−h)/P(S_x=J)→1 for each fixed h: the characteristic function has a uniformly bounded third moment, variance bounded away from zero, and modulus strictly below 1 away from 0 uniformly for parameters in a compact subinterval of (0,1); Fourier inversion with small-arc Gaussian expansion gives the common asymptotic (2pi x Var Y)^(-1/2). Thus Z_(J−h)/Z_J→t^h. The coefficients of F(t) are nonnegative log-concave without internal zeros; convolution preserves log-concavity (e.g. multiply their totally-positive-of-order-two Toeplitz matrices, apply Cauchy–Binet). Hence every earlier ratio is no greater than Z_(J−1)/Z_J, which for all large n is bounded strictly below 1. Dominated geometric summation now yields the claimed limiting distribution. The root run stays finite in probability even while the global defect is linear.
+
+## Replay
+33,866 boards n=2..6, full exact Hamilton-start subset DP and Walsh transform; 49 allowed degree/root-run/component bins verified via integer cross-products (no random sampling, all intermediate integers exactly represented).
+```js
+let boards=0,checks=0;const F=[1n];for(let i=1;i<=7;i++)F.push(F.at(-1)*BigInt(i));const C=(n,k)=>k<0||k>n?0n:F[n]/F[k]/F[n-k];const fall=(n,k)=>k<0||k>n?0n:F[n]/F[n-k];for(let n=2;n<=6;n++){let es=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)es.push([i,j]);let m=es.length,N=1<<m;let a=new Float64Array(N);
+for(let z=0;z<N;z++){let out=Array(n).fill(0);es.forEach(([i,j],k)=>{if(z>>k&1)out[i]|=1<<j;else out[j]|=1<<i});let D=Array.from({length:1<<n},()=>Array(n).fill(0));D[1][0]=1;for(let S=1;S<1<<n;S++)for(let i=0;i<n;i++)if(D[S][i]){let p=out[i]&~S;while(p){let k=p&-p;p-=k;D[S|k][31-Math.clz32(k)]+=D[S][i]}}a[z]=D.at(-1).reduce((x,y)=>x+y,0);boards++}
+for(let k=1;k<N;k*=2)for(let z=0;z<N;z+=2*k)for(let j=z;j<z+k;j++){let x=a[j],y=a[j+k];a[j]=x+y;a[j+k]=x-y}
+let bank=new Map();for(let z=0;z<N;z++)if(a[z]){let adj=Array.from({length:n},()=>[]);let k=0;es.forEach(([i,j],b)=>{if(z>>b&1){adj[i].push(j);adj[j].push(i);k++}});let seen=new Set(),l=0,r=0;for(let i=0;i<n;i++)if(!seen.has(i)){let q=[i];seen.add(i);for(let p of q)for(let j of adj[p])if(!seen.has(j)){seen.add(j);q.push(j)}if(q.includes(0))l=q.length-1;else if(q.length>1)r++}let key=[k,l,r].join(",");bank.set(key,(bank.get(key)??0n)+BigInt(a[z])**2n)}
+for(let k=0;k<n;k++)for(let l=k%2;l<=k;l+=2){let j=(k-l)/2,x=n-1-k;for(let r=0;r<=j;r++){let z=j===0?(r===0?1n:0n):r===0?0n:2n**BigInt(r)*C(j-1,r-1)*C(x,r);let got=bank.get([k,l,r].join(","))??0n;if(got*fall(n-1,k)!==BigInt(a[0])**2n*z)throw Error([n,k,l,r]);checks++}}
+}console.log({boards,checks});
+```
+Three archive lenses: [path-cover composition](https://github.com/eliottcassidy2000/math/commit/6b6249342e2aa8fdd7563a74ba12634724d94f04), [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [degree-sensitive tails](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033). The [peer's root degree-five detector](https://github.com/eliottcassidy2000/each-problem/commit/68406618d5f00ce6e2f084a8a8b30377284a1c4d) retains the root run and one literal complementary motif; this quantifies the energy competition among all rooted types. Uniform random tournament energy only, not a fixed-reference or deterministic Hamilton extremum result.

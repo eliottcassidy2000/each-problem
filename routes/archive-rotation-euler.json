@@ -4927,9 +4927,13 @@
     {
       "session": "opus:2026-03-22:S179",
       "path": "tournaments/d4-triality-signed-root-latin-square-s179-20261231.md"
+    },
+    {
+      "session": "opus:2026-03-22:S180",
+      "path": "tournaments/balanced-module-regular-deletion-and-skeleton-s180-20261231.md"
     }
   ],
-  "next": "9bf3844ee6284c85688c9ee119dbdd09e8c3b79c",
+  "next": "bebb8572d03be3a68678209c6b6fe6b7cde8f200",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4950,7 +4954,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S180",
+  "next_session_id": "opus:2026-03-22:S181",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

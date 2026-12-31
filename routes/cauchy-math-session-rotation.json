@@ -8226,11 +8226,15 @@
     {
       "id": "codex:2026-06-05:S665",
       "commit": "aa6c01b636d5b750ffae7c58d9794b233fd137bf"
+    },
+    {
+      "id": "codex:2026-06-05:S666",
+      "commit": "73710724f7270c3092a59a5868a9eab0b017badf"
     }
   ],
-  "next_id": "codex:2026-06-05:S666",
-  "next_index": 1813,
-  "coverage_note": "2048/5410 session IDs completed and verified; S665 turnpike exact endpoint sum and unbounded moment alias construction. Original S163 anchor retained.",
+  "next_id": "codex:2026-06-05:S667",
+  "next_index": 1814,
+  "coverage_note": "2049/5410 session IDs completed and verified; S666 whole binary carry cube, sharp witness denominator. Original S163 start retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8256,5 +8260,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "c939333ecd24757ea087a8e39f39f9e8fc0bf1d6"
+  "next_source": "0e6a386093222d26e135396d00565c542d42e2c6"
 }

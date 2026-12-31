@@ -4968,10 +4968,18 @@
       "output": "research/tournaments/shannon-s110b-signed-unsigned-mesoscopic-energy.md",
       "commit": "afd56add7c7851a5bca09d9488d747d0208ee2cd",
       "proof": "Signed pair energy vs unsigned near-top ratio, cancellation of critical occupancy normalization."
+    },
+    {
+      "index": 313,
+      "raw_index": 314,
+      "id": "kind-pasteur:2026-03-14:S110c",
+      "output": "chan-pak/shannon-s110c-exact-signed-walsh-imbalance.md",
+      "commit": "8821b0ea98959d70961ed363b05a37d7fdf1a28d",
+      "proof": "Exact tanh coefficient for signed support imbalance, direct all-permutation census n<=8"
     }
   ],
-  "next_index": 313,
-  "next_id": "kind-pasteur:2026-03-14:S110c",
+  "next_index": 314,
+  "next_id": "kind-pasteur:2026-03-14:S110d",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5000,6 +5008,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 314,
+  "raw_next_index": 315,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

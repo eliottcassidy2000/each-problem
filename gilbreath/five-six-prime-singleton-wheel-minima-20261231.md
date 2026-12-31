@@ -1,0 +1,7 @@
+# Five- and six-prime singleton wheel minima
+
+Extends [four-prime census](https://github.com/eliottcassidy2000/each-problem/commit/e238a634c18a8508af07c63b3a54ee186cff04f9). Use a squarefree bank W of odd primes through Q. Enumerate all unit starts s modulo W and paths s+2h_1+...+2h_i, h_i in {1,2,3,4}, remaining units. Require each prime projection to visit all its nonzero residues. Such a path enforces any translated odd-prime collar's displacement to be divisible by 2W, if all entries on both sides exceed Q.
+
+For Q=13, W=15015: the information lower bound is 11 steps, but none attain it (74654 DFS visits). At 12 steps there are exactly 16 paths (111973 visits). Example s=116 mod W, h=(1,3,2,3,1,3,2,1,2,3,3,1).
+For Q=17, W=255255: none at 15 or 16 steps (1169913 and 1534465 visits); exactly 30 at 17 steps (1767512 visits). Example s=23 mod W, h=(3,1,3,2,1,2,3,3,1,3,2,1,3,2,3,4,3).
+The least lengths for Q=3,5,7,11,13,17 are therefore 1,3,5,9,12,17 in the modular model (first four from earlier proof or trivial lower bound and witness). Exhaustive recursion can prune when any projection has more unseen residues than steps remaining; this is exact because one step can introduce at most one unseen residue per projection. Odd physical starts congruent to any modular start exist by CRT, but simultaneous primality is not established. These counts show the first genuine excess above Q-2 at Q=13 and again at Q=17.

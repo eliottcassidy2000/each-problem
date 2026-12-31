@@ -196,10 +196,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/Defs.lean",
     "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/Main.lean",
     "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/NormalForm.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/RingOfNets.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/RingOfNets.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/Defs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/ExactLengthCrossing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/IterationNets.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/Masks.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 61,
+  "lexicographic_cursor": 66,
   "passes": [
     {
       "full_files": [
@@ -815,8 +820,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/2748b9fbd60d893aa5b36ee5df3fbd755a413bf3",
       "finding": "Exact four-party equality partition and optimal shared/private capacity interval; 7 spanning comparisons replace 48 ordered checks. Source premises retained."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/Defs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/ExactLengthCrossing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/IterationNets.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/RemovalExchange/Masks.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/b4c7a38543e1e8d068c288af8ae68eb953cf5a4c",
+      "finding": "Exact running-bit one-hot selection identity replaces quadratic all-pair predicate with linear local tests; not formal Lean budget replay."
     }
   ],
   "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 169
+  "completed_full_count": 174
 }

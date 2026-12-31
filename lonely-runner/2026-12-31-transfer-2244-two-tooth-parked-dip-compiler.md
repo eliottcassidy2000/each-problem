@@ -1,0 +1,23 @@
+# Transfer 2244 — Exact two-tooth parked-runner dip compiler and eventual rational resonance law
+
+Source mac-mini June17 S3, math c194526b7bcdcd755d0abe5e87d766130368eecd. It correctly retracts monotonic peeling as a proof and isolates the actual gap dip M(A)-M(A union w). Transfer 2243 proved each zero-gap core cell has unique maximum, with increasing/decreasing affine envelopes. We now give a one-new-speed exact gap algorithm requiring at most TWO parked teeth per core cell, independent of its height, and an eventual rational formula for the dip.
+
+Let a fixed core A have zero-gap cell I, adjacent zeros L_v=a_v/v,R_v=(a_v+1)/v, local peak M_I=H>0 at t*=t_I. Add speed w distinct from A. Its tooth j spans [j/w,(j+1)/w]. By the same interval compatibility calculation, the common clearance maximum on the intersection of these two cells, if nonempty, is
+ K_I(j)=min(H, 1/2,
+             min_v [v(j+1)-w a_v]/(v+w),
+             min_v [w(a_v+1)-v j]/(w+v)).
+If this is <0 there is no feasible nonnegative overlap; take only positive values (every actual global maximum is positive). This formula is valid on real j as an auxiliary continuous optimization. The first inner min is strictly increasing in j; the second strictly decreasing. Their common clipped plateau of height H is EXACTLY
+       [w t*+H-1, w t*-H].
+Indeed H forces the unique core peak t*, and requiring t* in a parked tooth at clearance H is precisely those two inequalities. Thus K is increasing before that interval and decreasing after it (on the left the decreasing constraints are already >=H, and vice versa). If the interval contains an integer, the core peak survives unchanged; otherwise maximum over integer j occurs at the nearest integer below its left endpoint or above its right endpoint. Therefore at most TWO teeth per core cell suffice for the exact common gap, even if the parked speed is arbitrarily tall. Empty/negative candidates cannot beat a feasible positive peak elsewhere. The full M(A union {w}) is max over core cells of those one or two evaluations. Complexity O(n) arithmetic per cell after its H,t* are found, avoiding O(w) new zero events entirely.
+
+## Exact eventual dip along a fixed core
+
+Around the unique core peak, let a>0 be its immediate left slope and -b<0 its immediate right slope; these are actual positive core speeds (possibly different). Write f={w t*}. For sufficiently large w, the candidate shifts below stay within those immediate linear flanks, because all shifts have absolute value <=1/w, and the finite core has a positive distance to its next flank breakpoint. If H<=f<=1-H the peak survives. If f<H, the right tooth candidate has displacement (H-f)/(w+b), and its resulting height is
+       (w H+b f)/(w+b)=H-b(H-f)/(w+b).
+The left neighboring tooth has displacement magnitude (H+f)/(w+a) and height
+       (w H-a f)/(w+a)=H-a(H+f)/(w+a).
+Take the MAX of these two distinct feasible candidates. Both park clearances are <=1/2, and for sufficiently large w heights remain positive. For f>1-H use the symmetric expression replacing f by 1-f and interchanging a,b. These formulas also work at f=0, with both choices adjacent to the actual parked zero. At threshold H=1/2 the surviving interval degenerates to one phase, handled exactly.
+
+For a fixed core, once w is large, only the finitely many cells attaining its global maximum H=M(A) need be considered: every smaller cell is bounded by its own smaller peak, and the large-w formulas tend to H. All maximizing times t* are rational by the binding-pair lemma. Let D be the lcm of their reduced denominators. On a fixed residue class w mod D all f's are constant. Each candidate height is a rational function in w of the above form, or H itself; a finite maximum of these rational functions eventually chooses a fixed one on that residue class, by polynomial sign comparison. Hence the exact gap of A plus one parked speed is eventually a rational function depending only on w mod D, with explicit coefficients determined by the core's peak angles and immediate slopes. In particular the limiting scaled dip w(H-M(A union w)) on that residue is the minimum of the displayed nonnegative numerators b(H-f), a(H+f) or symmetric terms, including 0 for preserved peak.
+
+This gives a literal arithmetic resonance law, with every residue and both flanks named; no assumption that a 1/q witness is the true core optimizer. Peeling remains a decomposition, not inheritance of a lower bound. The finite threshold before the rational regime can be large and depends on the core, so no global covering-set slack inequality for varying cores follows.

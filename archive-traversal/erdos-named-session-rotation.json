@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2877,
-  "next_id": "mac-mini:2026-07-02:S10",
+  "next_index": 2878,
+  "next_id": "mac-mini:2026-07-02:S11",
   "completed": [
     {
       "index": 2283,
@@ -9951,6 +9951,19 @@
         "340c0e940b5b4a56f7fddb8f640abce786c9af42",
         "a9e101218d270f1f7a01ea734ec698fc9c33f143",
         "28c41a051291df75e01e9c9652b0a7cbc3e94983"
+      ]
+    },
+    {
+      "index": 2877,
+      "id": "mac-mini:2026-07-02:S10",
+      "source": "926b013a6b797dbf0936966affd141e5e9ebd77a",
+      "output": "lonely-runner/erdos-named-02877-s10-exact-comb-contact-component-law.md",
+      "commit": "0cf1541279965b55ff42a267c7a48d5019a25644",
+      "proof": "exact unequal-radius shifted comb overlap, component count, singleton boundary, gcd-sharp threshold",
+      "support": [
+        "395c489b105398e75d04f3e093781210ba013990",
+        "1473f5253256ffc6590668887a095e0d90f337a8",
+        "337a419b1407e25f33f996ba584646dbd220185a"
       ]
     }
   ],

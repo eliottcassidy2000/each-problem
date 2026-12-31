@@ -4480,10 +4480,18 @@
       "output": "research/tournaments/shannon-s83-first-double-evaluation-packing-collision.md",
       "commit": "60ba929cc1a4fdf2b7b7fb16080e9f2b8bc32f45",
       "proof": "Sharp first actual I(2),I(3) collision n=9, polynomial difference z(z−2)(z−3), independently verified H=1251 and distinct cycle counts 66,59."
+    },
+    {
+      "index": 252,
+      "raw_index": 253,
+      "id": "kind-pasteur:2026-03-14:S84",
+      "output": "research/tournaments/shannon-s84-induced-conflict-universality-regular-host.md",
+      "commit": "f50fd58cc826c92ea23899b89d9d5e4d6ef76740",
+      "proof": "Every graph embeds induced into regular tournament conflict graph; cubic triangle-free sharp oddceil(3v/2) triangle host."
     }
   ],
-  "next_index": 252,
-  "next_id": "kind-pasteur:2026-03-14:S84",
+  "next_index": 253,
+  "next_id": "kind-pasteur:2026-03-14:S85",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4512,6 +4520,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 253,
+  "raw_next_index": 254,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

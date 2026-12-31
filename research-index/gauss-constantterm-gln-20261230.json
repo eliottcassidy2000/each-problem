@@ -7976,9 +7976,13 @@
     {
       "i": 125,
       "commit": "c3ed3ff2da014317ecf0ffe84c611ad5da8a1cd8"
+    },
+    {
+      "i": 126,
+      "commit": "bf27d51c280ae0105933f36a0c19a6bb525a8a56"
     }
   ],
-  "nextSection": 126,
+  "nextSection": 127,
   "sourceFileCoverage": [
     "README.md",
     "lean-toolchain",
@@ -8128,7 +8132,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Consistency.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/CoverCalculus.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean"
   ],
   "sourcePartial": [
     "Results/Main.lean lines 1–140",
@@ -8139,6 +8144,6 @@
     "Functoriality/SmallRank/AutomorphicForms/PoincareSeries/CellStatement.lean first 10000 characters",
     "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean actual Linked definition"
   ],
-  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean",
+  "nextSourcePath": "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/AdderTreeThermometerCode.lean",
   "scope": "Pinned tree inventory complete; semantic source and proof-dependency reading ongoing. No kernel replay, no general theorem acceptance."
 }

@@ -4783,9 +4783,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20q",
       "path": "tournaments/staircase-strip-variance-size-bias-five.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20r",
+      "path": "tournaments/vertex-insertion-two-path-port-exact-identity.md"
     }
   ],
-  "next": "bc2cc1a6a69b67925d485b56ee56b22f87215361",
+  "next": "88e1068e6dc80c0c5ba214a9697d1b2e4b4741fe",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4806,7 +4810,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20r",
+  "next_session_id": "kind-pasteur:2026-03-22:S20s",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

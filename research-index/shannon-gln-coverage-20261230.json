@@ -257,10 +257,13 @@
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/AdderTreeThermometerCode.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Nets/Size/ButterflySum.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesNets.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesNets.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesReduction.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesSemantics.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/ControlNets.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 137,
+  "lexicographic_cursor": 140,
   "passes": [
     {
       "full_files": [
@@ -1061,8 +1064,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/52ff3eec831ee9fbaba8ceee3ac2fa21a415f19d",
       "finding": "Dyadic-error modular cut rank theorem, necessary routed expansion and binary generator relative code-distance constraint."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesReduction.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/AcrossCopiesSemantics.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/ControlNets.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/81e4ee5675ed4fa1a8ec15f0075efe0cc005117f",
+      "finding": "k-stage sharp name-width geometry and exact mate edge-coloring, preserving slot injectivity through each physical shift."
     }
   ],
-  "scope": "230/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 230
+  "scope": "233/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 233
 }

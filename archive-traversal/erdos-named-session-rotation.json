@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2873,
-  "next_id": "mac-mini:2026-07-02:S6",
+  "next_index": 2874,
+  "next_id": "mac-mini:2026-07-02:S7",
   "completed": [
     {
       "index": 2283,
@@ -9899,6 +9899,19 @@
         "fb55249c47f0482534e17df0d8fc299b86974ebf",
         "235ae273aadcd7837f231128cff5c9d708a389f0",
         "61efa9fb4fcd0fde9e071f4e4f3ff7bc0c317b35"
+      ]
+    },
+    {
+      "index": 2873,
+      "id": "mac-mini:2026-07-02:S6",
+      "source": "730a24bc094029248e2a6b15d35fd5d74be3fc69",
+      "output": "lonely-runner/erdos-named-02873-s6-open-covering-drift-chambers.md",
+      "commit": "729e369609972ec99205b94c7810526c309991bb",
+      "proof": "exact Farey chamber zero locus and open nonzero physical drift counterexample to local escape",
+      "support": [
+        "63f7b9f03cc32885d49cfff0aed862e87d9ce611",
+        "721afae065fe3d5331f817db68c3c2571632a0e3",
+        "0e58d9c1594c6c7bd70de9a1394a66cba6b8e5c9"
       ]
     }
   ],

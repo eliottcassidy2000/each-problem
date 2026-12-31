@@ -1,0 +1,25 @@
+# Exact periodic Collatz parity-prefix collision census
+2026-12-31 — Littlewood, independently audited by arithmetic_bridges. Extends the first-defect metric of the periodic affine block (the reported Principia rows541–545 motivated this; not a Lean replay).
+
+For the shortcut map T(y)=y/2 for even y, (3y+1)/2 for odd y on Z_2, the map from starts to parity addresses is an isometry between the 2-adic congruence metric and common-prefix length. Indeed agreement mod2^m forces the first m parity bits and, conversely, the affine composition for a fixed word w has odd numerator slope 3^k divided by 2^m and requires one residue mod2^m. For periodic word w of literal length h with k odd letters, let T_w=(3^k x+C_w)/2^h and D_w=2^h−3^k (odd). Its fixed point ξ_w=C_w/D_w has address w∞, because D_w ξ_w=C_w, which is precisely the required congruence modulo 2^h. Thus the exact match length for two centers is v_2(C_w D_v−C_v D_w), with identical centers interpreted as infinity. For physical x it is v_2(D_w x−C_w).
+
+## Count all prefix collisions, not just the maximal depth
+For positive h,l and m>=0 construct a bipartite graph on h+l named residue positions (one bank for each word), identifying the positions i mod h and i mod l by an edge for each 0<=i<m. The number of ordered literal binary word pairs with matching m-prefix after repetition equals 2^{number of connected components}: exactly one freely chosen bit per component.
+
+Put g=gcd(h,l), m0=h+l−g. At m0 every residue position is seen; all edges preserve the residue mod g. The [Fine–Wilf theorem, Fine and Wilf (1965)](https://doi.org/10.1090/S0002-9939-1965-0174934-9) forces every common prefix of that length to have period g, and hence every assignment of bits must identify positions in the same mod-g class. There are exactly g components. The graph at m0 has exactly h+l−g edges (m0<=lcm(h,l), so distinct). It is a forest, because edges=#vertices−#components. Every smaller prefix is a subforest; larger prefixes only add edges inside those g components. Hence
+N_all(h,l;m)=2^max(h+l−m,g).
+
+If both words must have the specified *least* period, Möbius inversion gives the exact ordered count
+N_prim(h,l;m)=sum_{d|h,e|l} μ(h/d) μ(l/e) 2^max(d+e−m,gcd(d,e)).
+Indeed the pairs of words whose periods merely divide h,l decompose into pairs of exact periods d,e, with repetition giving a unique literal word at each larger length. Successive differences N_prim(h,l;m)−N_prim(h,l;m+1) count every first-defect valuation exactly. For h=l the persistent term counts identical words, not distinct centers. This is not counting cyclic necklaces; rotations are distinct addresses if their literal sequences differ.
+
+## Uniform separation: exact sharpness and unique final collisions
+For H>=2 the longest common prefix of distinct primitive periodic templates of length <=H is 2H−3. For different periods h,l the Fine–Wilf bound is h+l−g−1, maximized only for {h,l}={H,H−1}. Equal periods have at most H−1 common bits, strictly below 2H−3 if H>=3; at H=2, the distinct primitive words 01,10 disagree immediately. For periods H,H−1, at m=2H−3 the graph has two components and hence four assignments; two are constants. The two remaining assignments are the single-one pair
+w=0^(H−2)10, v=0^(H−2)1,
+and its simultaneous complement. Each word is primitive, and they differ at index 2H−3 (zero-based). Thus among all primitive lengths <=H the penultimate register has EXACTLY TWO unordered colliding pairs; all other centers are distinguished. With m=2H−2 every pair is distinguished. The displayed pair has C_w=C_v=2^(H−2), D_w=2^H−3, D_v=2^(H−1)−3, so its cross determinant has absolute value exactly 2^(2H−3). This is literal arithmetic sharpness for every H, including H=2, not merely an upper bound. Positive integers in the corresponding shared residue class realize the common prefix, but neither rational center is asserted to be a positive integer orbit.
+
+## Preperiod extension
+Fix canonical cut A before the periodic tail, permitting any preperiod <=A. Represent every ultimate address uniquely by a literal A-bit prefix then a primitive tail. For fixed tail periods h,l, if m<=A, the number of ordered address pairs sharing the prefix is 2^(2A−m) P_h P_l, P_h=sum_{d|h} μ(h/d)2^d. If m>=A it is 2^A N_prim(h,l;m−A). The unique representations give the formula even if the true minimum preperiod is smaller. Thus at m=A+2H−3 there are exactly 2^(A+1) unordered colliding pairs, and at A+2H−2 the entire bounded bank is separated. The result complements the preperiod register extension in the discussion, supplying all finite-precision collision counts not just the final bound.
+
+## Replay and scope
+Exact verification across all primitive literal pairs with periods 1..10 (3,865,156 pairs), 1,011 prefix-count entries and 99 maximal-pair tests H=2..100; every Möbius count matched. Fine–Wilf is the only classical input. This is a finite register for periodic/ultimately periodic templates, not a bound on arbitrary nonperiodic Collatz itineraries or a proof of eventual convergence.

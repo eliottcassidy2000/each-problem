@@ -4743,9 +4743,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20g",
       "path": "tournaments/cycle-overlap-fast-triangle-packing-and-support-strongness.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20h",
+      "path": "tournaments/odd-cycle-packing-degree-sharp-lower-bound-and-log-helix.md"
     }
   ],
-  "next": "7bef4510732a1a2763de5f2c86f2179388e0273f",
+  "next": "a198e467b55a22b3e669ce82839b63f770bc01ff",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4766,7 +4770,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20h",
+  "next_session_id": "kind-pasteur:2026-03-22:S20i",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

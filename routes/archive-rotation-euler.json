@@ -4635,9 +4635,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bs",
       "path": "tournaments/s20bs-single-reversal-tiling-orbits.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20bt",
+      "path": "tournaments/s20bt-tiling-fiber-power-measures.md"
     }
   ],
-  "next": "2be8cdf498176fd92fb30d71903cd75786f8f3a8",
+  "next": "ad0d83d121ac3d5aca29fcc04b9b512dcff2b227",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4658,7 +4662,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20bt",
+  "next_session_id": "kind-pasteur:2026-03-22:S20bu",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

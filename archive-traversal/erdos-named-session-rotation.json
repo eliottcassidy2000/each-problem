@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2880,
-  "next_id": "mac-mini:2026-07-02:S13",
+  "next_index": 2881,
+  "next_id": "mac-mini:2026-07-02:S14",
   "completed": [
     {
       "index": 2283,
@@ -9990,6 +9990,19 @@
         "33757b4de5b996ecf5c5cc6459a20fdf82f829ef",
         "6d06b15889870ef2f2e25f5f7da96ec176c6aea3",
         "60630b69cff2dd5a25ba1b9a3b67123ed5b9ee65"
+      ]
+    },
+    {
+      "index": 2880,
+      "id": "mac-mini:2026-07-02:S13",
+      "source": "5dce0bc0e02f36cbb933c927cdb6561891c6481f",
+      "output": "lonely-runner/erdos-named-02880-s13-literal-gap-height-compiler.md",
+      "commit": "47ee97fe4c15a2f9abfa1d2c867e4db3394b3b3c",
+      "proof": "exact affine-periodic physical endpoint grid for fixed slow-phase strict gap charts, explicit height cutoff",
+      "support": [
+        "d237729e4567afe70a21790e92253c71f71e731c",
+        "8a292d202bb1e4912f564b4c2436e2696aa76fad",
+        "c9537c1472b5b1905967c2a557636b2df5de2587"
       ]
     }
   ],

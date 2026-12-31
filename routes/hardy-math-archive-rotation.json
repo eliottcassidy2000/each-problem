@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 511,
+  "next_index": 512,
   "completed": [
     {
       "index": 5227,
@@ -4303,6 +4303,13 @@
       "source_commit": "213cb7cab8e187f5b9bc7615ec962cca1a65b21e",
       "commit": "72fb705565b6ce7cbfd2b5210cd0e6f7b0cac990",
       "path": "research/number-theory/hardy-math-lap-697-s90am-cubic-dyadic-algebra-index.md"
+    },
+    {
+      "index": 511,
+      "id": "opus:2026-03-16:S90an",
+      "source_commit": "87c9147fc8dbd4e6d70ca1796aa8c9d3ca9e8faa",
+      "commit": "49528bf3ce607778315faeb01c7c6eefea39f22b",
+      "path": "research/collatz/hardy-math-lap-698-s90an-cayley-normal-derivative.md"
     }
   ],
   "initial_manifest": {

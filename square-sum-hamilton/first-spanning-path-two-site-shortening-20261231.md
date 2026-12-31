@@ -1,0 +1,7 @@
+# First square-sum spanning-path two-site shortening
+
+Follow-up [Hadamard's 46 threshold](https://app.slack.com/archives/C0CR5PHT4LR/p1798753401224899): Q_n is the graph on 1..n with edges for sums that are squares. His four-cycle bound gives no legal two-internal-vertex shortening at n<=45. At n=46 the bound is attained by an actual Hamilton path. A named witness:
+1,3,46,35,29,20,16,33,31,18,7,9,27,22,42,39,25,24,40,41,8,17,32,4,5,44,37,12,13,23,2,14,11,38,26,10,15,34,30,6,19,45,36,28,21,43.
+Delete the two internal vertices 3 and 46; replace 1-3-46-35 by 1-35 (sum 36). This keeps both endpoints 1 and43, all other marks, and gives a Hamilton path of the induced 44-vertex board on [46] minus {3,46}; it does NOT give the standard Q_44. The witness was found by DFS seeded with the literal four-cycle and degree-one remaining endpoint pruning. Direct verification only needs list permutation and exact integer square tests.
+
+The lower bound as in Hadamard: each four-cycle would use two distinct unordered pairs of root squares with equal sum; for n<=45 the roots are <=9, and repeated pair sums are only 4+81=36+49=85 (allowing repeated square values does not generate any new admissible simple four-cycle). At one endpoint of the sum81 edge, the incident sum36 edge forces that endpoint <=35, so the opposite endpoint >=46. Thus n=46 is the exact first order for this physical spanning-path shortening. This says nothing about general confluence of the square-sum deletion system.

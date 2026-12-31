@@ -1,0 +1,5 @@
+# Six-block logarithmic cutoff
+
+The [five-block cutoff](https://github.com/eliottcassidy2000/each-problem/commit/4939a33920acd886ff29d5c4390b57485409eaf3) extends verbatim to six blocks with new constants. S_6<26. For m>=600, lambda<12*2^(-m/26), exp(lambda)-1<24*2^(-m/26). Matveev with the same 7e8 bound forces m<10^13: at 10^13 the left (m ln2)/26-ln24 exceeds 2.66e11, right <2.22e10, and their difference increases. Legendre holds for m>=600, since 12*2^(-600/26)<ln2/1200 and m*2^(-m/26) decreases.
+
+Use the same exact 180-bit log enclosure / continued fraction algorithm. One further below convergent is q=6162414764360 (h=9767196315401); the next convergent denominator is 11571718688839. For each of the 14 below denominators up to 10^13, certified lower gap g/2^180 satisfies g^26*2^c >12^26*(2^180)^26, c=min(2000,max(600,q)). All pass exact integer comparison. This rules out every multiple of every below convergent for m>=600. Thus any six-long-block cycle has m<600. Finite rotation-envelope screen and direct physical replay are separate next steps, not claimed here.

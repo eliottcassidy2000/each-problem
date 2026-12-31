@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2933,
-  "next_id": "mac-mini:2026-07-03:S29",
+  "next_index": 2934,
+  "next_id": "mac-mini:2026-07-03:S30",
   "completed": [
     {
       "index": 2283,
@@ -10555,6 +10555,14 @@
       "output": "lonely-runner/erdos-named-02932-macmini-s28-rank-two-free-prime-obstruction.md",
       "commit": "1c6cf82df81aa856e9205a2f0cc7fc528ffd556f",
       "proof": "Zero-free bad prime tuples require two independent bounded short resonances; total bad density r/p+O(p^-2), 62136 exact rank-one torus centers."
+    },
+    {
+      "index": 2933,
+      "id": "mac-mini:2026-07-03:S29",
+      "source": "004d06be589e2af64e883c990a9b532525ac2513",
+      "output": "lonely-runner/erdos-named-02933-macmini-s29-rank-four-uniform-looseness.md",
+      "commit": "63a28fb2c0735b60ad64f7dbae091eb88576763a",
+      "proof": "Full-support rational relation tori codim<=4 have clearance >=1/12 via signed four-letter grid. Zero-free bad rank >=5, probability O(p^-5); 82286 exact quadruple controls."
     }
   ],
   "broad_additional": {

@@ -1871,3 +1871,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1436 | 1033 | opus:2026-03-23:S251 | [Ternary oriented-graph edge cycle index](../a000568/nemenyi-s251-oriented-digraph-ternary-edge-cycle-index.md) — 6fe3f08cfed76b6ef5b3744d7234e12cfc01cd5e |
 | 1437 | 1034 | opus:2026-03-23:S252 | [Sharp three-ballot anonymization loss](../a000568/nemenyi-s252-anonymous-consensus-sharp-quadratic-loss.md) — 109f540b4c59a02f1511c4ec39fccd2d47f067af |
 | 1438 | 1035 | opus:2026-03-23:S253 | [Exact matching-conditioned class query](../a000568/nemenyi-s253-optimal-next-unlabelled-query-matching.md) — 2d1ed76688df07026cf2410adf468f6252782759 |
+| 1439 | 1036 | opus:2026-03-23:S254 | [Literal regular-five icosahedral double cover](../a000568/nemenyi-s254-icosahedral-double-cover-regular-five.md) — 32b61c24145155816dfa2dd6891524222fa8fb8b |

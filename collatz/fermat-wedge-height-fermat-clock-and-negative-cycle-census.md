@@ -86,3 +86,34 @@ if(JSON.stringify(cycles)!=="[[1,1,1],[5,2,3],[17,7,11]]"||
 This finite audit neither implies all orbits enter a cycle nor proves the complete integer cycle list. A future cycle can have arbitrarily large odd length and minimum. The next coefficient record at 16,266 shows precisely why a finite enumeration must be enlarged with new Diophantine bounds; the Fermat residue bank is periodic and cannot do that job.
 
 The three principal carriers are the physical two-position height read, the marked power-cycle exponent lattice, and the real inequality bounding a hypothetical minimum. Only the last two together with actual finite iteration constrain a cycle; none can be substituted for a uniform descent mechanism.
+
+## Extended negative-cycle census (independent of long-block count)
+
+The maximum of floor(log2(3^m))/m for 1 <= m <= 31866 is 25781/16266 (exact powers; equality at m=16266). With B=212965511, (3B-1)^16266 > 2^25781 B^16266, so the least odd member of every such cycle is below B. Scanning all 70,988,503 positive odd 3-units below B for the map x -> (3x-1)/2^v2(3x-1), until a smaller value or return, took 247,931,094 odd steps, maximum 201 per start. All intermediate odd outputs were <=734264182467163, and every arithmetic operation was exact (guard against unsafe integer multiplication). Only 1, 5, 17 returned, with (m,K)=(1,1),(2,3),(7,11). Thus there is no other negative cycle with <=31866 odd visits; no other minimum below B either, regardless of cycle length. This is a finite census, complementary to Lagrange's independent long-valuation-block theorem, not a global cycle classification.
+
+```js
+let p=1n;
+for(let m=1;m<=31866;m++){
+  p*=3n;
+  const k=p.toString(2).length-1;
+  if(16266*k>25781*m) throw Error('ratio');
+}
+const B=212965511n;
+if((1n<<25781n)*B**16266n >= (3n*B-1n)**16266n) throw Error('cap');
+let starts=0,steps=0,maxOdd=0,cycles=[];
+for(let n=1;n<Number(B);n+=2){
+  if(n%3===0) continue;
+  starts++; let x=n,m=0,K=0;
+  for(;m<2047;){
+    if(x>(Number.MAX_SAFE_INTEGER-1)/3) throw Error('precision');
+    let y=3*x-1,k=0;
+    while(y%2===0){y/=2;k++}
+    x=y; m++; K+=k; steps++;
+    if(x<n) break;
+    if(x===n){cycles.push([n,m,K]);break;}
+  }
+  if(x>n) throw Error('unresolved');
+  maxOdd=Math.max(maxOdd,m);
+}
+if(starts!==70988503 || steps!==247931094 || maxOdd!==201 || JSON.stringify(cycles)!=='[[1,1,1],[5,2,3],[17,7,11]]') throw Error('census');
+```

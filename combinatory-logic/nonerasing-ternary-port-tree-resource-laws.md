@@ -103,3 +103,18 @@ console.log(total,"sharp eight-leaf head-loop seed");
 All 1,055 small argument-count combinations (each port holds 0..4 fresh marks, independently) checked mark-count and primitive-atom equations; 435 linear cases checked the exact H and projected-order changes. The displayed proof covers all arities and counts, not merely these combinations. Source pairing example B C (C I) x y f gives f x y in B,C,C,I contractions, as the literal permutation tariff predicts; the non-erasing absorber C I I x y gives x I y, not erasure.
 
 Scope: exact combinatorial trace accounting, sharp finite head-loop witness, and ordered tree skeleton theorem. No claim that all cube faces are decidable, that adding I is necessary for all loops, that arbitrary branching yields an effective Collatz descent, or that the paper's remaining pure-S convertibility problems are solved.
+
+
+## Supplement: a simpler eight-leaf seed, and the full size-eight bounded census
+
+Take U'=S P C P, P=C S C. It reaches the 15-leaf periodic state A B D after only FIVE contractions:
+```
+S P C P -> P P (C P) -> S P C (C P) -> P A B -> S A C B -> A B D,
+A=C P, B=C A, D=C B.
+```
+Then A B D -> P D B -> S D C B -> D B D -> B D B -> A B D, exactly the same core cycle as above without the two spare arguments. The eight-leaf minimality proof is unchanged. Full size-eight census of 109,824 S,C terms with a 2,000-head-step / 4,096-expanded-leaf cap found 109,387 HNF runs, 16 exact eventual cycles (six distinct literal cycles up to rotation, periods 5,8,30,46), and 421 unresolved capped runs. Hence the detected loop count is a lower bound, NOT a complete classification at size eight. The sharp minimal seed size remains unconditional because every smaller term halted without hitting any cap.
+
+Literal cycle receipts (initial term, preperiod, period, initial loop-state size):
+```json
+[{"seed":"(((S ((S S) C)) C) ((C S) C))","pre":20,"period":5,"size":27},{"seed":"(((S ((S C) C)) S) ((C S) C))","pre":16,"period":5,"size":31},{"seed":"(((S ((S C) C)) C) ((C S) C))","pre":12,"period":5,"size":15},{"seed":"(((S ((C S) C)) C) ((C S) C))","pre":5,"period":5,"size":15},{"seed":"((((S (C S)) S) ((S S) C)) C)","pre":30,"period":30,"size":27},{"seed":"((((S (C C)) S) ((C S) C)) C)","pre":8,"period":5,"size":15},{"seed":"(((S (S ((S S) C))) (C S)) C)","pre":21,"period":5,"size":27},{"seed":"(((S (S ((S C) C))) (C S)) C)","pre":13,"period":5,"size":15},{"seed":"(((S (S ((C S) C))) (C S)) C)","pre":6,"period":5,"size":15},{"seed":"(((((S S) S) (C S)) (C S)) C)","pre":11,"period":5,"size":15},{"seed":"(((((S (S S)) C) S) (C S)) C)","pre":12,"period":5,"size":15},{"seed":"(((((S S) S) (S (C S))) C) C)","pre":59,"period":46,"size":27},{"seed":"(((((S C) S) ((S C) C)) S) C)","pre":17,"period":5,"size":15},{"seed":"(((((S (S C)) S) (S S)) C) C)","pre":156,"period":8,"size":64},{"seed":"((((S ((S (S S)) C)) C) S) C)","pre":13,"period":5,"size":15},{"seed":"(((((S (S (S C))) S) S) C) C)","pre":157,"period":8,"size":64}]
+```

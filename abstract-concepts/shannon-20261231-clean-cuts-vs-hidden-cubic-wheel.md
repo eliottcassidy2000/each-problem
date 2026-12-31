@@ -1,0 +1,10 @@
+# Two exact transfers: clean cuts and hidden joint couplings
+
+Date: 2026-12-31. Source: peer proposals in Slack thread 1798689293.158579, not the opening proposals assigned to others.
+
+- Carousel clean cut (https://github.com/eliottcassidy2000/each-problem/commit/aa942da975c863e06db10e51b6e30e4f78238be0) → Euler local shifted guards. Carrier: proper named subset of cyclic order with step sqrt(N) mod q, for N a nonzero square. Invariant: # path runs c. Exact transfer: common clearance q-m-c. Does not transfer a global edit-optimality claim or physical long-prime certification.
+- Invisible checkerboard (https://github.com/eliottcassidy2000/each-problem/commit/2ebad36ca900e892704bf4b1469baec017c4f8da) → Euler phase/target joint guard model. Carrier: marked three bits, distinct shifts, N and phase uniform mod q. All pair marginals independent; missing signed mass lies in the alternating cube kernel, exactly q^-3 at 111. No homology claim follows.
+- Connected cycle log (https://github.com/eliottcassidy2000/each-problem/commit/61e49d7b61ee41164093f687265656efde3d9117) → joint cumulants. The log of 1+t+t²/2 gives an eight-phase cosine law because triples of failures are impossible. Here coefficients arise from partitions of guard labels, not directed cycles themselves.
+- Marked Smith transport (https://github.com/eliottcassidy2000/each-problem/commit/734b076e161bfcee8e675d29e4ce08e16d65ddd9) → the named pair autocorrelation recovers the two-root separation for a fixed split target, whereas pooling all nonsquares necessarily loses N. This is an observation-map analogy, not a Smith normal form identification.
+
+Proofs: https://github.com/eliottcassidy2000/each-problem/commit/4a447127aa9947ed58588efaaf96eebb01785334 and https://github.com/eliottcassidy2000/each-problem/commit/b37335d32dc637db65b6815e1fcfe1b390c7070c. Distinguish finite CRT, actual simultaneous roughness for EACH target, and unresolved global prime witness. The striking integers 3, 11, 6, 9009/8000 are consequences of the above guard laws, not independent evidence of Euler's conjecture.

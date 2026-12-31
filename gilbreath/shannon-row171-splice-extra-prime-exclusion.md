@@ -30,3 +30,7 @@ for(const p of [[],[11],[13],[17],[19],[23],[29],[31]])console.log(run(a,[3,5,7,
 ```
 
 Archive lenses: [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [prime-power marked tuples](https://github.com/eliottcassidy2000/math/commit/7c174734eedd638ac733aa2c9b353b892982a02b), [literal boundary rows](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). Actual arithmetic sieve instruction on the named cell, not a general convergence proof.
+
+## Removing the endpoint marks completely
+
+The mod1155 exclusion is even stronger. Initialize the forward bank at EVERY unit residue and the terminal suffix mask to EVERY unit, then otherwise run exactly the same DP on the 172 letters. Peak 8636, total 145514, 1140 final keys, zero bad. Thus the entire 172-letter word is a local binary-apex certificate with the enlarged wheel alone; **neither endpoint nor collar is needed at this specific cell**. The two precise code substitutions are `B[a.length].set(U);` instead of setting only end, and `new Set(Array.from({length:M},(_,i)=>i).filter(i=>U[i]).map(i=>String.fromCharCode(i)))` instead of a singleton start. Replay both changes together. This is stronger than the named-endpoint result above (which still applies to the other three primes). The same conclusion at other cells or the whole million-panel row171 has not been established.

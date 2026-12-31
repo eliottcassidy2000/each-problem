@@ -4931,9 +4931,13 @@
     {
       "session": "opus:2026-03-22:S180",
       "path": "tournaments/balanced-module-regular-deletion-and-skeleton-s180-20261231.md"
+    },
+    {
+      "session": "opus:2026-03-22:S181",
+      "path": "tournaments/blue-tiling-antiinvolution-centralizer-s181-20261231.md"
     }
   ],
-  "next": "bebb8572d03be3a68678209c6b6fe6b7cde8f200",
+  "next": "5156d3f1bd54f63685fb2b8d42882acaf29110e6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4954,7 +4958,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-22:S181",
+  "next_session_id": "opus:2026-03-22:S182",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

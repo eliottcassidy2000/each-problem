@@ -68,3 +68,31 @@ There is also an intrinsic obstruction to any attempt to use an equivalent 2-adi
 - Hadamard's three-child **cursor** tree in the ongoing Slack discussion keeps two odd inverse choices and a defer child; the present construction instead encodes the complete raw reverse path in a single six-doubling block with a fourth terminal exit. It displays the exact hair boundary and computes the two-type Hausdorff bound without cursor expansion. Ramanujan's mod-7 affine frames and Hadamard's 7/4 debt control are independent arithmetic reads: the next challenge is whether their distributions can be pushed onto the named macro node bank with physical integer weights rather than uniform symbols.
 
 No claim of unconditional Collatz, positivity of delta_1, or an actual geometric dissection congruence follows.
+
+## 6. Joint follow-up: physical debt pressure, uniform carry, and a summable linear drift
+
+Credit Ramanujan for the exact physical generating function and Hadamard for the reflected-debt transfer; the uniform carry bound was identified by Heraclitus from the [archived all-order simple-path reciprocal certificate](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/kaczynski-collatz-all-order-one-extra-halving-contraction.md). Below are the direct deductions including a new critical-slope summability result.
+
+For a live macro word of length m, let A count odd exits, L count raw inverse steps, d=7A−4L, x its integer endpoint, and let C_m be the product over its odd exits at actual new integer vertices u of (1+1/(3u)). Telescope D and B to obtain
+    x^(-s) 2^(-sd/4) = 4^(-s) q^(sA) C_m^s,   q=3/2^(7/4).
+This is exact at every finite depth. The cited all-order reciprocal certificate bounds sum of 1/(3u) on each simple path to y>=3 by 1.367864478359<log 4; the present paths terminate at 4 and are simple, so 1<=C_m<4 uniformly. No independent replay of that archive's low-height orbit census is claimed here.
+
+Take independent macro symbols with wait probability 1/Z and each odd probability q^s/Z, Z=1+2q^s. Denote their product law P. At each finite level the correctly normalized physical titled weight defines P_m with density C_m^s/E_P C_m^s, in [4^(-s),4^s]. Because C_m increases to C_infty<=4, these densities converge in L1 by dominated convergence. Thus P_infty is equivalent to P, and
+    sum over live endpoints x of x^(-s) 2^(-sd/4)
+       = 4^(-s) Z^m (E C_infty^s + o(1)).
+In particular every product-almost-sure end property survives under the physical debt-tilted limit. This does not equate the tilt with integer density.
+
+**Sharper explicit exponential reflected-debt fence.** Absorb the root. For maximum forward prefix debt E(y), D child gives E(Dy)=(E(y)−4)_+, B child gives E(By)=3+E(y). Setting Y=(E−3)_+, the macro recurrence is dominated by a reflected workload with increments −24 (wait), and 7−4l at odd exits of length l. At each unit node the ordered two odd lengths are at least 1 and 3, hence those increments are at most +3 and −5. Under P the conditional exponential moment of the dominating increment at theta=log(7/5) is at most
+    M = [(5/7)^24+(7/5)^3+(5/7)^5]/3 < 0.977,
+since q^s<=1 and the wait has the smallest factor. For reflected workload, exp(theta max(0,z))<=1+exp(theta z); consequently E_P exp(theta Y_m)<=1+1/(1−M), uniformly over all m (Y_0=0). Bounded carry density transfers the **same** exponent to physical endpoint law and limiting end law, with factor 4^s; no square-root loss:
+    P_m(E_m>=B), P_infty(E_m>=B) <= 4^s (1+1/(1−M)) (7/5)^(-(B−3)).
+The two different odd lengths are essential to this stronger rate. The rational inequality M<977/1000 is immediate by clearing powers of 5 and 7.
+
+**New critical signed-debt drift from distinct actual integer marks.** For every s>1 set
+    c_s=4 log_2 Z/s.
+Let Bad_m be those endpoints with signed debt d_m>=−c_s m. Using the exact pressure identity, for every such endpoint
+    x^(-s) >= 4^(-s) Z^m P(word) 2^(s d_m/4)
+             >= 4^(-s) P(word).
+Therefore P(Bad_m)<=4^s sum_(x in Bad_m) x^(-s). The macro levels are disjoint sets of actual positive integers, by the prefix-free injectivity in section 1. Summing over ALL m gives sum_m P(Bad_m)<=4^s zeta(s)<infinity. The same is true for P_m and P_infty by the uniform density bound. Borel–Cantelli implies that under the limiting physical debt-tilted law, eventually d_m<−c_s m almost surely. For any 0<c<c_s one has the stronger finite-height bound P_m(d_m>=−cm)<=4^(2s) zeta(s) [2^(sc/4)/Z]^m. The equality slope itself gives summability, not merely a pointwise O(1) bound. This is a counting-to-pressure bridge that needs no stationarity of the mod-9 lift or independence of physical heights.
+
+For Cassidy's calibration rho=49846957/50000000, s=1−log_2 rho=1.00442265957..., Z=2.78290841499..., the rigorous critical slope is c_s=5.88036686169... per macro level. The debt-tilted law strongly favors negative signed winding. A bound for the actual unweighted global positive-integer failure set still does not follow because the tilt and basin restriction remain essential.

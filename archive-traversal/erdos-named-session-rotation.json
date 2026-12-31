@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2954,
-  "next_id": "opus:2026-07-03:S61",
+  "next_index": 2955,
+  "next_id": "opus:2026-07-03:S62",
   "completed": [
     {
       "index": 2283,
@@ -10727,6 +10727,19 @@
       "proof": "uniform margin iff uniform measure via torus pigeonhole, no speed dependence",
       "output": "lonely-runner/erdos-named-02953-s60-uniform-margin-measure-equivalence.md",
       "commit": "3420ca9033522216b42660f8bc075367a2af9d90"
+    },
+    {
+      "index": 2954,
+      "id": "opus:2026-07-03:S61",
+      "source": "7cf5d30516658a164c23c2597de7a514867af42c",
+      "output": "lonely-runner/erdos-named-02954-s61-antipodal-overlap-exact-component-bound.md",
+      "commit": "39f16d31c2cfe5b35c99ee9714b4b3848dfc2463",
+      "proof": "exact joint half-shift overlap cap; first divisibility ratio 7 halves previous bound",
+      "support": [
+        "b432c9df5bfea9fa22b8f80a87c0b21303e083b4",
+        "e19c12415f1d902392224c9125b2396f275cf5f5",
+        "6de2886923304c550f9da612ae34d883b1d1b5aa"
+      ]
     }
   ],
   "broad_additional": {

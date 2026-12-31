@@ -1,0 +1,18 @@
+# The square mean and integer interval constraints do not force the cube ratio
+
+An abstract obstruction for [issue #5](https://github.com/0thernes/erdos-142-frontier-dossier/issues/5), not a model of actual AP-free extremizers. Unlike the [earlier real-valued scalar control](https://github.com/eliottcassidy2000/each-problem/blob/79da22e28aff8d69513162c87d147251a088d2b2/erdos-142/mesoscopic-partition-stability-and-oscillatory-control.md), this one is integer-valued, obeys the interval subadditivity and eventual multiplicative lower and square packing upper constraints, and actually **passes the signed square mean** at d=B=0. Its cube ratio along 2^(3^i) does not converge.
+
+Put ε=1/1000, ω=2π/ln 2. Define G(t)=t for 0≤t≤1 and G(t)=√t(1+ε sin(ω ln t)) for t≥1. It is continuous, increasing, concave with 0≤G'≤1 off the join: the large-side coefficients of t^(−1/2)G'(t) after clearing the power (i.e. √t G') are 1/2+ε( (1/2)sin+ω cos), and t^(3/2)G''(t)=−1/4−ε(1/4+ω²)sin. The derivative drops at t=1. Set R(x)=x exp(−G(ln x)), x≥1, and C(n)=ceil R(n) at positive integers. Then 1≤C(n)≤n and C(n+1)−C(n)∈{0,1}, since 0≤R'≤1. R(x)/x decreases, giving R(x+y)≤R(x)+R(y) and then integer subadditivity by the ceiling. Thus all ordinary block partitions are valid for C.
+
+Also C(mn)≥C(m)C(n) when min(m,n) is sufficiently large. For t≥s=ln min(m,n), concavity gives G(t)+G(s)−G(t+s)≥G(s)−sG'(s)≫√s, so R(mn)/(R(m)R(n))→∞ uniformly as min→∞, paying both ceilings. For arbitrary m,n with max(m,n) sufficiently large the weaker digit-product condition C(2mn)≥C(m)C(n) still holds: for bounded m, R(2mn)/C(n)→2m>C(m), and the remaining m,n use the preceding uniform result. The bounds ln(n/C(n))≍√ln n and near-doubling at every large scale hold directly.
+
+The model passes even the strengthened two-arm square bound on a larger range: for all sufficiently large n and every n²≤N≤n² exp(0.4√ln n),
+    C(N) ≤ min((n−1)C(n), nC(n−1)).
+Indeed G is increasing and G(2t)−G(t)=(√2−1)G(t)≥(√2−1)(1−ε)√t. Thus R(N)/(nR(n))→0 uniformly in this range, and R(n−1)≥R(n)−1; ceilings have no effect on the displayed inequality. This subsumes any of the short square windows generated from a capacity plateau, as far as their stated upper bound with these two arms is concerned. It does not claim the model realizes AP placements or all conceivable progression-specific constraints.
+
+For f(n)=ln(n/C(n)), the ceiling error is O(1/R(n))→0. Since G(2t)=√2 G(t) on t≥1, the signed square error f(n⁴)−f(n²)²/f(n) tends to zero pointwise (normalized denominators are comparable to √ln n). But along X_i=2^(3^i) the cube ratio, up to o(1), is
+    √3 · [1+ε sin(θ_i+2π log₂3)]/[1+ε sin θ_i],
+    θ_i=ω ln(ln 2)+2π i log₂3.
+The angle step divided by 2π is irrational by unique factorization. The continuous quotient is nonconstant and the orbit is dense, so the cube ratio has no limit on exactly the orbit used in the dossier. Likewise E_3(n)/√ln n follows a nonconstant periodic profile with both signs: put L=2π log₂3 and x=ω ln ln n+L; the numerator before its positive denominator is −2ε(1−cos L)sin x−ε² sin² L. Its signs at sin x=±1 are opposite. The normalized natural Cesàro mean has the same leading oscillation: on n∈[N/log N,N] the phase and √ln n/√ln N are uniform up to o(1), and the earlier part has weight O(1/log N) and bounded normalized profile. Thus the cube signed mean is unbounded along subsequences of both signs.
+
+The model does not disprove the r_3 asymptotic. It shows why a proof of the square mean, even together with these strengthened scalar combinatorial axioms, still needs a genuinely cross-power argument.

@@ -7946,10 +7946,14 @@
     {
       "id": "opus:2026-06-03:s599h",
       "commit": "ae90dbd372f25811a075e45345270f7b04790eb9"
+    },
+    {
+      "id": "opus:2026-06-03:s599i",
+      "commit": "6337dc6c7861f6b75c2c0ebbd51b4d370e53ea64"
     }
   ],
-  "next_id": "opus:2026-06-03:s599i",
-  "next_index": 1743,
+  "next_id": "opus:2026-06-03:s599m",
+  "next_index": 1744,
   "coverage_note": "1931 of 5411 verified transfers; chronological rotation in progress.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -7976,5 +7980,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-977-from-opus-2026-06-03-opus-s599i-l-c2b-multi-angle.md"
+  "next_source": "agents/broadcast/MSG-978-from-opus-2026-06-03-opus-s599m-o-unit-distance-n.md"
 }

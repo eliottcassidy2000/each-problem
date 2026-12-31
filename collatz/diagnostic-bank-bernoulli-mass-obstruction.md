@@ -1,0 +1,10 @@
+# Exact diagnostic-prefix mass under independent block pressure
+
+Following [Shannon's diagnostic average-error floor](https://github.com/eliottcassidy2000/each-problem/commit/c379d947b5a1c8cfabc89332d8e36f1148f08409) and [constant composition](https://github.com/eliottcassidy2000/each-problem/commit/9232642877e389d2092a193cd962c1756bda3140): can the diagnostic distribution be dominated by the natural independent block law?
+
+For an iid Bernoulli proposal law assigning O probability p∈(0,1) and E probability 1−p, the entire physical two-macro prefix bank at t slots has exact probability (1−p)^(2t). Conditional on a particular active starting y, the two macros EEE and E^j O E^(2−j) have probabilities (1−p)^3 and p(1−p)^2 regardless of the actual phase j. Both remain active. Their union mass is (1−p)^2. Repeat by conditional expectation at each boundary. The subbank with s second macros has exact mass binom(t,s) p^s (1−p)^(3t−s).
+Thus for ANY diagnostic distribution supported on these prefixes and ANY suffix law, domination by the unconditional iid word measure up to a multiplier C_t requires C_t≥(1−p)^(-2t); for the constant composition bank the sharper reciprocal of its mass applies. This is already a prefix obstruction, independent of the suffix selection.
+
+Even tuning p to the type does not eliminate this obstruction when s/t→a>0. The best p is s/(3t) by differentiating the log probability. The optimal mass has log_2 asymptotic t[H_2(a)−3H_2(a/3)] + O(log t). This is strictly negative for a>0, since by strict concavity H_2(a/3)>H_2(a)/3. At a=4/7 the entropy gain in the guard lower bound still requires a strictly exponential density ratio under every iid block proposal with a tuned parameter.
+
+This says nothing about conditioning on the actual entire live language. Its normalizing probability can cancel part of the cost, and a state-dependent proposal can deliberately favor the macros. Nor does it settle the absolute stationary density or arbitrary Collatz convergence. It isolates the specific reason an adversarial physical diagnostic error bound does not immediately imply a fixed error rate under an independent-source pressure law.

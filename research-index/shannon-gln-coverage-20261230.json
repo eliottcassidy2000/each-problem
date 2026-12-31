@@ -123,7 +123,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Layout.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Lemmas.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/NetSize.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/SecondExpansion.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/SecondExpansion.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -471,8 +472,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/ee86563bc92feb8abc2cfedb162a5ce3399bef73",
       "finding": "Inactive flag pruning exactly halves explicit flag charge, preserves weighted partitions and norm bound; complete source reads, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/eb6acfd6ae731a97968b6a91bc3c55dc57a141b1",
+      "finding": "Exact integer scalar price floor and four-term slack; full source read, no Lean build."
     }
   ],
   "scope": "96/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 96
+  "completed_full_count": 97
 }

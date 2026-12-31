@@ -1,0 +1,44 @@
+# A codimension-by-codimension obstruction bank for pasting diagrams, and tournament-marked configuration covers
+
+Source: Pablo Bustillo Vazquez, [The Moduli of Pasting Diagrams for (infinity,n)-Categories, arXiv:2612.47110v1](https://arxiv.org/abs/2612.47110v1), [source introduction and Theorem G](https://github.com/pbustillo05/molecules/blob/main/draft/sections/introduction.tex), [exact locus chapter](https://github.com/pbustillo05/molecules/blob/main/draft/sections/active-necklaces.tex), [scalar configuration moduli](https://github.com/pbustillo05/molecules/blob/main/draft/sections/strata-applications.tex). The author reports AI verification but no line-by-line human review or peer review. The geometric and covering lemmas below are independently proved; implications for one-step Segalification invoke the manuscript's Theorem G, not a verification of the entire manuscript.
+
+## 1. Independent obstruction at each codimension
+
+In R^n, fix arbitrary finite nonnegative counts r_k for k=1,...,n−2. Choose distinct constants a_k, and set
+    L_k={x_1=a_k, x_2=...=x_k=0};
+take r_k distinct points P_k in L_k, all in a bounded box. Partition R^n into the individual points, the punctured affine sheets L_k minus P_k, and the connected components of the rest of the ambient space. The sheets are disjoint. This is a compact pasting diagram in the manuscript's coordinate-flag sense:
+* A polyhedral subdivision of the finite affine arrangement, refined at the marked points, triangulates the partition.
+* The union of strata of dimension >=d is open: the omitted lower-dimensional sheets (including their points) and isolated omitted points form a closed set.
+* Locally at a point in a punctured sheet the partition is the product of a coordinate plane with its normal complement (one or two regions), over the last d coordinates for every d at most its dimension. At ambient points one takes a small affine box. At the isolated points the only required projection is to R^0. Choose neighborhoods avoiding the other sheets and other marked points.
+* Outside a sufficiently large coordinate box, translation within either coordinate end preserves the partition. The planes are coordinate-parallel and every puncture is bounded. All connected components used are strata: R^(n−k) minus a finite set is connected because n−k>=2, while the full-dimensional complementary regions are the connected slabs cut by the codim-one sheet, with lower codimension sheets removed.
+
+For every k in the indicated range, the k-th generator stratum has homotopy type
+    L_k minus P_k ≃ wedge of r_k copies of S^(n−k−1).
+For r_k=0 it is the full contractible plane. One proof of the wedge description: remove disjoint small open balls about the r_k points inside a large ball; deformation retract the complement onto the resulting punctured closed ball with its outside collar removed. Connect each inner boundary to a common base point by disjoint arcs forming a tree and use the usual punctured Euclidean space homotopy equivalence (or induction by excision/Mayer–Vietoris and van Kampen, followed by Whitehead for dimension at least three). In dimension two the punctured plane retracts to a bouquet of circles. In particular Alexander duality directly gives H_(n−k−1)=Z^(r_k), with a basis the small surrounding spheres.
+
+Therefore every binary pattern of passing/failing strata in codimensions 1 to n−2 is realized by explicit flagged diagrams (take r_k=0 or 1). The failures are independent: there is no implication from testing all other codimensions. In the one-step criterion of Theorem G the molecule corresponding to this diagram passes exactly when all r_k vanish. This is an explicit application of that theorem as stated, not a claim that all molecules have this special affine-sheet form.
+
+The n=3 single punctured plane is the paper's suspended scalar obstruction. The present construction separates arbitrary multiple codimensions at once. In dimension n=2 the tested range is empty. A terminal point in R^n itself gives no positive-codimension middle stratum, even though the ambient complement can have S^(n−1) topology: precisely why testing the ambient union or only its Euler characteristic is not the same as testing the generator strata.
+
+## 2. What a genuine Banach certificate must do
+
+For a connected space X with compatible complete metric, let f:X→X have global Lipschitz factor q<1, and let p be its fixed point. Assume also a continuous homotopy H:X×[0,1]→X from id_X to f that fixes p throughout. Then X is contractible through a strong deformation to p.
+
+Proof: concatenate H(f^j(x),s) during intervals [1−2^(−j),1−2^(−j−1)] for j>=0; at time 1 put p. The pieces join at f^(j+1)(x). Near any x0, d(x,p) is bounded, hence d(f^j(x),p)→0 uniformly there. Continuity of H at {p}×[0,1] and compactness of the interval make the homotopy values converge uniformly to p there too. This gives joint continuity at time 1.
+
+Consequently a punctured stratum above cannot admit a Banach contraction equipped with an identity homotopy. Banach alone says nothing: the constant map is a contraction on every complete metric space, regardless of topology. Even a homeomorphic address tree or a contraction of the surrounding space does not supply the missing homotopy inside the marked stratum. Conversely the unpunctured affine sheets have explicit f(x)=p+(x−p)/2 and the straight-line homotopy. This clarifies exactly which of the earlier pentagon and Collatz constructions is relevant: rooted tree contractions work within a known component; they do not prove that all marked strata (or all integers) enter that component.
+
+## 3. Tournament mass as the number of connected Hamilton-marked configuration components
+
+Let T be a labeled tournament on m vertices, G=Aut(T), and P(T) its set of directed Hamilton paths, with H=|P(T)|. The G-action on P(T) is free, because fixing an ordered path fixes every vertex. Write Conf_m(R^d) for ordered distinct points, with coordinates indexed by vertices. Define
+    B_T=Conf_m(R^d)/G,
+    E_T=(Conf_m(R^d)×P(T))/G
+with diagonal permutation of the indices.
+
+For d>=2, Conf is path-connected. The projection E_T→B_T is an H-sheeted covering. For each orbit of P(T), choose a representative p. The map x↦[x,p] is a homeomorphism from Conf onto the corresponding component of E_T: every point with any path in that orbit has exactly one representative with p, by freeness. Thus E_T has **H/|Aut(T)| connected components**, each an |G|-sheeted copy of the ordered configuration cover, not merely an abstract count. This is a geometric model of the tournament mass used in the prior small-mass classifications.
+
+For d>=3 the ordered configuration space is simply connected: a generic two-dimensional filling disk avoids the pair collision diagonals of codimension d>=3 by general position; R^(dm) is simply connected. Therefore pi_1(B_T)≅G and the monodromy on each path orbit is the regular action. The path-marked cover admits a global continuous section iff G is trivial. Indeed a section into a connected component would split a connected covering of degree |G|; a section is a one-sheet open-and-closed subcover and hence forces degree one. For d=2 the ordered configuration space instead has the pure braid fundamental group and the base has the corresponding inverse image of G in the braid group (Fadell–Neuwirth [1962](https://doi.org/10.7146/math.scand.a-10517)); the same covering-degree and section statements hold. For d=1 the ordered configuration space has m! convex chambers, and one can choose continuous sections separately on each chamber orbit. This is the exact discrete-to-connected transition.
+
+At m>=2, even after marking a Hamilton path, the ordered configuration component is not contractible. The direction map (x1,x2,...)->(x2−x1)/||x2−x1|| admits a continuous section S^(d−1)→Conf: set x1=0, x2=u, and all further points to distinct fixed multiples of a unit vector of lengths >=3. Hence S^(d−1) is a retract and its fundamental homology class survives. In d>=2 the Banach homotopy certificate above is impossible for this component. Removing the finite automorphism ambiguity is not the same as contracting its geometric topology.
+
+This construction is an elementary marked cover of the scalar point-configuration moduli from the manuscript (unmarked by T its quotient is by S_m). It is NOT an identification of tournament orientations with the paper's actual molecules or a proof of Chan–Pak. The scalar Hamilton-path mass, the orbit monodromy, and the topology of each component are three separate registers. In particular a mass-one directed triangle already has a single connected path-marked component with nontrivial sphere topology in d>=2. The prior score/deletion decks and tournament path homology should be compared to these marked registers rather than silently identified with them.

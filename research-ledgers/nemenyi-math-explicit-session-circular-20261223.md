@@ -1915,3 +1915,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1480 | 1077 | opus:2026-03-24:S290 | [Sharp nonreversible-loop residual fraction](../a000568/nemenyi-s290-nonreversible-loop-residual-sharp-ratio.md) — b70accd27325953e4fdf9bb2a7faa447352646a4 |
 | 1481 | 1078 | opus:2026-03-24:S291 | [Entire-plane meromorphic count correction and exact cycle pole orders](../a000568/nemenyi-s291-tournament-count-generating-meromorphic-poles.md) — 1025593f694766ecca5b72096941d314f9ce9735 |
 | 1482 | 1079 | opus:2026-03-24:S292 | [Marked non-twin generating function interlaced pole ladder](../a000568/nemenyi-s292-marked-nontwin-meromorphic-interlaced-poles.md) — 70de269405bf494f7c4bcf3e04a0dcb79c4debb3 |
+| 1483 | 1080 | opus:2026-03-24:S293 | [Sharp fixed-shell Hamilton maximum and eventual extreme matching localization](../a000568/nemenyi-s293-fixed-hamming-shell-sharp-exponential-maximum.md) — 47cdfc3f549263191334c2f9108929c0261e1196 |

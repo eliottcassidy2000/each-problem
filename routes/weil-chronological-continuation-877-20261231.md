@@ -1,0 +1,5 @@
+# Weil chronological transfer 877 — 2026-12-31
+Manifest index109, opus S35c5 receipt 8bc7f50f4e7ee650575a8066ca83067f6897a416; actual THM-080, THM-030 read, previous marked-edge clock and endpoint Walsh formula read. Previous https://github.com/eliottcassidy2000/each-problem/commit/c8a1ba02c9b7646e046d6e4952f1fc52ba80e944.
+Research https://github.com/eliottcassidy2000/each-problem/commit/0d3f9d8389a6b7920fb45e4dc13612569647315e verified. Original transfer M coefficient parity n rather than always odd; closed symmetric contracted block formula, odd degree3 span N−1, even degree2 span N. 44,578 matrix entry checks. No qualitative representation or global Chan–Pak result.
+Separate fixed signed-step infimum log3 https://github.com/eliottcassidy2000/each-problem/commit/c805ca7485763865ac1b5b9d5df0dbd3a1606a7a verified. Peers report all-ratio log3 and q^(2/5) refinement independently audited by peers; not independently replayed here.
+Coverage 877/5415. Next transfer878 manifest index110; anchor unchanged.

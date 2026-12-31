@@ -1,0 +1,23 @@
+# Transfer 640 (S71l): exact integral gluing of Eisenstein, tribonacci and integer reads
+
+Source [Opus S71l](https://github.com/eliottcassidy2000/math/commit/ce6c491aedaa091d164e0bc86229669c0ed8622f), actual broadcast and session close, and scripts eisenstein_F_polynomial.py, tribonacci_base_tournament.py, fibonacci_eisenstein_deep.py at that pin. The proposed maps tau -> omega and omega -> 1 between characteristic-zero rings do not exist: f(t)=t³-t²-t-1 satisfies f(omega)=1, while Phi3(1)=3. The correct common-source structure is an integral simultaneous-evaluation lattice with three small congruence seams.
+
+Let tau root f and omega primitive cube root with g=t²+t+1. For any integer polynomial F put u=F(tau), v=F(omega), a=F(2), h=F(1). Then the image of this quadruple evaluation homomorphism is exactly
+* a mod7 = v with omega sent to 2 mod7;
+* h mod2 = u with tau sent to 1 mod2;
+* h mod3 = v with omega sent to 1 mod3.
+Every compatible tuple has a unique polynomial representative of degree at most6. The image is a subring of additive index 42 in Z[tau] × Z[omega] × Z × Z, and the kernel is (f g (x-2)(x-1)). No claim that arbitrary compatible polynomials have nonnegative coefficients or arise from tournaments.
+
+Proof: f=x³-g and x³=1 modulo g, hence f ≡1 mod g. Integer polynomial CRT gives unrestricted simultaneous (u,v), unique representative mod fg. Evaluate fg at2: f(2)=1,g(2)=7. Adding multiples of fg realizes exactly the admissible a modulo7, with congruence necessarily governed by v. Now fix this a and add multiples of (x-2)fg; at1 its value is (-1)*(-2)*3=6. Necessary mod2 and mod3 conditions read u and v, respectively, and suffice by integer CRT since h may be changed by any multiple of6. Successive divisions by the monic product give unique degree<=6 representatives. Index independent via the three surjective conditions (first fixes a mod7; the other two fix h mod6). The common quotient of the tau and omega rings induced by equality of their designated generators is the zero ring, since f(omega)=1. This is a direct correction of the supposed tau→omega map, not a new field embedding.
+
+## Actual tournament F-polynomial and its exact blind spots
+For a labeled tournament T, let F be the generating polynomial of ascents along its directed Hamilton paths (labels 0,..,n-1). H=F(1). Write G_j for sums of its coefficients in residue j mod3, v=(G0-G2)+(G1-G2)omega. The actual Eisenstein norm is N=a²-ab+b² for coordinates a+b omega (the plus form requires a-b omega; source inadvertently changes convention). Thus N≡H² mod3, while v itself determines H≡a+b mod3. By oddness of tournament Hamilton counts, v determines H modulo6 but cannot determine H itself. For the converse T^op, reversing every path gives F_op(x)=x^(n-1)F_T(1/x) and v_op=omega^(n-1) conjugate(v), not unconditionally the same coordinate swap.
+
+Exact finite census n=3,...,6: enumerate orderings, fix their n-1 directed arcs, and increment the ascent coefficient for all remaining free orientations. The upper-triangle mask records i→j when i<j and the bit is1, lex order of (i,j). Number of distinct omega values / norms / joint (omega,tau) values:
+* n=3: 5 / 2 / 5
+* n=4: 16 / 6 / 18
+* n=5: 116 / 26 / 144
+* n=6: 1175 / 170 / 3756
+At n4, masks0,18 give F=1 and F=1+2x+2x², H=1 and5, identical norm1. At n5, masks71 and152 give F=2x+7x² and F=4x+9x²+2x³, H=9 and15, identical omega value -7-5omega. Difference 2x*g, hence same omega exactly. This is the first omega collision with different H in the exact small census; first norm collision is n4. Padding by a string of successive sinks with larger labels multiplies each F by x per sink, preserving shared v and norm and keeping distinct H. Thus both obstructions persist at all larger orders. Joint (tau,omega) evaluation is polynomial-injective through degree4 by coprime ideals; degree5 allows formal collisions, though the n6 census has no differing-H joint collision. The triple integer read at2 has formal injectivity through degree5. This proves the precise algebraic limits, not an all-order theorem on physical collision size or a proof of Chan--Pak.
+
+Archive lens: [S71k field-type partition](https://github.com/eliottcassidy2000/each-problem/commit/68eae982afddd00893ebd89f02e5e8bbc66ce47b); [two-read Vandermonde](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95); [modular finite-value gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). Peer Ramanujan's recent signed-ideal two-state transfer likewise keeps a genuine compatibility state rather than identifying equal-looking functional values. No claim that formal polynomial CRT or norm restrictions settle the forbidden Hamilton spectrum.

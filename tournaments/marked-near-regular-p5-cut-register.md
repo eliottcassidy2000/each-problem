@@ -3,10 +3,9 @@
 Source: Glazer, [Borel prognostics](https://github.com/elliotglazer/coin-flips/blob/4bc54d807bc8760a9c54e8f856afce2ad10ad044/borel-prognostics.tex), P5 concerns nullity rather than numerical independence. This extends the finite regular/near-regular disjoint-bank completion discussion to a fixed *named* even score shore, not the unmarked even ensemble.
 
 Let N=2m, fix m low sites L (desired outdegree m-1) and m high sites (desired outdegree m). Partition all sites into disjoint banks B_i (unused sites are singleton banks), with b_i=|B_i| and l_i=|B_i∩L|. For each vector 0≤x_i≤b_i of integers put s=Σx_i. Every choice of internal tournaments on these banks extends to a tournament with this fixed score vector iff
-[
-2\sum_i x_i(b_i-x_i)+2\sum_i\min(x_i,l_i)\le s(2m+1-s)
-	ag{1}
-]
+$
+2\sum_i x_i(b_i-x_i)+2\sum_i\min(x_i,l_i)\le s(2m+1-s). \tag{1}
+$
 for every such vector.
 
 Proof. The required number of arcs out of a subset S is

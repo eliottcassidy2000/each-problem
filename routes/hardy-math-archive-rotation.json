@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 529,
+  "next_index": 530,
   "completed": [
     {
       "index": 5227,
@@ -4429,6 +4429,13 @@
       "source_commit": "4d2b9742bd8c1814a6ba8786585a59b0d46d3280",
       "commit": "11329a68c27cb5a7c9a72d9e622db8ec431f2cd6",
       "path": "research/recurrences/hardy-s90bf-all-k-dyadic-trace-periods.md"
+    },
+    {
+      "index": 529,
+      "id": "opus:2026-03-16:S90bg",
+      "source_commit": "25cc543f42f36a9df00a9a58cef0bdfdf56b5b9e",
+      "commit": "bd317bc1f9b230d2543a2fb3bdfce3fbe70e3eb4",
+      "path": "research/tournaments/hardy-s90bg-mersenne-hamilton-one-apex-words.md"
     }
   ],
   "initial_manifest": {

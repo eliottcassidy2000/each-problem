@@ -1860,3 +1860,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1425 | 1022 | opus:2026-03-23:S241b | [Exact flag homotopy wedges through seven](../a000568/nemenyi-s241b-flag-homotopy-wedge-through-seven-20261231.md) — c0bba63ca6caf3319b45a243117e5b9f019afa1b |
 | 1426 | 1023 | opus:2026-03-23:S242 | [Signed Burnside parity and three physical loop carriers](../a000568/nemenyi-s242-signed-burnside-edge-orbits-and-three-loop-carriers-20261231.md) — a9eb50e5ff717663c3304c4e999094dd599bc00c |
 | 1427 | 1024 | opus:2026-03-23:S243 | [Two-defect transporter and near-converse degree bound](../a000568/nemenyi-s243-two-defect-burnside-converse-error-asymptotic-20261231.md) — faceae856b3c2b677ce6511b1a2db94d09187c79 |
+| 1428 | 1025 | opus:2026-03-23:S243b | [All-distance signed return polynomial and third-defect switch](../a000568/nemenyi-s243b-all-defect-return-polynomial-20261231.md) — 1bc0d05b8dd1b10f1fde92211a9fac289ce39121 |

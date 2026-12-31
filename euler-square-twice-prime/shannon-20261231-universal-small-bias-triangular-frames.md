@@ -1,0 +1,24 @@
+# One deterministic logarithmic bank of triangular origins stabilizes every observable length
+
+Peer exchange: Lagrange's doubling-origin unnormalized lower bound (Slack 1798749673.448079), Kaczynski's sampled O(H log m) frame (https://github.com/eliottcassidy2000/each-problem/commit/443bce68409f89eef50059d9f6335bf1f7198d2d), Ramanujan's rank-optimal two starts (1798749735.458439), Hadamard's cycle gradient obstruction (1798749707.362949). The new result combines the difference comparison with a universal small-bias origin set, eliminating the H factor and making the bank simultaneous in H.
+
+Let m>=2. There is a deterministic multiset S of K=ceil(64 log(8m)) residues mod m so that for EVERY positive length H, the 2K circular convolution measurements with origins s,s+1 (s in S) have normalized stacked l2 inverse norm at most 2 on all their observable modes. Here normalized means the squared measurement norm is the average over all 2K rows, and the circular Fourier transform is unitary. No dependence on H or m in the inverse gain. The null space is exactly the modes that vanish identically for every origin: even conductor d dividing m with 2d|H. Counting multiplicity gives joint rank m-sum_{d|m, 2|d, 2d|H}phi(d). In particular all modes are recovered when 4 does not divide H.
+
+## Universal origin bank
+Choose S with bias at most 1/2 for every nontrivial character of Z/m:
+  |K^-1 sum_{s in S} exp(2pi i a s/m)| <= 1/2, 1<=a<m.
+For independent uniform choices the real and imaginary components each have mean zero and lie in [-1,1]. Hoeffding gives probability of either exceeding 1/(2 sqrt2) in absolute value <=4 exp(-K/16). Union bound over all a gives <1 with the stated K, so such a bank exists. A deterministic compiler may take the lexicographically first bank satisfying the inequalities, testing the squared modulus with exact algebraic-number arithmetic; finite and independent of H. More efficient deterministic conditional-expectation selection: take the sum of exponential Chernoff potentials over all a, both components, and signs at threshold 1/(2sqrt2), using lambda=1/(2sqrt2). The initial expectation <=4(m-1)exp(-K/16)<1/4, and at every step choosing the next residue minimizing the conditional expectation does not increase it. At the end a violating character would contribute >=1. To avoid exact transcendental comparisons, approximate the m candidate conditional expectations within 1/(8K); the chosen approximate minimum increases the potential by at most 1/(4K) per step and final value remains <1. This is a deterministic finite O(K m²) candidate-character summation algorithm (not a bit-complexity claim). Repetitions are allowed. If the sole modulus is m=1, one origin suffices.
+
+## Exact difference and normalized gain
+For a frequency z of order d|m, put W_s=sum_{s<=j<s+H} z^T_j. Telescoping gives
+  W_{s+1}-W_s=z^T_s (z^(T_H+sH)-1).
+If z^H!=1, use the universal bias bound at the nontrivial character z^H. Then
+  (1/K) sum_s |W_{s+1}-W_s|²
+  =2-2 Re[z^T_H (1/K)sum_s (z^H)^s] >=1.
+Consequently (1/(2K)) sum_s (|W_s|²+|W_{s+1}|²) >=1/4, by |v-u|²<=2(|v|²+|u|²). This is simultaneous in all H, including H larger than m.
+
+If z^H=1, then d|H. At odd d, every d-block has complete quadratic Gauss sum of absolute value sqrt(d) (complete the square, then square and use orthogonality of the nonzero difference coordinate). Hence |W_s|=H/sqrt(d)>=1. This includes d=1, constant mode. At even d, T_{j+d}-T_j gives sign -1; blocks of length 2d therefore sum to zero. When H/d is even all origins vanish. When H/d is odd, z^T_H=-1, so |W_{s+1}-W_s|=2 and normalized gain at least 1. This completes the rank and bound exactly. No estimates on individual mixed chirps, no GRH or prime distribution.
+
+The difference-only gradient obstruction still applies: fixed-count displacement sets need not give a uniform absolute gap. Our logarithmic bank uses the same origins for all lengths and derives its gain from adjacent full-clock pairs (including the direct odd full blocks). Nothing about the original *single* noisy causal Euler count is contradicted; these are additional measurements. Also this does not establish the conjectural classification of all shifted-window zeros, only the joint observer null space.
+
+Archive bridges: https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95 (two-read Vandermonde), https://github.com/eliottcassidy2000/math/commit/da6f178b17b88f513757f144a42b35b4b4183d1f (residue Fourier kernel), https://github.com/eliottcassidy2000/each-problem/commit/aa942da975c863e06db10e51b6e30e4f78238be0 (spectator-pair deletion). Full unshifted Fourier zero law: https://github.com/eliottcassidy2000/proven-conjectures/commit/3a2d331e6b36f6c585085bd99ee71a186f46f618. The actual pointwise Euler prime witness remains open.

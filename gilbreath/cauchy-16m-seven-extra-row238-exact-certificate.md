@@ -1,0 +1,192 @@
+# Seven-extra-prime exact 16M row-238 Gilbreath guard certificate
+
+The previous [nine-extra bank](https://github.com/eliottcassidy2000/each-problem/commit/c21a3a6c6fae08f1d0883c0682405cebc6ed476b) can delete 43 and 53. With base guards 3,5,7 the remaining extras are
+
+    11,13,17,19,23,29,37
+
+Seven extras, sum 149, maximum 37. At the same exact dyadic bucket/parity observation of the actual 16,777,216 consecutive half-gaps, preserve every feasible offset using all ten guards, initial prime 3 anchored and no final endpoint pin. The complete exhaustive scan finished with
+
+    16777216 238 310248343 237 10655497 833679 482185342 833679 559762195
+
+Thus every admitted tape has binary off-wall row 238 zero. The actual nonzero row-237 witness at index 10655497 remains, as in the [earlier exact finite certificate](https://github.com/eliottcassidy2000/each-problem/commit/5bb4f6ae5e38324a38eeab085a62c4b3f8ca83ca). This is an upper bound of seven extra primes, not a minimum proof; the finite prefix theorem is not the infinite Proth-Gilbreath conjecture.
+
+## Reproduction
+
+Use the EXACT scanner source in [B11](https://github.com/eliottcassidy2000/each-problem/blob/5bb4f6ae5e38324a38eeab085a62c4b3f8ca83ca/gilbreath/cauchy-16m-eleven-extra-row238-exact-certificate.md), compile as C++17 and run:
+
+```sh
+g++ -O3 -std=c++17 scanner.cpp -o scanner
+./scanner 16777216 238 11 13 17 19 23 29 37
+```
+
+The completed replay used that same transition algorithm with resumable checkpoints every 262144 gaps. A restart at 12582912 regenerated identical full forward/backward offset banks, restored the actual truncated cone-key strings and offset bitsets, parity array, record position and all cumulative integer counters. No state was recomputed approximately and no chunk was skipped. All 64 progress checkpoints were checked to be exactly 262144 apart. The full actual transcript is below, including the restart marker; an uninterrupted run omits that marker and the repeated bank-ready line. Its SHA256 (as recorded, including trailing newline) is 90786bcb2f8d4dd7714ca50bd28286eeff26b20af173f85a6a5ca20c802b87a3. The final maximum key/state count rose to 833679, not a count of extra guards or a lower bound on minimality.
+
+```
+forward/backward exact offsets ready
+RECORD 2 0
+RECORD 8 1
+RECORD 15 2
+RECORD 16 3
+RECORD 28 7
+RECORD 32 8
+RECORD 67 9
+RECORD 107 11
+RECORD 109 13
+RECORD 187 14
+RECORD 190 15
+RECORD 191 16
+RECORD 192 17
+RECORD 193 18
+RECORD 309 21
+RECORD 761 22
+RECORD 896 25
+RECORD 898 33
+RECORD 2213 37
+RECORD 2808 46
+RECORD 2809 47
+RECORD 2810 48
+RECORD 2811 49
+RECORD 3415 50
+RECORD 4258 55
+RECORD 5998 56
+RECORD 6000 61
+RECORD 6001 62
+RECORD 6002 63
+RECORD 23329 67
+RECORD 31567 71
+RECORD 31599 74
+RECORD 31600 75
+RECORD 31603 78
+RECORD 31604 79
+RECORD 31615 85
+RECORD 31623 90
+RECORD 31625 93
+RECORD 92714 95
+RECORD 104069 109
+RECORD 118603 110
+RECORD 118604 111
+RECORD 118615 113
+RECORD 118617 115
+RECORD 118619 117
+262144 3 414 1
+RECORD 271741 118
+RECORD 271741 124
+RECORD 271745 125
+RECORD 271773 128
+RECORD 271789 134
+RECORD 271792 135
+RECORD 271793 136
+RECORD 436690 138
+RECORD 436711 139
+524288 7 1008 1
+RECORD 733706 142
+RECORD 733714 145
+RECORD 733728 146
+RECORD 733732 147
+RECORD 733734 149
+RECORD 733736 151
+RECORD 733738 153
+RECORD 733740 155
+RECORD 733742 157
+786432 1 1008 1
+1048576 2 7479 1
+RECORD 1094419 158
+RECORD 1094422 159
+RECORD 1094423 160
+RECORD 1094435 161
+RECORD 1094437 163
+1310720 2 7479 1
+RECORD 1319943 169
+RECORD 1319943 173
+RECORD 1319943 176
+RECORD 1319947 177
+RECORD 1319949 179
+RECORD 1319951 180
+RECORD 1319952 181
+RECORD 1319953 182
+RECORD 1319955 183
+RECORD 1319957 185
+RECORD 1319961 186
+RECORD 1319967 187
+RECORD 1320023 189
+RECORD 1320027 192
+RECORD 1320031 193
+RECORD 1320033 195
+RECORD 1320051 200
+1572864 3 7479 1
+1835008 1 7479 1
+2097152 1 7479 1
+2359296 2 7479 1
+2621440 12 115988 1
+2883584 8 115988 1
+3145728 24 115988 1
+3407872 8 115988 1
+3670016 5 115988 1
+3932160 2 115988 1
+4194304 4 115988 1
+4456448 17 115988 1
+4718592 81 115988 1
+4980736 3 115988 3
+RECORD 5187964 203
+RECORD 5187976 205
+RECORD 5187980 208
+RECORD 5187981 209
+5242880 3 115988 1
+5505024 5 115988 2
+5767168 4 115988 1
+6029312 6 115988 1
+6291456 5 115988 1
+6553600 8 115988 1
+6815744 9 115988 1
+7077888 1 115988 1
+7340032 2 115988 1
+7602176 3 115988 1
+7864320 2 115988 1
+8126464 1 115988 1
+8388608 2 115988 1
+8650752 2 115988 1
+8912896 3 115988 1
+9175040 4 115988 1
+9437184 1 115988 1
+9699328 1 115988 1
+9961472 6 115988 1
+10223616 18 115988 2
+10485760 8 115988 1
+RECORD 10655460 222
+RECORD 10655461 223
+RECORD 10655468 224
+RECORD 10655469 225
+RECORD 10655492 234
+RECORD 10655495 235
+RECORD 10655496 236
+RECORD 10655497 237
+10747904 1 115988 1
+11010048 100 115988 2
+11272192 20 115988 1
+11534336 1 115988 1
+11796480 16 115988 3
+12058624 2 115988 1
+12320768 6 115988 2
+12582912 4 115988 1
+forward/backward exact offsets ready
+RESUME 12582912
+12845056 1 833679 1
+13107200 18 833679 2
+13369344 9 833679 1
+13631488 2 833679 1
+13893632 3 833679 1
+14155776 34 833679 1
+14417920 228 833679 1
+14680064 2 833679 1
+14942208 4 833679 1
+15204352 16 833679 1
+15466496 4 833679 1
+15728640 30 833679 2
+15990784 3 833679 1
+16252928 2 833679 1
+16515072 4 833679 1
+16777216 10 833679 5
+16777216 238 310248343 237 10655497 833679 482185342 833679 559762195
+```
+
+Next test: remove 29 and 37 and retain five extras, with honest handling of the growing frontier resource cap. The seven-extra result is complete independent of that future test.

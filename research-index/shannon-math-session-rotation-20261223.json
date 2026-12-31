@@ -4670,7 +4670,7 @@
       "raw_index": 276,
       "id": "kind-pasteur:2026-03-14:S105c",
       "output": "research/number-theory/shannon-s105c-cyclotomic-gcd-ferrers-tower.md",
-      "commit": "84a0e972d7a904d25861cf46c1662dcde88da1a5",
+      "commit": "2a31d183cec7611e6afc23dd2c411b4d0afcb905",
       "proof": "Exact cyclotomic gcd by 3-adic conductor, normalized gcd rank defect only at 2, ramified parity repair; 25600 exact pair checks."
     },
     {

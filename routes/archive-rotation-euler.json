@@ -4655,9 +4655,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20bx",
       "path": "tournaments/s20bx-near-isomorphism-exact-collision-test.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20by",
+      "path": "tournaments/s20by-level-edge-symmetry-counterexample-padding.md"
     }
   ],
-  "next": "40f46cca5c39fb04df8035d317cbdbbc41fe1ebc",
+  "next": "07c2d0ad97a44848d553dee81f921ca8082f8dfc",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4678,7 +4682,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20by",
+  "next_session_id": "kind-pasteur:2026-03-22:S20by-final",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

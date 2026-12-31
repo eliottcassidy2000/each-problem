@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2948,
-  "next_id": "opus:2026-07-03:S55",
+  "next_index": 2951,
+  "next_id": "opus:2026-07-03:S58",
   "completed": [
     {
       "index": 2283,
@@ -10679,6 +10679,30 @@
       "proof": "covering families not thirteen-spaced nor phase-tight at any base maximum",
       "output": "lonely-runner/erdos-named-02947-s54-wide-covering-base-anchor-obstruction.md",
       "commit": "7b271d0ca4c0c304881e019b4de096734e2fd28f"
+    },
+    {
+      "index": 2948,
+      "id": "opus:2026-07-03:S55",
+      "source": "4dd01cc27c39a250ff213add088534dcb17fce0f",
+      "proof": "sharp first adequate denominator for cyclotomic deep-well family",
+      "output": "lonely-runner/erdos-named-02948-s55-sharp-deep-well-witness-denominator.md",
+      "commit": "a914bd81754a0882680cc1ee19dc7db5692d8407"
+    },
+    {
+      "index": 2949,
+      "id": "opus:2026-07-03:S56",
+      "source": "da6f178b17b88f513757f144a42b35b4b4183d1f",
+      "proof": "arbitrarily blocked census and no small actual resonances at near-unit spread",
+      "output": "lonely-runner/erdos-named-02949-s56-compressed-covering-no-small-resonance.md",
+      "commit": "c58d5cdae997f179aaa6f7327191e679b20decd1"
+    },
+    {
+      "index": 2950,
+      "id": "opus:2026-07-03:S57",
+      "source": "40654ac2555381d300e589cd04c1b6273709c53b",
+      "proof": "exact unique-lowest 7-adic conditional factor with arbitrary phase shifts",
+      "output": "lonely-runner/erdos-named-02950-s57-seven-adic-conditional-factor.md",
+      "commit": "fc8a92b4251c82518b8a98b91c7e015cf16e4a7b"
     }
   ],
   "broad_additional": {

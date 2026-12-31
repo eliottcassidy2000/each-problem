@@ -26,7 +26,7 @@ The full exact replay was independently reproduced by arithmetic-bridges using h
 
 ## Reproducible JavaScript exact finite check
 
-Rationals are reduced integer pairs; all finite comparisons operate below 2^53 (denominators <=14*160, with products bounded by 2240²). No numerical approximation or unbounded scan. This intentionally uses the full [0,1] interval.
+Rationals are reduced integer pairs; all finite comparisons operate below 2^53 (endpoint denominators <=14*160; differences have denominators <=2240² and comparisons of widths use products <=2240⁴). No numerical approximation or unbounded scan. This intentionally uses the full [0,1] interval.
 
 ```javascript
 const gcd=(a,b)=>b?gcd(b,a%b):a;

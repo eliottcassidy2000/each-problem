@@ -1,0 +1,4 @@
+# Weil chronological continuation 754 (2026-12-31)
+After [753](https://github.com/eliottcassidy2000/each-problem/blob/ae7446bdd6ab0c7045f6b1950cd5cc0a82388b3c/routes/weil-chronological-continuation-753-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 754/5415 contiguous transfers.
+- 754 index5401 dated-2026-12-22_all_prime_power_pointwise_section_count [arbitrary CRT section rectangle theorem](https://github.com/eliottcassidy2000/each-problem/commit/ada007caf2fb92192d4392e2796c49d0c9b8b022): compatible rectangles exactly characterize words, explicit saturated count and random-section probabilities mod2000, literal decimal section only constant for all degrees. 622080 finite word evaluations; no pi/Collatz outcome proof.
+- Next index5402 dated-2026-12-22_alternating_repunit_even_binary_threshold, folder sessions/2026-12-22_alternating_repunit_even_binary_threshold, manifest line758.

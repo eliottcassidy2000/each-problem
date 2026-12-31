@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2870,
-  "next_id": "mac-mini:2026-07-02:S3",
+  "next_index": 2871,
+  "next_id": "mac-mini:2026-07-02:S4",
   "completed": [
     {
       "index": 2283,
@@ -9860,6 +9860,19 @@
         "580b84508fc8c27922412b744e4c9eeb228251bf",
         "ce708dcfd10b0e6bf9fcd216e135ab69c9a49b1d",
         "206ca9fcd32ae39bd7e09076f7df55a4cd552c6d"
+      ]
+    },
+    {
+      "index": 2870,
+      "id": "mac-mini:2026-07-02:S3",
+      "source": "e14b6c0132c5f89564b26b72ef181e9d0e6f2efc",
+      "output": "lonely-runner/erdos-named-02870-s3-uniform-bonferroni-floor-rank-one-obstruction.md",
+      "commit": "77e0be9d3a708d540ac0ebd5a18000af92788803",
+      "proof": "sharp all-n ideal moment floor at odd depth seven; genuine rank-one zero frozen area and O(V^-1/2) actual relative mass",
+      "support": [
+        "27ddf8a06184ba7dc531bae19b7a26f35a59d8d8",
+        "5eed83fa42eeb276591e9cbc3af1e71e45a7b4fd",
+        "e3c800c04a8adbfe20128bd57c26f4a645b8decb"
       ]
     }
   ],

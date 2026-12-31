@@ -1864,3 +1864,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1429 | 1026 | opus:2026-03-23:S244 | [Three-scale labeled self-flip and staircase regions](../a000568/nemenyi-s244-three-scale-labelled-self-flip-and-staircase-regions-20261231.md) — 463602cff32482effe76164fac8ac6f2433118b2 |
 | 1430 | 1027 | opus:2026-03-23:S245 | [Exact ordinary loop-orbit expansion through nine](../a000568/nemenyi-s245-loop-orbit-four-carrier-exact-through-nine-20261231.md) — 5825a0e66a8831006c2bf70f6df374c789a12716 |
 | 1431 | 1028 | opus:2026-03-23:S246 | [Leading unmarked self-converse Pfaffian correction](../a000568/nemenyi-s246-pfaffian-unmarked-leading-correction.md) — fa1db4c675bfee4657ea915da9ad029b6cb021cd |
+| 1432 | 1029 | opus:2026-03-23:S247 | [Literal apex wrap and exact first two Hamilton minima](../a000568/nemenyi-s247-literal-apex-wrap-path-count.md) — 4c40ef6d7d6769be915cc6dc92a89dc187d3715a |

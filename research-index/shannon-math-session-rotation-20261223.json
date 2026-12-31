@@ -4768,10 +4768,18 @@
       "output": "research/collatz/shannon-s106h-pisot-sign-language-15-step-descent.md",
       "commit": "99bbc75765241e2fa99dd2ad4356a6c67f160857",
       "proof": "Exact Pisot rotation word complexity, trace-residue-independent arcsine law, 30 physical parity cylinders force descent within 15, sharp."
+    },
+    {
+      "index": 288,
+      "raw_index": 289,
+      "id": "kind-pasteur:2026-03-14:S106i",
+      "output": "research/tournaments/shannon-s106i-lex-run-compiler-three-shore-clt.md",
+      "commit": "c59a22df807e4a105248bab0cd203d85c8c091c5",
+      "proof": "Exact arbitrary lex path-run compiler; cyclic random-shore mean ratio 2 and CLT/variance 2/(27m); 521 DP checks."
     }
   ],
-  "next_index": 288,
-  "next_id": "kind-pasteur:2026-03-14:S106i",
+  "next_index": 289,
+  "next_id": "kind-pasteur:2026-03-14:S106j",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4800,6 +4808,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 289,
+  "raw_next_index": 290,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

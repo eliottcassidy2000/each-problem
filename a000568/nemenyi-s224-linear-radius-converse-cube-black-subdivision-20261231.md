@@ -1,0 +1,75 @@
+# S224: linear-radius three-color charts and the asymptotic black subdivision
+
+The [historical triple-view source](https://github.com/eliottcassidy2000/math/commit/696dcf3deade04ee54b9f9c4947040ce6f1545e6) splits the simple converse-merged tournament flip graph into blue (same self-converse status) and black (different status). Black bipartiteness is immediate; the claimed connectivity is only on active vertices in the computed range, because the source omits isolated vertices. Its diameter is sampled (and is left zero beyond the sample-size cutoff), not an exact general invariant.
+
+## Local theorem, with a growing radius
+
+Write M=binom(n,2), m=floor(n/2), d=(M−m)/2. For a uniformly chosen **ordinary self-converse isomorphism class**, with probability 1−2^(−Ω(n)), its rooted combined, blue and black balls through radius r=floor((floor(n/64)−1)/2) are the exact induced balls of the following model (for sufficiently large n). In particular r=Ω(n), not a fixed finite shell.
+
+Fix the standard anti-involution α (m transpositions and possibly one fixed point); let it act on physical edge names. The model is the M-dimensional Hamming cube of named reversal subsets D, factored by the single coordinate permutation D↔α(D), rooted at ∅. Its self-converse vertices are exactly the invariant subsets D=α(D). Blue means both endpoints have the same invariance status, black means opposite. Edges are simple, with repetitions removed. In the actual root ball each physical flip is preserved up to this exact involution, with no additional quotient identifications. This improves the [previous full SC cube and halo theorem](https://github.com/eliottcassidy2000/each-problem/commit/acb0dadf31a47307db7111cda9d09a1692f6b6bd).
+
+Proof of the new precision radius. Let T be α-compatible with independent fair exterior orbit signs, and any internal word. Put t=floor(n/64). For any nonidentity permutation π moving k≥2 sites, if π(T) and T differ on at most t physical arcs then the number c of agreement sites π(v)=α(v) must satisfy binom(c,2)≤t, since all such arcs reverse. As in the earlier chart, at least k(n−k/2−1) physical edges move. At most k+binom(c,2) moved edges have π(e)=α(e) (agreement pairs or transpositions of α⁻¹π touching the moved support); at most k each are α-fixed or have α-fixed image. Thus at least L=k(n−k/2−4)−t constraints connect distinct exterior variables. Each exterior variable occurs at most four times, so their signed graph has a spanning forest of rank R≥L/4. For n≥64, R≥kn/10. On a forest its equality-failure bits are independent fair bits. At most t failures may occur, so
+
+    P[d(T,πT)≤t] ≤ 2^(−R) Σ_(j≤t) binom(R,j)
+                  ≤ 2^(−R(1−H₂(1/8))) ≤ 2^(−kn/25).
+
+Here t/R≤10/(64k)<1/8; the entropy bound follows from the binomial generating function or Chernoff inequality. The same constraints depend only on the exterior word, thus this bound is uniform over ALL internal words. Summing over ≤n^k permutations gives 2^(−Ω(n)) both for the bad exterior fraction and for the expected count of nontrivial automorphisms. The same centralizer-orbit stabilizer weighting as the previous theorem transfers from the labeled α bank to uniform SC classes. No general assertion about random tournaments conditioned on being near self-converse is needed.
+
+For a good T, lift every one-edge class path of length at most r to named flips from T by transporting the representative at each step. Every ball vertex therefore has a representative T^D of size |D|≤r. If two such representatives are isomorphic, the isomorphism yields d(T,πT)≤2r≤t so π is the identity. If they are converse-isomorphic, compose with α and apply the same bound: exactly D=α(E). Similarly any anti-isomorphism of a representative with |D|≤r composed with α is a ≤2r near-automorphism, so it is precisely α; hence SC iff D=α(D). If two vertices in the ball are one-flip neighbors, the relabeling after the edit gives a ≤2r+1 near-automorphism; it can only be identity or the indicated converse transport. Conversely every named flip produces its correct edge. Since 2r+1≤t all adjacency and colors are exact, including the induced edges of the ball. Blue and black distances up to r are preserved because every path of that length lies within the combined ball.
+
+## Consequences
+
+* Combined rooted j-shell (j≤r) has exactly (binom(M,j)+Σ_a binom(m,a)binom(d,(j−a)/2))/2 vertices, interpreting nonintegral/invalid binomials as zero. This is literal Burnside on subsets, not a quotient of class counts. Combined ball bipartite by size parity, so there are no local triangles on good roots.
+* Blue component seen from the root consists of the m single internal coordinates (Q_m). Every exterior flip breaks one orbit, so is not blue. This recovers the previous sealed blue cube locally (previous theorem was global for that component).
+* Black component seen from the root is exactly the subdivision of Q_d: every exterior coordinate can be flipped on both sides of its two-element orbit using exactly two black steps, and the intermediate one-broken-orbit subset has exactly two SC neighbors. Internal bits cannot change along a black path in the model. Thus black shells at distances 2j and 2j+1 have respectively binom(d,j) and (d−j)binom(d,j) vertices (within radius r). No black 4- or 6-cycle through a good SC root; exactly binom(d,2) black 8-cycles through it once r≥8. These assertions are about the local component, not a global subdivision claim.
+* **Global black active degree law.** Let S be total SC classes, E_b black edges, and A_b the number of NS classes incident to black. From the good-root chart, E_b=(1+2^(−Ω(n)))dS and all but at most M·2^(−Ω(n))S of the active NS classes have degree exactly 2. Indeed an NS neighbor of any good SC root has exactly two SC neighbors (both are visible in radius two); all other active NS vertices meet a bad SC, whose total incidences are ≤M times their count. Hence A_b=(1+2^(−Ω(n)))dS/2 and its average active NS black degree tends to 2 exponentially fast. Black graph can still have global exceptional shortcuts and isolated vertices. Neither this nor the local result establishes connectedness of its active support at every n.
+
+## Independent finite triple census
+
+Minimum-outdegree canonical augmentation builds ordinary tournament classes, followed by exact converse merges and deduplication of every physical flip. Through n8 all three full graphs were replayed; n9 only black (requires inspecting all SC roots, not every ordinary class edge). The code includes isolates in degree histograms and explicitly labels active component sizes. In particular S224's active black connectivity holds at n9 too: 20,916 active vertices (2,749 SC, 18,167 NS), 41,354 black edges. Among 18,167 active NS, 15,874 have degree exactly 2, 2,293 have higher degree; maximum 10 on exactly two NS classes. There are 76,225 isolated NS and three isolated SC in the black spanning subgraph. At n8 blue has seven SC components and one NS component; the exact 13,299 blue triangles and 14,184 combined triangles agree with the archive. Black has no triangles at all orders by definition.
+
+```json
+[{"n":2,"V":1,"S":1,"blue":{"E":0,"active":0,"components":[],"deg":{"0":1},"tri":0},"black":{"E":0,"active":0,"components":[],"deg":{"0":1},"tri":0},"combined":{"E":0,"active":0,"components":[],"deg":{"0":1},"tri":0},"halo":{}},{"n":3,"V":2,"S":2,"blue":{"E":1,"active":2,"components":[2],"deg":{"1":2},"tri":0},"black":{"E":0,"active":0,"components":[],"deg":{"0":2},"tri":0},"combined":{"E":1,"active":2,"components":[2],"deg":{"1":2},"tri":0},"halo":{}},{"n":4,"V":3,"S":2,"blue":{"E":1,"active":2,"components":[2],"deg":{"0":1,"1":2},"tri":0},"black":{"E":2,"active":3,"components":[3],"deg":{"1":2,"2":1},"tri":0},"combined":{"E":3,"active":3,"components":[3],"deg":{"2":3},"tri":1},"halo":{"2":1}},{"n":5,"V":10,"S":8,"blue":{"E":13,"active":10,"components":[8,2],"deg":{"1":2,"2":3,"3":2,"4":3},"tri":3},"black":{"E":8,"active":8,"components":[8],"deg":{"0":2,"1":4,"2":3,"6":1},"tri":0},"combined":{"E":21,"active":10,"components":[10],"deg":{"2":1,"3":3,"4":1,"5":4,"7":1},"tri":12},"halo":{"2":1,"6":1}},{"n":6,"V":34,"S":12,"blue":{"E":98,"active":34,"components":[22,12],"deg":{"1":2,"2":6,"3":6,"4":1,"5":1,"6":2,"7":3,"8":2,"9":6,"10":3,"11":2},"tri":87},"black":{"E":45,"active":30,"components":[30],"deg":{"0":4,"1":2,"2":14,"3":3,"4":5,"5":5,"6":1},"tri":0},"combined":{"E":143,"active":34,"components":[34],"deg":{"2":1,"3":3,"5":1,"6":5,"7":6,"8":2,"9":1,"10":1,"11":8,"12":3,"13":3},"tri":139},"halo":{"0":4,"2":13,"3":3,"4":1,"6":1}},{"n":7,"V":272,"S":88,"blue":{"E":1573,"active":272,"components":[184,88],"deg":{"1":4,"2":1,"3":40,"4":12,"5":21,"6":10,"7":9,"8":5,"9":1,"10":5,"11":3,"12":4,"13":14,"14":11,"15":20,"16":35,"17":41,"18":20,"19":10,"20":5,"21":1},"tri":809},"black":{"E":550,"active":240,"components":[240],"deg":{"0":32,"1":2,"2":68,"3":7,"4":68,"5":10,"6":31,"7":18,"8":17,"9":19},"tri":0},"combined":{"E":2123,"active":272,"components":[272],"deg":{"1":1,"3":3,"4":4,"5":3,"6":3,"7":7,"8":3,"9":4,"10":13,"11":25,"12":42,"16":5,"17":10,"18":12,"19":59,"20":56,"21":22},"tri":1159},"halo":{"0":30,"2":63,"3":1,"4":64,"5":3,"6":17,"7":1,"8":4,"9":1}},{"n":8,"V":3528,"S":176,"blue":{"E":43656,"active":3528,"components":[3352,72,32,24,16,16,8,8],"deg":{"1":4,"2":7,"3":59,"4":95,"5":11,"6":4,"7":5,"8":7,"9":3,"10":7,"11":6,"12":5,"13":12,"14":15,"15":56,"16":36,"18":2,"19":1,"20":9,"21":28,"22":41,"23":78,"24":183,"25":388,"26":641,"27":815,"28":1010},"tri":13299},"black":{"E":1894,"active":1022,"components":[1022],"deg":{"0":2506,"2":748,"3":19,"4":82,"5":1,"6":8,"8":1,"9":6,"10":21,"11":50,"12":86},"tri":0},"combined":{"E":45550,"active":3528,"components":[3528],"deg":{"2":1,"4":4,"5":4,"6":7,"7":5,"8":7,"9":3,"10":6,"12":6,"13":21,"14":39,"15":129,"16":100,"18":1,"21":2,"22":8,"23":30,"24":52,"25":189,"26":491,"27":1093,"28":1330},"tri":14184},"halo":{"0":2506,"2":748,"3":11,"4":78,"5":1,"6":8}},{"n":9,"V":97144,"S":2752,"blue":null,"black":{"E":41354,"active":20916,"components":[20916],"deg":{"0":76228,"1":4,"2":15877,"3":40,"4":2074,"5":34,"6":183,"7":9,"8":53,"9":43,"10":5,"11":5,"12":35,"13":58,"14":177,"15":469,"16":1850},"tri":null},"combined":null,"halo":{"0":76225,"2":15874,"3":32,"4":2054,"5":8,"6":171,"7":2,"8":22,"9":2,"10":2}}]
+```
+
+Replay:
+```js
+
+
+const pop=new Uint8Array(512);for(let i=1;i<512;i++)pop[i]=pop[i&(i-1)]+1;
+const low=new Int8Array(512);for(let i=1;i<512;i++)low[i]=31-Math.clz32(i&-i);
+function canon(rows,n){
+ const g=new Int16Array(n);for(let i=0;i<n;i++)g[pop[rows[i]]]|=1<<i;let cells=[];for(let x of g)if(x)cells.push(x);
+ function solve(g){
+   for(;;){
+    if(g.length===n){let k=0;for(let i=0;i<n;i++){let u=low[g[i]];for(let j=i+1;j<n;j++)k=k*2+((rows[u]&g[j])?1:0);}return k;}
+    const gg=[];let split=false;
+    for(let cell of g){
+      if(!(cell&(cell-1))){gg.push(cell);continue;}
+      const groups=new Map();for(let z=cell;z;z&=z-1){let v=low[z],s=0;for(let c of g)s=s*10+pop[rows[v]&c];groups.set(s,(groups.get(s)||0)|(1<<v));}
+      if(groups.size>1){split=true;for(let s of [...groups.keys()].sort((a,b)=>a-b))gg.push(groups.get(s));}else gg.push(cell);
+    }
+    g=gg;if(!split)break;
+   }
+   let i=g.findIndex(c=>c&(c-1)),cell=g[i],best=Infinity;
+   for(let z=cell;z;z&=z-1){let v=z&-z;let h=[...g.slice(0,i),v,cell^v,...g.slice(i+1)];let k=solve(h);if(k<best)best=k;}
+   return best;
+ }
+ return solve(cells)
+}
+function decode(k,n){let r=new Int16Array(n);for(let i=n-2;i>=0;i--)for(let j=n-1;j>i;j--){if(k%2)r[i]|=1<<j;else r[j]|=1<<i;k=Math.floor(k/2);}return r}
+function grow(prev,n){let out=new Set(),attempts=0;for(let k of prev){let r=decode(k,n-1);for(let b=0;b<(1<<(n-1));b++){let s=pop[b],ok=true;for(let i=0;i<n-1;i++)if(pop[r[i]]+((b>>i&1)?0:1)<s){ok=false;break;}if(!ok)continue;let rows=new Int16Array(n);for(let i=0;i<n-1;i++)rows[i]=r[i]|((b>>i&1)?0:1<<(n-1));rows[n-1]=b;out.add(canon(rows,n));attempts++;}}return {keys:[...out],attempts};}
+function edges(keys,n,start=0,end=keys.length){let sum=0,loops=0,rawloops=0,degreeHist=Array(n*(n-1)/2+1).fill(0);const mp=new Map(keys.map((k,i)=>[k,i]));for(let ci=start;ci<end;ci++){let r=decode(keys[ci],n),adj=new Set();for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){r[i]^=1<<j;r[j]^=1<<i;let q=canon(r,n),id=mp.get(q);if(id===undefined)throw Error("not found");if(id===ci)rawloops++;adj.add(id);r[i]^=1<<j;r[j]^=1<<i;}if(adj.delete(ci))loops++;sum+=adj.size;degreeHist[adj.size]++;}return {start,end,sum,loops,rawloops,degreeHist}}
+
+function census(keys,n){let F=(1<<n)-1,comp=new Map(),SC=new Set();for(let k of keys){let A=decode(k,n),c=canon(A.map((r,i)=>F^r^(1<<i)),n);comp.set(k,c);if(c===k)SC.add(k)}let V=keys.filter(k=>k<=comp.get(k)),B=new Map(),C=new Map(),K=new Map();const add=(M,u,v)=>{if(!M.has(u))M.set(u,new Set);M.get(u).add(v)};for(let k of V){if(n>=9&&!SC.has(k))continue;let A=decode(k,n);for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){A[i]^=1<<j;A[j]^=1<<i;let z=canon(A,n);z=Math.min(z,comp.get(z));if(z!==k){let M=SC.has(k)===SC.has(z)?B:K;add(M,k,z);add(M,z,k);add(C,k,z);add(C,z,k)}A[i]^=1<<j;A[j]^=1<<i}}function stats(G,bank=V){let s=new Set(),cs=[],deg={},e=0,tri=0;for(let u of bank){let d=G.get(u)?.size||0;deg[d]=(deg[d]||0)+1;e+=d;if(s.has(u)||!d)continue;s.add(u);let a=[u];for(let i=0;i<a.length;i++)for(let v of G.get(a[i])||[]){if(!s.has(v)){s.add(v);a.push(v)}}cs.push(a.length)}if(n<9){for(let [u,ns] of G)for(let v of ns)if(u<v)for(let w of G.get(v)||[])if(v<w&&ns.has(w))tri++}return {E:e/2,active:s.size,components:cs.sort((a,b)=>b-a),deg,tri:n<9?tri:null}}
+return {n,V:V.length,S:SC.size,blue:n<9?stats(B):null,black:stats(K),combined:n<9?stats(C):null,halo:stats(K,V.filter(k=>!SC.has(k))).deg}}
+let keys=[0],out=[];for(let n=2;n<=9;n++){keys=grow(keys,n).keys;let r=census(keys,n);out.push(r)}console.log(out)
+```
+
+## Connections
+
+- [Joint switch legality](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/joint-switch-legality/README.md): enough shared precision prevents anonymous local identifications.
+- [Dart transition corrected orbit census](https://github.com/eliottcassidy2000/each-problem/commit/75f5b2cede5cf2cb2c8ad93df4d0576ce77e4920): physical darts must be distinguished from their merged edges.
+- [Partial-cube bridge ranks](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L45423-L45431): now two different cubes and one local quotient arise from the actual transport.
+- [Local orbit deficit](https://github.com/eliottcassidy2000/math/commit/41e5f8f818c11b768be7b38b8f44444c1b06fef6): preserve mark before score read.
+- [Simple metagraph normalized expansion obstruction](https://github.com/eliottcassidy2000/each-problem/commit/2adb2628c9a3b4dd7716b55577b78bfe03a44c07): almost all ordinary classes have distinct one-edge neighbors; here the stronger linear-radius statement is conditional on the SC chart and specifies the exact converse action, not the global graph conductance.

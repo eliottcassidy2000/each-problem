@@ -16,7 +16,7 @@ Each (p,oM,j,c) certifies a Cartesian rectangle on the shape universe: every P s
 
 ## Exact results
 
-| k | low masks | offset masks | full rectangles covered | D | retained useful mask certificates |
+| k | low masks | offset masks | shape pairs covered | D | retained useful mask certificates |
 |---:|---:|---:|---:|---:|---:|
 | 1 | 13 | 1 | 13 | 800 | 13 |
 | 2 | 78 | 14 | 1092 | 400 | 33 |

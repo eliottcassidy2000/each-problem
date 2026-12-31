@@ -19,7 +19,7 @@ For every 11-subset U of {1,…,18}, the individual-eligibility bank is EMPTY. T
 The integer endpoint sweep on denominator Q=lcm(14u:1≤u≤N) gives the following independent nested checks:
 ```
 N   #11-subsets    max W   endpoint checks (short circuit)   eligible cores
-14      364        62           4314                    0
+14      364        62           4351                    0
 15     1365        62          14973                    0
 16     4368        62          46046                    0
 17    12376        62         135647                    0

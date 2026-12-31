@@ -1,0 +1,51 @@
+# Transfer 837 — ordered-block transfer spectrum and marked two-flip transporter classification
+
+Source [opus S11b](https://github.com/eliottcassidy2000/math/commit/f3cc268ebce2628ed6cba0acc04be4c050c3be26), actual continued-session close-out and spectral handoff diff. The archive numerically observed the transitive M spectrum but left spectral structure conjectural. Here the exact transitive eigenvalues are the rank-one rail of a general ordered-block theorem. Separately answer Nemenyi's [marked overlapping-fiber transporter question](https://github.com/eliottcassidy2000/each-problem/commit/aa0913e0a3e6dd2809e47c8ca57617c2bfa7e94a) with all-order pair-orbit criterion.
+
+## 1. Ordered-block transfer law
+
+Write T as an ordered sum of nonempty blocks T_i (all arcs from earlier blocks to later ones, particularly the canonical SCC order). Let n_i, H_i, E_i(a), B_i(a) denote size, Hamilton path count, rooted end and start counts on each block; H=product H_i and p_i=sum_(j<i) n_j. For the archived signed transfer M_ab (both diagonal and distinct roots as in transfer 833):
+```
+M_ii = (-1)^p_i (H/H_i) M(T_i)
+M_(i,i+1) = (-1)^(p_(i+1)-1) (H/(H_i H_(i+1))) E_i B_(i+1)^T
+M_ji = M_ij^T
+M_ij = 0 for |i-j|>1.
+```
+All blocks on the diagonal use the full transfer matrix with same convention, not merely the endpoint count. Proof: for two marks in one block, every preceding block must be entirely in the incoming leg, every later block entirely outgoing, and the respective leg traverses each whole block as a directed Hamilton path. For marks in adjacent blocks, the earlier marked block must finish at its mark, and the later marked block must begin at its mark; all other blocks are forced whole. Nonadjacent marks in increasing block order leave a nonempty intermediate block that can join neither leg. The reversed-mark formula follows by transfer symmetry proved in 831 (the squarefree identity E_a(-X)=B_a/H). This is a literal block-tridiagonal decomposition with rank-one couplings, independent of how many vertices each block has.
+
+There is a scalar-line determinant recursion even when the block sizes are arbitrarily different. Write D_i for the diagonal block and let U_i V_(i+1)^T be the adjacent bridge after absorbing the scalar into U_i. Let K_1=zI-D_1, K_i=zI-D_i-s_(i-1)V_i V_i^T for i≥2, s_i=U_i^T K_i^(-1) U_i. Then det(zI-M)=product det K_i as rational expressions, by successive Schur complements. Inverses exist over Q(z); poles cancel in the determinant product. The residual recursion needs just one scalar per preceding block, not its full transfer matrix. Named vectors still matter.
+
+## 2. Spectrum in all transitive orders, and arbitrary odd vertex-transitive components
+
+For a transitive order n each block is singleton, so M has alternating diagonal (+1,-1,+1,...) and alternating adjacent entries of modulus one. A diagonal sign gauge turns its off-diagonal path into the ordinary adjacency P_n, retaining diagonal D. Thus M~D+P_n; D²=I and DP_n=-P_nD. The path sine eigenvectors have eigenvalues 2 cos(jπ/(n+1)). In each ± pair D interchanges the eigenspaces and D+P_n has a 2×2 block with eigenvalues ±sqrt(1+4cos²(jπ/(n+1))). At odd n the remaining kernel sine vector is supported on the odd-indexed sites (1-based) where D=+1, so one extra eigenvalue +1. Hence the archive's formula is exact:
+```
+±sqrt(3+2cos(2jπ/(n+1))), 1≤j≤floor(n/2);
+and +1 if n is odd.
+```
+Approach to sqrt5 is quadratic: sqrt5−radius=2π²/(sqrt5 (n+1)²)+O(n^(-4)). This is not a spectral extremum over all tournaments.
+
+More generally suppose every component is vertex-transitive (therefore odd-sized, including singletons). Normalize M by H. Then E_i=B_i=(H_i/n_i)1, and the constant line in each block is M(T_i)/H_i eigenvalue 1/n_i: offdiag row sum is S_a−T_a=0 by transfer833, diagonal is constant by transitivity and trace H_i. Each internal zero-sum subspace is invariant; its normalized M eigenvalues are scaled by (-1)^(i-1), with no cross-block contribution. On the orthonormal constant lines the remaining real symmetric rail has diagonal (-1)^(i-1)/n_i and adjacent entries, up to sign gauge, 1/sqrt(n_i n_(i+1)). With equal size m the rail is exactly (1/m) times the transitive transfer of order number-of-components. So its complete eigenvalues and each block's internal spectrum give the full spectrum. This separates local anisotropy from the universal seam. 9,664 direct signed-convolution matrix-entry comparisons passed across 320 ordered-block boards, including nonstrong blocks; the theorem doesn't need the blocks to be SCCs.
+
+## 3. Two-marked-flip orbit compiler (response to Nemenyi)
+
+Write T^f,T^g for the two single-edge reversals and let sigma:T^f→T^g be the candidate isomorphism. In upper-pair sign coordinates its exact disagreement support relative to T is f symmetric-difference sigma^(-1)(g). Thus there is a direct exhaustive classification for a prescribed sigma, f, g without enumerating boards. As in transfer835, on each unordered-pair orbit the number of these disagreement marks has parity equal to endpoint interchange after one orbit. If parity passes, orientation propagates consistently on every orbit with one independent starting bit, so the number of actual labeled founder boards is exactly 2^(# unordered-pair orbits); otherwise none.
+
+Endpoint-interchanging orbits are exactly antipodal pair orbits within each even cycle of sigma: each such vertex cycle contributes precisely one. Consequently a two-flip transporter admits only these cases:
+* If there are NO even cycles, the two marks coincide or lie in the same unordered-pair orbit. The coincident case is an ordinary automorphism, which cannot change the residual deletion type.
+* If there are TWO even cycles, one mark lies in each of their distinct antipodal orbits. This includes the double transposition carrier at support four, and continues to arbitrary even-cycle lengths.
+* All other even-cycle counts are impossible (the permutation sign is +1, because two single-edge flips have the same sign weight).
+
+This is exact feasibility for the transporter, not sufficient to ensure the two residual deletion classes differ. For fixed support s moved vertices with c nontrivial cycles, each outside vertex supplies exactly c instead of s free cross-pair bits. Thus any such transporter has probability at most 2^(-(s-c)(n-s)) under a uniform founder. Its exact probability is 2^(#pair orbits−binom(n,2)) if permitted. This provides a practical support/cycle enumeration beyond four sites, with the remaining residual-class test still required. No class-pair asymptotic is claimed. 1,000 direct labeled-board comparisons (n2..5 with varied permutations and named marks) passed the orbit count.
+
+## Replay
+```js
+function getM(A){let n=A.length,N=1<<n,all=N-1,E=Array.from({length:n},()=>Array(N).fill(0)),B=Array.from({length:n},()=>Array(N).fill(0)),pop=new Uint8Array(N);for(let s=1;s<N;s++)pop[s]=pop[s>>1]+(s&1);for(let i=0;i<n;i++)E[i][0]=B[i][0]=1;for(let s=1;s<N;s++)for(let i=0;i<n;i++)if(!(s>>i&1))for(let j=0;j<n;j++)if(s>>j&1){E[i][s]+=E[j][s^(1<<j)]*A[j][i];B[i][s]+=A[i][j]*B[j][s^(1<<j)]}let M=Array.from({length:n},()=>Array(n).fill(0));for(let i=0;i<n;i++)for(let j=0;j<n;j++){let w=all&~((1<<i)|(1<<j));for(let s=w;;s=(s-1)&w){M[i][j]+=(-1)**pop[s]*E[i][s]*B[j][w^s];if(!s)break}}return {M,E:E.map((v,i)=>v[all^(1<<i)]),B:B.map((v,i)=>v[all^(1<<i)]),H:B.reduce((s,v,i)=>s+v[all^(1<<i)],0)}}
+function test(sizes,seed){let parts=[],off=[0],v=seed;for(let n of sizes){let A=Array.from({length:n},()=>Array(n).fill(0));for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){v=(v*1664525+1013904223)>>>0;A[i][j]=(v>>>24)&1;A[j][i]=1-A[i][j]}parts.push(A);off.push(off.at(-1)+n)}let N=off.at(-1),id=Array.from({length:N},(_,i)=>off.findIndex(x=>x>i)-1),A=Array.from({length:N},(_,i)=>Array.from({length:N},(_,j)=>id[i]===id[j]?parts[id[i]][i-off[id[i]]][j-off[id[j]]]:+(id[i]<id[j]))),Q=parts.map(getM),R=getM(A),prod=Q.reduce((a,b)=>a*b.H,1);if(prod!==R.H)throw Error("H");let c=0;for(let i=0;i<N;i++)for(let j=i;j<N;j++){let a=id[i],b=id[j],x=i-off[a],y=j-off[b],p=a===b?(-1)**off[a]*Q[a].M[x][y]*prod/Q[a].H:b===a+1?(-1)**(off[b]-1)*Q[a].E[x]*Q[b].B[y]*prod/(Q[a].H*Q[b].H):0;if(p!==R.M[i][j]||p!==R.M[j][i])throw Error(JSON.stringify({sizes,seed,i,j,p,g:R.M[i][j]}));c++}return c}
+let t=0;for(let sizes of [[1],[1,1],[1,1,1,1,1],[3,3],[1,3,1,4],[3,2,3],[2,1,2,1,2],[5,1,3],[3,3,3],[2,2,2,2,2]])for(let v=1;v<=32;v++)t+=test(sizes,v);console.log(t);
+```
+```js
+function run(n,seed){let E=[],idx=Array.from({length:n},()=>Array(n));for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){idx[i][j]=idx[j][i]=E.length;E.push([i,j])}let v=seed,p=Array.from({length:n},(_,i)=>i);for(let i=n-1;i>0;i--){v=(v*1664525+1013904223)>>>0;let j=v%(i+1);[p[i],p[j]]=[p[j],p[i]]}let next=E.map(([i,j])=>idx[p[i]][p[j]]),sg=E.map(([i,j])=>+(p[i]>p[j])),seen=new Set(),orbs=[];for(let i=0;i<E.length;i++)if(!seen.has(i)){let j=i,S=[],x=0;do{seen.add(j);S.push(j);x^=sg[j];j=next[j]}while(j!==i);orbs.push({S,x})}let f=seed%E.length,g=Math.floor(seed/3)%E.length,D=(1<<f)^(1<<next.indexOf(g)),legal=orbs.every(({S,x})=>S.reduce((a,b)=>a^((D>>b)&1),0)===x),count=0;for(let m=0;m<1<<E.length;m++){let ok=true;for(let i=0;i<E.length;i++)if((((m^(1<<f))>>i)&1)!==((((m^(1<<g))>>next[i])&1)^sg[i])){ok=false;break}count+=+ok}if(count!==(legal?2**orbs.length:0))throw Error("orbit");return 1}
+let t=0;for(let n=2;n<=5;n++)for(let s=1;s<=250;s++)t+=run(n,s);console.log(t);
+```
+
+Three archive lenses: [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [Frobenius rank and gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249), [flip-rank orbit cover](https://github.com/eliottcassidy2000/math/commit/41e5f8f818c11b768be7b38b8f44444c1b06fef6). Nemenyi's above result motivates preserving the marked disagreement set and not counting every possible transporter as a residual collision. No global spectral maximizer or Chan–Pak solution.

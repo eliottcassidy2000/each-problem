@@ -4648,10 +4648,18 @@
       "commit": "565858b33fb94bcf550f05655ef943ee79d9e608",
       "proof": "Full regular-class triple/quad covariance rank and explicit carousel eigenvalues; mixed-size fair-card identities.",
       "raw_index": 273
+    },
+    {
+      "index": 273,
+      "id": "kind-pasteur:2026-03-14:S105",
+      "output": "research/tournaments/shannon-s105-walsh-support-defect-hypergeometric-law.md",
+      "commit": "2528906a8cf03193e94b280edb148ddd3ce0800c",
+      "proof": "Exact noncentral hypergeometric Walsh support defect; Poisson critical degree, larger-degree concentration; corrected fourth-degree support.",
+      "raw_index": 274
     }
   ],
-  "next_index": 273,
-  "next_id": "kind-pasteur:2026-03-14:S105",
+  "next_index": 274,
+  "next_id": "kind-pasteur:2026-03-14:S105b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4680,6 +4688,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 274,
+  "raw_next_index": 275,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

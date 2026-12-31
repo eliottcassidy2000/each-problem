@@ -131,7 +131,8 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Involutions.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/Node.lean",
     "AbcConjecture/Foundations/DiagonalArgument/WeightAlgebraDigits.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Indicators.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Indicators.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Weights.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -535,8 +536,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/ddb4369428ac56d1068f49184daf99cfd5377bc8",
       "finding": "Sharp d(q−1) polynomial degree tariff for mass-preserving nonunique fiber selection, complete source read, no Lean kernel replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Weights.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/3f85c24c8464425c137b2f774edaf2485e953874",
+      "finding": "Exact ideal of contextual half-evaluation; separate coordinate versus joint collapse product/sum ideals; complete source read, no Lean kernel replay."
     }
   ],
-  "scope": "104/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 104
+  "scope": "105/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 105
 }

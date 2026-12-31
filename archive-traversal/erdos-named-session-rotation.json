@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2937,
-  "next_id": "mac-mini:2026-07-03:S33",
+  "next_index": 2938,
+  "next_id": "mac-mini:2026-07-03:S34",
   "completed": [
     {
       "index": 2283,
@@ -10587,6 +10587,14 @@
       "output": "lonely-runner/erdos-named-02936-s32-signed-parity-lift-component-spectrum.md",
       "commit": "16de25fd01eb9548702cc82966d01511a336a8e1",
       "proof": "Exact signed residue correction to parity-lift mass, all component lengths, sharp second and third mass values and finite four-ratio aperture above 1/21; 183933 interval checks."
+    },
+    {
+      "index": 2937,
+      "id": "mac-mini:2026-07-03:S33",
+      "source": "fd902d639b0cc43bb9fb01847075f9a67bc7e535",
+      "output": "lonely-runner/erdos-named-02937-s33-complementary-tightener-signature-graph.md",
+      "commit": "66d8ae50b164885dc6cbad11fe46d7463ec8fa9e",
+      "proof": "Exact O(WJ) complementary signature graph; every 11-core subset of [18] has empty individual eligible bank; 31824 largest census and 345840 endpoint checks."
     }
   ],
   "broad_additional": {

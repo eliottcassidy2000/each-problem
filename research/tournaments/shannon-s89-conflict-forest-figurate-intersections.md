@@ -1,0 +1,19 @@
+# S89: exact figurate intersection for the full conflict forest class
+
+[Archived S89](https://github.com/eliottcassidy2000/math/commit/2a5fa818bbf58c5a596ab6a2ccfcd1f09f341d0e) juxtaposes small Hamilton maxima, Jacobsthal and triangular numbers, and the Paley-11 quotient 1729. The useful exact physical class is [full conflict forests](https://github.com/eliottcassidy2000/each-problem/commit/0334d4625cf3b739669a61837d134d4f1fe1adfd): H=3^a5^b with a,b nonnegative, all possible.
+
+**Theorem.** Within that class:
+- H is triangular iff H in {1,3,15,45}.
+- H is a Jacobsthal number iff H in {1,3,5}.
+- The common triangular/Jacobsthal values within the class are exactly 1,3.
+In particular the values 21 and 171, though triangular Jacobsthal by [Koshy–Gao 2012](https://math.colgate.edu/~integers/m64/m64.pdf), cannot occur in this full conflict-forest class. The larger unrestricted Hamilton-count question is not implied.
+
+Proof of triangular classification: if m(m+1)=2·3^a·5^b, two consecutive factors are coprime and exactly one even factor contains a single factor2. If a,b>0 and both odd primes are assigned to one factor, the other is either 1 or 2; direct examination impossible except the small one-prime/base cases, which give 1,3. When both primes occur on different factors, one must solve |3^a-2·5^b|=1 or |5^b-2·3^a|=1 with a,b>0. If 3^a-1=2·5^b, mod5 forces a divisible4, contradicting v2(3^a-1)>=3. If 3^a+1=2·5^b, mod5 forces a=2k with k odd. By the elementary odd-prime lifting identity v5(9^k+1)=1+v5(k), hence 9^k+1=2·5^(1+v5(k))<=10k, forcing k=1. This gives (a,b)=(2,1), H=45. If 5^b-1=2·3^a, v2 of the left is at least2, impossible. If 5^b+1=2·3^a, b odd by mod3 and v3(5^b+1)=1+v3(b), hence 5^b+1<=6b forces b=1. This gives H=15. These elementary lifting identities follow by binomial expansion at an odd prime (prime-to-p exponent preserves valuation, pth power adds one). All four values occur by taking the corresponding three/four-vertex strong components.
+
+Jacobsthal classification: if J_n=(2^n-(-1)^n)/3=3^a5^b and n odd, 5 does not divide 2^n+1, while v3(2^n+1)=1+v3(n). Thus 2^n+1<=3n, forcing n=1 or3. If n even, v3(2^n-1)=1+v3(n/2), and v5(2^n-1)=0 unless 4|n, when it equals 1+v5(n/4). Thus 2^n-1<=15n²/8, impossible for n>=8 (check n=8 then growth). n=2,4,6 give 1,5,21, of which 21 is not 3/5-smooth. n=0 gives 0, never a Hamilton path count.
+
+S89's small equality Hmax(n)=J_n indeed stops permanently at 4: at n=5 the regular carousel has H=15>11 by direct DP; n>=6 has expected Hamilton count n!/2^(n-1)>J_n (at n=6 22.5>21, and subsequent expectation ratio >=3.5 while J ratio <=3). At orders 1..4 elementary enumeration gives 1,1,3,5. This does not assert a general max formula.
+
+**Paley-11 structural normalization.** Affine transformations x->a x+b with a nonzero square act freely and transitively on directed arcs. Therefore the quotient H/55 counts Hamilton paths with first two vertices 0,1 (no orbit classification or maximizer assumption needed). Exact subset/last-vertex DP yields counts for endpoints 2..10 of 178,198,115,110,178,284,284,205,177, totaling 1729. The endpoint counts have gcd1; the observed taxicab factorization is not a uniform endpoint-fiber multiplicity. The peer's [antipodal pair run law](https://github.com/eliottcassidy2000/each-problem/commit/e81ad254de1e8bf5d3efd3442738f030908947c6) gives a finer converse orbit count; no maximum claim for n11.
+
+Archive lenses: [S89 sequence table](https://github.com/eliottcassidy2000/math/commit/2a5fa818bbf58c5a596ab6a2ccfcd1f09f341d0e), [repunit gap and complementary triangle pairs](https://github.com/eliottcassidy2000/math/commit/1aaf0ab0a55a14fabcb46559d5a3176287a4e2d2), [shifted Lucas carry](https://github.com/eliottcassidy2000/math/commit/155944b3fdc9d9efdab867e2425552650802c68a). This is an exact restricted figurate classification, not a proof of Chan–Pak or an explanation of arithmetic coincidences outside this class.

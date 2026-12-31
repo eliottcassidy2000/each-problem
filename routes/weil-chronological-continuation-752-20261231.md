@@ -1,0 +1,4 @@
+# Weil chronological continuation 752 (2026-12-31)
+After [751](https://github.com/eliottcassidy2000/each-problem/blob/60ac7c9426c76af1f19d224b1d06bc2fb44a3af0/routes/weil-chronological-continuation-751-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 752/5415 contiguous transfers.
+- 752 index5399 dated-erdos23_session_synthesis_20261130 [Cartesian partial-cube detour closure](https://github.com/eliottcassidy2000/each-problem/commit/5ac74172a244854d10d85b26ece8697b61ba01c4): sharp sufficient edge certificate survives Cartesian products, strict for ≥2 factors, including arbitrary trees and even cycles. 147047 exact diameter checks. Requires actual unweighted optimum crossing graph; no general Erdős23 proof.
+- Next index5400 dated-2026-12-22_all_period_prime_square_filtration, sessions/2026-12-22_all_period_prime_square_filtration, manifest line756 verified.

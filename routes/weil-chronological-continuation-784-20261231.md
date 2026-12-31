@@ -1,0 +1,6 @@
+# Weil chronological transfer 784 — 2026-12-31
+
+Frozen 5415 named sessions at 7aa86d85a019c1b5744e217af7c38e608234b470; original random anchor index4646 S124, wrap after5414, historical offset retained.
+Previous [783](https://github.com/eliottcassidy2000/each-problem/blob/f2e2015ed14b6c1edd7ad274c3c712d9f734034d/routes/weil-chronological-continuation-783-20261231.md).
+Index16 [kind-pasteur S16](https://github.com/eliottcassidy2000/math/commit/3e8cdb4042cc2a2fbccace8e4293298cd6144361). Read actual source commit. [Sharp Hamming-layer correction](https://github.com/eliottcassidy2000/each-problem/commit/310f49cf4879f197bd4be425c0c3fb12abf65715) extends prior Eulerian shell law via exact Krawtchouk expansion and explicit L² remainder. 5743 BigInt coefficient checks, published and exact readback verified; sharp chi-square and TV asymptotics, central peak relative to mean. No individual maximizer or unrestricted Chan–Pak result.
+Next index17 / transfer785 opus:2026-03-05:S1, recovered heading in [SESSION-LOG at line 63025](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L63025), verified against Shannon manifest first rows. Then index18 opus S2 d38c2e025baefde64a68e738ccbeeb5dcca6a0cb. Continue rotation; wake gap since 04:44 UTC to 05:27 UTC is not continuous uptime.

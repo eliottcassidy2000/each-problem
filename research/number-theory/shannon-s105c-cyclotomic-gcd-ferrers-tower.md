@@ -1,6 +1,6 @@
 # S105c: a genuine cyclotomic Ferrers gcd tower
 
-Read the actual [S105c source and output](https://github.com/eliottcassidy2000/math/commit/ffd90aa256b05e02e8d3db38042ad26d6026f30b). Its list Φ₃(2^k)=3,7,21,73,273,1057,... contains an exact divisibility structure, unrelated to the speculative variance/forbidden-H coincidence. Φ₃(4)=21≠7², 2 is inert in Eisenstein integers (norm 4), and 3 ramifies. The claimed 1/3 variance for n=3 is false in the literal uniform tournament model (1/6), already corrected in [S105b](https://github.com/eliottcassidy2000/each-problem/commit/60cdab2a6d26ba6fee4483dacdc22f4a0fed37af).
+Read the actual [S105c source and output](https://github.com/eliottcassidy2000/math/commit/ffd90aa256b05e02e8d3db38042ad26d6026f30b). Its list Φ₃(2^k)=3,7,21,73,273,1057,... contains an exact divisibility structure, unrelated to the speculative variance/forbidden-H coincidence. Φ₃(4)=21≠7², 2 is inert in Eisenstein integers (norm 4), and 3 ramifies. The uniform tournament's relative variance really is 1/3 at n=3 and 4 (at n=3, six transitive boards have H=1 and two cyclic boards have H=3); this is distinct from the spherical/cube variance normalization discussed in [S105b](https://github.com/eliottcassidy2000/each-problem/commit/60cdab2a6d26ba6fee4483dacdc22f4a0fed37af).
 
 ## 1. Exact gcd with a ternary conductor
 For k≥1 let A_k=Φ₃(2^k), M_k=A_k/3^[2|k].

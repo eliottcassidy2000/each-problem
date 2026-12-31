@@ -120,10 +120,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Defs.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/FirstExpansion.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/HalfAxisCut.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Layout.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Layout.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Lemmas.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 18,
+  "lexicographic_cursor": 19,
   "passes": [
     {
       "full_files": [
@@ -453,8 +454,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/e9776935833464bb2cba7d65036547b8fa87d7ef",
       "finding": "Exact shared AND flag fibers, weight-conditioned counts, four-cell joint feasibility interval. Complete pinned source, no Lean build."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/Lemmas.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/9965df427f6f68daae40a747744ea0d531902be4",
+      "finding": "Binary injective tag minimum and constant-weight robust variant for pairCheck merge; complete source read, no Lean build."
     }
   ],
-  "scope": "93/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 93
+  "scope": "94/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 94
 }

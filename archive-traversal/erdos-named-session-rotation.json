@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2844,
-  "next_id": "klein:2026-07-02:S98",
+  "next_index": 2845,
+  "next_id": "klein:2026-07-02:S99",
   "completed": [
     {
       "index": 2283,
@@ -9522,6 +9522,19 @@
         "ef15f82a6575f8c2ad51d8022699ca2365f4b06c",
         "f452e4642c0da4df7a628c20f2aa0d1cea6dbb1b",
         "0d181b43d51f4d5f9031045961a41beca6bf8151"
+      ]
+    },
+    {
+      "index": 2844,
+      "id": "klein:2026-07-02:S98",
+      "source": "734a73a6066aa37e922d465dd316600d1eaf3604",
+      "output": "lonely-runner/erdos-named-02844-s98-two-outlier-cluster-tariffs.md",
+      "commit": "8254ce9ec5d98d8f960cd354e6c6a4914df2cac1",
+      "proof": "exact joint two-outlier signed tariff; 450 all-width families over ten lower shapes and 45 ratios, 1208 exact direct replays",
+      "support": [
+        "9f916b97bf21f6e7eb0d15ab3e7a10f1acb47967",
+        "719c1252cd274492f40dc24a6aba4bfc7402cac0",
+        "c55b8d3dd673e2660f5cee8fc672e15036d60dd7"
       ]
     }
   ],

@@ -1,0 +1,17 @@
+# Sharp dyadic offset depth for marked odd-inverse Collatz words
+
+Extends [Fermat's actual affine compiler and first last-use collision](https://github.com/eliottcassidy2000/each-problem/commit/caa692df7a2719ea9c08a0ca73e94edab39904f0), and [last-use band](https://github.com/eliottcassidy2000/each-problem/commit/ad542ac2c50b3aa6931cdcedf7f2688477b1c3cb). Proved exactly.
+
+For a chronological positive exponent word w=(k1,...,kn), length n and total E, let A_w be its affine numerator offset, so the map is (2^E y−A_w)/3^n. The recurrence A_(wk)=2^k A_w+3^n starts at A_empty=0 and has A_w odd for nonempty w.
+
+**Exact first differing bit:** for distinct w,v of equal n,E, remove their largest common suffix, of exponent sum S. There remain r>=2 entries on each side, since if only one remained their equal sum would force equality. Write the last remaining exponents a!=b. Their offsets differ by 2^a U−2^b V, with U,V odd, since the two constant terms 3^(r−1) cancel. Reattaching the common suffix multiplies the offset difference by 2^S; hence
+
+    v2(A_w−A_v)=S+min(a,b) <= E−r <= E−2.          (1)
+
+The inequality follows because the word with the larger last exponent has at least r−1 preceding positive exponents. It follows that A mod 2^(E−1), together with n,E, uniquely determines the whole word. This is sharp whenever n>=2 and E>=n+1: choose a common suffix of length n−2 and total E−3 (for n=2 use the separate pair below). Take first two exponents (1,2) and (2,1); they have offset-difference valuation S+1=E−2. For n=2 instead use (1,E−1) and (2,E−2) (valid at E>=3); valuation E−2. If n=1 or E=n the single word is already determined by n,E and no extra bits are needed. For n>=3 the common suffix condition E−3>=n−2 holds exactly for E>=n+1.
+
+Constructive decoding: at each stage with r>=2 and remaining clock F, a residue A modulo 2^(F−1) determines the last exponent as the valuation of A−3^(r−1), unless that residue is zero, in which case the exponent is F−1 (the remaining r−1 positive exponents allow this only when r=2). Divide the difference by the relevant power of2 to obtain the preceding offset modulo 2^(F−k−1); repeat. At r=1 the exponent is the remaining clock. Thus dyadic precision simply decreases with the surviving clock, no huge odd modulus search. No need for an unbounded presumed Collatz stopping proof.
+
+The band obstruction is absolute: if a word identity xzyz=xyz holds for physical affine compositions of nonempty words, equality of slopes forces 2^(E_z)/3^(n_z)=1, impossible for positive n_z,E_z. Even if both sides have a nonempty common domain (the equality would hold on an infinite progression), no nonempty z can obey it. The last-occurrence band is therefore a genuine quotient that cannot carry nontrivial physical gain as a homomorphism. The faithfully enriched ledger is the affine word monoid, not an actual B/S erasure on physical histories.
+
+Three archive roots: [clopen endpoint language](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352), [fractional-base fibers](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354), [physical seven-power return tails](https://github.com/eliottcassidy2000/math/commit/24a4dd4e3c4ad634d66ed1cd9046f83b7e85ac60). This is a sharp finite-clock dyadic decoder and no assertion of global descent, uniform stop or Collatz convergence.

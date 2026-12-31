@@ -4559,9 +4559,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20b",
       "path": "recurrences/march22-s20b-knacci-exact-gap-series.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ba",
+      "path": "hypergeometric/march22-s20ba-wallis-monodromy-dihedral.md"
     }
   ],
-  "next": "41b8068f0680795be7771abd37aeed6de16f6ca5",
+  "next": "fe2b9b250bb45008c7d9d2570e4f202f08493d8d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4582,7 +4586,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ba",
+  "next_session_id": "kind-pasteur:2026-03-22:S20bb",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

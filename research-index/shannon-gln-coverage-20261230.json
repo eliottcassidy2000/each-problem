@@ -156,10 +156,15 @@
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/RandomExtension.lean",
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Identities.lean",
     "AbcConjecture/Preliminaries/Tensor/SpectralPoints/WalshHadamard.lean",
-    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/RoutingNetwork.lean"
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/RoutingNetwork.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/NamedTerms.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/PairConditions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/AllPasses.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/OnePass.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 21,
+  "lexicographic_cursor": 26,
   "passes": [
     {
       "full_files": [
@@ -687,8 +692,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/d6d1246b970e4da6adcf3fec0369a88ff2a13f96",
       "finding": "Exact determinant zeta on integral square-matrix ball with trivial coefficient and full-rank trace character; conductor reduction, Gaussian-binomial collapse and 128 exact rational checks. No global theorem or Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep/NamedTerms.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/PairConditions.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/AllPasses.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Boxes/RadixSort/OnePass.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/219a2e512019d14b0e54355373aadf9541685a2b",
+      "finding": "Exact bit-repair median; random adjacent test expected tariff D to (2−2/m)D and exact binary variance; deterministic expander graph robust tariff; pair control exact fixed-key survivor count. No independent Lean replay."
     }
   ],
-  "scope": "129/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 129
+  "scope": "134/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 134
 }

@@ -268,10 +268,14 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/Padding.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/PromiseTests.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/SortedPairing.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/StageConditions.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/ClosStages/StageConditions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/Composition.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/EvenSpreading.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/Stage.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 148,
+  "lexicographic_cursor": 152,
   "passes": [
     {
       "full_files": [
@@ -1107,8 +1111,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/12533cd3f672d1fcaea294df95d41bf58384dfb5",
       "finding": "Sharp mixed pair inversion tariff in each doubled key fiber, parity and exact count; actual mate tags still separate."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/Composition.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/EvenSpreading.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/Stage.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/579b08b27c358ef7cd0187dbe317c3351a32acd0",
+      "finding": "Exact color flux, balanced prefix-local minimax rounding, multistage convolution; top deal assembly uses 11 b²a' final concentrator bound and can replace floor+1 by literal ceiling semantically."
     }
   ],
-  "scope": "241/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 241
+  "scope": "245/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 245
 }

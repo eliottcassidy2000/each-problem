@@ -1875,3 +1875,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1440 | 1037 | opus:2026-03-23:S255 | [SC exterior chart cycle index and component asymptotic](../a000568/nemenyi-s255-sc-exterior-chart-cycle-index-component-asymptotic.md) — 59fd1f5b3bf2121150dd4fa97211ed06847d1df1 |
 | 1441 | 1038 | opus:2026-03-23:S256 | [Regular tournament code covering radius and all farthest boards](../a000568/nemenyi-s256-regular-tournament-code-covering-radius.md) — d9f3e16a2ce461ada25e7e61fbba86abfb5aa31a |
 | 1442 | 1039 | opus:2026-03-23:S257 | [Divisor-square cycle index and low binary A000568 digits](../a000568/nemenyi-s257-divisor-square-cycle-index-low-binary-digits.md) — 8062615e29149697b9c1a6e769c9a83e816c2615 |
+| 1443 | 1040 | opus:2026-03-23:S258 | [Parity-dependent 2-adic twin defect](../a000568/nemenyi-s258-edge-orbit-2adic-twin-defect.md) — 3659c571ba7fa4fcc13c78de81e3975469415be6 |

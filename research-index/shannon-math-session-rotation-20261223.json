@@ -5136,10 +5136,18 @@
       "output": "research-index/math-transfer-0640-eisenstein-tribonacci-integral-evaluation-gluing.md",
       "commit": "d9d42a23d384d54a547d777daebc0d6a4b9eb49a",
       "proof": "Exact index-42 simultaneous evaluation lattice, norm/converse correction, minimal finite omega collision and all-order padding"
+    },
+    {
+      "index": 334,
+      "raw_index": 335,
+      "id": "opus:2026-03-14:S71m",
+      "output": "research-index/math-transfer-0641-hamilton-edge-bank-independence.md",
+      "commit": "b4eb2c430cb8098143c3ee3e0360eb346d83d56d",
+      "proof": "Exact matching criterion for Hamilton-count independence, conditional even-path mean, mutual-information lower bound and entropy rate correction"
     }
   ],
-  "next_index": 334,
-  "next_id": "opus:2026-03-14:S71m",
+  "next_index": 335,
+  "next_id": "opus:2026-03-14:S71n",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5168,6 +5176,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 335,
+  "raw_next_index": 336,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

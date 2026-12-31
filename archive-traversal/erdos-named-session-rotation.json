@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2887,
-  "next_id": "opus:2026-07-02:S34",
+  "next_index": 2888,
+  "next_id": "opus:2026-07-02:S35",
   "completed": [
     {
       "index": 2283,
@@ -10081,6 +10081,19 @@
         "b496165fe2f5e6fa3c500d45b997319c6a5578c9",
         "ec53fa4cb08bd236cbc1adea97b052052b3e25bd",
         "c4fd35a3ebe12235194d9b39a4a2041715f326a3"
+      ]
+    },
+    {
+      "index": 2887,
+      "id": "opus:2026-07-02:S34",
+      "source": "8943c6c3b521149696331adf364624af7b193c92",
+      "output": "lonely-runner/erdos-named-02887-opus-s34-exact-residue-chamber-peak.md",
+      "commit": "bfcca393d233a553ae4fe58fd76ed20b75d083fb",
+      "proof": "exact chamber peak from opposing physical contact pair and sharp minimum-speed residue improvement",
+      "support": [
+        "e2b43b0c1661fb85a810ab569c5878e86430be37",
+        "423f3eff11268166ff494e75eeb16140956cb2c5",
+        "27f7cd0fb92446121999b43221f10744b87ee058"
       ]
     }
   ],

@@ -5096,10 +5096,18 @@
       "output": "chan-pak/shannon-opus-s71g-conflict-components-and-exact-five-cycle-threshold.md",
       "commit": "71738868e471657a240e87cbafcc1704b457a162",
       "proof": "Exact SCC conflict decomposition, universal-vertex rule, sharp no-five-cycle triangle capacity and finite-to-global H=7/21 exclusions"
+    },
+    {
+      "index": 329,
+      "raw_index": 330,
+      "id": "opus:2026-03-14:S71h",
+      "output": "research-index/math-transfer-0636-omega-triangle-packing.md",
+      "commit": "ab474e670cce29536b4c4727dce864c30342e181",
+      "proof": "Exact conflict independence equals directed triangle packing; H>=3^alpha equality; sharp feedback-vertex/packing ratio and n=6 exact disjoint-pair census"
     }
   ],
-  "next_index": 329,
-  "next_id": "opus:2026-03-14:S71h",
+  "next_index": 330,
+  "next_id": "opus:2026-03-14:S71i",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5128,6 +5136,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 330,
+  "raw_next_index": 331,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

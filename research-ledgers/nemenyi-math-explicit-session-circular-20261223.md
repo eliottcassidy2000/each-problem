@@ -1898,3 +1898,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1463 | 1060 | opus:2026-03-24:S275 | [Hidden complement-direction symmetry of augmented cube](../a000568/nemenyi-s275-unmarked-complement-hidden-generator-symmetry.md) — f430814b20c74cffab6a009a585ffb5401081ad9 |
 | 1464 | 1061 | opus:2026-03-24:S276 | [Strict-spine neutral skip asymptotic](../a000568/nemenyi-s276-sharp-spine-neutral-skip-asymptotic.md) — c95ac246b9df0c77386d926bc1d9d1c5359a1338 |
 | 1465 | 1062 | opus:2026-03-24:S277 | [Commuting word endpoint operators and support aliases](../a000568/nemenyi-s277-word-endpoint-operators-signed-support-spectrum.md) — 384ab614a5a3587d6c66fcb1d915cd723564dc0c |
+| 1466 | 1063 | opus:2026-03-24:S278 | [Exact tiling count and three even-graph carriers](../a000568/nemenyi-s278-three-even-graphs-spine-switching-fibers.md) — 0e06625b60ff8355dfc5077d3e56d887cbef97c3 |

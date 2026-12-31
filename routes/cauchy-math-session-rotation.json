@@ -8314,11 +8314,15 @@
     {
       "id": "claude:2026-06-06:S687",
       "commit": "d813269fa259af70f9d8b56bea53ab8ad466e2b0"
+    },
+    {
+      "id": "claude:2026-06-06:S688",
+      "commit": "9b9bc42cb8a787db306c6fdef1addc147a9818fb"
     }
   ],
-  "next_id": "claude:2026-06-06:S688",
-  "next_index": 1835,
-  "coverage_note": "2070/5410 verified sessions; S687 three-colorable rotation field family.",
+  "next_id": "claude:2026-06-06:S689",
+  "next_index": 1836,
+  "coverage_note": "2071/5410 verified sessions; S688 exact two-lattice chromatic law.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

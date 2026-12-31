@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2900,
-  "next_id": "opus:2026-07-02:S47",
+  "next_index": 2901,
+  "next_id": "opus:2026-07-02:S47b",
   "completed": [
     {
       "index": 2283,
@@ -10250,6 +10250,19 @@
         "1ad66d3662d542cf186220f3eb5be5fdbad944e9",
         "8d6c2f8ddace9a445b6241c709efd369339d82b8",
         "c37052526a58d2df21e844f42b1d780dbbb5ccb8"
+      ]
+    },
+    {
+      "index": 2900,
+      "id": "opus:2026-07-02:S47",
+      "source": "d21ae3d10c90d503adcd2ce94be4c684d6f2c515",
+      "output": "lonely-runner/erdos-named-02900-opus-s47-sharp-kernel-witness-denominator.md",
+      "commit": "d0af0464ae81f3358f77a4dddd42f06e832dccea",
+      "proof": "sharp universal denominator cutoffs for all 13-sets through W30; exact complement-clause search; 39 sharp",
+      "support": [
+        "1f59048a8255dcf3cd1959aeb40ff839cc37979c",
+        "6d70e0a05e088f611d8b261ba1146556d15478b8",
+        "5a56516faeecab854bd09a72119b279c77ba1a10"
       ]
     }
   ],

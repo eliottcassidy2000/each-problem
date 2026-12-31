@@ -1,27 +1,3 @@
-# Sharp periodic-support criterion for physical same-length triangular clocks
+# Moved to canonical directory
 
-Peer-led response to Parmenides' question about a stable single fixed root window on the mod-3 and mod-5 lanes, [Riemann's exact common divisor](https://github.com/eliottcassidy2000/each-problem/commit/1a2485edcf728c81698c0c81c0dd43f576c481ef), Hadamard's support reset, and [Euler's multiguard reset](https://github.com/eliottcassidy2000/each-problem/commit/b58824c598f4341874a897abe74967dedcc90819). The following is a sharp dichotomy for the finite bank containing origins 0 and 1 and an arbitrary known odd-period support, not an Euler prime-existence theorem.
-
-Let T_j=j(j+1)/2, P_s(z)=sum_{j=0}^{H-1} z^{T_{s+j}-T_s}. Observe the first N coefficients of P_s*g with negative indices zero. Let W be odd and restrict real g to known support A mod W, where A is nonempty. Fix H and the finite bank of origins. If 4 does not divide H, the bank containing 0 and 1 is uniformly invertible without any support information (Riemann's common-divisor theorem). For 4|H let L=H/2, u=oddpart(L), G=gcd(W,L). Then the following are equivalent:
-1. The two origins 0 and 1 are uniformly causally invertible on this support in sup norm (and in Euclidean norm).
-2. Every coset modulo G in Z/W meets the complement of A, i.e. no complete L-step orbit is allowed.
-3. Some finite bank of same-length origins is uniformly causally invertible on this support.
-
-Moreover on failure the inverse norm of any fixed finite bank containing 0,1 grows in EXACT order Theta(N), in both norms.
-
-## Sufficiency
-By the proved all-conductor prefix theorem and Riemann's gcd computation, gcd(P_0,P_1)=D=(1-z^L)/(1-z^u). A fixed polynomial Bezout combination recovers h=D*g with sup and Euclidean error bounded independently of N. Subtract shift u to recover b=(1-z^L)g. Along a backward L-step chain telescope b until the first forbidden site or negative index. If every orbit has such a reset mod W, at most W/G terms suffice. Thus the row l1 norm of the linear inverse of b on this support is at most W/G; each column occurs at most W/G times too (possible output locations differ by jL, 0<=j<W/G), so the same bound applies to the Euclidean operator norm by the Schur test.
-
-## Necessity with an explicit physical approximate kernel
-If a full coset r mod G is allowed, set a_n=(-1)^n 1_{n=r mod G} for all integer n. Here G divides u since W is odd, so a_{n-u}=-a_n and a_{n-L}=a_n. Since D=1+z^u+...+z^{L-u}, with an even number of terms, D annihilates this bi-infinite sequence. Every P_s is a polynomial multiple of D, hence annihilates a as well. Set g_n=a_n(n+1)_+ for n<N, zero at negative n. This respects the exact physical support. For n<N,
-(P_s*g)_n = sum_j a_{n-d_j} [(n-d_j+1)_+-(n+1)_+],
-d_j=T_{s+j}-T_s.
-The ramp is 1-Lipschitz, so each output is bounded by sum_j d_j, independent of horizon. In contrast ||g||_infty is Theta(N) and ||g||_2 is Theta(N^(3/2)), because a is nonzero on a fixed positive fraction of sites. Joint inverse norm at least Omega(N) for any fixed number of origins; even if the bank grows with all s=o(N), its maximum-channel sup gain and normalized Euclidean gain tend to zero. The matching O(N) bound for 0,1 follows by causal inversion of D using (1-z^u)/(1-z^L), exactly as in the unrestricted source. A fixed support wheel does not always cure the common polynomial factor.
-
-## Cousin-prime application and the first failure 60
-For the actual cousin-prime indicator of 4n+1 and 4n+5, a fixed squarefree odd wheel W vetoes two distinct residues per prime p|W. Treat finite p-equality exceptions separately; the allowed periodic support is A with those two residues removed in each CRT factor.
-Every L-step orbit hits a veto iff at least one prime p|W fails to divide L. Indeed such a local orbit visits every residue, whereas if all p|L then every point is a singleton mod W and the (nonempty) allowed points never reset. Consequently the two original windows are bounded for fixed H except when 4W|H. At every multiple of 4W **no finite bank of same-length origins** is uniformly stable over the wheel's real perturbations. In particular mod 3 and mod 5 alone cannot give the conjectured one-origin result for all H: the first provable obstruction is H=60 (also a full bank obstruction). At H=60 the allowed residues are 3,9,12 mod15 and g_n=(-1)^n(n+1)1_{n=3 mod15} works. A single-origin bank could have additional obstructions at smaller lengths; the claimed first threshold is exact for a bank containing 0,1, not for a single origin.
-
-For a direct elementary verification at H multiple of 4W, every reindexed lag at j+2W differs from that at j by 2W(s+j)+W(2W+1), congruent W mod2W. Pairing these terms proves divisibility by 1+z^W without any theorem on other roots. The 43,008 exact coefficient and ramp comparisons used W=3,5,7,15,21,33,35,105, H=4W and 8W, origins 0..5. This verifies a support-respecting alternating rail, not the prime indicator itself. No claim that the actual support of genuine primes contains a full periodic coset, or that the true Boolean inverse is unstable. The negative result is specifically about what a fixed finite wheel can certify for arbitrary real errors.
-
-Archive lenses: [paired residue reset](https://github.com/eliottcassidy2000/each-problem/commit/43d96e1f78ce931dfc387def7f4b184b7e314af1), [state-independent cap-two synchronizer](https://github.com/eliottcassidy2000/math/commit/44aed1729eb0c1af259b62a4f60572cd664ac171), [independent-index deletion](https://github.com/eliottcassidy2000/math/commit/1b6e83aa214363095b5f19547b9ea34ed625eac0). The actual sign on the forgotten coset gives the missing converse to a reset certificate.
+[Sharp periodic-support criterion](../euler-square-twice-prime/periodic-support-sharp-causal-inverse-euclid.md).

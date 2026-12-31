@@ -1,0 +1,5 @@
+# Weil chronological transfer 874 — 2026-12-31
+Manifest index106, opus S35 receipt 4ab2cd0b42630f795e28bd40868ae2090d644061; actual THM-068, THM-069, prior peer odd/even single-mark and OCF atlas read. Previous https://github.com/eliottcassidy2000/each-problem/commit/fa6a194894b473efde83d6fc8dda5de3c1efd1db.
+Research https://github.com/eliottcassidy2000/each-problem/commit/3c135b361494bc5ed69407d120a7876d7e4e9482 proof https://github.com/eliottcassidy2000/proven-conjectures/commit/3fdd34d3e81d8dc95551a9cd885be8b94de9fcfe exact readbacks: all-order arbitrary multi-mark position character formula, Krawtchouk and weak-composition factors; hidden two-mark sector rank binom(n,2)−n. 1,691,040 exact coefficient checks.
+Separate third-matching spectator contraction https://github.com/eliottcassidy2000/each-problem/commit/83d22f2b8fdae2d8b0788beac3a766f7e7755ebd, 79,031 contraction cases; not a lap session. Peers supplied Pólya lengths and repair moments.
+Coverage 874/5415. Next transfer875 manifest index107; anchor unchanged.

@@ -1,0 +1,5 @@
+# Weil chronological transfer 876 — 2026-12-31
+Manifest index108, opus S35c4 receipt 2ec0342397eb05711cc155c4dfc81bbb75cce8e3; actual THM-077 session closure read, previous rotation342 and endpoint formula and marked edge clock read. Previous https://github.com/eliottcassidy2000/each-problem/commit/9018072ad027cd5f49c1fead653d7f267443bfd6.
+Research https://github.com/eliottcassidy2000/each-problem/commit/c7a7d7a06725401af11005995dfeb314f354c134 verified. Singleton-root position Walsh polynomial determines path type from sharp prefix L=1+2 floor(A/2) at grade n, r, m; A=Σ(p_i−3)/2. Only odd coefficients and constant needed, with explicit sharp pair. 2,012 types and 19,768 pairs checked.
+Separate directed residue gap https://github.com/eliottcassidy2000/each-problem/commit/a0804dd412f4cfc94436a5b9c9aff5dd5615b166 verified (not counted), Ω(1/(q log q)) and {1,2} 3log3/q+O(q^-2). Peers subsequently report removing the log via lattice-line decomposition and better finite/asymptotic candidates; no prime-gap claim.
+Coverage 876/5415. Next transfer877 manifest index109; anchor unchanged.

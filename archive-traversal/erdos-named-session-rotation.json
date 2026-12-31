@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2951,
-  "next_id": "opus:2026-07-03:S58",
+  "next_index": 2954,
+  "next_id": "opus:2026-07-03:S61",
   "completed": [
     {
       "index": 2283,
@@ -10703,6 +10703,30 @@
       "proof": "exact unique-lowest 7-adic conditional factor with arbitrary phase shifts",
       "output": "lonely-runner/erdos-named-02950-s57-seven-adic-conditional-factor.md",
       "commit": "fc8a92b4251c82518b8a98b91c7e015cf16e4a7b"
+    },
+    {
+      "index": 2951,
+      "id": "opus:2026-07-03:S58",
+      "source": "0053a7237a76e0c3ab16929fd04c4a79a408868c",
+      "proof": "exact histogram-only floor and complete canonical thirteen-core bank",
+      "output": "lonely-runner/erdos-named-02951-s58-sharp-sheet-histogram-floor.md",
+      "commit": "ebc82e3a92796f371d07ca8b01811568fb3e6cef"
+    },
+    {
+      "index": 2952,
+      "id": "opus:2026-07-03:S59",
+      "source": "d836318990df36ed74472b4c23f000e482d8a700",
+      "proof": "sharp interval discrepancy and all-q adversarial-phase table for thirteen cores",
+      "output": "lonely-runner/erdos-named-02952-s59-shifted-outlier-global-cutoff.md",
+      "commit": "8d05614902bfeea8f685e471fcba7f9961dee1a4"
+    },
+    {
+      "index": 2953,
+      "id": "opus:2026-07-03:S60",
+      "source": "c0e03673d47fd88be681528aa81522726903be09",
+      "proof": "uniform margin iff uniform measure via torus pigeonhole, no speed dependence",
+      "output": "lonely-runner/erdos-named-02953-s60-uniform-margin-measure-equivalence.md",
+      "commit": "3420ca9033522216b42660f8bc075367a2af9d90"
     }
   ],
   "broad_additional": {

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2888,
-  "next_id": "opus:2026-07-02:S35",
+  "next_index": 2889,
+  "next_id": "opus:2026-07-02:S36",
   "completed": [
     {
       "index": 2283,
@@ -10094,6 +10094,19 @@
         "e2b43b0c1661fb85a810ab569c5878e86430be37",
         "423f3eff11268166ff494e75eeb16140956cb2c5",
         "27f7cd0fb92446121999b43221f10744b87ee058"
+      ]
+    },
+    {
+      "index": 2888,
+      "id": "opus:2026-07-02:S35",
+      "source": "db95d882b010bba482c32e700dad5a600f74a5dc",
+      "output": "lonely-runner/erdos-named-02888-opus-s35-minimal-shared-window-witnesses.md",
+      "commit": "3401b178249d1cc071695c51beb80656892fe237",
+      "proof": "exact optimal five-tick common cover of all 53 source window rows, minimal maximum denominator 53",
+      "support": [
+        "0ae8a65623cd56f989396f63bd69878b273cb913",
+        "f97ad5adc01c656267625307bb65e1a3c95cec81",
+        "8c5fd7d49462a48d2fa82d42c58f7898306851d0"
       ]
     }
   ],

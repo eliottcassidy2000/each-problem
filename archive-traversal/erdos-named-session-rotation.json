@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2865,
-  "next_id": "klein:2026-07-02:S116",
+  "next_index": 2866,
+  "next_id": "klein:2026-07-02:S117",
   "completed": [
     {
       "index": 2283,
@@ -9795,6 +9795,19 @@
         "4a747cf8e3280fc3575607cad515e2dff4e5909d",
         "a8fb72df18b3c4827ec4bc7ade91ea09f2fa7cf4",
         "a74d3e01e46170d169d540f6f02e7faf30367419"
+      ]
+    },
+    {
+      "index": 2865,
+      "id": "klein:2026-07-02:S116",
+      "source": "cdf7361c7ade9dbc24a55f97c9287f7f07b0c5e2",
+      "output": "lonely-runner/erdos-named-02865-s116-affine-rank-two-star-deficit.md",
+      "commit": "05b170c7aa9d69314cc5c398c2212732420f1520",
+      "proof": "exact star surplus and conditional middle-slope fiber: affine torus floors 3/49 and 1/25, physical fast-cell bound",
+      "support": [
+        "826ceb000c378f940cd5cabf34020b6a780526eb",
+        "2323e5d186ab4cfcd62b40aa80ffb1d550ec56d7",
+        "07b3abf608b9caadf87e1e1e9003709d14baf9dc"
       ]
     }
   ],

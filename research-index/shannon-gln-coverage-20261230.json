@@ -146,7 +146,9 @@
     "AbcConjecture/Preliminaries/Tensor/SortingNetworks/Statements.lean",
     "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedNetworks.lean",
     "AbcConjecture/Preliminaries/Tensor/SortingNetworks/WeightedConstraints.lean",
-    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Gauges.lean"
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Gauges.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Defs.lean",
+    "AbcConjecture/Preliminaries/Tensor/SpectralPoints/ConeDuality.lean"
   ],
   "priority_next": [],
   "lexicographic_cursor": 21,
@@ -631,8 +633,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/8ab80270203a67f4a2e903d34ffc5db1a0976f71",
       "finding": "Normalized finite Gauge interval exactly [1,tensor rank], sharp indicator and rank endpoints; spectral multiplicativity yields asymptotic upper bound. No Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/Defs.lean",
+        "AbcConjecture/Preliminaries/Tensor/SpectralPoints/ConeDuality.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/eb257b2201e793abd780c05e3f6e25a7e3de7a04",
+      "finding": "Exact [1, asymptotic rank] Sp envelope by normalized rank translates, whole-context inequality, cone compactness and source selector; no Lean replay."
     }
   ],
-  "scope": "119/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 119
+  "scope": "121/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 121
 }

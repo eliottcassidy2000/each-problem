@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2832,
-  "next_id": "kind-pasteur:2026-07-02:S17",
+  "next_index": 2833,
+  "next_id": "kind-pasteur:2026-07-02:S18",
   "completed": [
     {
       "index": 2283,
@@ -9366,6 +9366,19 @@
         "d3831f6d89d5a8e4c07f0e72c5e54e56721a7f23",
         "c2ed547060b7dc9e3f85dae1ceaf9f5ab84dcb15",
         "841d75d204cd4954a0141b6c0e6e9e03418b36bc"
+      ]
+    },
+    {
+      "index": 2832,
+      "id": "kind-pasteur:2026-07-02:S17",
+      "source": "fc789484ddec9589b685cccbbe4bdb92b4cebf3c",
+      "output": "lonely-runner/erdos-named-02832-s17-window30-tight-mass-and-epsilon-seed.md",
+      "commit": "2854c71e7c40e0d793fe82ebe2e78441039b67e6",
+      "proof": "exact tight locus AP, GW, 2AP through W30, uniform exact epsilon measure minimum 23324 epsilon/6435; 75,340 transversal search nodes and BigInt checks",
+      "support": [
+        "c16515be4172d88e30e5e5c71b05fb211cd99392",
+        "4f4d578ac7bcbf1e34582b5c3bb443c8033d605d",
+        "9a1c52567ce2017c7150b8415f97b96614188469"
       ]
     }
   ],

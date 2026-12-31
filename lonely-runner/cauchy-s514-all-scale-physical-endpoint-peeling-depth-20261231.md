@@ -1,0 +1,21 @@
+# S514: exact all-scale physical endpoint-peeling depth on the three hard ladders
+
+Read actual [S514](https://github.com/eliottcassidy2000/math/commit/4d37e476d4d811c4f1cf6a5ee2fc1ae0c3df46fa) and THM-380. Instead of the tautological single-time pressure DAG, compute the literal endpoint/interval core peeling proposed by the source. Its depth has an exact scale plateau with a parity split.
+
+Fix N=14,16,18, base B={1,…,N−1} minus skip respectively 6,14,8. V_d={1}∪dB and d positive multiple of N/2. At threshold 1/N use the source simultaneous rounds: endpoints not strictly inside any surviving interval are deleted; all intervals owning any such endpoint die in that round. First round numbered 1.
+
+**Decomposition.** Change coordinates y=dt on circle of circumference d. The scaled base forbidden union is periodic with period 1, and the spare is the single wrapping open interval S=(-d/N,d/N) about 0. The base good set is nonempty (direct tiny base endpoint test), so every base forbidden component has length ≤1, in fact <1 because these banks have positive good gaps. If an endpoint of one base interval is strictly protected by a second, the two intervals have intersecting interiors, hence belong to the same base forbidden component. Different base components can share an uncovered endpoint but cannot strictly protect it.
+
+The only extra protection between components is via the spare S. Before S dies, every base endpoint strictly inside it has permanent protection. To find S's death round L it suffices to peel the two base components containing its boundary endpoints while treating S as permanently alive. Outside those components no interval can protect either spare endpoint; internal components do not affect their death. At each boundary, the local configuration is identical by integer translation whenever d/N has the same fractional part (integer versus half-integer). The two copies of the boundary component are distinct even at d=N/2, since a component has length<1 and the boundary separation is 2d/N≥1. Hence L depends only on this parity rail, not scale.
+
+Write T for the base-only max peeling depth. Once S dies at round L, the surviving base intervals take at most T additional rounds (monotonicity of peeling under deleting intervals). If the spare contains an entire copy of a base component attaining depth T, all its intervals' endpoints were protected until S died; that copy then takes exactly T rounds. Such a complete copy fits strictly inside S for every d≥N because its scaled length <1 and S's scaled length≥2. Thus the full depth is EXACTLY L+T at every d≥N. The first odd-parent scale d=N/2 is checked separately, as it may not contain a maximal component completely.
+
+**Exact finite endpoint certificate.** Choose integer denominator Q=N·d·lcm(B). Generate the intervals with endpoints (Nk±1)Q/(Nv) mod Q for each v∈V_d and k=0,…,v−1. (Omit the spare for the base-only test at d=1, retaining threshold N.) Sort distinct endpoint residues; for each interval record its two owner endpoints and all endpoint indices strictly between them on the cyclic arc. Initialize each endpoint's protector count. At each round collect endpoints with count zero, remove all newly dead owners, subtract each removed interval's contributions to protector counts and enqueue newly zero counts for the next round. Record the spare's death round and maximum interval death round. This directly reproduces the S504 first-layer endpoint counts (84,168 and176,352 on n14/n18 parent/gate), with no numerical tolerances.
+
+|N|base-only T|spare L at half-integer d/N|L at integer d/N|full first parent d=N/2|full all even-rail d≥N|full odd-rail d≥3N/2|
+|---:|---:|---:|---:|---:|---:|---:|
+|14|14|15|13|27|27|29|
+|16|14|11|15|25|29|25|
+|18|17|18|17|34|34|35|
+
+Independent exact interval replay at the first six dyadic depths for all three N, and odd multiples 1,3,5,7 of the parent, matches the formulas. All terminal cores empty. In particular the S514 hard-ladder pressure obstruction now has a genuine endpoint protection computation, not a nearest-distance SCC. The uniform round count does not assert uniform endpoint cardinality, which grows linearly. Nor does it settle general LRC: the local proof needs a base good interval and the fixed spare geometry.

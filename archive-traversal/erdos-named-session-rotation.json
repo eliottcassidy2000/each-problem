@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2869,
-  "next_id": "mac-mini:2026-07-02:S2",
+  "next_index": 2870,
+  "next_id": "mac-mini:2026-07-02:S3",
   "completed": [
     {
       "index": 2283,
@@ -9847,6 +9847,19 @@
         "8d9999211ad109d19f2c0bcb2575021652c84f7b",
         "14eeaf4f74ee9514612b9e58195f0046756ed6f1",
         "6214560dc510fa8acde7a52b70d085a630b03a6c"
+      ]
+    },
+    {
+      "index": 2869,
+      "id": "mac-mini:2026-07-02:S2",
+      "source": "c0f9c82e09ceac2905a48bd49fa2016fb11f0131",
+      "output": "lonely-runner/erdos-named-02869-s2-ordered-short-relation-census.md",
+      "commit": "864b71edb6096fa046c9b9086f191474366be26f",
+      "proof": "ordered suffix-sum realizability, exact minimum height 6/11/15/18, 300 feasible directions",
+      "support": [
+        "580b84508fc8c27922412b744e4c9eeb228251bf",
+        "ce708dcfd10b0e6bf9fcd216e135ab69c9a49b1d",
+        "206ca9fcd32ae39bd7e09076f7df55a4cd552c6d"
       ]
     }
   ],

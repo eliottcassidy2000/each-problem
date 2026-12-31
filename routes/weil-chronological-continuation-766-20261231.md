@@ -1,0 +1,4 @@
+# Weil chronological continuation 766 (2026-12-31)
+After [765](https://github.com/eliottcassidy2000/each-problem/blob/5b8d71954980a8bb23601b04de11e8d6b9d4f008/routes/weil-chronological-continuation-765-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 766/5415 contiguous transfers.
+- 766 index5413 dated-2026-12-22_tournament_score_ferrers_signed_repair [quadratic cotree repair](https://github.com/eliottcassidy2000/each-problem/commit/6addba66be9ef59f6cc2fcb0453c12f03fc85a6e): all zero cographs, arbitrary complement orientations, exact cardinality minima and counts, 8,800 checks against 818,800 subsets. Bounded modular width extension. No unrestricted Chan-Pak proof.
+- Next manifest line770: 5414	dated-2026-12-23_zero_regiment_projected_collatz_true_seams	2026-12-23	sessions/2026-12-23_zero_regiment_projected_collatz_true_seams. After 767 wrap to index0; the lap is not complete.

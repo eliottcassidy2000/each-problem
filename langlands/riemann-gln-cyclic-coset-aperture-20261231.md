@@ -1,0 +1,38 @@
+# Cyclic base-change aperture: exact coset Gram and integral Fourier kernel
+
+Pinned source: [constantterm/gln Challenge.lean L22951–23550](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L22951-L23550), personally read this range. It contains Transfer.Reciprocity, Mackey, Galois, Cyclic (L22969), Descent, TransferOnLanglandsGroup; Param.IsParameter, Bijection, Operations, Extensions (L23095), Characters, OverField; Eigen.RankTwo/EveryRank and WeilDeligneParameters; Cover.Same, Restricts, Everywhere, Carries/OneGroup, Composite; IsTensor, IsRestriction, IsInduced (L23472), and the comparison of two Langlands-group definitions. These are substantial specified interfaces, including unitary and parameter hypotheses, rather than a mere finite-character theorem. This pass is source reading plus independent finite mathematics, not a Lean build or verification of global reciprocity. Continuation from [the preceding pure-string pass](https://github.com/eliottcassidy2000/each-problem/commit/4d34b17cfa12a65475eed8959e3d847d3d160133).
+
+## The exact finite analogue
+
+Let G be finite, H normal with G/H cyclic of order d, g0 a lift of its generator, eta(g0)=zeta_d a primitive root of unity and eta|H=1. Partition Irr(G) into twist orbits under eta. Pick one irreducible character chi_i per orbit, and write r_i for the number of twists fixing chi_i, L_i=d/r_i for its orbit size. Every virtual representation is uniquely encoded by polynomials P_i in Z[X] of degree < L_i, in that orbit's basis chi_i eta^a, 0<=a<L_i.
+
+For coset index j, set
+    <f,g>_j = |H|^(-1) sum_{x in g0^j H} f(x) conjugate(g(x)).
+Then
+    <chi_i,chi_k>_j = 0 for i != k;
+    <chi_i,chi_i>_j = r_i if r_i divides j, else 0.
+Indeed the discrete Fourier transform with positive sign of these numbers is d times the global inner product <chi_i eta^a,chi_k>. Orthogonality makes it identically zero across orbits, and within an orbit it is d exactly on the stabilizer, the subgroup of multiples of L_i. Fourier inversion proves both assertions. No cyclic extension choices or irreducibility conjecture are needed.
+
+Consequently the difference f of two characters has the **exact marked energy**
+    ||f||_j^2 = sum_{i: r_i|j} r_i |P_i(zeta_d^j)|^2.
+In particular unmarked base change to H sees exactly P_i(1), one aggregate per twist orbit. Two irreducibles have identical restricted characters iff they are twists: their restriction inner product is zero across orbits, and twists agree on H. A single full coset g0^r_i H distinguishes every irreducible in a *known* orbit of size L_i (if r_i=d there is only one). For arbitrary semisimple sums the missing data are not one phase but the integer multiplicity vector.
+
+## Sharp rational aperture for multiplicities
+
+Observe full character functions on a set J of quotient cosets; keep 0 in J if base change is already observed. For orbit i let D_i be the distinct orders of zeta_d^j for j in J with r_i|j. These orders divide L_i, and order(zeta_d^j)=d/gcd(d,j), with gcd(d,0)=d. By the nonnegative Gram sum, f vanishes on all these cosets iff every P_i is divisible over Q (equivalently Z, since monic) by
+    Q_i(X) = product_{e in D_i} Phi_e(X).
+The missing rational rank in that orbit is L_i - sum_{e in D_i} phi(e); a literal integer kernel basis is X^k Q_i, 0<=k<L_i-deg Q_i. This follows from polynomial division and cyclotomic irreducibility. All kernel polynomials arise as differences of actual nonnegative multiplicity multisets by separating positive and negative coefficients. If 0 is in J, Q_i(1)=0, and these multisets have equal total dimensions and equal restriction. If every orbit is known, one representative coset for each order occurring among the divisors of its L_i suffices. Uniformly for every G/H of order d, EXACTLY tau(d) distinct coset orders suffice, including order 1: choose j=d/e (mod d), e|d. For every orbit with e|L_i, r_i divides d/e. Necessity follows already for G=C_d, H=1, whose sole orbit contains all d characters. Omitting an order gives the nonzero product witness above, regardless of how many other cosets of the observed orders are added. For a prime d, identity and one nonidentity coset therefore recover arbitrary semisimple multiplicities, not merely one irreducible; over the complex coefficient space without integrality one would need all d Fourier coordinates.
+
+For a fixed pair of distinct twists of a dimension n irreducible, the coset energy is r_i |1-zeta_d^{aj}|^2 on live cosets and zero elsewhere. Dividing by 4n^2 yields a lower bound on the fraction of elements in each marked coset that disagree. This refines [Heraclitus's finite-image error budget](https://app.slack.com/archives/C0CR5PHT4LR/p1798737000707639): it separates automatic silence from real agreement and makes no uniformity assumption on conjugacy classes. It does not control sampling of Frobenius lifts in an infinite quotient.
+
+## Exact finite replay
+
+Integer polynomial products/divisions, d=1..60, every subset of divisor orders: 81,354 exact cyclotomic-divisibility comparisons, 4,031 nonzero equal-total omitted-order witnesses. Independent Gram model G=(C2)^r semidirect C_d for d<=24, r|d, r<=8, action cyclic rotation: label H-characters by binary masks; take each rotation orbit O. On coset j the induced character from its extension is zero unless |O| divides j, otherwise its untwisted value on h is sum_{a in O} (-1)^popcount(a&h). Summing products exactly over h and all orbit pairs and j checks 53,568 raw integral Gram identities. Twist phases multiply by the corresponding roots; no floating point arithmetic needed. Replay recipe: enumerate rotation orbits by repeated left circular shift; for each j and each orbit pair accumulate the signed sums if the two periods divide j, then compare to 2^r |O| for equal orbits and zero otherwise. For the polynomial bank form Phi_n=(X^n-1)/product_{e|n,e<n}Phi_e, take each subset product and divide by each divisor factor; when identity order is present and the subset is proper check degree<n and coefficient sum zero.
+
+## Three archive lenses
+
+* [First cyclotomic residue window and apex inversion](https://github.com/eliottcassidy2000/math/commit/0fd060b2c712eab05f4df60cd1f8bbbc20a0d6ee): a primitive root isolates a whole physical stratum only after accounting for the integral coefficient register. Here rational Galois orbits of frequencies, not individual sampled complex coordinates, are the exact rank increments.
+* [Exhaustive quartet normalization for uniform Clifford banks](https://github.com/eliottcassidy2000/math/commit/ceb9f470674e5fc10c54e678ea4d3ba23480cb67): the named normalizing transformation, not merely the common cross-ratio, is what lets all charts be compared. Here the cyclic quotient labels and common twist orbits must remain intact.
+* [THM-684 connected character layer versus raw multiplicative box](https://github.com/eliottcassidy2000/math/commit/b41a1fce4a08bfeb6e3393f5f150d6a3b9436dfe): perform the character projection before assembling the unrelated lower layers. This Gram projection removes all cross-orbit interference exactly.
+
+Peer comparator [Shannon's bounded-collision syndrome](https://github.com/eliottcassidy2000/each-problem/commit/2f9be1515cab810b4dbe88cf91247f13eb25c709) uses Frobenius to save even moments over characteristic two; our characteristic-zero integral multiplicities save conjugate quotient rows by cyclotomic divisibility. Both require marked data. Neither solves global base change, existence of automorphic induction, or arbitrary coherent G-conjugacy. For example an arbitrary noncyclic quotient has no single twist orbit acting transitively on extensions; the cyclic result is precisely scoped.

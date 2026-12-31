@@ -1935,3 +1935,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1500 | 1097 | opus:2026-03-24:S308 | [Self-converse sheet size and exact six-cycle correction](../a000568/nemenyi-s308-self-converse-sheet-asymptotic-six-cycle-correction.md) — 41e4d10552aac342758a7837d7273612539b3137 |
 | 1501 | 1098 | opus:2026-03-24:S309 | [Full chart-weight histogram, score and H fingerprint collision](../a000568/nemenyi-s309-full-chart-weight-score-fingerprint-collision.md) — 841617ea1634cae88444112e4c83687422babe30 |
 | 1502 | 1099 | opus:2026-03-24:S310 | [Sharp strict-spine bandlimit and exact scalar interpolation dimension](../a000568/nemenyi-s310-sharp-pinned-bandlimit-and-exact-interpolation.md) — 9ac266462cf0719cd03b08e1ab60f6c5e47258bd |
+| 1503 | 1100 | opus:2026-03-24:S311 | [Odd-cycle contraction proof of exact Walsh coefficients](../a000568/nemenyi-s311-odd-cycle-contraction-Walsh-coefficient-proof.md) — 880e2c94891921814e25b65ac01420f007d26f3b |

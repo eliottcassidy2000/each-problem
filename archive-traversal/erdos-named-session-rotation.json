@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2828,
-  "next_id": "kind-pasteur:2026-07-02:S13",
+  "next_index": 2829,
+  "next_id": "kind-pasteur:2026-07-02:S14",
   "completed": [
     {
       "index": 2283,
@@ -9315,6 +9315,17 @@
       "output": "lonely-runner/erdos-named-02827-s12-sharp-denominator42-bank-and-cut-guard.md",
       "commit": "387624642812a73d50e1492557ab922067302c8b",
       "proof": "sharp eleven-speed denominator 42 full nonmultiple cover, projective doubling edge-cover exact and reversed cut multiplicity all-order; 541 and 62500 exact checks",
+      "support": [
+        "6f45613c38976837b0177edb457e7579e2e0d583"
+      ]
+    },
+    {
+      "index": 2828,
+      "id": "kind-pasteur:2026-07-02:S13",
+      "source": "7003063cc176065a255bff419b886ed81fa07283",
+      "output": "lonely-runner/erdos-named-02828-s13-positive-measure-complete-endpoint-gate.md",
+      "commit": "e6c01a2e41e3fe99fedae190d6ebb066cdc29d41",
+      "proof": "exact weakened radius measure gate complete for closed witnesses, count isolated components, named width tariff; 118074 exact zero-cell checks",
       "support": [
         "6f45613c38976837b0177edb457e7579e2e0d583"
       ]

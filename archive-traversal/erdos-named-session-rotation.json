@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2958,
-  "next_id": "kind-pasteur:2026-07-04:s1",
+  "next_index": 2959,
+  "next_id": "kind-pasteur:2026-07-04:s2",
   "completed": [
     {
       "index": 2283,
@@ -10778,6 +10778,19 @@
         "5644bb8ff9b35b17040eb960ad512972018a4d33",
         "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
         "0c76311af1051674bd37327f0042f53b247db033"
+      ]
+    },
+    {
+      "index": 2958,
+      "id": "kind-pasteur:2026-07-04:s1",
+      "source": "052c336b4722f6fa84ec5e1f045c11fc9098da19",
+      "output": "lonely-runner/erdos-named-02958-s1-consecutive-base-exact-farey-extension.md",
+      "commit": "28b9252fe9008eebd95ce2b03c132708263048ea",
+      "proof": "exact consecutive-base Farey roof formula all q and extra w",
+      "support": [
+        "1e9ddd9d69d408570f70cb350a41615e231bf5f3",
+        "b432c9df5bfea9fa22b8f80a87c0b21303e083b4",
+        "63f7b9f03cc32885d49cfff0aed862e87d9ce611"
       ]
     }
   ],

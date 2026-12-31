@@ -61,3 +61,25 @@ Indeed the deficit numerator is sum_g F(g)[M-binom(f(g),2)-h(g)]/n!. For a singl
 - The three state names do not identify modular orbifold points. A *literal* PSL2Z action exists on an ORDERED marked pair's three states: let S swap +,- and fix 0, R cycle 0,+,-. This is the S3 quotient (mod-2 projective reduction), not the index-24 ordered-triple action of [S248](https://github.com/eliottcassidy2000/each-problem/commit/ce32980a6175cb411ffdd9f462be001268218fca). Forgetting the order of the marked pair preserves S, not the named R operation. Thus the modular connection is finite and depends on the mark.
 
 Archive lenses: [original hierarchy](https://github.com/eliottcassidy2000/math/commit/50cb1a2df81711fb86670712b9c945889f19530c), [binary cut/cycle charts at even order](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md), [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943). The paired-contact twisted formula is the same kind of marked-vs-unmarked distinction as the self-converse Pfaffian centralizer ledger, not that determinant theorem. No general Hamilton spectrum, homology vanishing, or unmarked simple-edge formula follows.
+
+## Exact partition replay
+```python
+from math import factorial as fac,gcd,comb
+from collections import Counter
+def part(n,lo=1):
+    if n==0:yield ();return
+    for l in range(lo,n+1):
+        for tail in part(n-l,l):yield (l,)+tail
+for n in range(2,9):
+    V=D=R=A=B=0;N=fac(n)
+    for p in part(n):
+        h=Counter(p);z=1
+        for l,k in h.items():z*=l**k*fac(k)
+        b=sum((l-1)//2 for l in p)+sum(gcd(p[i],p[j]) for i in range(len(p)) for j in range(i))
+        w=N//z*3**b;c=comb(h[1],2)
+        V+=w;D+=2*c*w;R+=2*h[2]*w
+        if c:A+=2*c*w//3;B+=c*w//3
+        B+=h[2]*w
+    assert (D+R)//2==A+B
+    print(n,*(x//N for x in (V,D,R,(D+R)//2,A,B)))
+```

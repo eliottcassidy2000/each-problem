@@ -1,0 +1,4 @@
+# Weil chronological continuation 751 (2026-12-31)
+After [750](https://github.com/eliottcassidy2000/each-problem/blob/afb3895be8a1e3034bb07a2e607e77e4f83cf7a9/routes/weil-chronological-continuation-750-20261231.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470. Completed 751/5415 contiguous transfers.
+- 751 index5398 S338 (2026-11-14) [thirteen-zero rank-one corridor and 80/2000 clocks](https://github.com/eliottcassidy2000/each-problem/commit/b1f01dc82190b205c59f54379e1e691ff2f8b214): internal thirteen-zero seam factors the full terrace count into factors ≥159; excludes prime and 7p there. Least simultaneous modular period 992 mod80, 24800 mod2000, ratio25. No all-order zero classification, no unrestricted Chan–Pak or Collatz theorem.
+- Next index5399 dated-erdos23_session_synthesis_20261130, folder 05-knowledge/results/erdos23_session_synthesis_20261130, manifest line755 verified.

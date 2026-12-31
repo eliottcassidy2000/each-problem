@@ -26,3 +26,18 @@ For each of 2^(n choose 2) labelled tournaments n=2,...,6, enumerate all permuta
 Zero negative cases; all neutral cases adjacent singleton pairs. The all-order injection is the proof, not the finite census.
 
 Archive lenses: [Redei telescoping and redundant columns](https://github.com/eliottcassidy2000/math/commit/43e4ca54032283f98fd55a9fe700c9dea7312b9e), [full bad-indicator span](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633), [cellwise exact recombination](https://github.com/eliottcassidy2000/math/commit/2e03037b7e8ab1c8835d723c1eb9cb538345592d). This is a named order-factorization and injection, not a proof of Chan–Pak or unrestricted cubical flagness.
+
+## Exact whole-interval marked cover factorization
+
+Define H(empty)=1. Write
+- X_A(a;z)=sum over U subset A\{a} of H(A[U]) R_{A\U}(a) z^|U|, where R counts paths starting at a.
+- Y_B(b;z)=sum over V subset B containing b of E_{B[V]}(b) H(B\V) z^|V|.
+- C_D(z)=sum over U subset D of H(D[U]) H(D\U) z^|U|.
+
+Every new Hamilton path using b->a decomposes uniquely into the prefix through b and suffix from a. Within each, SCC labels are nondecreasing because all remaining intercomponent arcs still point forward. Each prefix visits only components <=j, each suffix only >=i; exterior SCCs are forced to their original side. In every interior component D, the pair of named subsequences is an arbitrary ordered two-cover, and every tuple of these covers gives a legitimate path. Therefore, with F the product of H for exterior components, the exact gain polynomial by the NUMBER of vertices before the new seam within the crossed interval is
+
+G(z)=F X_A(a;z) Y_B(b;z) product_{i<k<j} C_{C_k}(z).
+
+H(T')=H(T)-L+G(1). No extra relation between the cuts is necessary; the two halves meet only at the fixed b->a. This answers the full intermediate surplus question, including its distribution by the new seam position. For example C_D(z) >= H(D)(1+z+...+z^|D|) coefficientwise (split each original path at that indexed cut); the excess coefficients are exactly the named covers whose seam fails to be directed forward. For singleton D, C_D=1+z exactly. Similarly split A before a and B after b to obtain coefficientwise lower bounds by the actual old position polynomials of a and b. At z=1 this upgrades the injection to H(T')>=H(T)[1+product(|C_k|+1)]-L, and factorizes the complete surplus, rather than only giving that bound.
+
+In particular, when the crossed interval consists wholly of singletons, the gain polynomial is z(1+z)^(j-i-1), encoding the actual Boolean before-set for the Fermat reversal. For a nonsingleton middle component, its two-cover polynomial is the exact replacement for the Boolean binomial factor. For a transitive multi-vertex bank its C_D=(1+z)^|D|, because H of every induced subset is 1; no assertion that a strong component has this Boolean distribution. This is a general compositional mechanism connecting marked posets, Fermat packets and actual tournament paths, not a numerical identification.

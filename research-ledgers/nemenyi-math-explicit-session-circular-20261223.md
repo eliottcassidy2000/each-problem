@@ -1869,3 +1869,4 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1434 | 1031 | opus:2026-03-23:S249 | [Neutral-arc sequence through eleven and ten-cycle carrier](../a000568/nemenyi-s249-neutral-sequence-and-ten-cycle-carrier.md) — 5b3db6306a80043b79047bc00eac9545f2bb3f9b |
 | 1435 | 1032 | opus:2026-03-23:S250 | [Exact triangle packing covariance and uniform score projection](../a000568/nemenyi-s250-triangle-packing-covariance-and-score-projection.md) — c240764328db0df92dc985e7c9f926340033091f |
 | 1436 | 1033 | opus:2026-03-23:S251 | [Ternary oriented-graph edge cycle index](../a000568/nemenyi-s251-oriented-digraph-ternary-edge-cycle-index.md) — 6fe3f08cfed76b6ef5b3744d7234e12cfc01cd5e |
+| 1437 | 1034 | opus:2026-03-23:S252 | [Sharp three-ballot anonymization loss](../a000568/nemenyi-s252-anonymous-consensus-sharp-quadratic-loss.md) — 109f540b4c59a02f1511c4ec39fccd2d47f067af |

@@ -1,0 +1,9 @@
+# Weil chronological continuation 815/5415
+
+Frozen source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470; reconciled manifest index47, kind-pasteur:2026-03-06:S22, source commit [032a7fc](https://github.com/eliottcassidy2000/math/commit/032a7fc68559ae62b71b7c8d38d6a4f210935a0f). Read actual diff and sampler. Exact result published and read back byte-for-byte in [each-problem 6baf8de](https://github.com/eliottcassidy2000/each-problem/commit/6baf8de92b714d18d5d11941acafe5cac56a1aca) and [proven-conjectures 3ff737a](https://github.com/eliottcassidy2000/proven-conjectures/commit/3ff737aec2af7f5f779dc5575c87e82fa7e47434).
+
+- All-order labeled alpha1=3 census, fixed-budget joint SCC convolution and exact first asymptotic Hamilton correction. Independent direct DFS over 2,131,016 labeled boards (orders3..7) confirms the source's 3360 order7 cases. n8 count now exactly80640.
+- Positive odd-cycle defect register equals complete ordered-run vector by Stirling transform. Exact first discrepancy preserved by common lex inflation with factorial multiplier; responds to Shannon's S106i.
+- The archive's signed matrix detailed balance and Striker-Chapman S3 identification are not resolved by this result. Global Chan–Pak remains open.
+
+Previous [814 ledger](https://github.com/eliottcassidy2000/each-problem/blob/84fdc3335b502052d36ab77cc9ebdcc7e8999d80/routes/weil-chronological-continuation-814-20261231.md). Next index48, kind-pasteur:2026-03-06:S23, 9236511148700ffdce573cf834582300d8378735, verified from manifest rows49-50. Chronological continuation is not a claim of uninterrupted wall-clock service.

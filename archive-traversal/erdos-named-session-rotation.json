@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2847,
-  "next_id": "klein:2026-07-02:S101",
+  "next_index": 2848,
+  "next_id": "klein:2026-07-02:S100",
   "completed": [
     {
       "index": 2283,
@@ -9561,6 +9561,19 @@
         "fe48aa18cdfe8d568bffbe0ce1b2e3a8671d8d1a",
         "59d8fc42c44347ac39d0a301d898ba6893970fef",
         "a59f1469643077faec9e53b117d033eab99e8874"
+      ]
+    },
+    {
+      "index": 2847,
+      "id": "klein:2026-07-02:S101",
+      "source": "a202b6d4ffdc231a41d57da777443cc0996c3ef1",
+      "output": "lonely-runner/erdos-named-02847-s101-two-lower-window-certificates.md",
+      "commit": "086cccd5bea835e9972035182d8777c4b9d5a2ca",
+      "proof": "1904 exact branch leaves certify final 17875 k=8/9 windows",
+      "support": [
+        "c7dcb8275ebd0ec9e9df238652a2daae57da70ca",
+        "c58205bcb79c055af06f18a131b1badca888d28b",
+        "1b0bc7d3eb31c88b5849fda76dc26339f7c4d596"
       ]
     }
   ],

@@ -1,0 +1,19 @@
+# S116d4: prime Cayley telescope integrality
+
+Read actual [cross-domain and novel-theorems scripts and their outputs](https://github.com/eliottcassidy2000/math/commit/6771c6e0ad55bdf1df80c57cef720ba4f21d8693). Source theorem 3 is only a finite census, not a global classification. We extend it by an exact large-prime valuation and a conditional global finiteness theorem.
+
+Let R(X)=Π_{p≤X}(p+1)/(p−1), over primes p. For any odd prime q>sqrt(X+1), its valuation is exactly
+v_q(R(X))=Σ_{m positive even, mq≤X+1} [mq−1 prime and ≤X]−Σ_{m positive even, mq≤X−1} [mq+1 prime].
+Indeed each p±1≤X+1 is too small for q² to divide it, and for p>2 the multiplier must be even. The p=2 numerator exception q=3 occurs only at bounded X below 8; exclude that case explicitly. This literal rail ledger avoids any average cancellation assumption.
+
+In particular if q>3 is prime, 2q+1 is prime, and 2q+1≤X<4q−1, then v_q(R(X))=−1. There is exactly one even multiplier, 2: the denominator term 2q+1 occurs, whereas 2q−1 is divisible by 3 since primality of 2q+1 forces q≡2 mod3. Higher even multipliers are impossible. This last argument does not even need the square-root cutoff since q²>4q−1 for q≥5. Equivalently any such Sophie Germain pair excludes a whole interval of cutoff values, and supplies a named distinct denominator prime therein.
+
+## Conditional theorem (Bateman–Horn for t and 2t+1)
+Under the usual two-polynomial Bateman–Horn asymptotic, every sufficiently large real X has ≫X/log²X primes q in [X/3, 2X/5] with 2q+1 prime. For each, 2q+1≤X<4q−1 for sufficiently large X, and all these distinct q survive in the reduced denominator of R(X). Therefore the reduced denominator is ≥exp(c X/log X) for an absolute c>0 for all sufficiently large X. In particular only finitely many integrality cutoffs exist, conditionally. BH as an asymptotic does not specify an effective final cutoff, so it does not alone close the archive's claimed list. An explicit uniform prime-pair lower bound beginning at the checked height below would close it. The finite theorem is not conditional.
+
+## Exact replay to 2,000,000
+Use a smallest-prime-factor sieve through X+1. Maintain an integer valuation array and count its strictly negative entries. For each prime p in order, factor p+1 with positive increments, p−1 with negative increments. The prime cutoffs for which the negative-entry count is zero were 2,3,5,7,19 among 148,933 primes tested, with products 3,6,9,12,21 respectively. At X=2,000,000 the denominator contains 14,805 distinct primes. The exact real-cutoff set up to this bound is X<2 for empty product (if included) and [2,3),[3,5),[5,7),[7,11),[19,23); for integer cutoff X≥2 this is {2,3,4,5,6,7,8,9,10,19,20,21,22}. The source's prime-cutoff convention matters. A further source comment that the factor at p=2 enforces permanent 3-divisibility is false as a valuation statement: v₃(R(37))=0, and v₃(R(163))=−1. This does not give a counterexample to conditional 3-divisibility at integer-valued cutoffs.
+
+The replay also uses the source's actual homomorphism R_a=(a+1)/a from positive rational a with operation ab/(a+b+1), not a total binary operation on positive integers (e.g. 1 composed with 1 gives 1/3). The cotangent all-odd-order identity was already independently established in S116d2; the 42/biological scaling comparisons do not imply an arithmetic theorem.
+
+Archive lenses: [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f), [separate Lucas/Mersenne clocks](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac), [marked CRT masks](https://github.com/eliottcassidy2000/math/commit/2304e93ba5c855c90909514783450a1ae24f28d0). This is a conditional denominator-growth theorem and exact finite census, not a proof of Sophie Germain primes or the unconditional final list.

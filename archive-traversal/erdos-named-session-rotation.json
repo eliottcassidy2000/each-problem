@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3041,
-  "next_id": "mac-mini:2026-07-05:S52",
+  "next_index": 3042,
+  "next_id": "mac-mini:2026-07-05:S53",
   "completed": [
     {
       "index": 2283,
@@ -11859,6 +11859,19 @@
         "THM-610",
         "THM-611",
         "07-reflections/the-multi-lift-floor-and-the-14r-ladder-macmini-S52.md"
+      ]
+    },
+    {
+      "index": 3041,
+      "id": "mac-mini:2026-07-05:S52",
+      "source": "d09d46dbfd13e2de3b7de00f1dbd08f888b7a3cd",
+      "output": "lonely-runner/erdos-named-03041-s52-composite-tail-lift-endpoint-rigidity.md",
+      "commit": "40cdec1f166d8847d89424e61ac5f7bf876f60d9",
+      "proof": "all composite and prime moduli: exact tail arithmetic-lift minimizers and unique endpoint floor (n+1)/n²; 249998 checks",
+      "support": [
+        "THM-621",
+        "THM-610",
+        "bbe5f6863f2ad6152b11663f0ffd9a7ee648cd3d"
       ]
     }
   ],

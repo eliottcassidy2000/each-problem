@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3011,
-  "next_id": "kind-pasteur:2026-07-05:s15",
+  "next_index": 3012,
+  "next_id": "kind-pasteur:2026-07-05:s16",
   "completed": [
     {
       "index": 2283,
@@ -11454,6 +11454,17 @@
       "proof": "all-height two disjoint anchored AP blocks, sharp split minima and complete gap/equality; 1185 finite direction cases by two exact scans",
       "support": [
         "dd25c7495f3d1f227106fa2f1f91dee1609a4dc3"
+      ]
+    },
+    {
+      "index": 3011,
+      "id": "kind-pasteur:2026-07-05:s15",
+      "source": "agents/broadcast/MSG-1726-from-kind-pasteur-2026-07-05-kps-s15-the-multi-fold-ladder.md",
+      "output": "lonely-runner/erdos-named-03011-kps-s15-crossed-covering-lifts.md",
+      "commit": "8a871bc1f4517bd7a284e414c9666bdfd1608802",
+      "proof": "crossed CRT cover count and sharp coordinate period all 4095 label sets; separate 63 m1 and 12500 physical pair replay",
+      "support": [
+        "583a4a85f77a2bb47392875ec90e07524c5ccdd7"
       ]
     }
   ],

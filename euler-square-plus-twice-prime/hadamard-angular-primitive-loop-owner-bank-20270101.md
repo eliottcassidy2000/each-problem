@@ -1,0 +1,17 @@
+# Angular primitive norm-owner bank for Euler residual loops
+
+Source [loop-rooted component counts](https://github.com/eliottcassidy2000/each-problem/blob/3d44e98356a643c75821fa025c5568bb3b2b8f62/euler-square-plus-twice-prime/loop-rooted-prime-component-counts-and-sector-constants.md), read through EOF. This is a follow-up to equal-norm pairs, the local twist lines and exceptional-prime cases of Heraclitus, Shannon, Parmenides, and Lagrange. All statements here are before testing for actual prime owners, except the elementary nonprimitive exception.
+
+For N=3 mod8, a residual loop is N=a²+2p² with positive odd a,p, p prime and p>sqrt(N)/2. If gcd(a,p)>1, necessarily p|a; the cutoff forces a<sqrt(2)p, so a=p and N=3p². There is at most one such nonprimitive prime loop. If an odd inert prime divides N, it must divide both coordinates of any norm representation (since x²+2y²=0 mod an inert prime has only the zero solution), and therefore can appear in a prime-owner loop only through this single exception. In particular two distinct genuine loop owners force the absence of inert prime factors. This is independent of the original conjecture regarding a²+2p.
+
+Now suppose N has only split-prime factors N=product_i ℓ_i^e_i. The ring Z[√−2] is norm-Euclidean: round each rational real coefficient to its nearest integer, giving norm of the remainder divided by the divisor at most 1/4+2/4=3/4. Unique factorization then implies that any primitive norm representation assigns the whole power ℓ_i^e_i to exactly one of the two conjugate factors; assigning both creates a rational common prime divisor of a and b. Choose an irreducible pi_i of norm ℓ_i with complex argument θ_i. Thus up to the signs of both coordinates and global conjugation, all primitive positive pairs are represented by θ=Σ ε_i e_i θ_i (mod π), ε_i=±1. There are exactly 2^(ω(N)-1) such positive pairs: N=3 mod8 excludes both axes, and simultaneous conjugation identifies the sign choices in pairs. Distinct primitive sign choices up to that identification cannot give the same norm point by unique factorization.
+
+The cutoff b>sqrt(N)/2 means |sin θ|>1/sqrt2, equivalently cos(2θ)<0. There are no boundary points, since equality would give a²=2b² at positive integral a,b. The Fourier indicator of that open interval mod π is
+1/2 - (2/π) lim_{ρ↑1} Σ_{m>=1 odd} ρ^m [sin(mπ/2)/m] cos(2mθ).
+Averaging over independent conjugation signs gives the exact fraction of primitive norm pairs in the physical residual range:
+1/2 - (2/π) lim_{ρ↑1} Σ_{m>=1 odd} ρ^m [sin(mπ/2)/m] product_i cos(2m e_i θ_i).
+This recovers angular eligibility using prime factor labels. It says nothing about independence or primality of the resulting b. In particular prime-loop multiplicity is at most 2^(ω(N)-1)+1_{N=3p², p prime}, and on targets containing inert primes at most the single exceptional loop.
+
+For ω(N)=2, write α=e_1 θ_1, β=e_2 θ_2. The two primitive conjugation classes have angles α+β and α−β. Both lie in the residual range iff both cos(2α±2β)<0, equivalently cos(2α)cos(2β)+|sin(2α)sin(2β)|<0. This gives a two-owner prefilter by marked split factors, including prime powers. The exceptional N=3p² case requires separate inspection.
+
+The formula is a finite Fourier transform of a finite uniform conjugation bank (Abel limiting because the indicator is discontinuous). It is not a proof of a prime exit for every N. Slack 1798818501.151979.

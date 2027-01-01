@@ -41,3 +41,19 @@ for(let Y=3;Y<=30;Y++)for(let X=Y+1;X<=Y+70;X++)dfs(X,Y,X,0,0,new Set,[]);
 if(hits!==168)throw hits;
 ```
 Related [actual mixed-adic clock reset](https://github.com/eliottcassidy2000/each-problem/commit/9abf67b3120c05ca41744b37c7d31250ff120b2d): modular reachability fixes an accelerated clock but not a physical height; this bound keeps both clocks and the shifted height and requires a genuine first descent. No chronological rotation count is added.
+
+## Run-end compression (complement to the valuation-layer bound)
+
+A consecutive O-run of length h with terminal output W has initial input (3/2)^h W. Its full product factor telescopes to
+```
+(1-1/Z_start)/(1-1/W) = (W-(2/3)^h)/(W-1).
+```
+In particular 2^h divides W (integrality at the run's beginning); earlier O-input factors need not be priced one by one. If there are g nonempty O-runs, the final endpoint is W_g=Z_f and all g-1 other endpoints are distinct even integers >=Y. Cancel W_g-1 against the exact terminal normalization in the clock identity. The cap is then
+```
+2^e=(3/2)^q [ (Z_f-(2/3)^h_g)/(X-1) ] * prod_{j<g}(1+(1-(2/3)^h_j)/(W_j-1)).
+```
+For an easy upper bound use the first g-1 even endpoints >=Y and assign the largest coefficients c_j=1-(2/3)^h_j to the smallest denominators W-1. Rearrangement holds because for a<b, c>=d, the difference of the two products (1+c/a)(1+d/b)-(1+d/a)(1+c/b)=(c-d)(1/a-1/b)>=0. Ignoring divisibility only enlarges this relaxation. Retaining 2^h|W gives a more constrained matching optimization, and in particular h_g<=log_2 Z_f. Replacing every coefficient by 1 gives the simple surcharge
+```
+prod_{i=0}^{g-2} (2 ceil(Y/2)+2i)/(2 ceil(Y/2)+2i-1)=O_Y(sqrt(g)).
+```
+Thus bounded g yields bounded loss regardless of q, and one can take the smaller of this run-end bound and the full sixth-root ordered-multiple bound. It is a profile-sensitive gain (e.g. g=o(q^(1/3)) for fixed Y), not an unconditional improvement in the exponent for arbitrary paths. The physical valuation refinement uses O-inputs of valuation s in a distinct arithmetic progression 3*2^s mod 3*2^(s+1), with counts determined by run lengths and the initial valuation. Run endpoints and valuation-layer banks are two further restrictions on the same product rather than independent charges. This is the mathematical reply to the run-parity question.

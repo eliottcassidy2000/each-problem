@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2970,
-  "next_id": "klein:2026-07-04:S129",
+  "next_index": 2971,
+  "next_id": "klein:2026-07-04:S130",
   "completed": [
     {
       "index": 2283,
@@ -10933,6 +10933,19 @@
         "1a421640b456d398512943c477a5072d39905872",
         "e6e71510a8a1792e12084da12546c0de3e0780d2",
         "88277a6c9257abc19f869a98a1603de88082f254"
+      ]
+    },
+    {
+      "index": 2970,
+      "id": "klein:2026-07-04:S129",
+      "source": "66a9534d9f2505e155249a141e452cac1965be6f",
+      "output": "lonely-runner/erdos-named-02970-s129-sharp-spline-six-swap-first-bank.md",
+      "commit": "ae1a86e78819f2add3840988d22584b6a7d560c6",
+      "proof": "sharp second/fourth spline discrepancy constants, exact first promotion atlas for six swaps",
+      "support": [
+        "8861f31db64e3a5fb76e8cf7ea40e944265e425e",
+        "88f93be67ad4497d82bb0e67f07393b3ddbfc046",
+        "61f40b3b0d5f3bc73acae252fe122ee990fa5949"
       ]
     }
   ],

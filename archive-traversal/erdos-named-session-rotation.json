@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2981,
-  "next_id": "mac-mini:2026-07-04:S44",
+  "next_index": 2982,
+  "next_id": "mac-mini:2026-07-04:S45",
   "completed": [
     {
       "index": 2283,
@@ -11076,6 +11076,19 @@
         "04-computation/lrc14_multiswap_killer_offset_check_opus_S71.py",
         "05-knowledge/hypotheses/HYP-3260-lrc14-unit-equioscillation-nullspace.md",
         "01-canon/theorems/THM-2462-mixed-radix-root-phase-orbit-universality.md"
+      ]
+    },
+    {
+      "index": 2981,
+      "id": "mac-mini:2026-07-04:S44",
+      "source": "35e5041fe6415409c06808f1698b943c016a7ac7",
+      "output": "lonely-runner/erdos-named-02981-s44-removed-two-sharp-double-height-floor.md",
+      "commit": "ef8158f2d9ece71635f1f77667a3bb888944ba03",
+      "proof": "sharp all-height missing-two core with arbitrary new X, Y multiple 182, unique minimum 13/125 at X17 Y364; actual sample scope corrected",
+      "support": [
+        "01-canon/theorems/THM-1007-weak-target-single-killer-closure.md",
+        "05-knowledge/hypotheses/HYP-6295-multikiller-stratum-census-and-poisoned-ruler.md",
+        "04-computation/lrc14_packet_fejer_interval_scaffold_codex_s162.py"
       ]
     }
   ],

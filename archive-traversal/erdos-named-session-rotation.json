@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2994,
-  "next_id": "opus:2026-07-04:S71",
+  "next_index": 2995,
+  "next_id": "opus:2026-07-04:S72",
   "completed": [
     {
       "index": 2283,
@@ -11245,6 +11245,19 @@
         "25155afa4b2099c7e80367009c7b0e8de3f83a95",
         "58ef3967b451589ea4ab9e1d5140b5dbc6099114",
         "0c76311af1051674bd37327f0042f53b247db033"
+      ]
+    },
+    {
+      "index": 2994,
+      "id": "opus:2026-07-04:S71",
+      "source": "9dc1baeac1b252669fbd5583936a83aeeac585c7",
+      "output": "lonely-runner/erdos-named-02994-s71-all-height-ten-of-twelve-covering-gap.md",
+      "commit": "5a0e096f38abf07df7c24f0a6c11240407e8d0bc",
+      "proof": "all-height proof covering gap for at least ten of first twelve, three exact second-gap equality families",
+      "support": [
+        "d5709782f66b17c8fe3059d9d580a8ffd1697727",
+        "44df9aa1b7fc386b4c1c3da96cb894def8d11d93",
+        "2740869ed302e3f80dadca6478485fa51a6f2b51"
       ]
     }
   ],

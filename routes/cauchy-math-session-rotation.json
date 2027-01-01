@@ -9148,10 +9148,14 @@
     {
       "id": "kind-pasteur:2026-06-19:s13",
       "commit": "52e5eab5ef163ff7abaa6712a060abcbc46a20e1"
+    },
+    {
+      "id": "kind-pasteur:2026-06-19:s14",
+      "commit": "5cf8f329cd80ec75361bac5f2f3247373a48b3bd"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-19:s14",
-  "next_index": 2037,
+  "next_id": "kind-pasteur:2026-06-19:s15",
+  "next_index": 2038,
   "coverage_note": "2267/5407 unique verified sessions; recovered inherited primorial cascade and extended to full upper survivor curve and all-q apertures.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -9181,5 +9185,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "agents/broadcast/MSG-1161-from-kind-pasteur-2026-06-19-kps-s14-the-sector-route-one.md"
+  "next_source": "agents/broadcast/MSG-1162-from-kind-pasteur-2026-06-19-kind-pasteur-s15-lrc14-dyad.md"
 }

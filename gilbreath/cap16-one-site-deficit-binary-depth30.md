@@ -73,3 +73,32 @@ A literal 390-site depth-30 witness, independently checked for every prime ≤39
 ```
 
 The result parallels the cap-12 calculation at [one-site deficit](https://github.com/eliottcassidy2000/each-problem/commit/0f321adea7c4eb35b1de570b21e923cea790ac0b): a maximal modular footprint's binary entry can be very far from its immediate near-maximal class. This is a statement about admissible gap supports, not an unrestricted bound or proof of the original Proth–Gilbreath conjecture.
+
+
+## Near-maximal starting-prime residue decoder obstruction
+
+[Lagrange's exact-capacity result](https://github.com/eliottcassidy2000/each-problem/commit/25757e5a75ef59bd362d91cb5797de1bb1d0fd08) gives a two-read adaptive decoder for the binary-entry depth of a 391-site maximum. At deficit one, there is a literal impossibility for **any finite launch-prime residue panel** based solely on modular admissibility, even an adaptive one with an unrestricted number of queries.
+
+Let W be the depth-30 390-site witness displayed above. Its parent U=W∪{870} is one of the actual 391-site maxima (span 2952). Define V=U\{2}, another 390-site support with the same endpoints. Exact check: U is admissible, has maximum gap ≤16 and first binary-entry depth 22. The two children W,V are both admissible and have gaps ≤16, but first binary depths 30 and 22.
+
+For every prime p, the parent U misses some residue r_p. Since W,V⊂U, the same residue is missing from both. For any finite prime bank choose start s with −s≡r_p mod p for each selected p, using CRT. Both possible child supports then avoid all the guards and produce precisely identical starting-prime residue observations at every selected p. The same construction works for an adaptive reader by fixing an arbitrary full profinite assignment of missing parent residues first. It is an impossibility of a decoder defined on the entire admissible-word space, not evidence that both patterns occur as actual primes. Even giving the reader span 2952 and the word size 390 does not help. One actual gap query can distinguish this pair (their first ordinary gap is 2 versus 8), but starting-prime residue reads alone cannot.
+
+To check the parent and two depths directly:
+```python
+from sympy import primerange
+U=sorted(set(W)|{870})
+V=[x for x in U if x!=2]
+assert len(W)==len(V)==390 and len(U)==391
+assert W[0]==V[0]==0 and W[-1]==V[-1]==2952
+assert all(len({x%p for x in U})<p for p in primerange(2,392))
+assert all(max(y-x for x,y in zip(a,a[1:]))<=16 for a in [U,V,W])
+def depth(a):
+    row=[(y-x)//2 for x,y in zip(a,a[1:])]
+    k=0
+    while max(row)>1:
+        row=[abs(y-x) for x,y in zip(row,row[1:])];k+=1
+    return k
+assert (depth(U),depth(V),depth(W))==(22,22,30)
+```
+
+This is the precise loss of decoder injectivity at one omitted site. It does not refute the exact-capacity two-query theorem.

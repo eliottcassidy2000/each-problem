@@ -8555,11 +8555,15 @@
     {
       "id": "opus:2026-06-07:s707",
       "commit": "48d3dc7e67abe5bca5f709af3234cdf5100426de"
+    },
+    {
+      "id": "claudebox:2026-06-08:S652",
+      "commit": "b4d190e9c8fb95d9ce295059c69d751fdcb37b9d"
     }
   ],
-  "next_id": "claudebox:2026-06-08:S652",
-  "next_index": 1892,
-  "coverage_note": "2127/5409 unique verified sessions; five of six order-eight H-maximizers have Pfaffian magnitude 9 or 17, refuting universal conjecture.",
+  "next_id": "claudebox:2026-06-08:s653",
+  "next_index": 1893,
+  "coverage_note": "2128/5409 unique verified sessions; resolved Erdos 625 complement-even gap separates from antisymmetric fluctuation by McDiarmid.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8586,5 +8590,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L55030"
+  "next_source": "agents/broadcast/MSG-1063-from-claudebox-2026-06-08-claudebox-s653-two-parallel-t.md"
 }

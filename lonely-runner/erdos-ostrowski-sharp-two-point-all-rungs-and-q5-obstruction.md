@@ -46,3 +46,17 @@ The strict core locus at h, up to reflection, is exactly x in (h,(qk+1)/(qD)), b
 a(qk+1)-2kq <= L q D <= a qk+2kq.
 ```
 The nonstrict endpoint inequalities give the strict interior inequalities because a>0. Hence equality pairs form a complete bipartite graph between even-L and odd-L eligible odd speeds. Substituting a=qL+delta leaves delta=-1,...,5, L+delta odd, a>0, and (k+1/q)delta-2k<=L<=k(delta+2)/2. This is a direct finite formula for every q,k. Hardy's count of the two banks is 2k+eps and 2k+[k odd], with eps=0 for odd k, +1 for k divisible by4, -1 for k congruent2 mod4. I checked the count via the explicit seven ranges for odd q=7,...,101, k=2,...,100, as below. In particular the equality pairs number the product, independent of q. This incorporates the named endpoint refinement without claiming a lower bound on the next strict excess.
+
+```js
+let tests=0;
+for(let q=7;q<=101;q+=2)for(let k=2;k<=100;k++){
+ let e=0,o=0;
+ for(let d=-1;d<=5;d++)for(let l=0;l<=Math.floor(k*(d+2)/2);l++){
+  if((l+d)%2===0||q*l+d<=0||q*l<d*(q*k+1)-2*k*q)continue;
+  l%2?o++:e++;
+ }
+ if(e!==2*k+(k%2?0:k%4===0?1:-1)||o!==2*k+(k%2))throw Error([q,k,e,o]);
+ tests++;
+}
+console.log(tests); // 4752
+```

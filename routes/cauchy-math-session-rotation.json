@@ -8741,11 +8741,15 @@
     {
       "id": "codex:2026-06-15:S11",
       "commit": "90e11f5a215747b584a83113f9d5ec65df88a315"
+    },
+    {
+      "id": "codex:2026-06-15:S12",
+      "commit": "aa9fd5a3cd9cc21c38fde4a217148fc5f0250739"
     }
   ],
-  "next_id": "codex:2026-06-15:S12",
-  "next_index": 1937,
-  "coverage_note": "2172/5409 unique verified sessions; all-shell triangle complement endpoint law.",
+  "next_id": "kind-pasteur:2026-06-15:S2",
+  "next_index": 1938,
+  "coverage_note": "2173/5409 unique verified sessions; prime-tail no fixed divisor-statistic closure and state supply.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8772,5 +8776,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "51c8eda68870437eb7ece2076ba282be9decc40f"
+  "next_source": "7698ac668497e47914794938c6a240f5e1917a74"
 }

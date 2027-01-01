@@ -9359,11 +9359,16 @@
       "id": "opus:2026-06-20:S1",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L52725",
       "commit": "07198818f11fa652463ab41ee5354b3fd20811be"
+    },
+    {
+      "id": "opus:2026-06-20:S2",
+      "source": "e6ba49ae1c8bc834a38c0d6e23aaa22d6c7a4c2b",
+      "commit": "845988aa5a0c0c4c340ddeb55b4808e2b250e74b"
     }
   ],
-  "next_id": "opus:2026-06-20:S2",
-  "next_index": 2086,
-  "coverage_note": "2321/5407 unique verified sessions; two-ended survival squeezing exact thinning crossover",
+  "next_id": "opus:2026-06-20:S7",
+  "next_index": 2087,
+  "coverage_note": "2322/5407 unique verified sessions; short Sturmian slope-band Wronskian certificate",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9392,5 +9397,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "e6ba49ae1c8bc834a38c0d6e23aaa22d6c7a4c2b"
+  "next_source": "de27ae86b4f966c82859f1af38f44a82e2cf6b60"
 }

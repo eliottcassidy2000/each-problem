@@ -323,10 +323,16 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/EdgeNormalization.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/IterationStep.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/Packing.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/RouterUses.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/RouterUses.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Block.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Crossing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Links.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Stages.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/UpperBoundCost.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 203,
+  "lexicographic_cursor": 209,
   "passes": [
     {
       "full_files": [
@@ -1319,8 +1325,20 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/6e4f68d686decc6dada4fd5b5b829c800a68329a",
       "finding": "Exact heavy-flag greedy energy, coefficient-one light tariff under L≤B, guard-valid conditional improvement; 2675984 count vectors; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Block.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Crossing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Links.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Stages.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/UpperBoundCost.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/3ca51fb4841c5cff68a490e67fc224ca780bfe88",
+      "finding": "Exact two-active-corner and width-sum bound, preserved 25/1279 heavy coefficient and sharp capacity envelope; no Lean replay."
     }
   ],
-  "scope": "296/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 296
+  "scope": "302/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 302
 }

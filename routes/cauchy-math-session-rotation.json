@@ -8575,11 +8575,15 @@
     {
       "id": "opus:2026-06-08:s710",
       "commit": "a95afcc54fc1640022ccd955a542b7ffb791486a"
+    },
+    {
+      "id": "kind-pasteur:2026-06-09:S1",
+      "commit": "2d99b59fcfba3d975720dd2625a4750d5c239668"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-09:S1",
-  "next_index": 1897,
-  "coverage_note": "2132/5409 unique verified sessions; exact Sidon energy decomposition separating repeated distinct sum pairs, diagonal coincidences, literal C4 overlaps.",
+  "next_id": "kind-pasteur:2026-06-09:S2",
+  "next_index": 1898,
+  "coverage_note": "2133/5409 unique verified sessions; exact skew-doubling Pfaffian transfer and sharp switching-transitive Pell minimum.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8606,5 +8610,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "1bb7638704d0d03a0f91ac69784626f58c460f73"
+  "next_source": "f0abaf9bdcfa7aa43a1a4a84322c60dada02d3e8"
 }

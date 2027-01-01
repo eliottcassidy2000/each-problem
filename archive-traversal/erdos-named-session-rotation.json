@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3002,
-  "next_id": "kind-pasteur:2026-07-05:S6",
+  "next_index": 3003,
+  "next_id": "kind-pasteur:2026-07-05:S7",
   "completed": [
     {
       "index": 2283,
@@ -11349,6 +11349,19 @@
         "1f367044739a9f317f6dae15ef3413f4efde357a",
         "fa1b3221f94fd9bc7729140f8fb5760c036d4251",
         "2f50d1de89f01b199de8765f50ed3223f467ea8a"
+      ]
+    },
+    {
+      "index": 3002,
+      "id": "kind-pasteur:2026-07-05:S6",
+      "source": "96c79a5e97461dbfa678b9b4acd16a1842ec27a8",
+      "output": "lonely-runner/erdos-named-03002-kps-s6-peel-harmonic-window-height24.md",
+      "commit": "4cc90fb8fcdf1c13905d9a969367f16a7557333a",
+      "proof": "strict harmonic two-owner peel and complete twelve-runner no-2/25 classification for second-highest<=24, unbounded highest",
+      "support": [
+        "f237ea299a5b1e6a0690496b9db5ce04ea360a42",
+        "36ae5d68a3a924296e69f22d69c8aff7cd5db817",
+        "05b1b1785b6289e26588c9b5b4656419e1a3e83c"
       ]
     }
   ],

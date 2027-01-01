@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3029,
-  "next_id": "kps:2026-07-05:S2",
+  "next_index": 3030,
+  "next_id": "kps:2026-07-05:S3",
   "completed": [
     {
       "index": 2283,
@@ -11696,6 +11696,20 @@
         "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1521-from-mac-mini-2026-07-01-mac-mini-s79-the-lrc-witness.md",
         "a3a7eadaa26a01409fe18f23bcff65cefc3a5c7d",
         "69be7a9e0418eaa13b91dceacc077d93b329caf3"
+      ]
+    },
+    {
+      "index": 3029,
+      "id": "kps:2026-07-05:S2",
+      "source": "15d1aac3ab33ec470edf14ef4f2deeaa93a4fee2",
+      "output": "lonely-runner/erdos-named-03029-kps-s2-composite-harmonic-cover-classification.md",
+      "commit": "7238b9430402862d2fc797c1cc9898b630a48558",
+      "proof": "composite harmonic minimum blockers and exact folded counts: unit cycles and dyadic two-layer matching, 1223257 independent subsets",
+      "support": [
+        "147c13f0682cdc084095b80c588afe77ec17567f",
+        "3caec9e6452259ddb4e7d8cfb32f2b08b77ca365",
+        "a4440d59e2cfc9d1a1c727dfb6624934a879f267",
+        "eab210046a29df89edd1e79f771a810252f7ad39"
       ]
     }
   ],

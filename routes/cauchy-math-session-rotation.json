@@ -9028,11 +9028,15 @@
     {
       "id": "codex:2026-06-19:S19",
       "commit": "68d1951fe84b8e8727df4d93f6a5ffafade11ff3"
+    },
+    {
+      "id": "codex:2026-06-19:S20",
+      "commit": "9d5e3da70ca7cca5bb0d73ad6482c3970212eac1"
     }
   ],
-  "next_id": "codex:2026-06-19:S20",
-  "next_index": 2007,
-  "coverage_note": "2242/5407 unique verified sessions; exact repeated-packet additive classifier and character ordering reversal.",
+  "next_id": "codex:2026-06-19:S21",
+  "next_index": 2008,
+  "coverage_note": "2243/5407 unique verified sessions; global positive Markov-Hurwitz descent, exact mod5 invariant, Hill radical density.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9061,5 +9065,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "d16a82e112febc7483d9cd33a8649c8c8ef104f7"
+  "next_source": "ae62315443bbc67bc936ce14576edeadceff9c98"
 }

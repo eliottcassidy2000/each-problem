@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3035,
-  "next_id": "kps:2026-07-05:S8",
+  "next_index": 3036,
+  "next_id": "kps:2026-07-05:S9",
   "completed": [
     {
       "index": 2283,
@@ -11778,6 +11778,20 @@
         "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/01-canon/theorems/THM-1246-resonant-needle-bank-corridor.md",
         "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/01-canon/theorems/THM-1176-seven-wall-slow-gap-harmonic-crowding.md",
         "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/04-computation/lrc14_ap_window_single_hole_certificate_codex_s34.py"
+      ]
+    },
+    {
+      "index": 3035,
+      "id": "kps:2026-07-05:S8",
+      "source": "0c11a999b7e6892e7b7f77f797da0e4e0e2530a2",
+      "output": "lonely-runner/erdos-named-03035-kps-s8-open-pair-seam.md",
+      "commit": "b36608e68db32e80922ed06bd5d47e9600b958db",
+      "proof": "Exact 16-point arithmetic open/closed comb compiler; seam iff reduced sum divisible 25 with exact residue exception; sharp maximal closure error; 45150 seam checks and 7260 direct interval mergers; actual strict window family 117,108",
+      "support": [
+        "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/research/lrc-largest-clock-anchored-triple-gain-contact-masks-20261225.md",
+        "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/04-computation/lrc14_r5_toothpick_self_similarity_exact_codex_S73.py",
+        "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/01-canon/theorems/THM-2182-endpoint-grid-product-and-tail-overlap-sidecar.md",
+        "eb8d2580e1490f11ed06ad56f8729413be2b33d9"
       ]
     }
   ],

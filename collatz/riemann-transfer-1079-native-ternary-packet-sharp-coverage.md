@@ -1,10 +1,10 @@
 # Transfer 1079 / S18 — sharp coverage of the native ternary phase-packet compiler
 
-**Proved, scoped:** on the actual primitive source universe, along scales (M=64^h), the maximal diagonal source norm removable by the archive's disjoint consecutive, phase-good, outside-frontier three-lift packets is
-[
- rac{1}{1387} W(M)+O(h+|V|).
-]
-Here (W(M)=\sum_{s\in S_M} Q(A_M(s))), with the archive's exact charge and frontier V, not the norm of arbitrary inputs or the full moving-state energy. The constant is sharp for this specific compiler, not for arbitrary zero packets. This is a limitation of a real three-way cancellation mechanism, not a bound on the remaining Collatz coherence.
+**Proved, scoped:** on the actual primitive source universe, along scales $M=64^h$, the maximal diagonal source norm removable by the archive's disjoint consecutive, phase-good, outside-frontier three-lift packets is
+$$
+ \frac{1}{1387} W(M)+O(h+|V|).
+$$
+Here $W(M)=\sum_{s\in S_M} Q(A_M(s))$, with the archive's exact charge and frontier V, not the norm of arbitrary inputs or the full moving-state energy. The constant is sharp for this specific compiler, not for arbitrary zero packets. This is a limitation of a real three-way cancellation mechanism, not a bound on the remaining Collatz coherence.
 
 ## Source pass
 
@@ -17,17 +17,17 @@ Let S_M be odd positive s<4M with s not 5 mod 8; let B(s)=4s+1. The lower palett
 The two affine lift branches are ℓ(s)=64s+c, with c=49 when s≡1 mod8 and c=35 otherwise. The branch is stable, and every primitive source has at most one lift predecessor (invert its residue-dependent formula). Thus these are disjoint finite chains in S_M; they need not all meet the stopped frontier. At M=64N the exact admission equivalence is ℓ(s)∈S_M iff s∈S_N. Their same-scale charges rotate by R or R² except at at most 2(floor(log_4(12N))−1) bad edges. Remove V and cut bad edges. In each surviving segment consecutive triples rotate through all three phases; they share the same actual immediate P-target, edge-clock parity, and, if stopped later, terminal and P-depth. Their transported signed sum vanishes after one P-step. No eventual arrival is assumed.
 
 First ignore those cuts and group the intact chain from its high end into length-three blocks, leaving at most two low-end singles. A source s starts one of these blocks iff its remaining lift depth to the high end is 3j+2 for some j≥0. For M=64^h this gives exactly the shells
-[
+$$
  S_{64^{h-3j-2}}\setminus S_{64^{h-3j-3}}
-]
+$$
 whenever 3j+3≤h. If h≡2 mod3 the final shell is S_1 itself: a further lift of any s∈S_1 after h steps exceeds 4M. These shells name actual starts, not guessed independent samples. Source-fixed scale transport gives the start charge at the smaller shell scale exactly.
 
 Define the *ideal* assigned block mass I_h as three times the norm of each start, whether or not its two edges turn out good. The source annulus identity W(64N)−W(N)=153N and W(1)=4 give
-[
+$$
  W(64^h)=(17\cdot64^h+11)/7,\qquad
  I_h=459\sum_{j=0}^{\lfloor h/3\rfloor-1}64^{h-3j-3}
           +12\mathbf1_{h\equiv2\pmod3}.
-]
+$$
 In particular (I_h=(459/(64^3-1))64^h+O(1)). Dividing by W gives (459\cdot7/[17(64^3-1)]=1/1387). The error in this ideal formula is uniformly bounded; the exponentially separated shells rather than a probabilistic independence assumption give the constant.
 
 ## Exact obstruction budget and sharpness for the compiler

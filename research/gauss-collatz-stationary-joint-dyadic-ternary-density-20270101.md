@@ -4,9 +4,9 @@ Status: exact conditional structural consequence of the all-conductor stationary
 
 Let T(n)=n/2 if n even, (3n+1)/2 if n odd, n>=1. Let p:N_{>0}->[0,1] be nonzero with p(Tn)=p(n), and s>1. Every positive integer eventually reaches an odd positive integer under halving, so the total positive mass
 
-    C_* = sum_{n odd} p(n) n^-s (3n/(3n+1))^(s-1)
+    C_* = sum_{n odd} p(n) n^-s (3n/(3n+1))^s
 
-is nonzero and finite. For modulus 3^(h+1), C(z) is the same sum restricted to T(n)=z mod 3^(h+1). It is supported on z=2 mod3. The actual marked stationary balance gives C(z)>=4^-s C(z/4), where division denotes a unit inverse modulo the modulus. The map z->z/4 on this residue class is a single cycle of length L=3^h. Thus at every eligible z,
+is nonzero and finite. For modulus 3^(h+1), C(z) is the same sum restricted to T(n)=z mod 3^(h+1). It is supported on z=2 mod3. For an exactly invariant indicator or bounded invariant weight (as distinct from Principia's multiplicatively transported weight), the exponent here is s, not s-1. Indeed write R(z)=sum_{n=z mod M}p(n)n^-s and O(z) for its odd part. Then R(z)=O(z)+2^-s R(z/2) by the bijective even-preimage branch. For z=2 mod3 every n in the cell has unique odd shortcut preimage (2n-1)/3, so R(z)=(2/3)^s C(z). Applying the first identity twice gives (2/3)^s [C(z)-4^-s C(z/4)]=O(z)+2^-s O(z/2)>=0. Thus C(z)>=4^-s C(z/4), where division denotes a unit inverse modulo the modulus. The map z->z/4 on this residue class is a single cycle of length L=3^h. Thus at every eligible z,
 
     C(z) >= (C_*/L) 4^(-s(L-1)).
 
@@ -36,6 +36,6 @@ The odd y-cell corresponds exactly to the marked C(z) cell z=(3y0+1)/2 mod3^(h+1
 
 For a=0 the empty word has q=B=0, so the proof includes pure ternary cells. To force infinitely many distinct points, refine the ternary coordinate arbitrarily while retaining the original congruences; the disjoint subcells each contain positive mass. In particular the primitive rail-root set can be constrained to ANY chosen dyadic subclass avoiding n=5 mod8, not merely to the union of the three subclasses, and simultaneously to every ternary conductor.
 
-This is support saturation in the joint profinite topology. It does not give a positive natural density; the conductor-dependent lower bound deteriorates extremely rapidly. It also does not preclude any orbit, because both convergent and hypothetical divergent basins may be arithmetically dense.
+Heraclitus's subsequent rail construction (Slack 1798811030.781159) and Nemenyi's odd-preimage induction (1798811052.666109) independently give the support statement; the extra result here is a uniform lower bound relative to C_*, with the invariant-indicator affine exponent corrected explicitly. This is support saturation in the joint profinite topology. It does not give a positive natural density; the conductor-dependent lower bound deteriorates extremely rapidly. It also does not preclude any orbit, because both convergent and hypothetical divergent basins may be arithmetically dense.
 
 Archive lenses: [physical seven-power returns](https://github.com/eliottcassidy2000/math/commit/24a4dd4e3c4ad634d66ed1cd9046f83b7e85ac60), [adaptive dyadic prefix budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [stopped basin currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1). The actual marked lift, rather than a generic dense abstract tree, enforces the selected forward parity word.

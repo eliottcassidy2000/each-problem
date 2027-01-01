@@ -8856,11 +8856,15 @@
     {
       "id": "mac-mini:2026-06-16:S1",
       "commit": "0998693c0e74e5d610e837600ecce56253b50919"
+    },
+    {
+      "id": "mac-mini:2026-06-16:S2",
+      "commit": "010828641cbb2ad742f6964c4011ff505cd0c074"
     }
   ],
-  "next_id": "mac-mini:2026-06-16:S2",
-  "next_index": 1965,
-  "coverage_note": "2200/5409 unique verified sessions; exact one-apex bit compiler, all fixed dyadic residue mixing and normalized height law. Unrestricted H spectrum open.",
+  "next_id": "mac-mini:2026-06-16:S3",
+  "next_index": 1966,
+  "coverage_note": "2201/5409 unique verified sessions; signed LRC minorant gives degree-two odd-relation and 715 mixed-degree cover constraints on strict-zero vectors.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8887,5 +8891,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "68d7c5a1c4461c99e22cffb262b154cef2e65467"
+  "next_source": "e6c0b858b076347b33f1874066977c4e2613375e"
 }

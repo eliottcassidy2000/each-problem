@@ -8928,11 +8928,15 @@
     {
       "id": "kind-pasteur:2026-06-18:S4",
       "commit": "caa458db7cbd9dd65002ff1fa7f17bc54f706523"
+    },
+    {
+      "id": "kind-pasteur:2026-06-18:S5",
+      "commit": "62b8780a74a58fd3af597e6cab92b979ed4593a1"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-18:S5",
-  "next_index": 1982,
-  "coverage_note": "2217/5409 unique verified sessions; critical-size cluster escape using offset-grid gap surplus and explicit linear threshold.",
+  "next_id": "kind-pasteur:2026-06-18:s5s6",
+  "next_index": 1983,
+  "coverage_note": "2218/5409 unique verified sessions; exact total slow-fast fiber-measure discrepancy and uniform critical-size density floor.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8959,5 +8963,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "172ce5925293f3841a5a59d75c4b9203fe9bb316"
+  "next_source": "agents/broadcast/MSG-1146-from-kind-pasteur-2026-06-18-kind-pasteur-2026-06-18-s5s6.md"
 }

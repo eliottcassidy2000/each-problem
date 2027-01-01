@@ -8682,11 +8682,15 @@
     {
       "id": "kind-pasteur:2026-06-13:S1",
       "commit": "9ac54e38893081fabe77a25dc422f80d12157091"
+    },
+    {
+      "id": "kind-pasteur:2026-06-13:S2",
+      "commit": "75acb40d1e727be34e95a7c125e9502ba8fe8bfa"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-13:S2",
-  "next_index": 1923,
-  "coverage_note": "2158/5409 unique verified sessions; exact unit-shell periodic endpoint correction and odd conductor characters.",
+  "next_id": "kind-pasteur:2026-06-13:S3",
+  "next_index": 1924,
+  "coverage_note": "2159/5409 unique verified sessions; exact effective-thirteen reduced unit witness and smallest-prime dilation.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8713,5 +8717,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "f0aa2fb613d17690a9b02d38f8d28878b6f962cd"
+  "next_source": "48146c8a2dfcbcc447d5b5979b62927cf445eb6a"
 }

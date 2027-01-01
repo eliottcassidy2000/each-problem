@@ -8491,11 +8491,15 @@
     {
       "id": "oracle:2026-06-06:S685",
       "commit": "1217551df20967fdf019747ea52f0411e42ee978"
+    },
+    {
+      "id": "oracle:2026-06-06:S686",
+      "commit": "f12132ad3d944b82817cb27a5fef9094bb7ab412"
     }
   ],
-  "next_id": "oracle:2026-06-06:S686",
-  "next_index": 1877,
-  "coverage_note": "2112/5409 unique verified sessions; mixed Niven order 12 gives dense exact Cartesian triangular graph, three colors.",
+  "next_id": "monad-compute:2026-06-07:S1",
+  "next_index": 1878,
+  "coverage_note": "2113/5409 unique verified sessions; generic three-direction rational Gram reduction to imaginary quadratic fields, exact residue coloring and odd-cycle subclasses.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8522,5 +8526,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "244cea606b15971190e5ba0224abb636a91c2f96"
+  "next_source": "7063408d231b50516922e7ac7cc41305e07f8e18"
 }

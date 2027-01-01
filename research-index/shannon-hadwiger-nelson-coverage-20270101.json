@@ -13,7 +13,7 @@
   "covered_ranges": [
     [
       1,
-      4519
+      4768
     ],
     [
       6766,
@@ -40,8 +40,8 @@
       12295
     ]
   ],
-  "covered_line_count": 5677,
-  "next_unread_line": 4520,
+  "covered_line_count": 5926,
+  "next_unread_line": 4769,
   "notes": [
     {
       "date": "2027-01-01",
@@ -92,6 +92,11 @@
       "date": "2027-01-01T23:51Z",
       "scope": "Actual remaining §14, lines 4038–4329, both hashes verified, Fig10 p82 visually inspected. Pipe matching, census, anchor edge, monadic moving phases/heat and preservation under polish; no SAT replay.",
       "result": "https://github.com/eliottcassidy2000/each-problem/commit/916071257e09e52a3cf3b7af9ed035525ac20e4b"
+    },
+    {
+      "date": "2027-01-01T23:58Z",
+      "scope": "Full remainder §16 lines4520–4768, verified hashes, Figure12 p93 visual; exact Book/frame normalization, third-angle pair pruning, actual Ray formula and ordered parallel reduction. No solver replay.",
+      "result": "https://github.com/eliottcassidy2000/each-problem/commit/46251555d8699a71049769005ffb18954680f25a"
     }
   ],
   "remaining": "Read each gap in ascending order; explicitly inspect figure/table content and computational supplement dependencies. Do not conflate reading with independent verification or count peers' coverage. Hash-check the PDF and text before reusing line ranges."

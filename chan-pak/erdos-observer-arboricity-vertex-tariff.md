@@ -33,3 +33,11 @@ All larger finite C can be attained by adjoining a path of the desired number of
 ## Finite allocation checks
 
 For any finite bank of nonnegative integer demands d_j and N children, the cyclic construction works iff max d_j<=N and sum d_j<=aN. These are also necessary. Thus fixed capacity a is an exact physical interpolation of sum-cost and max-cost, not just a numerical fit. The comparison with the [shared-height register](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/shared-height/README.md), [fixed-fiber ledger](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/fixed-fiber-ledger/README.md) and [guarded ternary allocation](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/guarded-ternary-allocation/README.md) is literal at the incidence level: a finite per-child capacity is the extra invariant. It is not the unrestricted Chan–Pak count-realizing constructor or a proof of deterministic Hamilton extremality.
+
+## Growing arboricity: sharp diffuse scale when a=o(n)
+
+There is also a sharp extremal scale for the purely Gaussian profile when a tends to infinity but a=o(n). Every simple n-vertex graph of arboricity at most a satisfies
+\[
+ W\le (1+o(1))a n^2/2.
+\]
+Indeed set epsilon=(a/n)^(1/3), split degrees above epsilon*n (high) from the others. The high set has size h<=2a/epsilon, using 2m<=2an. Its degree sum is at most m+binom(h,2)<=an+O(a^2/epsilon^2)=an(1+O(epsilon)). The high squared-degree sum is at most n times this sum. The low squared-degree sum is at most epsilon*n*2m. Hence W<=a n^2/2*(1+O(epsilon)), uniformly. The complete bipartite graph K_(a,n-a) attains W~a n^2/2: a high-degree vertices each contribute binom(n-a,2), the remaining contribution (n-a)binom(a,2)=o(a n^2). The graph is a union of a stars, so respects the cap. Its max degree divided by sqrt(W) is asymptotic to sqrt(2/a), which tends to zero precisely when a→infinity. Thus in the sparse growing-cap regime the optimal purely diffuse size is n~sqrt(2W/a), along the extremal constructions, sharpening the unrestricted n~(2W)^(1/3) law. The argument is separate from the fixed-arboricity atomic tariff above and does not claim exact finite extremality.

@@ -320,10 +320,13 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/CloudWires.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/EdgeConcentration.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/EdgeNormalization.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/EdgeNormalization.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/IterationStep.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/Packing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/RouterUses.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 200,
+  "lexicographic_cursor": 203,
   "passes": [
     {
       "full_files": [
@@ -1307,8 +1310,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/7c9817c605b81181ad551003c9e8c9dcd4e97757",
       "finding": "Two-sided exact endpoint-load energy, sharpened routing coefficient, retained wire correction and exact affine load; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/IterationStep.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/Packing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/RouterUses.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/6e4f68d686decc6dada4fd5b5b829c800a68329a",
+      "finding": "Exact heavy-flag greedy energy, coefficient-one light tariff under L≤B, guard-valid conditional improvement; 2675984 count vectors; no Lean replay."
     }
   ],
-  "scope": "293/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 293
+  "scope": "296/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 296
 }

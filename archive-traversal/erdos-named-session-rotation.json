@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3044,
-  "next_id": "mac-mini:2026-07-05:S54b",
+  "next_index": 3045,
+  "next_id": "mac-mini:2026-07-05:S55",
   "completed": [
     {
       "index": 2283,
@@ -11898,6 +11898,19 @@
         "bbe77d8f972fd6d8ec35c7c435b1c451f23fed6c",
         "976adf50c88cbdd9b8d07468f80e900ec1c0445f",
         "7bc7919a7d1d8ccfa66c63cad600a488beba9ada"
+      ]
+    },
+    {
+      "index": 3044,
+      "id": "mac-mini:2026-07-05:S54b",
+      "source": "1e9f12c20d09fe09df80f1cd33cd56be9816f465",
+      "output": "lonely-runner/erdos-named-03044-s54b-exact-two-peak-cusp.md",
+      "commit": "221ea7586c15fe0726be734fee83dae89e22996e",
+      "proof": "exact local two-peak cusp and physical near-top mass at 2/25 block",
+      "support": [
+        "24a4dd4e3c4ad634d66ed1cd9046f83b7e85ac60",
+        "2740869ed302e3f80dadca6478485fa51a6f2b51",
+        "83d7ae5aefd72f588f851d10687ff1d2c67ab7df"
       ]
     }
   ],

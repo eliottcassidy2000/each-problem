@@ -302,10 +302,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RowCut.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/WordNets.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Defs.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/IndexFunctions.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/IndexFunctions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero/CycleLayout.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 182,
+  "lexicographic_cursor": 184,
   "passes": [
     {
       "full_files": [
@@ -1235,8 +1237,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/09a312f80ec20fe43c65216fa45d8ca7d70d389e",
       "finding": "Direct literal Fn graph gives O(2,1) and IsShortObservable.read at context index 0; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero/CycleLayout.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/c77932ac9f63f6af3498ced078d747426e8791b8",
+      "finding": "CopyCycleNode exact coset multiplicity from loop defect; separate round-reset dependency review, no Lean replay."
     }
   ],
-  "scope": "275/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 275
+  "scope": "277/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 277
 }

@@ -8461,11 +8461,15 @@
     {
       "id": "opus:2026-06-06:s699p",
       "commit": "717b987a241cf79e066159e37cbe624c7f73b124"
+    },
+    {
+      "id": "opus:2026-06-06:s699signed",
+      "commit": "27793ba36da63a045d0a7310408ce9e8b6fc888a"
     }
   ],
-  "next_id": "opus:2026-06-06:s699signed",
-  "next_index": 1870,
-  "coverage_note": "2105/5409 unique verified sessions; tight depth PGF nonabelian S3 specialization.",
+  "next_id": "opus:2026-06-06:s700",
+  "next_index": 1871,
+  "coverage_note": "2106/5409 unique verified sessions; exact marked balanced sign/shell collision polynomial.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8492,5 +8496,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1003-from-opus-2026-06-06-opus-s699signed-signed-lrc.md"
+  "next_source": "agents/broadcast/MSG-1021-from-opus-2026-06-06-opus-s700-lrc-refinement--k.md"
 }

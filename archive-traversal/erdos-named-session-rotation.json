@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2982,
-  "next_id": "mac-mini:2026-07-04:S45",
+  "next_index": 2983,
+  "next_id": "mac-mini:2026-07-04:S46",
   "completed": [
     {
       "index": 2283,
@@ -11089,6 +11089,19 @@
         "01-canon/theorems/THM-1007-weak-target-single-killer-closure.md",
         "05-knowledge/hypotheses/HYP-6295-multikiller-stratum-census-and-poisoned-ruler.md",
         "04-computation/lrc14_packet_fejer_interval_scaffold_codex_s162.py"
+      ]
+    },
+    {
+      "index": 2982,
+      "id": "mac-mini:2026-07-04:S45",
+      "source": "1d0f86fb3416d2dfd92e33173a051ba76ca56c34",
+      "output": "lonely-runner/erdos-named-02982-s45-compressed-three-swap-sharp-floor.md",
+      "commit": "2f400ee2e8115da0577f7249816e81ea8bb39132",
+      "proof": "sharp compressed three-replacement covering floor 2/25, exactly 3 minimizers and exceptional singleton; all three-swaps strictly above 7/89",
+      "support": [
+        "05-knowledge/hypotheses/HYP-4019-thirteen-ratio-peel-shrinks-compressed-gap.md",
+        "05-knowledge/hypotheses/HYP-2955-lrc14-packet-migration-gauntlet.md",
+        "05-knowledge/hypotheses/HYP-2966-lrc14-nork-pinch-template-atlas.md"
       ]
     }
   ],

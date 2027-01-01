@@ -8630,11 +8630,15 @@
     {
       "id": "claudebox:2026-06-11:S3",
       "commit": "08b3b27a8840b3083384ed43729571eafd33bdc9"
+    },
+    {
+      "id": "claudebox:2026-06-11:S4",
+      "commit": "2c9729163ab1fc1ef6e8462d57bc371e05734f80"
     }
   ],
-  "next_id": "claudebox:2026-06-11:S4",
-  "next_index": 1910,
-  "coverage_note": "2145/5409 unique verified sessions; Z4 row lift of Type-II skew double reconstructs every named founder edge, exact torsion branch.",
+  "next_id": "claudebox:2026-06-11:S5",
+  "next_index": 1911,
+  "coverage_note": "2146/5409 unique verified sessions; exact Type-II switching gauge classification and order-72 search reduction.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8661,5 +8665,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "24989bb44346bd1388dd9d35cb83c7ade9377011"
+  "next_source": "ac8eb90fedeb9636644cfbafd05886549655386b"
 }

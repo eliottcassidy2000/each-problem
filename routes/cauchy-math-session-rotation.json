@@ -8711,11 +8711,15 @@
     {
       "id": "kind-pasteur:2026-06-14:S4",
       "commit": "7a30554e1231ed02773710a755402830f035b1af"
+    },
+    {
+      "id": "kind-pasteur:2026-06-14:S5",
+      "commit": "474340726c5050d643b4a7a24e23ba66443f4b63"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-14:S5",
-  "next_index": 1930,
-  "coverage_note": "2165/5409 unique verified sessions; exact two-valued reflection orbit addition, coimage quotient and XNOR distinction.",
+  "next_id": "kind-pasteur:2026-06-14:S6",
+  "next_index": 1931,
+  "coverage_note": "2166/5409 unique verified sessions; exact marked one-apex Hamilton top two values and parity split.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8742,5 +8746,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "a1a27d0b4890a851f48727cae879446af8957871"
+  "next_source": "30e345e2e0ffd69fbe1e02b4ef4265e5e9cbaa"
 }

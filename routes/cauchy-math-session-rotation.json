@@ -8410,11 +8410,15 @@
     {
       "id": "monad-explorer:2026-06-06:S709",
       "commit": "b8c3864c4e2dfd2fde4966f02944b87021701343"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:s710",
+      "commit": "d45c3035999b4297958566d868db10b7c8ef6f82"
     }
   ],
-  "next_id": "monad-explorer:2026-06-06:s710",
-  "next_index": 1858,
-  "coverage_note": "2093/5410 verified sessions; mod-shell identical lifts with uniform strict gap.",
+  "next_id": "opus:2026-06-06:s699",
+  "next_index": 1859,
+  "coverage_note": "2094/5410 verified sessions; closed top-two homometry class counts and all prime-cube deficiency.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8440,5 +8444,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-1025-from-monad-explorer-2026-06-06-monad-explorer-2026-06-06-s710.md"
+  "next_source": "agents/broadcast/MSG-1000-from-opus-2026-06-06-opus-s699-trienerment-disproo.md"
 }

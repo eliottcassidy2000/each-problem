@@ -50,3 +50,61 @@ assert 57>1*(54-1)
 ```
 
 Search method: instead of uniform random high-order tournaments (almost never alpha=2), use a two-core transitive deletion family. A one-core odd cycle corresponds to an even nonempty subset of the transitive bulk satisfying the two endpoint arcs. For both-core cycles, split the bulk into two disjoint sorted path subsets, and require their total size odd. Subset-zeta transforms on the bulk give all disjoint partners and total odd-cycle count in O(L2^L) operations per founder. This finds the failure for L=9 with core outmasks 160 and 417, last core arc b→a. The literal DFS above is the independent verification. We do not claim minimality among arbitrary tournaments.
+
+
+## Scoped minimality: exhaustive two-core family through order ten
+
+Enumerated every founder with a two-vertex feedback set and transitive bulk of L=n−2 vertices, using 2^(2L+1) core signatures (including either core edge), for L=4,...,8. Every tournament of feedback-vertex number at most two has such a labeling (possibly duplicated), because the remaining acyclic tournament is transitive. Orders below six cannot have two disjoint odd cycles.
+
+Counts of founders with at least one disjoint pair (therefore alpha=2), and exact equality counts for the minimum over all nonzero disjointness degrees:
+
+| n | eligible founders | minimum slack | equality |
+|---:|---:|---:|---:|
+| 6 | 144 | 0 | 2 |
+| 7 | 1140 | 0 | 14 |
+| 8 | 6112 | 0 | 60 |
+| 9 | 28168 | 0 | 204 |
+| 10 | 121056 | 0 | 610 |
+
+Total 156620 eligible founders. For any fixed m, p(m−p) is concave in p, so it suffices to test the minimum and maximum positive disjointness degrees. No failures. The eleven-vertex example is therefore the FIRST order of failure among all tournaments becoming transitive upon deletion of at most two vertices. This does not claim arbitrary-order minimality.
+
+Exact replay of the exhaustive counting loop (C++):
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+int main(){
+ for(int L=4;L<=8;L++){
+  int N=1<<L,F=N-1;
+  vector<int>a(N),b(N),ab(N),ba(N),A(N),B(N),E(N),O(N),lo(N),hi(N),par(N);
+  for(int s=1;s<N;s++){lo[s]=__builtin_ctz(s);hi[s]=31-__builtin_clz(s);par[s]=__builtin_parity(s);}
+  long long checked=0,minsl=LLONG_MAX,zero=0;
+  for(int t=0;t<(1<<(2*L+1));t++){
+   int x=t&F,y=(t>>L)&F,z=t>>(2*L);
+   ab[0]=z;ba[0]=1-z;
+   for(int s=1;s<N;s++){
+    int l=lo[s],h=hi[s];
+    a[s]=!par[s]&&(x>>l&1)&&!(x>>h&1);
+    b[s]=!par[s]&&(y>>l&1)&&!(y>>h&1);
+    ab[s]=(x>>l&1)&&!(y>>h&1);
+    ba[s]=(y>>l&1)&&!(x>>h&1);
+   }
+   A=a;B=b;
+   for(int s=0;s<N;s++){E[s]=ba[s]&&!par[s];O[s]=ba[s]&&par[s];}
+   for(int i=0;i<L;i++)for(int s=0;s<N;s++)if(s>>i&1){
+    int r=s^(1<<i);A[s]+=A[r];B[s]+=B[r];E[s]+=E[r];O[s]+=O[r];
+   }
+   long long m=A[F]+B[F],edges=0,minp=LLONG_MAX,maxp=0;
+   for(int s=0;s<N;s++){
+    if(ab[s])m+=par[s]?E[F^s]:O[F^s];
+    if(a[s]&&B[F^s]){long long p=B[F^s];edges+=p;minp=min(minp,p);maxp=max(maxp,p);}
+    if(b[s]&&A[F^s]){long long p=A[F^s];minp=min(minp,p);maxp=max(maxp,p);}
+   }
+   if(!edges)continue;
+   checked++;
+   long long slack=min(minp*(m-minp),maxp*(m-maxp))-edges;
+   assert(slack>=0);minsl=min(minsl,slack);zero+=slack==0;
+  }
+  cout<<L+2<<" "<<checked<<" "<<minsl<<" "<<zero<<"\n";
+ }
+}
+```

@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3008,
-  "next_id": "kind-pasteur:2026-07-05:S12",
+  "next_index": 3009,
+  "next_id": "kind-pasteur:2026-07-05:S13",
   "completed": [
     {
       "index": 2283,
@@ -11421,6 +11421,17 @@
       "proof": "joint prime/double-prime parity edge-cover deck, exact minimum p29 and31, parity-rigid simultaneous banks",
       "support": [
         "30678056dc4193690fc67874cf9fbe56ad4c8d39"
+      ]
+    },
+    {
+      "index": 3008,
+      "id": "kind-pasteur:2026-07-05:S12",
+      "source": "69a9a40a3dfc926a7776f4570c72e980a1c5a14b",
+      "output": "lonely-runner/erdos-named-03008-kps-s12-farey-grid-lock-obstruction.md",
+      "commit": "089d55898062581adb18888aad10858bb8e80af1",
+      "proof": "exact first fourteen Farey-grid lock minima and primitive local-max lifts at all heights with global margin >=1/4",
+      "support": [
+        "d07a47bae5deaa5b9bb1d836679215fd8233a1a1"
       ]
     }
   ],

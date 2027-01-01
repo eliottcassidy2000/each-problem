@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2977,
-  "next_id": "mac-mini:2026-07-04:S41",
+  "next_index": 2978,
+  "next_id": "mac-mini:2026-07-04:S41b",
   "completed": [
     {
       "index": 2283,
@@ -11024,6 +11024,19 @@
         "d713b1fb99d4d1a55d80926f686684ea7a86455f",
         "99db42f87bc225b9dd16cffd78c96ec1775d4486",
         "b3c6a0ff61372b47ca814e1b7c512d64a77c6657"
+      ]
+    },
+    {
+      "index": 2977,
+      "id": "mac-mini:2026-07-04:S41",
+      "source": "9b50d948b8015d4405b815ab560f20a9225e2b60",
+      "output": "lonely-runner/erdos-named-02977-s41-three-row-shift-cover-classification.md",
+      "commit": "6ccd7d50af874ec72f03381f8fde14607dab4007",
+      "proof": "exact shift-cover classification of up to three tighteners at arbitrary gcd; primitive irredundant triple only dilation 3 or 4",
+      "support": [
+        "54039b08648f29cd42ec19f12b914baaaed0b003",
+        "372b5e2302452fd86cab0cd68c2914bd5361da43",
+        "b45b1f749b360a9bb963d090e3b4429a8b1531c9"
       ]
     }
   ],

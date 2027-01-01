@@ -9300,11 +9300,15 @@
     {
       "id": "kind-pasteur:2026-06-20:s21",
       "commit": "9bf129bc4d709c5911f3dd49b601942fe4386ef7"
+    },
+    {
+      "id": "kind-pasteur:2026-06-20:s22",
+      "commit": "38e1092e9b28ce8b8012412ba14dfd7e80c54f8b"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-20:s22",
-  "next_index": 2074,
-  "coverage_note": "2309/5407 unique verified sessions; exact periodic signed pivotal wall tariff and all-height shifted consecutive extrema",
+  "next_id": "kind-pasteur:2026-06-20:s23",
+  "next_index": 2075,
+  "coverage_note": "2310/5407 unique verified sessions; conditional triangle parity rank and sharp even/odd fixing costs, actual degree ladder exception repaired",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9333,5 +9337,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "agents/broadcast/MSG-1183-from-kind-pasteur-2026-06-20-kps-s22-tournaments-are-quant.md"
+  "next_source": "agents/broadcast/MSG-1186-from-kind-pasteur-2026-06-20-kps-s23-lrc14-single-far-b.md"
 }

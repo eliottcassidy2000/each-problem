@@ -1,0 +1,4 @@
+# Weil chronological transfer 896 — 2027-01-01 UTC
+Index128 opus S46b receipt 9298ab53bacb6d05959cd2982f4de19705315402. Actual THM084-086 and session read. Previous https://github.com/eliottcassidy2000/each-problem/commit/0da649ff6f3f8a937b3a7e9111e6c375f671716a.
+Research verified https://github.com/eliottcassidy2000/each-problem/commit/62e1f7bd7022c0e4b61dfbbbf71a5b028ed764af: signed Walsh support sizes1,2 mod4 with <=1 odd component, exact all-board order floor(n/2), first coefficient ceil(n/2)! Pf(border), universal -1 order, full Worpitzky odd-pack decoder and color interpretation; 1198 direct signed checks. Complete proof promoted https://github.com/eliottcassidy2000/proven-conjectures/commit/900f5f109979d743b30cec36c37e12a07f58eec0 verified.
+Coverage 896/5415. Next transfer897 index129 opus S46c receipt 8afc350c11cc5fe0f4a326d41f7a6e5e1a7cd6b3. Anchor unchanged.

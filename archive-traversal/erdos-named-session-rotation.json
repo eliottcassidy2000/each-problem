@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3014,
-  "next_id": "kind-pasteur:2026-07-05:S18",
+  "next_index": 3015,
+  "next_id": "klein:2026-07-05:S132",
   "completed": [
     {
       "index": 2283,
@@ -11488,6 +11488,20 @@
       "support": [
         "b5b3adbc9971b924b6f66484aa00b99af1b56c67",
         "afbe04db29b777c0d8c76e78069b8dbc4af17437"
+      ]
+    },
+    {
+      "index": 3014,
+      "id": "kind-pasteur:2026-07-05:S18",
+      "source": "1a47f73fb53f0bb8810724aa90b535a175eba6fd",
+      "output": "lonely-runner/erdos-named-03014-kps-s18-height-free-cluster-gcd-conductors.md",
+      "commit": "d54123dbc3da42f028cacf8f08654b56001bdc73",
+      "proof": "height-independent cluster-gcd conductor bounds 1,2,4,14,182,17108; delete-one lcm and indispensable mask compiler",
+      "support": [
+        "5c2b55105dd29d6e58ac743b90437dd1d3c9356f",
+        "3c640e30ea7be55c851430ba8c0ff777fe87c0aa",
+        "926b013a6b797dbf0936966affd141e5e9ebd77a",
+        "415dfd0c037aabb604f7c5d4bb64df8296a5e0c4"
       ]
     }
   ],

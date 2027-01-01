@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3040,
-  "next_id": "mac-mini:2026-07-05:S51",
+  "next_index": 3041,
+  "next_id": "mac-mini:2026-07-05:S52",
   "completed": [
     {
       "index": 2283,
@@ -11846,6 +11846,19 @@
         "bfc301cd41b0f44cb745a5c7659c7d4c796c4e6d",
         "0baba769757cec940c861d932f0c8b1ac1954012",
         "8cbe801a47a75d4252a65e59696523b2e9b30c7c"
+      ]
+    },
+    {
+      "index": 3040,
+      "id": "mac-mini:2026-07-05:S51",
+      "source": "b83ccc378d021e21b3ff0d65a69d727a381db661",
+      "output": "lonely-runner/erdos-named-03040-s51-harmonic-tent-all-lift-minimizers.md",
+      "commit": "efa4c7cd9160c641889a7133c067933829a5c931",
+      "proof": "sharp phase-blind harmonic tent tariff; all-height per-hole minimum and ties, early cutoff 29 rows, 144 exact replay; correct deep-well physical indices",
+      "support": [
+        "THM-610",
+        "THM-611",
+        "07-reflections/the-multi-lift-floor-and-the-14r-ladder-macmini-S52.md"
       ]
     }
   ],

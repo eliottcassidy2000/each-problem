@@ -1,0 +1,7 @@
+# Weil chronological continuation 984/5415 — 2027-01-01
+Prior checkpoint bfa2ee4629bb07fef8aa4fb963ed7ad009639e9c.
+Pinned source math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest each-problem 6c686aa7249418d685356f94ec9855da92417b0b, research-index/shannon-reconciled-math-session-manifest-20261223.tsv.
+Completed index 216 opus:2026-03-12:S68 receipt 0cbd63cc42568f602239e53931dad4f7b87d43be, verified result f1853dcaf5893eea0ad19329f535690934259885 tournaments/weil-s68-skew-difference-third-cumulant-tensor-20270101.md.
+On all finite odd abelian groups exact third cumulants of skew difference counts: distinct labels (n−7)/8 for signed zero-sum, −1/2 otherwise; repeated d,d,e (n−5)/8 for e=±2d else −1/4; d³ (n−3)/8 at order3 else0. Projected shift trace, 1022 skew masks and 495 triples; no conclusion on higher path homology.
+Separate HN source pass c804eba0dffd715234de7193ecd45a02faecd1d9 geometry/weil-hn-logic-bounded-occurrence-horn-witness-support-20270101.md, full §8 read. Arbitrary finite forbidden witness-support hypergraph realized by width3 Horn clauses with local occurrence≤3; slot count distinct from minimal-premise size. No solver replay.
+Next index 217 opus:2026-03-12:S69 receipt 83d7ae5aefd72f588f851d10687ff1d2c67ab7df, manifest line 219.

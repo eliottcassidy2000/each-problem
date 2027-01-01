@@ -8737,11 +8737,15 @@
       "id": "codex:2026-06-15:S2",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L54761",
       "commit": "762be32396e024cc77f9bca55eb586ab746984be"
+    },
+    {
+      "id": "codex:2026-06-15:S11",
+      "commit": "90e11f5a215747b584a83113f9d5ec65df88a315"
     }
   ],
-  "next_id": "codex:2026-06-15:S11",
-  "next_index": 1936,
-  "coverage_note": "2171/5409 unique verified sessions; sharp 4Δ interacting odd-cycle gas finite kernel.",
+  "next_id": "codex:2026-06-15:S12",
+  "next_index": 1937,
+  "coverage_note": "2172/5409 unique verified sessions; all-shell triangle complement endpoint law.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8768,5 +8772,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "167940dbbd3be350f0a9c4fbe55e8fef687b9d78"
+  "next_source": "51c8eda68870437eb7ece2076ba282be9decc40f"
 }

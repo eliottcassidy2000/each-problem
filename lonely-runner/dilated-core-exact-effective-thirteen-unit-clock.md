@@ -25,3 +25,5 @@ Let a=v_13(d).
 For d=3 and r divisible by13 but not3, this gives q=39 with ALL φ(39)=24 unit numerators. For d=7 and r divisible by13 but not7, it gives q=91 with all φ(91)=72. For composite d coprime to13 this replaces the bound 13d by 13 times its smallest prime factor. Other effective moduli can still yield earlier witnesses: no assertion that this is the overall first reduced denominator, except when all earlier ones are independently ruled out. No unrestricted LRC14 proof.
 
 The key distinction is the conductor of the quotient core rather than the dilation label itself; primality of the smallest usable divisor determines the cost of escaping the single stranger's 13 obstruction.
+
+Independent literal unit enumeration checked 3,363 effective-thirteen denominator cases at 2≤d≤35, 1≤r≤50, gcd(d,r)=1, and all q≤13d. Every count and the minimum-denominator formula agreed exactly.

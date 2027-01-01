@@ -1,11 +1,11 @@
 {
   "manifest": "https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv",
   "ordering": "Date then pinned manifest tie order; exclude audit-listed setup and exact receipt aliases, assign logical zero-based index",
-  "count": 5393,
+  "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
   "next_index": 3029,
-  "next_id": "kps:2026-07-05:S1",
+  "next_id": "kps:2026-07-05:S2",
   "completed": [
     {
       "index": 2283,
@@ -11736,7 +11736,8 @@
     "kps:2026-07-04:S3",
     "kps:2026-07-04:S4",
     "kps:2026-07-04:S5",
-    "kps:2026-07-04:S6"
+    "kps:2026-07-04:S6",
+    "kps:2026-07-05:S1"
   ],
   "alias_reconciliations": [
     {
@@ -11877,6 +11878,13 @@
       "receipt": "4192c030c5d9dce16b5b6cd72d5e22a40cbaabd6",
       "canonical": "kind-pasteur:2026-07-04:s6",
       "verified_output": "12f23a40348c3419bc44e5e4ec2d5cbaa725fda2",
+      "reason": "identical receipt SHA, case/author alias; verified prior output read-back"
+    },
+    {
+      "excluded": "kps:2026-07-05:S1",
+      "receipt": "35efd1f8cd9ff35d0de3abe82aa96a036d1751bb",
+      "canonical": "kind-pasteur:2026-07-05:s1",
+      "verified_output": "aba3cb6eb4f30e9767a47e22c22405435bed88b3",
       "reason": "identical receipt SHA, case/author alias; verified prior output read-back"
     }
   ]

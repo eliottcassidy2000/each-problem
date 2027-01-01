@@ -8622,11 +8622,15 @@
       "id": "claudebox:2026-06-11:S1",
       "source": "710c5322775b163a16f73cfde7efb3e7b863be97",
       "commit": "0bd1d26e4854a6d15c84e0ddb907698ce1b14d0d"
+    },
+    {
+      "id": "claudebox:2026-06-11:S2",
+      "commit": "aaba11e99355f5e9a8a5e3e03c1e02b3fd32e1bb"
     }
   ],
-  "next_id": "claudebox:2026-06-11:S2",
-  "next_index": 1908,
-  "coverage_note": "2143/5409 unique verified sessions; tournament Barba upper bound and equality classification on every switched-twin pair family.",
+  "next_id": "claudebox:2026-06-11:S3",
+  "next_index": 1909,
+  "coverage_note": "2144/5409 unique verified sessions; universal two parity branches of skew doubling binary row codes, corrected gauge self-orthogonality claim.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8653,5 +8657,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "7e850bec3b54b3612a8d6f46c988fac96d01d412"
+  "next_source": "ff3c4f859754f2a9026d78bc9913ae6a68002c52"
 }

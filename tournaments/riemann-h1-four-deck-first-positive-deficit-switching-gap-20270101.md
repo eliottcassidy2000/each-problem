@@ -31,7 +31,7 @@ Its round order is intrinsic, since the successor of any vertex is the unique so
 
 ## 3. Exact one-flip switching tariff and the even first gap
 
-On a locally transitive board, reverse one arc uv. Normalize by switching v's incoming shore at the root u BEFORE the reversal. The remainder is transitive (all bad cards vanish). Reversing uv changes the u-normalization by switching precisely the vertex v within that transitive remainder. If v has ℓ predecessors in this order of length N−1, switching its incident edges creates exactly ℓ(N−2−ℓ) cyclic triples (choose one predecessor and one successor). Every newly bad card must contain both u,v, since initially all cards were clean. Thus the total C after the flip is exactly
+On a locally transitive board, reverse one arc uv. Normalize by switching the incoming shore of root u BEFORE the reversal. The remainder is transitive (all bad cards vanish). Reversing uv changes the u-normalization by switching precisely the vertex v within that transitive remainder. If v has ℓ predecessors in this order of length N−1, switching its incident edges creates exactly ℓ(N−2−ℓ) cyclic triples (choose one predecessor and one successor). Every newly bad card must contain both u,v, since initially all cards were clean. Thus the total C after the flip is exactly
     C_flip=ℓ(N−2−ℓ).                                    (4)
 For the odd carousel, root u=0 and arc 0→d, 1≤d≤m, the switched order of the other vertices interleaves b1,a1,…,bm,am. Hence ℓ=2d−1, C_flip=2(2d−1)(m−d), and Δ_flip=(m−1)+(2d−1)(m−d). In particular d=m is the exact odd runner-up above.
 
@@ -50,7 +50,7 @@ For a directed triangle on the carousel of order 2m+1, successive cyclic gaps a,
     C_flip=4[f(a)+f(b)+f(c)], Δ_flip=2[f(a)+f(b)+f(c)].
 Proof: at a root outside the three named vertices exactly two triangle vertices lie in one shore. Reversing their arc in the transitive order makes g−1 cyclic triples where g is that directed pair's cyclic gap. For a pair at gap g there are 2(m−g) such roots (m−g common outneighbors and m−g common inneighbors), none the triangle's third vertex. Hence total contribution from outside roots is 2Σf(g).
 At the triangle root x=0, let y=a,z=2m+1−c. After the flip the outshore loses a and gains z. Among old outshore sites j=1..m, z→j for j<m+1−c and j→z otherwise. Since a≥m+1−c, the number of new cycles through z is (m−c)(c−1)=f(c). The inshore gives f(a) by reversing cyclic direction. Sum over three roots gives another 2Σf(g). This proves the formula.
-The flip stays a carousel precisely for gaps (m,m,1) up to permutation. Among other triangles the minimum positive Δ_flip=4(m−2), attained by gaps (m,m−1,2) for m≥3: f is concave, so on the integer simplex the minimum excluding (m,m,1) is at the closest extreme (transfer mass from any smaller interior part into a larger part until one hits m, then test the remaining two). No claim that every regular runner-up at arbitrary m is a triangle flip.
+The flip stays a carousel precisely for gaps (m,m,1) up to permutation. Among other triangles the minimum positive Δ_flip=4(m−2), attained by gaps (m,m−1,2) for m≥3: write x=m−a, y=m−b, z=m−c. These are nonnegative integers summing to m−1 and Σ f(g)=(m−1)^2−(x²+y²+z²). Excluding the extreme with exactly one nonzero part, the sum of squares is at most (m−2)^2+1 by moving units from smaller positive parts to the largest, while keeping at least two parts positive. No claim that every regular runner-up at arbitrary m is a triangle flip.
 
 ## Exact finite replay
 

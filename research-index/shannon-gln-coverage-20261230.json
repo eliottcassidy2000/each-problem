@@ -329,10 +329,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Crossing.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Links.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Stages.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/UpperBoundCost.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/UpperBoundCost.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/States.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 209,
+  "lexicographic_cursor": 210,
   "passes": [
     {
       "full_files": [
@@ -1337,8 +1338,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/3ca51fb4841c5cff68a490e67fc224ca780bfe88",
       "finding": "Exact two-active-corner and width-sum bound, preserved 25/1279 heavy coefficient and sharp capacity envelope; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/States.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/495dccae95b57d7e5b93a7928c1f6bd4c2c43929",
+      "finding": "Joint quota and unique-pin norm tariff, source conditional sigma<=sigma1; direct guarded Ref.step kernel replacement, not unguarded estimate or Lean replay."
     }
   ],
-  "scope": "302/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 302
+  "scope": "303/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 303
 }

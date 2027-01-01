@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2980,
-  "next_id": "mac-mini:2026-07-04:S43",
+  "next_index": 2981,
+  "next_id": "mac-mini:2026-07-04:S44",
   "completed": [
     {
       "index": 2283,
@@ -11063,6 +11063,19 @@
         "e04c64f9395cc9bb99160656e5a4c2ba7468c3c9",
         "e0fd6b907640a40f69a58554ed16b7ccc2c5a016",
         "2392439c7009d61cef262ba625091b10c2badd54"
+      ]
+    },
+    {
+      "index": 2980,
+      "id": "mac-mini:2026-07-04:S43",
+      "source": "818221eed823e92c9bf1a38a3759b14e9c9bb06d",
+      "output": "lonely-runner/erdos-named-02980-s43-two-killer-global-offset.md",
+      "commit": "f7e22ed06d9154e0ff25198e056a74547bdae2d0",
+      "proof": "global AP high collar, all-height single-killer formula and sharp two-killer extremizer",
+      "support": [
+        "04-computation/lrc14_multiswap_killer_offset_check_opus_S71.py",
+        "05-knowledge/hypotheses/HYP-3260-lrc14-unit-equioscillation-nullspace.md",
+        "01-canon/theorems/THM-2462-mixed-radix-root-phase-orbit-universality.md"
       ]
     }
   ],

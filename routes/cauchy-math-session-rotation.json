@@ -8698,11 +8698,16 @@
     {
       "id": "kind-pasteur:2026-06-13:S5",
       "commit": "c3b9bc41e52d9d2c03ff4611db7ddd365bf864e2"
+    },
+    {
+      "id": "kind-pasteur:2026-06-14:S2",
+      "commit": "4ea9d7a9e651aded7f740050837745f02ba633a4",
+      "extension": "9c0a58bb1e3ef7662e65a96d722f1c312afcec51"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-14:S2",
-  "next_index": 1927,
-  "coverage_note": "2162/5409 unique verified sessions; exact Hamilton switching orbit conditional mean and spine size-biased error.",
+  "next_id": "kind-pasteur:2026-06-14:S3",
+  "next_index": 1928,
+  "coverage_note": "2163/5409 unique verified sessions; absolute uniform sinc tail, effective strict-safe measure gap, explicit dilated-core floor.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8729,5 +8734,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "8d9999211ad109d19f2c0bcb2575021652c84f7b"
+  "next_source": "a10010e631ecb4a7dff4a55017b56b5562a26882"
 }

@@ -1,0 +1,35 @@
+# Exact all-height phase-rail compiler for the S54 AP packet atlas
+
+Transfer codex:2026-06-20:S54 (2292 of 5407). Actual [session](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L53378), [atlas script](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lrc14_cube_root_phase_atlas_codex_s54.py), and [S52 packet definitions](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lrc14_cube_root_order_filter_codex_s52.py) read. The preceding [S53 transfer](https://github.com/eliottcassidy2000/each-problem/commit/00e13438906fc463498116736221c025a4049d1f) uses a finite cutoff and common-missing tail. Here the finite atlas instead has an exact all-height interpolation and extremum compiler. Related peer input: Littlewood's Transfer 2387 exact named multi-clock boundary formula, Slack #new-channel 2027-01-01 15:19 UTC. This proof independently derives its AP special case and adds the stationary-point and sign-rail controls.
+
+## Theorem
+Let B be a finite anchored nonnegative integer core, and A a subset of {0,1,2}. Let p_B,A(m) be the actual sector-cover probability (all six inner sectors 1..6 hit), with far labels m+a for a in A and integer m>max B. Set P=7 lcm(2, positive elements of B). On every residue class m mod P,
+```
+p_B,A(m) = L_B,A + sum_{a in A} c_a/(m+a).
+```
+The constant L is independent of the phase class. Each coefficient c_a is rational and phase dependent. The formula is exact at *every* admissible m, not just asymptotically. Thus |A|+1 evaluations on a named rail uniquely determine its entire probability function. For the AP triple, the whole seven-packet ledger (and the S54 Eisenstein coordinates, actual residual, and pair-tax shadow) is determined using at most four heights per rail, reading all subsets at those heights. Every linear combination is a rational numerator of degree <=3 over m(m+1)(m+2). A nonzero such read has at most three real zeros on the admissible positive rail. In particular no unbounded sign atlas is needed.
+
+More sharply, each p_B,A(m) rational extension has at most |A|-1 stationary points when |A|<=3, unless it is constant. For a fixed rail the exact supremum is among the first admissible height, the limit L, and the two nearest admissible rail points bracketing each stationary point. At most six candidates for an AP triple, counting the limit. All real algebraic root isolations and comparisons can be performed with rational arithmetic; the input-dependent period is finite. This does not prove a global cap for arbitrary three far labels or unrestricted LRC.
+
+## Proof
+On the unit square with coordinates x,y, mark the fixed core sectors from bx, and far sectors from y+a x mod 1. Partition x at all core walls j/(7b), all intersections of far lines y+a x=j/7 with each other, and their intersections with y=0 or y=1. The x endpoints are rational with denominators dividing P: differences of offsets are 1 or 2, and nonzero offsets are 1 or 2. Between consecutive x endpoints l,r, the ordered y-boundaries are affine lines of slope -a plus constants 0 and 1. The sector indicator is a union of intervals between those boundaries; ignore the finitely many walls (measure zero). For such an interval [L(x),U(x)] and actual line y={m x}, the indicator is floor(mx-L(x))-floor(mx-U(x)), away from boundaries. This equals U-L + {mx-U}-{mx-L}. Integrate on (l,r). The periodic primitive of {z}-1/2 is B2({z})/2 where B2(t)=t^2-t+1/6. Thus the correction from each boundary is its signed endpoint B2 difference divided by 2(m+a). For horizontal y=0 and y=1, both have identical periodic primitive at integer m coefficients; these contributions cancel over accepted intervals if the interval wraps, but if not, they can contribute a term 1/m even when 0 is not in A.
+
+In fact the horizontal contributions can be eliminated altogether: work on the y-circle, choose the cut at one far line of offset in A, and write each accepted arc as an interval between lifted affine far lines, of length <=1. The same floor-difference identity holds for a lifted interval [L,U] of length <=1 and periodic y, including wraps. For A empty the function is constant. For nonempty A choose the cut at one such line; the affine ordering is valid on each x slab. Every retained endpoint slope is now -a with a in A. Integrating U-L gives L_B,A, the area of the torus region, independent of m. The signed B2 endpoint factors depend on m only modulo P, proving the identity.
+
+Uniqueness from |A|+1 samples follows after multiplying by product(m+a): a polynomial of degree <=|A| with |A|+1 distinct roots vanishes, and residues at the distinct poles recover each coefficient. The signed Newton sums and constant independent boundary terms from S51/S52 are linear combinations of these subset functions. Hence all packet coordinates and all chamber walls satisfy the stated degree bound.
+
+For the derivative of f=c0+sum c_a/(m+a), divide by the positive factor (m+a_min)^(-2). For three offsets a<b<c, the resulting expression, up to overall sign, is
+```
+g(m)=A+B*((m+a)/(m+b))^2+C*((m+a)/(m+c))^2.
+g'(m)=2(m+a)[B(b-a)/(m+b)^3+C(c-a)/(m+c)^3].
+```
+The bracket, if not identically zero, has at most one zero: the ratio ((m+c)/(m+b))^3 is strictly monotone. If the bracket is identically zero then B=C=0, so g is constant. Rolle's theorem bounds g's zeros by two, with the analogous one-zero and zero-zero bounds for two and one terms. Therefore f is monotone on each interval cut by its stationary points, and the discrete supremum is among the stated candidates. An identically constant f is handled directly. A stationary point exactly on the rail is included once.
+
+## Exact independent replay
+For B=(0,1,2,3,4), A=(0,1,2), P=84, rail m=5 mod 84,
+```
+p(m)=841/7056 + 12493/(14112m) - 1/(49(m+1)) + 485/(2016(m+2)).
+```
+The first four actual sector integrations give 481/1470, 671233/5102370, 926033/7374990, 14844325/120212778. Checked 567 additional exact rational evaluations: B=(0,1,2,3), (0,1,2,3,4), (0,2,3,5), first nine phases starting at max(B)+1, all seven nonempty subsets A, fit from |A|+1 rail heights and check the following three. For literal replay use D=lcm(7v for positive v in B union (m+A)); sort walls jD/(7v) plus 0,D. For adjacent walls u,v the midpoint sector for label b is floor(7b(u+v)/(2D)) mod 7. Sum v-u iff OR-mask contains bits 1..6; divide by D. Fit the rational linear system with columns 1,1/(m+a). All checks passed using integer/BigInt fractions, no floating point.
+
+The three archive roots are S51's signed Newton boundary hierarchy, S52's cube-root packet mode, S54's named phase router. The peer multi-clock endpoint correction is the useful separate model; the new interpolation/stationary compiler replaces a potentially enormous height scan by a fixed number of reads *per full residue rail*. The period P is generally larger than 7; phase alone is not determined by m mod 7.

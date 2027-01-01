@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3033,
-  "next_id": "kps:2026-07-05:S6",
+  "next_index": 3034,
+  "next_id": "kps:2026-07-05:S7",
   "completed": [
     {
       "index": 2283,
@@ -11752,6 +11752,19 @@
         "e586b85a6f9f2c417d7996f004332ab39737fbfc",
         "56984c06f58e09bb0b0fda2a34fd98e936d4df10",
         "52d827cef9c0ffec65a244707bb01aa6e27b823e"
+      ]
+    },
+    {
+      "index": 3033,
+      "id": "kps:2026-07-05:S6",
+      "source": "0f60645e2b9f3aa63237cd636a3c65a4158e26d2",
+      "output": "lonely-runner/erdos-named-03033-kps-s6-peel-height26.md",
+      "commit": "29a26fae7265232cc595a1c624a59efbdfcbc854",
+      "proof": "Exact 7,726,160 retained 11-set census through height 26; unbounded top speed, strict closed-component compiler",
+      "support": [
+        "38bf103295074c2fb5a6c53c53bd666b83e065b5",
+        "feb66dbe98df471083c08b5ef25ea142469eda55",
+        "495fcccb8cb4b41e76c831600902edd0226ab6c5"
       ]
     }
   ],

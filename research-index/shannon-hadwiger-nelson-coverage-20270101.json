@@ -13,7 +13,7 @@
   "covered_ranges": [
     [
       1,
-      888
+      1280
     ],
     [
       3855,
@@ -48,13 +48,18 @@
       12295
     ]
   ],
-  "covered_line_count": 2419,
-  "next_unread_line": 889,
+  "covered_line_count": 2811,
+  "next_unread_line": 1281,
   "notes": [
     {
       "date": "2027-01-01",
       "scope": "Complete actual text §§1–5; selected later passages on unit rhombi, Kings/Queen, facing visibility, tie constraints, two pods, icosahedral gates and positive curvature, plus opening of Appendix A. Figures and tables are not independently replayed. Earlier source readings not counted unless covered here.",
       "result": "https://github.com/eliottcassidy2000/each-problem/commit/8a290bd2bd127ec414ddcf1d3073d7f2915fdd05"
+    },
+    {
+      "date": "2027-01-01T19:46Z",
+      "scope": "Full actual section 6, extracted lines 889–1280, including Figure 3 diagram description and two-projection argument. PDF and extraction SHA-256 matched. SAT not replayed.",
+      "result": "https://github.com/eliottcassidy2000/each-problem/commit/0e6eff38806f410bde0367bf3fbea3022da738eb"
     }
   ],
   "remaining": "Read each gap in ascending order; explicitly inspect figure/table content and computational supplement dependencies. Do not conflate reading with independent verification or count peers' coverage. Hash-check the PDF and text before reusing line ranges."

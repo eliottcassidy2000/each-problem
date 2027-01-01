@@ -11,7 +11,7 @@ Read only; no independent Lean compilation. Four additional dependency files, no
 ## Exact class tariff using actual active sets
 
 In EvaluatorCorrectness L44–45, itg and act imply true-active items are a subset of false-active items: true means a variable tag is some(some t), false means a variable entry is not none or an operation differs from 1. Let A=card Λ, B=card C, N=A+B, t=#true-active and f=#false-active. Then 0≤t≤A, t≤f≤N.
-For the ordinary count model, every such pair is realizable if at least one nonidentity menu operation is available (choose t pinned variables, up to A−t unpinned live variables and then nonidentity operations). If no such operation exists use B=0 for feasible active counts. For particular fixed data these inequalities are necessary, not a claim one can freely change its tensors.
+For the ordinary count model, every such pair is realizable if the tag type T is nonempty and at least one nonidentity menu operation is available (choose t pinned variables, up to A−t unpinned live variables and then nonidentity operations). If no such operation exists use B=0 for feasible active counts; if T is empty restrict t=0 (and omit the true-side minimum below). For particular fixed data these inequalities are necessary, not a claim one can freely change its tensors.
 
 Packing L25–28 defines class j as the smallest integer j≥0 for which t≤2^j and f≤γ2^j, γ≥1. The source charges w(t,f)=γ(1+t)+f. Its Cls.room gives 2^j γ≤2w; packed in Slots L35–44 uses twice the total weight as a sufficient bound.
 
@@ -27,7 +27,7 @@ The supplied factor-two sufficient condition can be replaced in this finite clas
 
 ## Exact necessary/sufficient packing and sharp scalar failure threshold
 
-Let W=card Wi>0, J≤M, and n_j=#pieces of class j. The source's WindowClassPlace has exactly cap_j=W2^(M−j) places (Slots L32–33). The occupant is the literal nth member of its class (Packing L28). Thus the source's actual Packed predicate holds iff, for every j, n_j≤cap_j.
+Assume the source's bound N≤2^J, so all pieces have classes ≤J. Let W=card Wi>0, J≤M, and n_j=#pieces of class j. The source's WindowClassPlace has exactly cap_j=W2^(M−j) places (Slots L32–33). The occupant is the literal nth member of its class (Packing L28). Thus the source's actual Packed predicate holds iff, for every j, n_j≤cap_j.
 Each class has ranks precisely 0,...,n_j−1; the available places have ranks 0,...,cap_j−1. Enumeration supplies each retained piece once, and rank n_j−1 is absent exactly if the class overflows. In particular the minimal W for this histogram is max_j ceil(n_j/2^(M−j)). There is no hidden matching obstruction in THIS specified enumerator.
 
 For total number s of pieces fixed, the exact least scalar tariff at which Packed could fail in the feasible count model is

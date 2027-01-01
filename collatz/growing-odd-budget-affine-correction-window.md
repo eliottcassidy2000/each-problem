@@ -1,0 +1,14 @@
+# A growing odd-budget window for the physical affine-correction estimate
+2027-01-01. Extend [fixed-k first mean](https://github.com/eliottcassidy2000/each-problem/commit/92e2369d8b0b1557012ff2ca19e152311586d52a) and the peer's [all-suffix law](https://app.slack.com/archives/C0CR5PHT4LR/p1798833177812239). For shortcut Collatz, fix a positive odd y coprime to 3, h→∞, and integer k=k(h)≥2 such that k²·3^k=o(h). Uniformly sample physical inverse words with h shortcuts and k odd positions, write x=(2^h y−A)/3^k. Then uniformly in y,
+ h/k E[A/2^h] = 3 sum_{j≥1:v_3(2^j y−1)=1} 2^{-j} + o(1).
+More quantitatively for k² P_k≤h/10, P_k=2·3^{k−1}, the error is O(k²P_k/h+k/h), with an absolute constant as h→∞. All terms earlier than the final odd step contribute O((k/h)²) to E[A/2^h]. Thus an odd budget growing almost logarithmically is allowed, not the linear-in-h 7/4 debt regime.
+
+Proof. Let C_j(L,z) be the physical inverse clock count for j≥1 and unit odd z. The exact residue-tuple compiler (source peer [clock quasipolynomial](https://app.slack.com/archives/C0CR5PHT4LR/p1798832775316909)) has P_j^{j−1} admissible tuples, where P_j=2·3^{j−1}. For each tuple the count is a binomial on weakly ordered quotient coordinates, with at most j−1 descents. Thus for all L≥0,
+   max(L−jP_j,0)^j/(j! P_j) ≤ C_j(L,z) ≤ (L+jP_j)^j/(j! P_j).
+Indeed its top binomial argument lies between floor(L/P_j) and floor(L/P_j)+j; taking j falling factors gives these weaker bounds. If not a unit and j≥1 the count is zero. In particular C_k(h,y) is within factor exp(O(k²P_k/h)) of h^k/(k!P_k). Uniformly for j≤k and L≤h, numerator C_j(L,z) ≤ exp(O(k²P_k/h)) h^j/(j!P_j). For a fixed legal suffix of r odd gaps (r<k) the probability is therefore bounded by C·(3k/h)^r. For r=k the numerator counts only the leading all-even word, at most one, so it obeys the same bound since P_k≤3^k. C is absolute in the indicated window.
+
+The r-th last odd term in A/2^h has weight 3^{r−1}2^{−(g_1+...+g_r)}. Sum its expectation over all admissible suffixes, bounded above by all positive gaps; the sum of 2^{-g} over g≥1 is 1. Therefore all r≥2 contribute at most C Σ_{r=2}^k 3^{r−1}(3k/h)^r=O((k/h)²) in the window.
+
+For the last term at gap g, the prefix is the exact C_{k−1}(h−g,y') with y' unit iff v_3(2^g y−1)=1. If g≤h/2, the upper/lower binomial bounds and elementary powers give
+ Pr(g) = (3k/h) 1_fertile [1+O(k²P_k/h + kg/h)].
+For kg/h large the error estimate remains valid by the upper bound and 0≤probability; otherwise expand the powers. Sum with 2^{-g}; Σ g2^{-g}=2. The g>h/2 tail is exponentially small by the uniform suffix bound, and so is the discarded tail of the limiting rail. This proves the quantitative statement and the claimed uniform limit. No independence assumption, and no information about all-time convergence when the odd count is not restricted.

@@ -108,3 +108,42 @@ for i in range(1000,1800):
  if P and ap<=1:examples.append(i)
 print('actual pinned local endpoints',c2,examples)
 ```
+
+## Exact minimum extra prime guard on the 11 locally pinned false-alternative windows
+
+Enumerating their literal words (with the actual absolute entry and exit primes, not just residues) gives 12 alternatives. The corresponding prime-factor owner sets, after duplicate sets are merged, are
+
+    {11,23,41}, {13,809}, {73,151}, {11,1019}, {23,487}, {43,271}, {17,719}.
+
+Every feasible word with false nonbinary apex has a composite intermediate and is excluded by any added prime dividing one of those sites (none of the actual sites here equals its guard). The six sets other than {11,23,41} are pairwise disjoint, so at least six extra guards are necessary. A six-guard bank must choose exactly one from each of these sets; among the four choices on {11,1019} and {23,487}, three also meet {11,23,41}, while choosing 1019 and487 does not. The other four pairs each give two choices. Thus exactly 3*2^4=48 minimum banks, e.g. {11,13,17,23,43,73}. This is a sharp minimum for these 11 shallow cones with absolute endpoints, not for other tapes or the free-entry single-prime depth-238 certificate. All owner sets come from literal factorizations, not probabilistic coprimality. Additional replay (append to preceding code):
+```python
+from math import isqrt
+from itertools import combinations
+def factors(n):
+ a=set()
+ for p in pr:
+  if p*p>n:break
+  if n%p==0:
+   a.add(p)
+   while n%p==0:n//=p
+ if n>1:a.add(n)
+ return a
+bank=[]
+for i in examples:
+ for t in product(*bands[i:i+6]):
+  if apex(t)<=1:continue
+  n=pr[i];F=1<<(n%G);x=[n]
+  for g in t:
+   n+=2*g;x.append(n);F=rot(F,2*g)&U
+  if n!=pr[i+6] or not F:continue
+  bad=set()
+  for n in x[1:-1]:
+   ff=factors(n)
+   if ff!={n}:bad|=ff
+  bank.append((i,t,sorted(bad)))
+print('words',len(bank),bank)
+allp=sorted(set().union(*(set(x[2]) for x in bank)))
+for k in range(len(allp)+1):
+ opt=[p for p in combinations(allp,k) if all(set(p)&set(x[2]) for x in bank)]
+ if opt:print('min guard',k,len(opt),opt[:30]);break
+```

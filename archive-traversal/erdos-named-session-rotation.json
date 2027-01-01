@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2972,
-  "next_id": "klein:2026-07-04:S131",
+  "next_index": 2973,
+  "next_id": "kps:2026-07-04:S1",
   "completed": [
     {
       "index": 2283,
@@ -10959,6 +10959,19 @@
         "3b8e5e2d6cb7b6a442e206844e689bf276be3930",
         "1ef6fb726bcfb75b9826e41bd1b04c61a49182b4",
         "13a1e9c62e35dbc29b1579eb3a8d77a0f03cdd85"
+      ]
+    },
+    {
+      "index": 2972,
+      "id": "klein:2026-07-04:S131",
+      "source": "71220d55564002f2179c56f856f04e76c976059b",
+      "output": "lonely-runner/erdos-named-02972-s131-compressed-dilation-covering-classification.md",
+      "commit": "5abadca5657f38200fe0a7215aae1b4f2f26c0c0",
+      "proof": "full compressed dilated AP plus outsider classification and divisibility-minimal scaling cover gate",
+      "support": [
+        "agents/broadcast/MSG-978-from-opus-2026-06-03-opus-s599m-o-unit-distance-n.md",
+        "523fe146375a3537e77ca5b5b4b79ee18715863b",
+        "agents/broadcast/MSG-2717-from-boxeph-2026-07-21-boxeph-s208-the-missing-regio.md"
       ]
     }
   ],

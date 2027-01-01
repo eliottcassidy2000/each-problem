@@ -8879,11 +8879,16 @@
       "id": "codex:2026-06-17:S3",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L54652",
       "commit": "b50db5a0c4c36b6375e72c1afc4f9b28c6d1c364"
+    },
+    {
+      "id": "codex:2026-06-17:S4",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L69184",
+      "commit": "a295a3007e7a936d84bb5ec113c55fdf096a6cc7"
     }
   ],
-  "next_id": "codex:2026-06-17:S4",
-  "next_index": 1970,
-  "coverage_note": "2205/5409 unique verified sessions; universal strict-open section Hall obstruction, reflection capacity quotient and exact modular wall count.",
+  "next_id": "codex:2026-06-17:S5",
+  "next_index": 1971,
+  "coverage_note": "2206/5409 unique verified sessions; current u22–28 source status, exact rank-four 24-unit-step module requires five physical generators.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8910,5 +8915,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md"
+  "next_source": "67d53a3048f694df480a2b240c837758b62a944e"
 }

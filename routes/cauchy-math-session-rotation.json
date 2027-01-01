@@ -8584,11 +8584,15 @@
       "id": "kind-pasteur:2026-06-09:S2",
       "commit": "36af5853ee7561ff9c2f7c3aca7db5a81f97c9f7",
       "correction": "12a5f041ee5ec3e32ca5b2456af763476460a48c"
+    },
+    {
+      "id": "mac-mini:2026-06-09:S1",
+      "commit": "6a2a344b29d10dbeba4c4277a8b18a204203b177"
     }
   ],
-  "next_id": "mac-mini:2026-06-09:S1",
-  "next_index": 1899,
-  "coverage_note": "2134/5409 unique verified sessions; sharp skew-doubling transitive bound 2t−1 disproves archived plus-two sandwich already at seven vertices.",
+  "next_id": "mac-mini:2026-06-09:S2",
+  "next_index": 1900,
+  "coverage_note": "2135/5409 unique verified sessions; exact robust color/deletion tariff on adaptive full tree grids, strong Erdős 592 witness obstruction.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8615,5 +8619,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "574f839fc173fc7a7baaaa608e0a544d5c4ba88e"
+  "next_source": "1715ca9ce9d0db8d3293579e17d3bf60a140b295"
 }

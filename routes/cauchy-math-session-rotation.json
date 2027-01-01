@@ -8596,11 +8596,15 @@
     {
       "id": "mac-mini:2026-06-09:S2b",
       "commit": "d342d6e16ece599d4e4862185eec80950854a8d4"
+    },
+    {
+      "id": "kind-pasteur:2026-06-10:S1",
+      "commit": "1a30b1e2a41d32947152718af1fb649ec04bdc36"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-10:S1",
-  "next_index": 1902,
-  "coverage_note": "2137/5409 unique verified sessions; explicit width74 Chang M2 finite cutoff via exact 2C+1 tower-free capacity and Shearer.",
+  "next_id": "kind-pasteur:2026-06-10:S2",
+  "next_index": 1903,
+  "coverage_note": "2138/5409 unique verified sessions; structural primitive taxicab minimum by full split prime-power allocation and complementary-subset obstruction.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8627,5 +8631,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "8eb7757b8b490ab96d5596f7d6daaf0640ffabb1"
+  "next_source": "a394a6ae91bb15c032a1ce1556ee11f56df2f0a1"
 }

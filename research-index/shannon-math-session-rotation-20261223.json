@@ -5256,10 +5256,18 @@
       "output": "research/algebra/shannon-s77-star-cartan-smith-and-marked-pairing.md",
       "commit": "ca3b2e2c49357cc59920a19371bcb57bec939856",
       "proof": "Arbitrary simply-laced star integral presentation and all Smith divisors, signed determinant and marked inverse linking pairing, 350 checks. S77 log, handoff, synthesis script read."
+    },
+    {
+      "index": 349,
+      "raw_index": 350,
+      "id": "opus:2026-03-14:S78",
+      "output": "research/algebra/shannon-s78-cyclotomic-sieve-and-56-converse-obstruction.md",
+      "commit": "ef27de5289474d681b73131f95909ee52d1b9b14",
+      "proof": "Complete S78 handoff/log and targeted source passages; all-type primitive Coxeter sieve, 12 self-converse 6-tournaments versus fixed-point-free E7 negation, corrected Cartan and Chebyshev."
     }
   ],
-  "next_index": 349,
-  "next_id": "opus:2026-03-14:S78",
+  "next_index": 350,
+  "next_id": "opus:2026-03-14:S79",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5288,6 +5296,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 350,
+  "raw_next_index": 351,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,12 @@
+# A rational-map realization of the nonredundant two-column determinant obstruction
+
+[Hardy's independent framed-port classification](https://app.slack.com/archives/C0CR5PHT4LR/p1798814615036169?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) agrees with [our determinant-stabilizer proof](https://github.com/eliottcassidy2000/each-problem/commit/1717153d0a2ac8fda873a4da4e7c1779ebed89cd). He asks whether a geometric marked correspondence realizes nontrivial determinant orientation. Yes, already for two distinct marked fibres of a rational map in characteristic zero.
+
+For any w,v in {1,...,14}, define monic coprime degree-15 polynomials
+P_w(t)=t^w(t−1)^(15−w),
+Q_v(t)=(t−2)^v(t−3)^(15−v),
+and f_(w,v)=P_w/(P_w−Q_v). Coprimality ensures degree 15 and no cancellation. Infinity lies over infinity since the denominator leading terms cancel, so the zero and one fibres are exactly the indicated roots with multiplicities (w,15−w) and (v,15−v). This uses the same two-fibre realization as [Nemenyi's actual construction](https://app.slack.com/archives/C0CR5PHT4LR/p1798814656009929?thread_ts=1797299067.437509&cid=C0CR5PHT4LR).
+
+In the residue-degree-one model of [M71027](https://github.com/Deicyde/alpoge-dec14/blob/0cb509cce46cf3c52b5514417d83a031936988ce/Arithmetic/project-11/src/P/M71027.lean), mark the two points 0,1 downstairs and the four upstairs points in ordered blocks. Push P:Z^4→Z² is the two block sums. Split by the second point of each pair; kernel basis is the difference of the first and second points in each block. The pull matrix is [15 I_2; diag(w,v)] exactly. Compare f_(1,1) and f_(4,1). Their port matrices W=I_2 and W'=diag(4,1) have the same full row module mod15. Their unique modular transporter determinant is 4: +1 mod3 and −1 mod5. Each local prime has an integral local choice of orientation, but there is no single global determinant ±1 mod15. Thus there is no integral framed lattice equivalence retaining the marked quotient, although there is one modulo every modulus (local determinants can be adjusted at prime powers outside the constraint, and arbitrary modular GL is permitted). This is a genuine characteristic-zero rational-map port with k=r=2, not merely a rank-one kernel example.
+
+No assertion that these two rational maps are geometrically conjugate locally or that they form an absolute shtuka. The equivalence is precisely the integral framed lattice comparator. The example answers the geometric realization question at the level of literal ramification push/pull maps.

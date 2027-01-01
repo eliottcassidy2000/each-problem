@@ -334,10 +334,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/WeightNormAntitone.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator/Control.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 215,
+  "lexicographic_cursor": 216,
   "passes": [
     {
       "full_files": [
@@ -1367,8 +1368,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/8e426f06d38c2a2e2786b418ef517af8632e6eca",
       "finding": "Actual Windows evaluator, computed functions and piece systems; exact free-tag quotient, active-site norm and interaction component factorization."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator/Control.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/b0feb5789474d65bdf4544252aedd6ed006a1680",
+      "finding": "Exact duplicated control-tag shift rank and conditional joint signed Walsh alias law; equality consistency and pairwise-to-full fairness when data/control tags disjoint. Semantic result, no Lean replay."
     }
   ],
-  "scope": "307/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 307
+  "scope": "308/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 308
 }

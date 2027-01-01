@@ -5576,10 +5576,18 @@
       "output": "research/archive-2026-03-15-s116h3-exact-double-level-decimal-defect-clock.md",
       "commit": "f6714a182e49e8800c6e438e15c73d5d02f30ed8",
       "proof": "Full actual program and output; two-level mechanical word and exact defects j31 and k29; joint modular/angular fairness by equidistribution."
+    },
+    {
+      "index": 389,
+      "raw_index": 390,
+      "id": "kind-pasteur:2026-03-15:S116h4",
+      "output": "research/archive-2026-03-15-s116h4-arctanh-relative-absolute-pole-crossover.md",
+      "commit": "c5656639d5d275d1fc2b0cad63a0c2e1d10dc486",
+      "proof": "Full actual program/output; exact odds contraction, near-pole E1 crossover, sharp absolute and relative Taylor least-term laws."
     }
   ],
-  "next_index": 389,
-  "next_id": "kind-pasteur:2026-03-15:S116h4",
+  "next_index": 390,
+  "next_id": "kind-pasteur:2026-03-15:S116h5",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5608,6 +5616,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 390,
+  "raw_next_index": 391,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

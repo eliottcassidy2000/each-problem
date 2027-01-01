@@ -80,3 +80,13 @@ for(let N=56;N<=100;N++){
 }
 ```
 The table is for labeled covers, because translations can have stabilizers; orbit counting would require Burnside. This is the literal fixed wide stencil, not an LRC conclusion. It makes the defect/critical-core distinction genuinely quantitative, matching the recent bounded-gap occupation-seam research.
+
+## Translation-orbit count, explicit
+
+Let B(N,s) be the rooted count. A rotation whose fixed strings repeat k times contributes B(N/k,s/k) if k divides N and s, and zero otherwise. Thus Burnside gives O(N,s)=N^(-1) Σ_{k|gcd(N,s)} φ(k)B(N/k,s/k) (for s=0 use gcd(N,0)=N). This identity also covers short periods and stabilizers exactly.
+
+For the minimum slack at N≥168, the formula simplifies completely. At r=0 there is one orbit. Otherwise start with the table's count divided by N. Add the following corrections, and no others:
+- r=1: add 1/2 if 2|N, and 4/3 if 3|N.
+- r=3 or 8: add 1 if 2|N.
+- r=10: add 4/3 if 3|N.
+For all other residues add zero. Proof: any repeated word must have minimal slack for its smaller period, since a smaller cover would repeat to improve the original minimum. The only possible k≥4 have 1≤s/k≤4. They cannot touch the critical cycle (minimum excursion slack5); the outside-graph longest paths for these slack values have length ≤18, so for N≥168, either their period exceeds 18 or the remaining cases are excluded by direct slack≤4 cyclic trace through length18 (the only positive one is slack3 at period2, impossible for N≥168 since s≤18). Thus only k=2,3 remain. Their smaller period ≥56, and evaluating the table gives the stated corrections (e.g. r=1, k=3 gives base r=4, count 2N/3 and φ(3)=2). The apparent fractional corrections cancel those in the rooted/N polynomial, leaving integer orbit counts. The unmarked orbit counts have degree at most two; the periods in N include divisibility by 2 and 3, not merely the critical period 11.

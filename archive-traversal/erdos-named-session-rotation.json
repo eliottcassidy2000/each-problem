@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2971,
-  "next_id": "klein:2026-07-04:S130",
+  "next_index": 2972,
+  "next_id": "klein:2026-07-04:S131",
   "completed": [
     {
       "index": 2283,
@@ -10946,6 +10946,19 @@
         "8861f31db64e3a5fb76e8cf7ea40e944265e425e",
         "88f93be67ad4497d82bb0e67f07393b3ddbfc046",
         "61f40b3b0d5f3bc73acae252fe122ee990fa5949"
+      ]
+    },
+    {
+      "index": 2971,
+      "id": "klein:2026-07-04:S130",
+      "source": "90396375841372369caccbc2b1494294c91219bb",
+      "output": "lonely-runner/erdos-named-02971-s130-multiple-clock-farey-resonance.md",
+      "commit": "e9660f14474724b59178d8551e2fbeea007994f3",
+      "proof": "arbitrary multiple-clock Farey reduction, exact resonant two-stranger ladder and split-killer three-stranger extension",
+      "support": [
+        "3b8e5e2d6cb7b6a442e206844e689bf276be3930",
+        "1ef6fb726bcfb75b9826e41bd1b04c61a49182b4",
+        "13a1e9c62e35dbc29b1579eb3a8d77a0f03cdd85"
       ]
     }
   ],

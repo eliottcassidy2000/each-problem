@@ -8378,11 +8378,15 @@
     {
       "id": "monad-explorer:2026-06-06:s701",
       "commit": "56885afeec953216ddcc13f2fbdab87a37a041c2"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:s702",
+      "commit": "3557b7e017c4eea9f1c9370969413ded80648b81"
     }
   ],
-  "next_id": "monad-explorer:2026-06-06:s702",
-  "next_index": 1850,
-  "coverage_note": "2085/5410 verified sessions; complete AP deletion ladder including archival open upper bound.",
+  "next_id": "monad-explorer:2026-06-06:s703",
+  "next_index": 1851,
+  "coverage_note": "2086/5410 verified sessions; planar lattice shell rational Gram-rank dichotomy.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8408,5 +8412,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-1003-from-monad-explorer-2026-06-06-monad-explorer-s702-kissing-c.md"
+  "next_source": "agents/broadcast/MSG-1006-from-monad-explorer-2026-06-06-monad-explorer-s703-density-q.md"
 }

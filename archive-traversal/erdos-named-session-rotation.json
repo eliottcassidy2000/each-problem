@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3025,
-  "next_id": "klein:2026-07-05:S141",
+  "next_index": 3026,
+  "next_id": "klein:2026-07-05:S141b",
   "completed": [
     {
       "index": 2283,
@@ -11640,6 +11640,20 @@
         "4371653d47abe329645b987c5ab8ecbc06b07305",
         "7fbb8112606f3ecb701df7b429b292189aed4d8b",
         "8e3363eb355ce1b6323a7a7f45a4ce6c1a0d5e38"
+      ]
+    },
+    {
+      "index": 3025,
+      "id": "klein:2026-07-05:S141",
+      "source": "a507d2ea28a244a29b186f5cfcb1e80a64638075",
+      "output": "lonely-runner/erdos-named-03025-klein-s141-exact-non-affine-lift-wall.md",
+      "commit": "aa6ba153dab149ef31ead749d3399ee7f77f0a96",
+      "proof": "exact first non-affine lift wall finite collision compiler; 5040 exact height rows, 1207 beyond strengthened Bezout guard",
+      "support": [
+        "1b87fd312d2162ff70023ed0edb4a8dcc7a0a063",
+        "810b218921b421eb2411c92e1fdb88cdf1e18952",
+        "ea1574657441dfbd0389a52109f7618beb18e173",
+        "7de5da5dfd5419222dbdeab51f582434a404c586"
       ]
     }
   ],

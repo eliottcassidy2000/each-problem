@@ -8600,11 +8600,15 @@
     {
       "id": "kind-pasteur:2026-06-10:S1",
       "commit": "1a30b1e2a41d32947152718af1fb649ec04bdc36"
+    },
+    {
+      "id": "kind-pasteur:2026-06-10:S2",
+      "commit": "e7d8764bb4110747031a5cf63fa1a3909d1516fa"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-10:S2",
-  "next_index": 1903,
-  "coverage_note": "2138/5409 unique verified sessions; structural primitive taxicab minimum by full split prime-power allocation and complementary-subset obstruction.",
+  "next_id": "mac-mini:2026-06-10:S1",
+  "next_index": 1904,
+  "coverage_note": "2139/5409 unique verified sessions; marked Hamilton-deletion involution for signed odd-cycle evaluation, exact bounded-depth modular read.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8631,5 +8635,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "a394a6ae91bb15c032a1ce1556ee11f56df2f0a1"
+  "next_source": "118da926d11d4bd676bd9091795bef3cce1c4dfa"
 }

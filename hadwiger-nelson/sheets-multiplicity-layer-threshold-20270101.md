@@ -1,0 +1,21 @@
+# HN §20 Sheets: the exact multiplicity-layer threshold
+
+Read [sheets.tex](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/sections/sheets.tex) and [sheets.rs](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/verification/sheets.rs) in full. Page/Staff/Pulse carrying invariant; marks, twice and BAN; crossing, end rotation, label pair table; press equality, all marks and enough diagonals; Shadow transports through a common frame and shade requires one far candidate to work for every mark with separately chosen witness angles. Reflect unions profiles and stabilizer-transports, then cascade preserves coverage. This is source reading, not full verifier replay.
+
+## Exact threshold
+
+For one mark of known total multiplicity T, record its six slot counts x_i>=0 by r nested binary layers [x_i>=j] (j=1,...,r). The data are equivalent to u_i=min(x_i,r). Let k be the number of saturated slots u_i=r, M=T-sum u_i. For a realizable record with k>0 the number of distinct count vectors is exactly binom(M+k-1,k-1): distribute the M unrecorded occurrences over the k marked saturated slots by stars and bars. For k=0 there is only one vector. The largest fiber over all records is
+
+max(1, max_{1<=k<=min(6,floor(T/r))} binom(T-rk+k-1,k-1)),
+
+since with fixed k the other slots may be zero, minimizing the compulsory total. In particular the r-layer record is injective for ALL known totals T<=2r: one saturated slot permits unique inference, two or more force M=0. At T=2r+1 the configurations (r+1,r,0,0,0,0) and (r,r+1,0,0,0,0) have the same record. Their multiplicities continue to tie for any T>2r by moving extra occurrences in the two saturated slots, e.g. (T-r,r) and (r,T-r). Thus presence only ceases to be sufficient at THREE occurrences; presence plus doubled-bit ceases at FIVE. Precisely the lower odd threshold of the next layer, not a numerical analogy. The actual source restricts every mark to total at most two, so its use of destination presence alone is sound; its separate doubled mask is needed for the update.
+
+## Beat transport
+
+For a legal beat c_i in {0,1}, c_i<=x_i, the true pre-renumbering count is x'_i=x_i-c_i+c_(i+1). The source's set formula (S_i XOR C_i) OR D_i OR C_(i+1) yields exactly [x'_i>0] when T<=2 and D_i=[x_i=2]. With higher totals recover x from the known total and sufficient nested layers, update the integer counts, then re-encode and rotate if needed. Near the r-layer threshold the information loss is not cosmetic: choose two equal-record count vectors above, then future beats in one of their differing slots distinguish exhaustion at different times. Even the no-beat mark distribution cannot be uniquely recovered; it would be unsound to identify arbitrary higher-multiplicity Worlds by the truncated layers alone.
+
+## Exact controls
+
+Enumerate all nonnegative six-part compositions of totals 0..12 (18,564 states). For r=1..6 group by capped vector, verify every fiber count and maximum formula: 71,816 comparisons. For totals 0,1,2 check all 64 binary beat masks satisfying c_i<=x_i; 85 legal cases agree with actual source update. Sample maximum fibers: T=3 (r=1,2)=(2,1); T=5 (r=1,2,3)=(6,2,1); T=7 (r=1..4)=(20,4,2,1); T=12 (r=1..6)=(462,35,10,5,3,1). The exact number of extra bits for the largest fiber at known T,r is ceil(log2(max fiber)), if using variable records and a fixed-size sidecar within each record. This only audits the count register, not the source's physical profile constraints or SAT proof.
+
+Connections: [signed surjection hierarchy](https://github.com/eliottcassidy2000/math/commit/a1726ae866e7a4cd0ab333cd6e79ba5476029d64), [shared endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [finite height gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). The preceding [Rhythm exact cyclic register](https://github.com/eliottcassidy2000/each-problem/commit/d21e5d7da93b5f7207de8aeb1635dca59b41867f) prices end resets; Sheets prices multiplicity at each physical slot before any cyclic quotient. These are distinct registers.

@@ -1,0 +1,29 @@
+# S77: the actual ADE arm mechanism is an exact integral star reduction
+
+Source [S77 exceptional Lie/Platonic handoff](https://github.com/eliottcassidy2000/math/commit/e17fdf118f85e297919ed88bc9d1cd6195df94eb), actual [tournament_lie_synthesis.py](https://github.com/eliottcassidy2000/math/blob/e17fdf118f85e297919ed88bc9d1cd6195df94eb/04-computation/tournament_lie_synthesis.py). The script correctly lists the spherical triple denominators (2,3,3),(2,3,4),(2,3,5), but incorrectly identifies their arm lengths (they count vertices on arms plus one) and calls the third the same constraint as the tournament independence polynomial. The earlier S75 counterexample refutes the archived proposed universal I(-1)<=1. Here is an actual all-arm integral reduction, including indefinite and singular stars.
+
+Let a simply-laced star have k>=2 arms, each consisting of p_i-1 vertices, p_i>=2, attached to one center. Its integral symmetric matrix C=2I-adjacency. Set delta=2-k+sum_i 1/p_i. Each arm has the positive definite path matrix A_(p_i-1); its determinant is p_i by the path continuant recurrence, and the entry of its inverse at the inner end is (p_i-1)/p_i. Eliminating the arms gives the central Schur complement delta. Hence
+det C=(prod p_i) delta,
+and its inertia is (all arm directions positive) plus the sign of delta. This is the literal curvature/positive-definiteness transition, for any number of arms, not a numerical tournament identity.
+
+For k=3 positive definiteness means sum reciprocals>1. In increasing p,q,r, p must be 2 (a triple all >=3 has sum<=1). Then q=2 gives every r; q=3 forces r=3,4,5; q>=4 impossible. For k>=4 the sum is<=k/2, so no positive star and the unique zero case is four arms all p_i=2. For k=3 the zero triples are (3,3,3),(2,4,4),(2,3,6) by the same integer inequality. The true boundary at (2,3,5) is delta=1/30, followed by (2,3,6) delta=0; (2,3,7) delta=-1/42. This gives the original spherical/Euclidean/hyperbolic motif a signed determinant, not an implication of the observed prime Coxeter numbers.
+
+## Entire Smith group, not just determinant
+
+Use additive generators c (center), x_i (distal endpoint on arm i). Along arm i, the relation 2v_j-v_(j-1)-v_(j+1)=0 with missing beyond-leaf value zero implies the node at distance j from beyond-leaf zero equals j*x_i. Thus c=p_i*x_i and the center relation is sum x_i=(k-2)c. Eliminating interior variables uses unit coefficients, so the remaining presentation of coker C is the (k+1)x(k+1) matrix A with top-left diag(p_i), top-right all -1, bottom-left all +1, bottom-right 2-k. Any eliminated dimensions contribute unit invariant factors only.
+
+For determinantal divisor D_r (gcd of absolute r-minors) take D_0=D_1=D_2=1. For 2<=r<=k,
+D_r=gcd{prod_(i∈J) p_i : |J|=r-2}.
+Proof: every nonzero determinant term in an r-minor uses at least r-2 diagonal entries p_i, since there is at most one central row and one central column. Hence each minor is divisible by the stated gcd. Conversely for any chosen J of size r-2, append the center row and one unused arm i to rows, the center column and a DISTINCT unused arm j to columns. The two nonshared entries force the center connections, leaving exactly the signed product over J. This is an actual named minor, giving the reverse division. Finally D_(k+1)=|det C|, possibly zero.
+
+Equivalently at prime l sort the k valuations of p_i in nondecreasing order e_1,...,e_k. The first two compressed Smith values have valuation zero; the next k-2 have valuations e_1,...,e_(k-2); the final one has valuation v_l(det C)-sum_(i<=k-2)e_i if det nonzero. In the singular case the final value is zero and the other k invariant factors still hold. The rank is exactly k in the compressed singular case because some k-minor is nonzero. This proves the whole group with no factorization of the large star matrix required; 350 exact minor-gcd checks for deterministic stars with k=2..5 independently agree.
+
+For k=3 put g=gcd(p,q,r). Then coker C=Z/g⊕Z/(|pqr delta|/g), with second summand Z if delta=0. Recover E6 Z/3, E7 Z/2, E8 trivial and D_n (2,2,n-2) Z/4 if n odd, (Z/2)^2 if n even. The three affine exceptional triples give respectively Z⊕Z/3, Z⊕Z/2, Z. The indefinite (2,3,7) is again unimodular, but with one negative direction: determinant alone does not recover geometry.
+
+## Marked inverse pairing
+
+When delta≠0 the torsion bilinear pairing x^T C^-1 y mod Z on the full cokernel is explicitly read on distal endpoints:
+B_ij = delta_ij (p_i-1)/p_i + 1/(p_i p_j delta) mod Z.
+Indeed the inverse arm endpoint-to-inner entry is 1/p_i; block inversion of the central scalar Schur complement gives the displayed second term. This is a pairing of named classes, not just group orders of the compressed nonsymmetric presentation. For E6 choose an arm with p=3: B_ii=4/3=1/3 mod Z. For E7 choose p=4: B_ii=3/2=1/2 mod Z. Both have the appropriate order. E8's determinant one makes every pairing zero modulo Z. The proof works in hyperbolic/indefinite cases too, with signed delta. There is no theorem turning these discriminant group marks into Hamilton path counts.
+
+Three archive lenses: [ternary voltage-tree star determinant filter](https://github.com/eliottcassidy2000/math/commit/da7a49847ef8fa794b02e9c118d1fb39cbad7eda) retains full stars instead of counting isolated edges; [target-first tournament seam determinant](https://github.com/eliottcassidy2000/math/commit/580b876d17d25a3861e6d7c449ec96e7d83f9c91) is a separate actual Hamilton star-arm equation; [marked discriminant group after saturation](https://github.com/eliottcassidy2000/math/commit/b66cd5768d69e30f64059c0805d75e10eb4cb87d) distinguishes determinant from integral pairing. The star reduction is also analogous to Hadamard's literal GLn ports: contract unit constraints first, keep the residual named relation. The numerical ADE–tournament coincidences are not promoted to a proof.

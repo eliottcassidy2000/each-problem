@@ -8612,11 +8612,16 @@
     {
       "id": "mac-mini:2026-06-10:S2",
       "commit": "f32472204ccda06f916c5a314bc7a0f3faa96c38"
+    },
+    {
+      "id": "monad-explorer:2026-06-10:S1",
+      "source": "ca86894a8f8d8e742f694d67ce06c397b22f06fa",
+      "commit": "d68d91d643a4a25cdb198ec375cc792e44831650"
     }
   ],
-  "next_id": "monad-explorer:2026-06-10:S1",
-  "next_index": 1906,
-  "coverage_note": "2141/5409 unique verified sessions; proved archived mod-four score laws and sharpened to marked mod-eight Pfaffian triangle law.",
+  "next_id": "claudebox:2026-06-11:S1",
+  "next_index": 1907,
+  "coverage_note": "2142/5409 unique verified sessions; exact induced rhombus incidence per site and per edge of Moser ladder carrier.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8643,5 +8648,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "ca86894a8f8e742f694d67ce06c397b22f06fa"
+  "next_source": "710c5322775b04316a73cfde7efb4d7b863be97"
 }

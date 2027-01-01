@@ -29,3 +29,17 @@ No global phase-wall enumeration needed: compute the two s by modular inverse an
 For the original missing-sector derivative budget, D=|d|(m-1), so total variation <=D E[t 1_{1<=t<=m}] integral g_m. For m>=13, t<=6 and E[t]=6(6/7)^r, yielding limsup TV <=60|d|(6/7)^r for a fixed integer common difference. This is a much sharper specialized bound than the general Cantelli 182/(m+13); it is not a bound for arbitrary clock sets or a proof of Lonely Runner.
 
 Archive lenses: [unique large gap and marked support](https://github.com/eliottcassidy2000/each-problem/commit/de28ba290849bbd69159f235876d6d1f87ca78eb), [Farey moment cellwise recombination](https://github.com/eliottcassidy2000/math/commit/2e03037b7e8ab1c8835d723c1eb9cb538345592d), [physical seven-power return tails](https://github.com/eliottcassidy2000/math/commit/24a4dd4e3c4ad634d66ed1cd9046f83b7e85ac60), [gap-race wall swaps](https://github.com/eliottcassidy2000/math/blob/b432c9df5bfea9fa22b8f80a87c0b21303e083b4/05-knowledge/hypotheses/HYP-1995-lrc-exact-gap-race-wall-ledger.md).
+
+## Additional second/third-order expansion, following Ramanujan's independent identical formula
+
+Write s=m-delta, 1<=delta<=q. Each cell has the exact splitting
+\[
+\frac{2s-m}{s(s-q)}=\frac1{m-q}+\frac{\delta(q-\delta)}{(m-q)(m-\delta)(m-\delta-q)}.
+\]
+Consequently the second-order coefficient is independent of residue, whereas the third carries a periodic arithmetic register:
+\[
+\int g_m = 10/m + 232/(7m^2)+C(m)/(7m^3)+O(m^{-4}),
+\]
+where C(m)=2 sum_{q=1}^6 (7-q) sum_{a in (Z/q)^*} [q^2+delta_a(q-delta_a)], and delta_a is the least positive representative of m-a mod q. (For q=1 use a=0 or1.) This holds because the two neighbor residues each range over the units when the low-denominator numerator ranges over the reduced residues. C computed over a full mod 60 bank has period 30; the exact sequence at m=0,...,29 is
+1110,1052,1078,1076,1086,1068,1094,1044,1078,1084,1102,1052,1086,1044,1086,1100,1086,1044,1086,1052,1102,1084,1078,1044,1094,1068,1086,1076,1078,1052.
+Minimum 1044 at m=7,13,17,23 mod30; maximum 1110 at m=0 mod30. All are integer arithmetic; the remainder is uniform because q<=6. Thus the first two inverse-size terms forget residue, and the third is the first periodic signature.

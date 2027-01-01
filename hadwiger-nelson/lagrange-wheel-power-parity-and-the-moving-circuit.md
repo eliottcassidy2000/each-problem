@@ -1,0 +1,42 @@
+# The wheel relation changes support when the powers change parity
+
+For $n\ge2$ put $B_n=(n/2)\tan(\pi/(2n))$. The [prime-wheel calculation](https://github.com/eliottcassidy2000/each-problem/commit/6f9ed26645373851a5e2de48b95dcd66725c4970) concerns $\pi/2-B_n$ for odd orders. Even indices below are a trigonometric continuation, not proposed Reuleaux wheels. Compare the [complete first-power conjugate bank](https://github.com/eliottcassidy2000/each-problem/commit/47f0acea0fec2b8d45e3365ea57585ecdbc658cb).
+
+## One marked power per order
+
+Choose **independently** positive integers $k_n$ of a single parity. Put $T_n=B_n^{k_n}$. On the entire ladder the rational kernel has dimension one. Every finite subbank inherits exactly the relations supported in that subbank.
+
+* All odd: the unique circuit has support $\{2,3,6\}$. Write $(6-3\sqrt3)^{k_6}=a+b\sqrt3$ and $c=(3/4)^{(k_3-1)/2}/2$. The relation is $T_6=aT_2+(b/c)T_3$. In degree one this is the familiar $B_6=6B_2-6B_3$.
+* All even: the unique circuit has support **only** $\{2,3\}$. It is $T_3=(3/4)^{k_3/2}T_2$. In particular the sixth order, formerly redundant, is now indispensable. For example $B_6^2=63-36\sqrt3$.
+
+The odd conclusion also holds for a nonzero polynomial with nonnegative rational coefficients in the positive odd powers **starting at three** at each order, allowing a single pure first power as an alternative. The even conclusion similarly allows arbitrary nonzero nonnegative rational combinations of positive even powers, replacing the displayed exceptional coefficients by actual evaluations at 2, 3 and 6. The support is unchanged by positivity: at order six the values at $6\pm3\sqrt3$ are positive and distinct.
+
+## Proof
+
+Use $q_n=n$ for odd $n$, $q_n=2n$ otherwise. These moduli are distinct. Then $B_n=(n/2)\cot(\pi a_n/q_n)$, with $a_n=(n-1)/2$ or $n-1$, respectively, always a unit. Divide the **entire** proposed relation by $i$ for odd powers, and do nothing for even powers. Since $\cot(\pi a/q)=i(\zeta_q^a+1)/(\zeta_q^a-1)$, the transformed summand belongs to $\mathbb Q(\zeta_{q_n})$. This removes the extra mod-four twist even when $4\mid q_n$: one applies automorphisms to the quotient, not to the separate factors.
+
+For any character $\chi\bmod q$ matching the parity, the resolvent of a transformed summand is a nonzero scalar times
+$$
+\sum_{u\in(\mathbb Z/q)^\times}\chi(u) P\!\left((n/2)\cot(\pi u/q)\right),
+$$
+with $P$ the selected monomial or polynomial. Indeed the substitution $u\mapsto a_nu$ contributes a character scalar independent of the power. For power one this is nonzero by the partial fraction identity $\sum\chi(u)\cot(\pi u/q)=2qL(1,\chi)/\pi$ and Dirichlet nonvanishing (odd characters are nonprincipal). Equivalently use [Okada's cotangent independence theorem](https://matwbn.icm.edu.pl/ksiazki/aa/aa3841.pdf#page=9) in its first-order case and the matrix of embeddings.
+
+For higher powers no analytic nonvanishing theorem is necessary. Pair $u,-u$ and choose representatives $1\le u<q/2$. Since $x\cot x$ decreases strictly on $(0,\pi/2)$,
+$$
+0<\frac{\cot(\pi u/q)}{\cot(\pi/q)}<1/u\qquad(u>1).
+$$
+The sum of the absolute ratios of **all** other terms to the $u=1$ term is bounded by $\sum_{u\ge2}1/u^2<1$ for every admitted polynomial of minimum degree at least two. The leading pair cannot cancel. This argument also works when the degrees and coefficients are chosen separately at different orders.
+
+Now take a modulus maximal under divisibility in the remaining finite support. If it admits a primitive character of the selected parity, inflate that character to the lcm of all moduli and sum the conjugated relation with those character weights. Each other term vanishes by summing on the kernel of reduction to its modulus: the primitive conductor does not divide it. Only the nonzero resolvent above remains, impossible.
+
+Here is the complete exception check for odd moduli and multiples of four. Every odd prime power except 3 has primitive characters of both parities: on its cyclic unit group use exponents 1 and 2 of a generating character (for higher powers both are nontrivial on the final reduction kernel). At $2^s$, $s\ge3$, choose a faithful character on $\langle5\rangle$ and either sign on $-1$. At 3 and 4 the only primitive character is odd. Chinese remaindering leaves just 12 without primitive **odd** character, and just 3 and 4 without primitive **even** characters.
+
+For the odd bank first eliminate order 6 by its explicit identity, retaining orders 2 and 3 if needed. For the even bank first combine the rational entries at 2 and 3 into a single constant; every remaining primitive even projection kills that constant. The stated relations now exhaust the kernel. In the odd case $a,b$ are both nonzero by the two positive distinct conjugates, and $T_2=1$ in the monomial case. This proves the assertions.
+
+## What exponentiation recovers
+
+For $E_n=\exp(-T_n)$ the entire Laurent relation ideal over $\overline{\mathbb Q}$ is generated by the binomial from the primitive integral version of this relation (or is zero if the circuit is absent). Group monomials by equal exponent sum. Distinct sums are algebraic, so Lindemann–Weierstrass forces cancellation within each group separately. Differences within one group are multiples of the primitive binomial up to Laurent units.
+
+For example set $X_n=\exp(\pi/2-B_n^2)$. The even circuit gives **$X_3^4/X_2^3=\exp(\pi/2)$** without the sixth order. More generally the common factor raised to the sum of the primitive coefficients is exactly the corresponding Laurent monomial in the shifted coordinates. For pure even powers this sum is $4^{k_3/2}-3^{k_3/2}$ with the displayed orientation. This extraction is multiplicative; it does not establish joint algebraic independence with $\exp(\pi/2)$.
+
+**Why not mix parities?** At distinct orders $2,3,6$ one has $B_6^2+72 B_3-63 B_2=0$. The sixth order can reappear in an even-power relation as soon as another coordinate changes parity. There is no single global division by $i$ for that test. No assertion on $\pi^e$, the no-nine harmonic sum, or geometric coloring is needed.

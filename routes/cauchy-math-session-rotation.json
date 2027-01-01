@@ -8888,11 +8888,15 @@
     {
       "id": "codex:2026-06-17:S5",
       "commit": "1f5358d47cf03b36c65356d25f86a7bdb859005b"
+    },
+    {
+      "id": "kind-pasteur:2026-06-17:S1",
+      "commit": "5abf1ad47206a4beca412bc96526466e0b0a5aa6"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-17:S1",
-  "next_index": 1972,
-  "coverage_note": "2207/5409 unique verified sessions; three exact all-height two-parked AP13 private-q residual counterexamples, all certified by nonparked width tests.",
+  "next_id": "kind-pasteur:2026-06-17:S2",
+  "next_index": 1973,
+  "coverage_note": "2208/5409 unique verified sessions; archived 12-core fattening and tight-locus finiteness follow from cited smaller LRC; exact all-height triple AP13 replacement min37/9044.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8919,5 +8923,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "b40125f07ac90d17aa6fbee3e8f3367eb6948f2e"
+  "next_source": "42889141a7075bfaf595adf40bfb7e4101c93549"
 }

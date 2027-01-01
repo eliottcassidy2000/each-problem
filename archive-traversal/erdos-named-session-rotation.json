@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3053,
-  "next_id": "opus:2026-07-05:S75",
+  "next_index": 3054,
+  "next_id": "opus:2026-07-05:S76",
   "completed": [
     {
       "index": 2283,
@@ -12015,6 +12015,19 @@
         "5624e881308fa4b14d91afbe81db98cef110f2b8",
         "13415bfb9e62e383f7ef224b4f90b7998dc8661c",
         "15fcf38e15836b9bcb7b661e0f108e28ec0ae943"
+      ]
+    },
+    {
+      "index": 3053,
+      "id": "opus:2026-07-05:S75",
+      "source": "ac0762d1705cc602c76ac41fa96183ebe1026599",
+      "output": "lonely-runner/erdos-named-03053-s75-exact-first-cell-escape.md",
+      "commit": "33e8f9f9262da59180a92d792f1170032b96ade9",
+      "proof": "Exact first-cell LP and speed-sensitive missing residue gap, 10620 checks",
+      "support": [
+        "2bf9f12598e52b115cb7e9123d27d0ad5f47aa14",
+        "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
+        "0d181b43d51f4d5f9031045961a41beca6bf8151"
       ]
     }
   ],

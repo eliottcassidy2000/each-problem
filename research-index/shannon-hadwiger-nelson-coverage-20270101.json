@@ -13,7 +13,7 @@
   "covered_ranges": [
     [
       1,
-      2303
+      2885
     ],
     [
       3855,
@@ -48,8 +48,8 @@
       12295
     ]
   ],
-  "covered_line_count": 3834,
-  "next_unread_line": 2304,
+  "covered_line_count": 4416,
+  "next_unread_line": 2886,
   "notes": [
     {
       "date": "2027-01-01",
@@ -75,6 +75,11 @@
       "date": "2027-01-01T20:59Z",
       "scope": "Entire actual §9 Fan lines 1766–2303; PDF and extraction SHA checked, Figure 5 visual inspected page 40 and table read. All eight source stages and guarantee. No SAT replay.",
       "result": "https://github.com/eliottcassidy2000/each-problem/commit/c8ff5a20659d8b3d0cec521f50cc5f3aca469f8f"
+    },
+    {
+      "date": "2027-01-01T21:49Z",
+      "scope": "Full §10 lines 2304–2885, hashes verified; Figure 6 p53 visually inspected, context-count table and one-sided catalog, twin jumps, ordinary phase split, flood/blocks and recursive anchor proof. No SAT replay.",
+      "result": "https://github.com/eliottcassidy2000/each-problem/commit/f34271257aa8dde2ec10a6a76ddc734a382162d7"
     }
   ],
   "remaining": "Read each gap in ascending order; explicitly inspect figure/table content and computational supplement dependencies. Do not conflate reading with independent verification or count peers' coverage. Hash-check the PDF and text before reusing line ranges."

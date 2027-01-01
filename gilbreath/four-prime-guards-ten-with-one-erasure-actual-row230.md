@@ -39,7 +39,7 @@ Let E*,F* be the unions of prime divisors of all composite endpoints individuall
 
 ## Why the erasure cost is ten, not eight or nine
 
-Each of the four rows needs two hits. In particular both primes of each of the first two rows are mandatory. With at most nine extra guards there is room for at most one prime q outside U. After erasing 31, even e needs outside help in E. After erasing 11, even f needs outside help in F. Thus q belongs to (E*∩F*) minus U, a list of 49. Of these, **only 181** works together with f in F. But e together with 181 fails in E. This proves the lower bound by monotonicity, including the case of nine inside U.
+Each of the four rows needs two hits. In particular both primes of each of the first two rows are mandatory. With at most nine extra guards there is room for at most one prime q outside U. After erasing 31, even e needs outside help in E. After erasing 11, even f needs outside help in F. Thus q belongs to (E*∩F*) minus U, a list of 49. The [literal F witness](six-witness-row230-complete-erasure-curve.md) forces that common prime to be 43 or 181. The E witness survives even both together. This corrects the earlier erroneous assertion that only 181 rescued F. This proves the lower bound by monotonicity, including the case of nine inside U.
 
 For the ten displayed guards at least one transversal survives any one erasure. B,C,D are covered by their two alternatives. If 31 is lost, {11,19,47,67,23} works in E. If 11 is lost, {31,19,47,67,43} works in F. Otherwise the individual guards suffice. Erasing 31 and 6190747 together always permits the first witness.
 
@@ -190,8 +190,8 @@ e=(E&U)-{31};f=(F&U)-{11}
 assert not wins(D[4],e) and not wins(D[5],f)
 S=(E&F)-U
 assert len(S)==49
-assert {q for q in S if wins(D[5],f|{q})}=={181}
-assert not wins(D[4],e|{181})
+assert wins(D[5],f|{43}) and wins(D[5],f|{181})
+assert not wins(D[4],e|{43,181})
 assert wins(D[4],{11,19,47,67,23})
 assert wins(D[5],{31,19,47,67,43})
 ~~~

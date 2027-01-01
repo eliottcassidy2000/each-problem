@@ -314,10 +314,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/EdgeSplitting.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/Iteration.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/RoutingMove.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/RoutingMove.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/SideConditions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/StarMove.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 194,
+  "lexicographic_cursor": 196,
   "passes": [
     {
       "full_files": [
@@ -1283,8 +1285,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/7cf8aef4c937e1a2b4a12dad20171b37a8021be4",
       "finding": "Sharp scalar halving threshold 7/32 vs 1/8, c-dependent bound; exact affine load and size recurrences. No Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/SideConditions.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/StarMove.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/29b362d7421f18af9c196e2419a281276a0a7553",
+      "finding": "Exact minimum CompConst fields and redesigned square-root budgets; doubled star gain 1/20480 via coupled cardinal fraction. No Lean replay."
     }
   ],
-  "scope": "287/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 287
+  "scope": "289/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 289
 }

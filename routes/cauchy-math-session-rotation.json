@@ -8761,11 +8761,15 @@
     {
       "id": "kind-pasteur:2026-06-15:S5",
       "commit": "468bc4e9cd832e5073ddd5e32bb45824cf8a98f2"
+    },
+    {
+      "id": "kind-pasteur:2026-06-15:S6",
+      "commit": "ac312a9ae853021275535f7c69e831dc0ce3feed"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-15:S6",
-  "next_index": 1942,
-  "coverage_note": "2177/5409 unique verified sessions; exact weighted support OMWU local stability threshold.",
+  "next_id": "kind-pasteur:2026-06-15:S7",
+  "next_index": 1943,
+  "coverage_note": "2178/5409 unique verified sessions; raw versus centered odd-cycle-packing Walsh hierarchy.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8792,5 +8796,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "20ab07f3609750172fb72e08fd04f08bdc016d66"
+  "next_source": "fe2d5a1e10e1477c42a925c27dc4434698038f2b"
 }

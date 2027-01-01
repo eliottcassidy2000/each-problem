@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3050,
-  "next_id": "mac-mini:2026-07-05:S59",
+  "next_index": 3051,
+  "next_id": "mac-mini:2026-07-05:S60",
   "completed": [
     {
       "index": 2283,
@@ -11976,6 +11976,19 @@
         "80aaa77d6d85d31830edd43345d706393fa36e5b",
         "abstract-structures/concepts/residue-tree-precision/README.md",
         "abstract-structures/concepts/guarded-ternary-allocation/README.md"
+      ]
+    },
+    {
+      "index": 3050,
+      "id": "mac-mini:2026-07-05:S59",
+      "source": "ff37ce6f3355d60a839fe7d5fccfb1ed8986c1c9",
+      "output": "lonely-runner/erdos-named-03050-s59-two-outsider-crt-free-ride.md",
+      "commit": "5b392cf77b0d0253e1fd3a993f5bd48935a8b9b1",
+      "proof": "Two outsiders on primitive dilated AP c>=2 avoid gap via effective periods and c=2 unit bank; 226260 exact checks",
+      "support": [
+        "037ac5bcd00d8d242b6a7f181bb89608595b1833",
+        "abstract-structures/concepts/divisor-symmetry-unit-quotient/README.md",
+        "abstract-structures/concepts/shared-height/README.md"
       ]
     }
   ],

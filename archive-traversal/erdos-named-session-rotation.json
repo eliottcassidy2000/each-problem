@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2962,
-  "next_id": "kind-pasteur:2026-07-04:s5",
+  "next_index": 2963,
+  "next_id": "kind-pasteur:2026-07-04:s6",
   "completed": [
     {
       "index": 2283,
@@ -10830,6 +10830,19 @@
         "67d53a3048f694df480a2b240c837758b62a944e",
         "5cd008af5da432c227053dffe861ca8b624980e1",
         "923e3a2b463cdacd5db70c1cde83e8ca2d5141f5"
+      ]
+    },
+    {
+      "index": 2962,
+      "id": "kind-pasteur:2026-07-04:s5",
+      "source": "d29b06add7acce258122f2d37827f30252913d53",
+      "output": "lonely-runner/erdos-named-02962-s5-sharp-two-phase-connected-peel.md",
+      "commit": "65b672ae8e95fc61ee89f0a674b75b1333772859",
+      "proof": "exact arbitrary-phase two-gate connected bad-component width, sharp discontinuous wall, new unequal-speed peel",
+      "support": [
+        "e10c39fe6f6b75df244980076d9af6cd9823171e",
+        "eb8d2580e1490f11ed06ad56f8729413be2b33d9",
+        "4c942afd9ed5833f5ced034c7524e7048f5bb862"
       ]
     }
   ],

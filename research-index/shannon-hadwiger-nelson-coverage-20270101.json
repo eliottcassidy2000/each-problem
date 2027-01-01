@@ -13,10 +13,6 @@
   "covered_ranges": [
     [
       1,
-      3648
-    ],
-    [
-      3855,
       4037
     ],
     [
@@ -48,8 +44,8 @@
       12295
     ]
   ],
-  "covered_line_count": 5179,
-  "next_unread_line": 3649,
+  "covered_line_count": 5385,
+  "next_unread_line": 4038,
   "notes": [
     {
       "date": "2027-01-01",
@@ -90,6 +86,11 @@
       "date": "2027-01-01T22:48Z",
       "scope": "Full actual §12 lines 3269–3648; both hashes checked, Figure 8 p69 visually inspected. Read sign/pointing, annulus seam degree and weak-color exception, sector hulls, pinning and ghost-direction triple-blocker perturbation. No SAT replay.",
       "result": "https://github.com/eliottcassidy2000/each-problem/commit/03461a536ea14ccb1082be9fc745a63faebe380e"
+    },
+    {
+      "date": "2027-01-01T22:56Z",
+      "scope": "Full actual §13 lines 3649–3854, matching hashes; synchronous interpolation, countable/transfinite jump allocation, signature table, active pipes, token/heat data. Previously read 3855–4037 so next unread 4038. No SAT replay.",
+      "result": "https://github.com/eliottcassidy2000/each-problem/commit/47899cac0b290ce18ce2f5cae0c8299ec766ad8b"
     }
   ],
   "remaining": "Read each gap in ascending order; explicitly inspect figure/table content and computational supplement dependencies. Do not conflate reading with independent verification or count peers' coverage. Hash-check the PDF and text before reusing line ranges."

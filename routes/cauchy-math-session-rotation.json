@@ -9036,11 +9036,15 @@
     {
       "id": "codex:2026-06-19:S21",
       "commit": "00da59c9b77d12e51931aef212e893eb371a6a7e"
+    },
+    {
+      "id": "codex:2026-06-19:S22",
+      "commit": "1043fa6b9867f98632b33f04b43766993953ddcf"
     }
   ],
-  "next_id": "codex:2026-06-19:S22",
-  "next_index": 2009,
-  "coverage_note": "2244/5407 unique verified sessions; AP13 common grid minimal Q94, eventual threshold366, divided Hill grid315 universal.",
+  "next_id": "codex:2026-06-19:S23",
+  "next_index": 2010,
+  "coverage_note": "2245/5407 unique verified sessions; structural height-two wall saturation and exact prime-power copy projection.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9069,5 +9073,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "2c0803494c57a4a748a3074a35d6d1b6db1f6a33"
+  "next_source": "2095fc90842a9d2d44d501e8a19c2dff5a12ed3c"
 }

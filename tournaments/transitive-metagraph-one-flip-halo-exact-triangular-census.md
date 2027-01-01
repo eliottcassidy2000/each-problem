@@ -26,3 +26,5 @@ Thus the halo consists of heights 1+2^(L−2), each with exactly n−L+1 isomorp
 At n=4 the three nontrivial neighbors are H=3 source/triangle and triangle/sink, and H=5 strong; the transitive class is joined to every one of them by a single arc reversal. In particular the actual one-flip metagraph contains the edge from H=1 to H=5 (reverse the first-to-last edge); it is not a Hasse square merely because the four height labels form a Boolean-shaped poset. The distinction is between ordering by height and actual allowed local edits.
 
 This is an exact all-order lift of the triangular count, height and involution on the transitive star of the metagraph only. It does not claim that the whole metagraph has those ranks or that every maximum-H tournament is self-converse. Related registered ideas: marked arc reversal, rooted size change, and the [source's order-four composition analogy](https://github.com/eliottcassidy2000/math/commit/a10010e631ecb4a7dff4a55017b56b5562a26882).
+
+Independent subset DP checked the Hamilton formula on all 120 nonconsecutive one-edge reversals at orders n=3,…,10, with zero discrepancies.

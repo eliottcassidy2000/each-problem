@@ -5416,10 +5416,18 @@
       "output": "research/number-theory/shannon-s116c2-rydberg-superparticular-divisor-law.md",
       "commit": "fdf9a9165fca481fb0803261b69a6729af6dc011",
       "proof": "Actual S116c2 source and primary physical formula. Exact ideal-spectrum divisor classification, uniqueness for prime-power lower levels, infinite composite double-solution family, 252 exact pairs."
+    },
+    {
+      "index": 369,
+      "raw_index": 370,
+      "id": "kind-pasteur:2026-03-15:S116c3",
+      "output": "research/tournaments/shannon-s116c3-vanishing-temperature-radius-crossover.md",
+      "commit": "e34e4c0a36bee4c4802437c710b418c787921478",
+      "proof": "Retrieved actual S116c3 thermo and biology source commit; moment-tilt crossover, uniform bounded regime and exponential gap limit in vanishing positive tilt."
     }
   ],
-  "next_index": 369,
-  "next_id": "kind-pasteur:2026-03-15:S116c3",
+  "next_index": 370,
+  "next_id": "kind-pasteur:2026-03-15:S116d",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5448,6 +5456,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 370,
+  "raw_next_index": 371,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

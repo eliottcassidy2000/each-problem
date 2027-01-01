@@ -5674,9 +5674,9 @@
       "raw_index": 337,
       "id": "opus:2026-03-14:S71o",
       "proof": "https://github.com/eliottcassidy2000/each-problem/commit/9f668bdd9b1d5d18e3772fc6e501fe08e8662a6a",
-      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/f3c847e1acef4379daac73d2db3bc26fb9e3901a",
-      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/97a7ebdfb0016f47c8d7eeb061c5e427225b8c48",
-      "translation": "https://github.com/eliottcassidy2000/translations/commit/9ee0e0766a099958af8f00de2b7affab29e06eea"
+      "abstract": "f3c847e1acef4379daac73d2db3bc26fb9e3901a",
+      "numerology": "97a7ebdfb0016f47c8d7eeb061c5e427225b8c48",
+      "translation": "9ee0e0766a099958af8f00de2b7affab29e06eea"
     }
   ],
   "initial_manifest_count": 378,

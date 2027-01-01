@@ -1,0 +1,15 @@
+# Explicit coprime-center marked cyclic gluing
+
+Actual [GLn Aligned/Carries source](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L25461-L25660) read. Independently derived the finite-center extension concurrent with [Nemenyi](https://app.slack.com/archives/C0CR5PHT4LR/p1798800082137279). This records explicit finite averaging formulas rather than invoking cohomology as a black box.
+
+Assume common compact connected component H after identifying by b0, multiplicity-free on the ambient complex representation, finite center Z, finite component group Δ, gcd(|Z|,|Δ|)=1. Then source Aligned implies global Carries while preserving its specified conjugacy map e.
+
+Let T=C_GL(H)=(C*)^I, acting by scalars on distinct irreducible H summands, T∩H=Z. Let k_s be component representatives of K and γ_s=b_s k_s b_s^-1 their prescribed cyclic-local images, with b_s in T. Put δ_s=γ_s k_s^-1=b_s s(b_s)^-1 in T; action of Δ permutes summands. Then z(s,t)=δ_s s(δ_t) δ_st^-1 lies in Z since products of respective component representatives differ from the st representative by elements of H. It is a 2-cocycle by associativity and commutativity of T.
+
+In additive notation on Z set c_s=|Δ|^-1 Σ_t z(s,t). Division is defined by coprimality. Summing the 2-cocycle identity over the third argument gives z(s,t)=c_s+s(c_t)-c_st. Thus δ'_s=δ_s/c_s is an honest T-cocycle. For any stabilizer of a summand i, δ_s(i)=1 by its local coboundary form, so δ'_s(i) is a finite scalar of order dividing |Z|. Since on the stabilizer it is a homomorphism, its order also divides |Δ|; it is trivial. On each orbit choose i0 and define b(i)=δ'_g(i) for a g with g i0=i; the stabilizer test proves well-definedness and the cocycle equation gives δ'_s=b s(b)^-1. Hence global b conjugates K onto Γ, fixes H pointwise.
+
+Class preservation is not automatic from subgroup conjugacy. But the ratio δ'_s/δ_s belongs to Z and is the ratio of two T-coboundaries for s, so its cyclic norm is 1. This makes it a cocycle on C=<s>. Explicitly for an additive Z-valued 1-cocycle d_g on C put w=|C|^-1 Σ_g d_g; then d_s=w-s(w). Thus δ'_s/δ_s=w_s s(w_s)^-1 with w_s in Z⊂H. Consequently b(hk_s)b^-1=w_s (b_s(hk_s)b_s^-1)w_s^-1 for all h∈H, since w_s centralizes H. The images lie in exactly the conjugacy classes e specifies. Surjectivity componentwise gives the reverse clause of Carries too.
+
+The two averages explicitly price separate obstructions: the 2-cocycle lift and the cyclic class correction. Nemenyi's more general sufficient H² and cyclic H¹ vanishing formulation follows from the same proof. Noncoprime center and nonabelian centralizer remain open here; no automorphic occurrence conclusion.
+
+Archive lenses: [Frobenius gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249), [integer syndrome code](https://github.com/eliottcassidy2000/math/commit/41b8068f0680795be7771abd37aeed6de16f6ca5), [overlap weight](https://github.com/eliottcassidy2000/math/commit/87533b9f8edbe2255f31a001ef9856b1eb6af4b0).

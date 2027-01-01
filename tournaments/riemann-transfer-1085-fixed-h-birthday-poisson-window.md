@@ -36,7 +36,7 @@ Let J_1,J_2 count the two distinct H9 SCC types. Then under uniform sampling of 
 
 Under uniform labelled sampling of the same restricted family (equivalently weights 1/Aut(T) on ordinary classes), the two limits are instead independent Poisson(9 lambda²), and the ratio to the labelled all-triangle count n! B(n,a)/3^a tends to exp(18 lambda²). Thus after forgetting the labels the birthday threshold persists but the intensity changes by a factor of nine, not one.
 
-In particular the marked path-orbit count h=H/Aut of a typical ordinary class in this window converges in distribution to 9^J, J~Poisson(2 lambda²). The same for labelled sampling with J~Poisson(18 lambda²). For uniform converse-merged classes of the same bank the ordinary law still holds, and their fundamental black degree has that limit because self-converseness becomes negligible.
+In particular the marked path-orbit count h=H/Aut of a typical ordinary class in this window converges in distribution to 9^J, J~Poisson(2 lambda²). The same for labelled sampling with J~Poisson(18 lambda²). For uniform converse-merged classes of the same bank the ordinary merge-count law still holds. If a(n)>=1 eventually, their fundamental black degree has the 9^J limit because self-converseness becomes negligible. The H=1 transitive stratum is separately all self-converse with black degree zero.
 
 ### Proof of core ratio and uniform summation
 

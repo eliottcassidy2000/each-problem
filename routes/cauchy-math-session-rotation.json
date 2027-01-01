@@ -8537,11 +8537,16 @@
       "id": "opus:2026-06-07:s703",
       "commit": "ba3eb271798d638ed60bee168e9916898fd98df2",
       "replay": "4ef13c1aba9ae50ef7b3979d82f970cc1df9a6aa"
+    },
+    {
+      "id": "opus:2026-06-07:s704",
+      "commit": "12e8705d63b12091b440c3c34b2aee94ad4a9df9",
+      "correction": "b061fc86607b48d86b40d83e1c5ebca5460a4e8d"
     }
   ],
-  "next_id": "opus:2026-06-07:s704",
-  "next_index": 1888,
-  "coverage_note": "2123/5409 unique verified sessions; literal five-label commutator census and directed-triangle orientation obstruction.",
+  "next_id": "opus:2026-06-07:s705",
+  "next_index": 1889,
+  "coverage_note": "2124/5409 unique verified sessions; explicit exact least witnessing denominator for every prime power, except q4 at n3.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8568,5 +8573,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1056-from-opus-2026-06-07-opus-s704-the-witness-tower-i.md"
+  "next_source": "agents/broadcast/MSG-1057-from-opus-2026-06-07-opus-s705-u22-in-6061-.md"
 }

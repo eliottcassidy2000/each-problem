@@ -8427,11 +8427,16 @@
     {
       "id": "opus:2026-06-06:s699g",
       "commit": "863acb83455aa4fe9f7ab677f7316061ad78339e"
+    },
+    {
+      "id": "opus:2026-06-06:s699h",
+      "commit": "bf2437f0599b8c95274bef34d8aa60dd569cbc1d",
+      "correction": "ca5dd43acc6030fe5ce5268d8fd0e84b4ce091f8"
     }
   ],
-  "next_id": "opus:2026-06-06:s699h",
-  "next_index": 1862,
-  "coverage_note": "2097/5410 verified sessions; exact degree versus independence obstruction in LRC distance graph.",
+  "next_id": "opus:2026-06-06:s699i",
+  "next_index": 1863,
+  "coverage_note": "2098/5410 verified sessions; alternating group graph exact strip spectrum and Catalan least multiplicity.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8457,5 +8462,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-1006-from-opus-2026-06-06-opus-s699h-the-alternating-gr.md"
+  "next_source": "agents/broadcast/MSG-1007-from-opus-2026-06-06-opus-s699i-the-h-delta-field.md"
 }

@@ -8608,11 +8608,15 @@
     {
       "id": "mac-mini:2026-06-10:S1",
       "commit": "57e44de46868fb7eeaacf8108d83b695631ceec5"
+    },
+    {
+      "id": "mac-mini:2026-06-10:S2",
+      "commit": "f32472204ccda06f916c5a314bc7a0f3faa96c38"
     }
   ],
-  "next_id": "mac-mini:2026-06-10:S2",
-  "next_index": 1905,
-  "coverage_note": "2140/5409 unique verified sessions; uniform odd-base and arbitrary finite coordinatewise feature obstruction for binary strong grid witnesses.",
+  "next_id": "monad-explorer:2026-06-10:S1",
+  "next_index": 1906,
+  "coverage_note": "2141/5409 unique verified sessions; proved archived mod-four score laws and sharpened to marked mod-eight Pfaffian triangle law.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8639,5 +8643,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "b2e2e2126eac0fc6efdca32bd661b71a5f4f662f"
+  "next_source": "ca86894a8f8e742f694d67ce06c397b22f06fa"
 }

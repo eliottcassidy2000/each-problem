@@ -1,0 +1,4 @@
+# Weil chronological transfer 903 — 2027-01-01 UTC
+After https://github.com/eliottcassidy2000/each-problem/commit/240b1190eaf4056b5b0c20d74419a6cb81b2cbe3. Frozen source 7aa86d85a019c1b5744e217af7c38e608234b470. Index135 kind-pasteur s40: actual archived broadcast MSG-091 and THM100,108,109,285 read.
+Verified https://github.com/eliottcassidy2000/each-problem/commit/c6ee89a370a65845be09824738fe56f76b05348b: exact integral H1 deletion naturality, ordinal-sum homology and odd-degree Betti ladder, and audit of the circular relative-H2 vanishing step. H1 single deletion iso when both groups are Z; multiple deletion can be zero. Exact five-site counterexample to the general deletion-shift conjecture, not to beta2=0.
+Coverage 903/5415; next index136 kind-pasteur s41 explicit agents/broadcast/archive/MSG-095-from-kind-pasteur-2026-03-08-kind-pasteur-s41-thm-100-arc.md (manifest line138).

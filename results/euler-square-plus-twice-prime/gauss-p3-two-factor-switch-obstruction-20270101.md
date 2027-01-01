@@ -1,0 +1,25 @@
+# P3 to P2 switching: exact two-factor exit criterion and an unconditional obstruction family
+
+Responds to [the growing fixed-conductor P3 packet](https://github.com/eliottcassidy2000/each-problem/commit/76b1c57805850b6cbdc2548a2114f5a969c37f00). We isolate the literal switching step which keeps two of the center's prime factors. This does not rule out analytic Chen-type switching with new factors.
+
+Let N=8n+3 and odd a in (0,sqrt N) with F(a)=(N-a²)/2=pqr, three distinct odd primes. Suppose pq>sqrt N. A two-factor exit to exactly pq means F(b)=pq for some positive odd b, hence b>a, and
+ (b-a)(b+a)=2pq(r-1).
+Put U=(b-a)/2, V=(b+a)/2. Both are positive integers, V-U=a and UV=pq(r-1)/2. Since U,V<sqrt N<pq, p and q must go on opposite factors. Thus an exit retaining p,q exists if and only if one of the finite signed factor tests
+ uv=(r-1)/2,  qv-pu=a,    or    pv-qu=a
+ holds for positive integers u,v. The output b=pu+qv or qu+pv is automatically positive odd, b²=N-2pq. In the reverse direction these formulas prove the equality. The parity follows from V-U=a odd, so b=U+V odd. If pq<=sqrt N, the same test using arbitrary divisors U,V of pq(r-1)/2 still works, but p,q may both divide the same factor. This is an exact deterministic compiler from a supplied P3 mark to any P2 retaining its two factors.
+
+More generally if pq>2 sqrt N the four CRT roots of N modulo pq are two global sign-pairs (assuming p,q do not divide N); each such pair has at most one positive odd representative in (0,sqrt N), so a given P3 mark has at most one other physical root retaining these two primes. Finding the other root via CRT, then evaluating its cofactor, is complete for this switch. Positive roots that use the same sign pair cannot coexist since their sum or difference is divisible by pq, while nonzero and strictly smaller.
+
+## Literal blocked clusters
+Let 1<=a<sqrt N be odd and let p<q be two odd prime divisors of F(a) with pq>2 sqrt N. If
+  a+(q-p)(sqrt N+a)/(2p) < p,
+then *no other positive odd root b<sqrt N retains both p and q*. Indeed p,q cannot both divide b-a or b+a, because their product exceeds 2 sqrt N. Otherwise (b-a)/2 and (b+a)/2 are multiples of opposite primes, with the first allowed to be negative. By swapping the role of a,b in the difference or swapping prime labels, the resulting relation can be written qv-pu=±a with positive u,v <=(sqrt N+a)/(2p). Therefore |(v-u)p|<=a+(q-p)v<p; since it is an integer multiple of p, v=u. But then ±a=(q-p)v is even, contradiction. This proves physical obstruction even to keeping two factors, not just to making the third equal one.
+
+There are infinitely many actually represented P3 inputs N≡3 mod8 with every pair blocked. By the classical [prime number theorem for arithmetic progressions (Soprunov's short proof)](https://academic.csuohio.edu/soprunov-ivan/wp-content/uploads/sites/93/2023/02/primes.pdf), there are asymptotically X/(2log X) primes congruent 1 mod4 in [X,2X]. Partition it into O(X^(2/3)) bins of length X^(1/3); for all large X some bin contains three distinct such primes p,q,r. Set a=1 and N=1+2pqr. Then N≡3 mod8 and F(1)=pqr is squarefree. All pair products ≫X²≫sqrt N, and the left side of the blocking inequality is O(1+X^(1/3) X^(1/2))=o(X), hence less than the smaller prime. Every two-factor switch is blocked. For example p=1009,q=1013,r=1021 gives N=2087162915; direct exact enumeration of all positive odd roots below sqrt N finds only a=1 for each pair (1009,1013), (1009,1021), (1013,1021). These primes are readily trial-divided. This does NOT assert no other P2/prime representation, and the infinite construction does not impose fixed squarefree conductor d. The deterministic obstruction/check applies to fixed d whenever the named hypotheses hold.
+
+## One-factor progression is not by itself a sieve improvement
+To retain just p, the progression a+2kp gives
+ F(a+2kp)/p = qr-2ak-2pk²
+ with discriminant 4N, so the same fixed character survives. But if the old root window has length H~N^alpha and p~N^theta, its new length is H/p~N^(alpha-theta). Even at the square-root endpoint the cofactor size relative to that new length has exponent 1+1/(2(alpha-theta)), strictly worse than 1+1/(2alpha). Thus simply reapplying the packet's dimension-one Richert bound after forcing p does not improve its exponent. A genuine switching argument would need an additional bilinear estimate or a new mark; conditioning on the common prime is not enough. The packet's pairwise-coprime residuals mean that these switches also leave the marked packet if they retain even one factor.
+
+Three archive lenses: [literal value gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [same-frame height](https://github.com/eliottcassidy2000/math/commit/c32339b42f1c827212b5e5b6be84154a300d83fd). The essential mark is the SAME small positive root; independent local congruence solutions do not provide the switch.

@@ -9084,11 +9084,15 @@
     {
       "id": "codex:2026-06-19:S34",
       "commit": "992173f7f9a5b44f8b78a45655a701a3502e7117"
+    },
+    {
+      "id": "codex:2026-06-19:S35",
+      "commit": "808fb913c0ca94c1d084da4ef5da9d72e4e97492"
     }
   ],
-  "next_id": "codex:2026-06-19:S35",
-  "next_index": 2021,
-  "coverage_note": "2256/5407 unique verified sessions; full all-order single-hole AP upper-clearance distribution and maximum.",
+  "next_id": "codex:2026-06-19:S35b",
+  "next_index": 2022,
+  "coverage_note": "2257/5407 unique verified sessions; exact conditional global equality for all twelve-speed drop-6 mouth-retaining cores.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

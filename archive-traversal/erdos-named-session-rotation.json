@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2967,
-  "next_id": "klein:2026-07-04:S126",
+  "next_index": 2968,
+  "next_id": "klein:2026-07-04:S127",
   "completed": [
     {
       "index": 2283,
@@ -10894,6 +10894,19 @@
         "ac30014edcfb536c81f4f2619f736f591ecd9889",
         "36a7292d7683745218025bc46540084abd19fe9d",
         "2d031d0a1d08e9ea709ec97fa58012d33981ee3f"
+      ]
+    },
+    {
+      "index": 2967,
+      "id": "klein:2026-07-04:S126",
+      "source": "c7812b50933832ff8bd705a5279cc8b3628aa7ce",
+      "output": "lonely-runner/erdos-named-02967-s126-full-AP-outsider-ladder.md",
+      "commit": "e6e71510a8a1792e12084da12546c0de3e0780d2",
+      "proof": "full exact all-height one-stranger AP ladder and marked multiple-stranger equality, corrected finite scope",
+      "support": [
+        "f757075dc83312976e4f6cd8c05703a0061fd1ef",
+        "82ddf19bbb780e46dc80acc5ac1e7210a3dcadd9",
+        "7b611e464fa4fa6419bc6b9d136bf12519826e5c"
       ]
     }
   ],

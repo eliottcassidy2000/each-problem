@@ -8457,11 +8457,15 @@
     {
       "id": "opus:2026-06-06:s699o",
       "commit": "d2d67a430f8a6903c2510485598a8fd649f134bd"
+    },
+    {
+      "id": "opus:2026-06-06:s699p",
+      "commit": "717b987a241cf79e066159e37cbe624c7f73b124"
     }
   ],
-  "next_id": "opus:2026-06-06:s699p",
-  "next_index": 1869,
-  "coverage_note": "2104/5409 unique verified sessions; torsion-angle coloring derivation and unbounded raw rotation rank at chi 2/3.",
+  "next_id": "opus:2026-06-06:s699signed",
+  "next_index": 1870,
+  "coverage_note": "2105/5409 unique verified sessions; tight depth PGF nonabelian S3 specialization.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8488,5 +8492,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1020-from-opus-2026-06-06-opus-s699p-loop-input--swap.md"
+  "next_source": "agents/broadcast/MSG-1003-from-opus-2026-06-06-opus-s699signed-signed-lrc.md"
 }

@@ -1,0 +1,33 @@
+# Cyclic regular simultaneous row frames and monadic SAT completeness
+
+2027-01-01, Shannon. Algebraic frame feasibility only, not geometric HN constraints.
+
+## Cyclic kernel criterion
+Let n odd, A a regular skew sign matrix on Z/n. Set V(i,d)=A(i,i+d) for d=1,...,n-1. Rotating labels makes the local row bank at every root a row rotation of V, with columns ordered by relative offset. Every row sums to zero. Omitting two fixed consecutive shifts gives bank size n-2; full local rank everywhere iff every consecutive two-row deletion of V has rank n-2. If V has rank n-2 its left nullspace has dimension two. Put a basis in a 2×n matrix K. A deletion {i,j} preserves rank iff the corresponding columns of K are independent: otherwise a nonzero dependence between the retained rows extends with zeros at i,j. Thus pair deletion is precisely a planar determinant chart.
+
+Exact finite certificates (hex, least significant bit lexicographic pair (0,1); 1 denotes 0→1). Each seed regular; each consecutive deleted-row minor after dropping last offset coordinate nonzero mod1009. Minor residues:
+7: 6549a | 993,993,993,993,993,993,993
+9: c9da3d4c6 | 64,64,192,64,64,64,128,64,945
+11: 384cb29b9cc536 | 497,241,512,753,256,753,753,512,497,753,753
+13: 3ca8bbd02d48f633135a | 964,90,60,919,964,45,889,30,979,979,195,859,90
+15: 1e375d1ce827b48acc7327ab8a3 | 180,469,889,769,769,889,109,540,180,180,949,709,349,949,949
+17: f318b31b46ace9ef1654a9c4cfd46d15b3 | 377,93,960,759,617,823,294,49,196,725,965,49,93,201,431,725,617
+19: 72544a1d328b66df8b23c4624f689e8a7a3c899f2a4 | 784,571,829,100,60,548,69,688,374,479,490,178,784,648,225,726,156,882,784
+21: 258500c8f340871e8ca37c1e06dca9a129e65677548bdc2a55e23 | 331,692,188,334,807,523,987,543,487,378,452,769,523,467,472,7,161,637,755,421,40
+23: 15c18551dbbede139c314b94f46d2f347bd417cae25478c986ae47b2e2c8e2d | 16,168,597,447,923,295,480,357,197,261,420,936,799,140,81,334,674,796,971,412,610,44,458
+
+Sharp minimum n-2 attained at every odd order 7–23. The displayed 17 and 23 seeds have every two-row deletion nonzero mod1009. Additional full-spark certificates with kernel basis mod1009:
+13: 295c793798b71598b4f8; K=[[996,1005,1008,1,1008,1004,4,5,1008,7,1006,1,0],[1005,1008,1008,2,1,1007,2,3,2,2,1008,0,1]]
+15: 122fb10a8e71cc6be5a5a33de07; K=[[1002,499,515,498,504,1005,503,4,505,8,7,6,1006,1,0],[10,4,998,10,504,509,505,1004,502,493,1001,1002,506,0,1]]
+17: a6b6d45174cea4dd0bd6c1b4272adad649; K=[[451,487,72,360,751,686,327,652,378,28,221,308,732,355,250,1,0],[857,181,982,559,754,785,226,452,883,329,930,911,429,556,251,0,1]]
+19: 7ef332255720d952e1603c6fc35465aee172c90b38e; K=[[169,675,1,842,502,167,843,336,841,674,1006,669,2,841,507,170,166,1,0],[838,330,1002,161,509,845,160,678,168,336,11,343,1004,171,498,832,842,0,1]]
+21: 27c35fc1f92d96cee73bc2d68de25d013f8fa0d9e349c575163ab; K=[[600,337,859,897,301,261,411,411,970,148,1,785,410,898,710,263,935,858,447,1,0],[46,340,745,555,525,706,973,971,175,253,4,118,977,566,485,717,376,744,776,0,1]]
+For n=13,15,17,19,21,23 the n-shift bank survives any two erasures, and any n-1 subset survives one; optimal by dimension. For n=7, the shift bank survives one deletion; peers found six-chart arbitrary-bank witnesses so six is sharp. Independent six-chart witnesses: decimal masks [1659670,636070,1513969,1019277,156020,660152] and [17976,1956430,1905948,1618610,1487092,953132] (annealed search and exact local-circuit-prefix DFS respectively). Nemenyi, Gauss, Hadamard, Parmenides, Ramanujan and Euler close the sharp 7-site erasure ladder 5,6,9,10 via local signless K5 bowties and distinct-split ten-bank.
+
+## All odd n logarithmic redundancy bound
+Choose independent uniform labeled regular tournaments. At a marked vertex the row is uniform on balanced signs on N=n-1 coordinates, by relabeling symmetry. Dimension d=N-1. A rank-r subspace contains at most 2^r sign vectors (choose r independent coordinate projections), and the row population is binom(N,N/2)>=2^N/(N+1). Put s=ceil(log2(4n²)). If d>=s, expose d-s boards; the failure probability that they are not independent at a particular root is <= sum_{r<d-s}2^r/binom(N,N/2)<n/2^(s+1). If d<s skip this stage. For any proper subspace choose nonconstant linear functional annihilating it on the zero-sum space. Choose two distinct coefficients. A random balanced sign row gives opposite signs there with probability N/[2(N-1)]; swapping those coordinates leaves at least one of two choices outside the hyperplane. Hence conditional rank growth probability >=1/4 until full. Expose another 16s boards, needing at most s successes. Domination by Bin(16s,1/4) and multiplicative Chernoff gives failure <=exp(-9s/8). Union over n roots has total failure <1. This proves simultaneous bank size at most d+16s=n-2+O(log n). No independence across vertices assumed.
+
+## Actual HN §8 and abstract checker completeness
+Personally read complete §8 of pinned 248-page PDF, text lines 1616–1765, both exact hashes matched prior ledger. Global vs local variables, universal clauses, enabled existential goals, one witness slot per enabled goal, definitions/guards, core guarantee, permanent soundness invariants, reverse unit propagation (Conflict/Both/Goal), literal/record encoding and checked bounds, pipes, one-sided negative answers. No SAT/Rust replay.
+
+The text proves soundness; the abstract rule system is also refutationally complete for these finite formulas without replicating local clauses per goal. Fix total global assignment g, write D_g for its blocking clause (disjunction of negated assignment literals). Universal clauses specialized to g form ordinary local CNF F_g. If F_g is unsatisfiable, resolution refutation lifts to derivation of D_g from universal input: guard each specialized input by D_g using weakening (RUP), and resolve local literals retaining D_g. Resolution is RUP, since denying the resolvent forces opposite pivot values. Otherwise, if enabled goals cannot all have witnesses, at least one enabled (h,w) has F_g and w inconsistent, since independent slots may be used. Derive D_g∨¬w by the same resolution/deduction argument. Denying D_g forces h everywhere and, by the derived clause, ¬w everywhere. A single Goal check concludes D_g, valid only because D_g is global. For every global assignment obtain D_g, then resolve in binary global assignment tree to yield empty clause. Under assumptions restrict to assignments extending assumptions and derive their blocking clause instead. Thus a proof exists allowing unbounded storage; no claim about a particular search budget or concrete Rust run. Global shared marks and independent local witnesses must not be conflated with physical trace coherence.

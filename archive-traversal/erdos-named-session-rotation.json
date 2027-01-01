@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3030,
-  "next_id": "kps:2026-07-05:S3",
+  "next_index": 3031,
+  "next_id": "kps:2026-07-05:S4",
   "completed": [
     {
       "index": 2283,
@@ -11710,6 +11710,20 @@
         "3caec9e6452259ddb4e7d8cfb32f2b08b77ca365",
         "a4440d59e2cfc9d1a1c727dfb6624934a879f267",
         "eab210046a29df89edd1e79f771a810252f7ad39"
+      ]
+    },
+    {
+      "index": 3030,
+      "id": "kps:2026-07-05:S3",
+      "source": "193153091e9cdf756a1507e7310e54eb244c4e50",
+      "output": "lonely-runner/erdos-named-03030-kps-s3-saturated-harmonic-divisor-backbone.md",
+      "commit": "52d827cef9c0ffec65a244707bb01aa6e27b823e",
+      "proof": "arbitrary-width saturated prime-power blocker backbone; forbidden half owner exact two-sheet price; 2359247 subset tests and 17970 coverage tests",
+      "support": [
+        "5ca6f83ca323d678c2216b8e3db7ecdbb6d94960",
+        "513eb4081e625c5a3323c46968ec3763c52046ae",
+        "22bd2af9e1804803a76dda7dbfd50b2e7f9b3cb9",
+        "922e682d3db623d659c43a5bab1ae0edc4ea5ea5"
       ]
     }
   ],

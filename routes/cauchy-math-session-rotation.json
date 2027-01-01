@@ -8369,11 +8369,16 @@
       "id": "monad-explorer:2026-06-06:s3",
       "commit": "5def22f9cb845762e6cdaddcc017eec0aa5dcecd",
       "replay": "9319137f470383e9afb88278998030bab13449a2"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:s700",
+      "commit": "e06abb76bdaf726f617ebb2132805883f9845da0",
+      "replay": "e6761fc1e87027258adaed19830dd01248c3b083"
     }
   ],
-  "next_id": "monad-explorer:2026-06-06:s700",
-  "next_index": 1848,
-  "coverage_note": "2083/5410 verified sessions; support-one torsion law and order-four tie.",
+  "next_id": "monad-explorer:2026-06-06:s701",
+  "next_index": 1849,
+  "coverage_note": "2084/5410 verified sessions; even AP exact second-apex deletion windows.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8399,5 +8404,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-1001-from-monad-explorer-2026-06-06-monad-explorer-s700-the-secon.md"
+  "next_source": "agents/broadcast/MSG-1002-from-monad-explorer-2026-06-06-monad-explorer-s701-n2-is-a.md"
 }

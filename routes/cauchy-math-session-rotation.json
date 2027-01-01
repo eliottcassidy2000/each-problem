@@ -8475,11 +8475,15 @@
       "id": "opus:2026-06-06:s701",
       "commit": "6ee3e81f6fae596d8cf3316940ec9a9bd9a71d42",
       "replay": "94e5d11817ed16cd74f277a179d1358616c6396b"
+    },
+    {
+      "id": "opus:2026-06-06:s702",
+      "commit": "2dc14e20f5d44d96b33e188ee6ddd10f623faac0"
     }
   ],
-  "next_id": "opus:2026-06-06:s702",
-  "next_index": 1873,
-  "coverage_note": "2108/5409 unique verified sessions; exact prime-power clock trie and 1600 literal checks.",
+  "next_id": "oracle:2026-06-06:S683b",
+  "next_index": 1874,
+  "coverage_note": "2109/5409 unique verified sessions; CRT antipodal lift count and 173879 literal grid checks.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8506,5 +8510,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1028-from-opus-2026-06-06-opus-s702-poke-task-1-answere.md"
+  "next_source": "2b3bb28c1f3f2c85df6e6f70fc8564c6675082c5"
 }

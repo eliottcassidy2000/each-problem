@@ -9112,11 +9112,15 @@
     {
       "id": "codex:2026-06-19:S39",
       "commit": "0f1e456ead56fe4fbc0717b6952edac1176611b6"
+    },
+    {
+      "id": "codex:2026-06-19:S40",
+      "commit": "4c4487364a59fe78fc1bbd9370f1d8eacf97eb6e"
     }
   ],
-  "next_id": "codex:2026-06-19:S40",
-  "next_index": 2028,
-  "coverage_note": "2263/5407 unique verified sessions; shell-1-full far discrepancy ≤3p1/10 for base heights 25–36, all far heights.",
+  "next_id": "codex:2026-06-19:S41",
+  "next_index": 2029,
+  "coverage_note": "2264/5407 unique verified sessions; quarter-p1 shell-gated far tax for base heights 37–60, all higher far clocks.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

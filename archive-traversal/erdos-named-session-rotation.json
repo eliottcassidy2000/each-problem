@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2974,
-  "next_id": "mac-mini:2026-07-04:S38",
+  "next_index": 2975,
+  "next_id": "mac-mini:2026-07-04:S39",
   "completed": [
     {
       "index": 2283,
@@ -10985,6 +10985,19 @@
         "aff2010c3cae3a7f73942bdb4a00c3c9a6bd8473",
         "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L57353-L57364",
         "agents/broadcast/MSG-2814-from-klein-2026-07-24-klein-s421-logical-correctio.md"
+      ]
+    },
+    {
+      "index": 2974,
+      "id": "mac-mini:2026-07-04:S38",
+      "source": "2c6481bfaf98d9e65b29c193fcf1aac320d9ec97",
+      "output": "lonely-runner/erdos-named-02974-s38-root-gap-compositions-and-nonrotation.md",
+      "commit": "c58af67b3b396c440de429c63a8635c47d0e5802",
+      "proof": "all-rung rooted defect composition count, two/three gap histogram, physical three-gap nonrotation and global-maximizer control",
+      "support": [
+        "8cbe801a47a75d4252a65e59696523b2e9b30c7c",
+        "0baba769757cec940c861d932f0c8b1ac1954012",
+        "319d400bf4be8706c3430c9909439661bbc04080"
       ]
     }
   ],

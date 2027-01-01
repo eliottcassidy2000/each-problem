@@ -8674,11 +8674,15 @@
     {
       "id": "monad-explorer:2026-06-12:S712",
       "commit": "c9b67c9c8264c021fa346cd675b211b3f52b92d8"
+    },
+    {
+      "id": "monad-explorer:2026-06-12:S713",
+      "commit": "9bb1d1cb358dc4bcfafa4e195e5da28f293a97d3"
     }
   ],
-  "next_id": "monad-explorer:2026-06-12:S713",
-  "next_index": 1921,
-  "coverage_note": "2156/5409 unique verified sessions; triangular tower overlap joint distribution and full split-ratio law with logarithmic discrepancy.",
+  "next_id": "kind-pasteur:2026-06-13:S1",
+  "next_index": 1922,
+  "coverage_note": "2157/5409 unique verified sessions; five Pell rays and exact logarithmic physical endpoint incidence.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8705,6 +8709,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
-  "next_source_line": 55365
+  "next_source": "f6a1bc16fbb6bc49222beb25337e4f60ec59b873"
 }

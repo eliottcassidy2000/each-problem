@@ -8436,11 +8436,15 @@
     {
       "id": "opus:2026-06-06:s699i",
       "commit": "2094652f2f4b20ab6a4357717904563715494fec"
+    },
+    {
+      "id": "opus:2026-06-06:S699j",
+      "commit": "ce42ccb7b5415012197b38f1ea8f62221649bf28"
     }
   ],
-  "next_id": "opus:2026-06-06:S699j",
-  "next_index": 1864,
-  "coverage_note": "2099/5410 verified sessions; exact mixed Hamilton Hessian interaction support and shape energy.",
+  "next_id": "opus:2026-06-06:s699jk",
+  "next_index": 1865,
+  "coverage_note": "2100/5410 verified sessions; sparse backward-arc exact Hamilton run compiler.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8466,5 +8470,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md:55559"
+  "next_source": "agents/broadcast/MSG-1009-from-opus-2026-06-06-opus-s699jk-polarization-ope.md"
 }

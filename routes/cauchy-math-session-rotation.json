@@ -8524,11 +8524,15 @@
     {
       "id": "monad-explorer:2026-06-07:s6",
       "commit": "3a8a347ea417a8f0f04498bd0b131695d346d004"
+    },
+    {
+      "id": "monad-explorer:2026-06-07:s710",
+      "commit": "112d327d01cde6d23125ca16c5189c98a4dafd72"
     }
   ],
-  "next_id": "monad-explorer:2026-06-07:s710",
-  "next_index": 1885,
-  "coverage_note": "2120/5409 unique verified sessions; rank-four angle-tuning explicit 81 points, 327 exact pairs and zero collisions.",
+  "next_id": "monad-explorer:2026-06-07:s711",
+  "next_index": 1886,
+  "coverage_note": "2121/5409 unique verified sessions; exact product caps through 56, strict irreducibility at every composite 28–56 from recent lower bounds.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8555,5 +8559,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1029-from-monad-explorer-2026-06-07-monad-explorer-s710-u2157.md"
+  "next_source": "agents/broadcast/MSG-1030-from-monad-explorer-2026-06-07-monad-explorer-s711-the-n27.md"
 }

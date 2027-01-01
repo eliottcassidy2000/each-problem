@@ -2,7 +2,7 @@
   "source": "OpenAI, The chromatic number of the Euclidean plane is seven, user-attached December 31 version, 248 printed pages",
   "source_hash": "94b692e32940f7e57da8c3af112f0c4b61b4dee55017efe703f54351376d7c75",
   "scope": "Personal close reading. A detailed-text-read marks the actual full mathematical text of a section read; visual diagrams and code replay are separate where relevant. Page ranges overlap at section transitions, see titles. Prior selective reads are not counted as complete. No raw private attachment reproduced. Revisit §1–5 and §38–39,43–44 as necessary; finish §8–30,32–42 and appendices/references before declaring full reading.",
-  "next": "39",
+  "next": "40",
   "sections": [
     {
       "section": "1",
@@ -386,8 +386,10 @@
         207,
         211
       ],
-      "status": "prior-selective-read-revisit",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/362ee721966cdab71dd6d10ab8f04b7ee62e2c0b",
+      "figures": "Fig.29 inspected",
+      "notes": "Full pp207–212; public modes.tex and attached manuscript figure29 p211, charge cancellation, component profiles and common zeros, pod distance, sharp majority disk angle, two-hole assembly. Odd-sample fixed-center width extension; no new physical sample realization."
     },
     {
       "section": "40",

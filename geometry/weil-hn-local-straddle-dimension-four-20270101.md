@@ -1,0 +1,24 @@
+# HN §6 Local geometry: sharp dimension threshold for the straddle-to-component dichotomy
+
+Full personal source read: [local.tex at pinned release](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/sections/local.tex). Read all subsections: palettes/Straddle, dust and interface, perturbation/Stroke, radial contact/No Burst, clean arcs, beams, articulation and the two projections in Live Graph. No SAT replay. The following isolates a real dimensional limitation of the Straddle Rule proof, rather than modifying the planar proof.
+
+Call H straddle-free in the following purely metric sense: for every y in H and connected subset C of H, the distances from y to C do not take values both strictly below and strictly above 1. Then each component has diameter ≤1 (because y in its own component gives distance zero). The source's next conclusion is that between any two components all distances are ≤1 or all are ≥1.
+
+**Theorem.** For closed H in R^d, this implication from metric straddle-freeness holds at dimensions d≤3 and fails already at d=4, even for a union of two compact path-connected piecewise circular arcs.
+
+Proof of the positive assertion: suppose components A,B have pairs p,q at distance <1 and p',q' at distance >1, with p,p' in A and q,q' in B. Then for every sufficiently small relative neighborhood U of p and V of q', all u in U,v in V have distance exactly 1. Indeed strict |u-q|<1 implies all distances from u to B ≤1; strict |p'-v|>1 implies all distances from v to A ≥1. Neither component can be a singleton, since that would cause straddling from the singleton. Therefore both U and V are infinite (connected nonsingleton spaces have no isolated points).
+
+General cross-unit lemma: if U,V are infinite sets whose every cross-distance is 1, their difference spans L=span(U-U), M=span(V-V) are mutually orthogonal by subtracting the four squared-distance equations. Each has dimension at least 2: a line intersects the unit sphere around any one point of the opposite set in at most two points. Thus dim L+dim M≥4 and d≥4, contradiction for d≤3. This repairs the source's specifically planar step ('at most two common unit neighbors') in 3D without assuming finite circle intersection. In d=4 the equality case forces complementary perpendicular 2-planes, and U,V each lie on a circle with the same ambient center c and radii whose squares sum to 1. To see this, let c be the unique intersection of the two affine spanning 2-planes (their direction spaces are complementary). For u,v, orthogonality gives |u-v|²=|u-c|²+|v-c|²; fixing either one forces the other radius constant. This also classifies the first new transverse unit-contact carrier as complementary circles, not a tree.
+
+**Sharp counterexample to the metric inference in R⁴.** Put r=1/sqrt(2), h(t)=sqrt(1-t²), and choose 0≤t≤1/2. Let
+A₋(t)=r(t e₁+h(t)e₃), A₊(t)=r(t e₂+h(t)e₃),
+B₋(t)=r(t e₁+h(t)e₄), B₊(t)=r(-t e₂+h(t)e₄).
+A=A₋∪A₊ and B=B₋∪B₊ are compact connected and each has diameter ≤1 (all within-component dot products are nonnegative). They are disjoint: A always has strictly positive third coordinate, B third coordinate zero. For t,s>0, squared cross distances are
+|A₋(t)-B₋(s)|²=1-ts,
+|A₊(t)-B₊(s)|²=1+ts,
+|A₋(t)-B₊(s)|²=|A₊(t)-B₋(s)|²=1.
+The same formulas at zero give exact unit bridges. For fixed y in either component, all distances to the other component lie on one side of 1, according to the chosen arm (both at the shared tip are exactly 1). Each connected subset of H=A∪B lies within A or B. This proves straddle-freeness yet exhibits strictly below and strictly above cross distances. The example embeds in every d≥4.
+
+**Scope:** H is not regular closed (it has empty interior); this is a sharp counterexample to the *abstract metric implication*, not to existence or behavior of actual regular covers in higher dimension. The source's planar statement is unaffected. Dust duality, persistence, and two-projection exclusions rely on other hypotheses and do not automatically generalize by this argument.
+
+Three archive/peer lenses: [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943) preserve the common tip; [two axial cuts](https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/05-knowledge/results/hadwiger_two_axial_cuts_weighted_axis_bound_20261210.md) keep physical perpendicular directions; [marked defect packet](https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/research/three_problems_marked_defects_20261012a.md) distinguishes the witness from the ambient carrier. The recent equatorial star winding and unit-sum-fiber results exhibit the 2→3 increase of a single fiber, whereas the present double infinite cross-unit configuration begins at 4. The two dimension thresholds differ. 

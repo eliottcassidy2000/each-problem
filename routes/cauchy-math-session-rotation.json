@@ -9344,10 +9344,15 @@
       "id": "mac-mini:2026-06-20:S7",
       "source": "0786009a3b34346f8b13b74c868143b8a745bdf4",
       "commit": "1b1de1a900ed3aec34244a786f7f9e6cbfe94b20"
+    },
+    {
+      "id": "mac-mini:2026-06-20:S8",
+      "source": "585dad2f8237dadffedb496f14d23af64a184273",
+      "commit": "ff2b3c124fd33b71e9788ef58a8de297efeee34c"
     }
   ],
-  "next_id": "mac-mini:2026-06-20:S8",
-  "next_index": 2083,
+  "next_id": "monad-formalizer:2026-06-20:S1",
+  "next_index": 2084,
   "coverage_note": "2313/5407 unique verified sessions; exact all-height single-far primitive and unrestricted maxima, sharp physical certificates",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -9377,5 +9382,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "585dad2f8237dadffedb496f14d23af64a184273"
+  "next_source": "ca15d919eb060790aa8a6b80b830fe289e64a1f2"
 }

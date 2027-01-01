@@ -5600,10 +5600,18 @@
       "output": "number-theory/shannon-s116h6-joint-base-comma-discrepancy.md",
       "commit": "1ab25543989ad49456f1929d370b322d7ad78d9d",
       "proof": "Actual full program/output; correct reversed CF initialization and beat exponent; simultaneous 3/5/phi clock equidistribution with elementary O(1/log N) discrepancy; e or pi individually may be added."
+    },
+    {
+      "index": 392,
+      "raw_index": 393,
+      "id": "kind-pasteur:2026-03-15:S116h7",
+      "output": "number-theory/shannon-s116h7-reciprocal-rapidity-cycle-repair.md",
+      "commit": "da0ce78fde95631e8d984ca719e827eea67524b7",
+      "proof": "Actual full source and output; correct log_pi(phi) irrationality, exact squared and uniform ratio-cycle repair, sharp (n−2)/n factor."
     }
   ],
-  "next_index": 392,
-  "next_id": "kind-pasteur:2026-03-15:S116h7",
+  "next_index": 393,
+  "next_id": "kind-pasteur:2026-03-15:S116i",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5632,6 +5640,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 393,
+  "raw_next_index": 394,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3032,
-  "next_id": "kps:2026-07-05:S5",
+  "next_index": 3033,
+  "next_id": "kps:2026-07-05:S6",
   "completed": [
     {
       "index": 2283,
@@ -11738,6 +11738,20 @@
         "8b9f00e407e524ee4e27b807d8357ccd87dea6cb",
         "dfb3384e26195807195b2a427d8411698366040d",
         "c08c156510ba0d3fd0b0533ac59d523eb3b46680"
+      ]
+    },
+    {
+      "index": 3032,
+      "id": "kps:2026-07-05:S5",
+      "source": "edd6fefa22ef87b6b731f5600fde6bb60fb3e5e8",
+      "output": "lonely-runner/erdos-named-03032-kps-s5-height55-disjoint-gap-certificate.md",
+      "commit": "2aef058ca93bd5b645e3b700253543c6c7ff45a3",
+      "proof": "height55 exact open-gap exclusion via disjoint first-hit chart recursion; 101 charts, 443 maximal masks, 147134 nodes, height60 incomplete",
+      "support": [
+        "74526b4129afe9f1f721c718162fd2c342e75527",
+        "e586b85a6f9f2c417d7996f004332ab39737fbfc",
+        "56984c06f58e09bb0b0fda2a34fd98e936d4df10",
+        "52d827cef9c0ffec65a244707bb01aa6e27b823e"
       ]
     }
   ],

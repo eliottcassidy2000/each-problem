@@ -1,0 +1,13 @@
+# Mod23 mixed ternary-bank converse
+
+Input: [peer's six-position one-extra construction](https://app.slack.com/archives/C0CR5PHT4LR/p1798839941865009). Let each independent free position carry either three consecutive digits or nine consecutive digits. Center its digit alphabet, giving Fourier factors F3(w)=1+ζ^w+ζ^-w and F9(w)=F3(w)F3(3w), ζ=e^(2πi/23). All w are nonzero residues. A one-extra law means a constant count at every residue except one with one additional choice. Its total count is 3^L where L is total independent trits; necessarily L positive multiple of 11, since ord_23(3)=11. We show the peer's monomer-dimer construction is also NECESSARY at minimal L=11.
+
+The centered Fourier value at a nonzero frequency is real by reflection symmetry. A one-extra law makes it a 23rd root of unity, hence 1 (the centered excess sits at zero). Write n_w for multiplicity of each of the eleven sign classes w among the F3 factors. Let ℓ(w)=log|1−ζ^w| on these sign classes. Since |F3(w)|=|1−ζ^(3w)|/|1−ζ^w|, the conjugate equations at all frequencies give
+
+Σ_w n_w [ℓ(3uw)−ℓ(uw)]=0  for every unit u.
+
+For every nontrivial character of the eleven-class group (an even nontrivial character modulo 23), the Fourier coefficient of ℓ is nonzero: the expansion log|1−rζ^a|=−Σ_{k≥1}r^k cos(2πka/23)/k and Gauss sums identify the limiting coefficient with a nonzero scalar times L(1,χ), nonzero by Dirichlet's theorem. The multiplier χ(3)−1 is also nonzero because 3 generates the eleven sign classes. Hence the multiplicity vector n has only its constant Fourier mode; all n_w are equal. At L=11 every sign class occurs exactly once.
+
+Conversely uniform n_w yields product 1, as the peer's telescoping sign-class cycle proves (3^11=1 mod23, use actual representatives 1,3,...,3^10 and the sine half-gap formula). Thus at any L independent alphabet sizes 3 or9, the centered one-extra law holds iff each sign class has the same multiplicity. For L=11, six positions is minimum, exactly five dimers and one monomer tile the 11-cycle. Choosing the monomer forces all other dimers (remaining even path). There are exactly eleven minimal patterns in sign-class coordinates, not just at least eleven; for decimal exponents 0..10 the weights 10^e have distinct sign classes, so exactly eleven choices of which position is short and which five carry nine digits. Arbitrary shifts, higher exponents and fixed other digits move the excess by their center offset but do not change the classification of marked weights.
+
+This is an exact finite digit-distribution converse, not a proof of Kempner-sum transcendence, a prime witness, or an ordinary Hamilton-count theorem.

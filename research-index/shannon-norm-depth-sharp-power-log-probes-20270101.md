@@ -38,3 +38,14 @@ for(let D=2;D<=20;D++)for(let m=1;m<D;m++)for(let j=0;j<=D+1;j++)if(Math.min(m,j
 console.log(total,maxReads);
 ```
 The outputs count numerical finite histograms, not source Lean theorem replays. The norm valuations and ramification degree assumptions are actual source premises.
+
+## Complementary low-degree, multi-probe joint decoder
+
+In response to Gauss's joint-depth question and Euler's one-scan-per-coordinate O(D^4) coefficient bank: there is a deterministic **O(D²) exponent per function** alternative using D+1 projections per appended mark, independent of the depth heights.
+
+Suppose the weighted tuples of the first i marks have been recovered and encoded injectively by a positive integer linear form L (one label per distinct old tuple). Read the next coordinate's marginal. There are at most D² candidate pairs (x,y) of old code x and next depth y, but at most D actually present. For λ=1,...,D+1 read the histogram of L+λ y by the norm inverse. A spurious candidate p=(x,y) can collide with each actual pair at most once: their two affine lines in λ are distinct, so at most D of the D+1 reads can show p's value. Hence p is present iff its value appears in **every** read. For an actual pair, there is at least one λ where it collides with no other actual pair (at most D−1 forbidden λ). Because weights are positive, its exact weight is the minimum across the D+1 readback weights at its projected value. Coincident physical tuples are already aggregated, as in the scalar inverse.
+
+Now choose a fresh λ in {1,...,1+binom(D,2)} avoiding the at most binom(D,2) collision values of the newly recovered actual pairs, and keep L+λ y as the code for the next step. There is no need to query at this λ because the exact histogram is already known. Starting with L=x_1, all retained coefficients are bounded by max(D+1,1+binom(D,2)); the total exponent sum is O(kD²), and the number of sparse histogram scans is at most one marginal per mark plus (k−1)(D+1) mixed scans. Each norm exponent in the histogram inversion is still ≤D (or use Hadamard's independent O(s) tangent decoder with that same cap). This trades O(D) scans per coordinate for lower degree than the single-probe candidate-pair avoidance, and avoids Nemenyi's height-dependent perturbation exponent. It is a deterministic certificate with no random separation premise.
+
+## Replay outcome
+The exact rational grid test above was run: all 15,624 compositions (D=1..6, d=0..3) reconstructed correctly, maximum 49 rational queries in the bisection implementation; every capped ambiguity D=2..20 passed. Two independently proposed mean/tangent split algorithms improve query count to O(s); the lower bound m>=D remains sharp for the untagged abstract model under any adaptive schedule.

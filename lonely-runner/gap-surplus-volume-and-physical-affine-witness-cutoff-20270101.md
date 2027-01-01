@@ -1,0 +1,46 @@
+# S86g: lift GOOD witness mass to actual shifted phase volume via gap surplus
+
+Sources [S86g readout bridge](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L50065-L50148), actual [LRCGoodSet.lean](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lean/TournamentH7/TournamentH7/LRCGoodSet.lean) and [LRCWitnessFloorConcrete.lean](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lean/TournamentH7/TournamentH7/LRCWitnessFloorConcrete.lean). Source proves fractional-difference identity, phaseGapSet subset goodSet, dense-complement measure lower bound; the finite-PartA handoff still needs a physical witness. We prove an explicit restricted affine cluster handoff, not a universal LRC theorem or fresh Lean compilation.
+
+## 1. Exact carrier and gap-surplus measure
+Let E finite nonempty integer offsets, P finite retained integer speeds, q>=2, h=1/q. At t let cyclic gaps of distinct phases {e t mod1:e in E} be g_i (singleton has one gap length1). The strict GOOD carrier of the source is exactly max_i g_i>h: if a gap starting at phase a has length>h, the right half-open arc (a,a+h] is empty; conversely an empty right arc at a phase means its successor occurs strictly farther than h (singleton has full circle gap). The fractional identity works both ways, including collisions. The gap equality h is NOT a witness.
+
+Let G denote safety of every p in P at distance >=h/2 from an integer. For fixed t in G, let y be a common shift of the E phases. Their simultaneous safety imposes y outside the h-long forbidden arc centered at minus each phase. The exact length of allowed shifts is
+L_h(t)=sum_i (g_i-h)_+.
+Indeed in each cyclic gap of the minus-phase set the two half-radius forbidden ends consume h total, leaving its positive surplus. Reflection preserves the unordered gap lengths. Therefore the two-torus good volume
+A=∫_G L_h(t)dt
+retains magnitudes, not merely the binary witness indicator. It is measurable and has positive area iff the source witness has positive measure: finite gap excess, nonnegative integrand, positive exactly on the witness. Safe interval endpoints change no shift length. This formula deliberately does not equate the max-gap readout with the union of all shifted arc starts.
+
+## 2. Uniform area lower bound from the source's witness margin
+Assume |E|>=2 and L=2|Delta_+|, Delta_+ distinct positive differences. Let W_h=mu(G∩{maxgap>h})>=δ>0. The sharp global Lipschitz cap from the [active threshold tariff](https://github.com/eliottcassidy2000/each-problem/commit/48742d6b21828e6868a22ec1c4cf633661108ecf) gives mu(G∩{maxgap>h+u})>=δ-Lu (until RHS zero). Indeed except finitely many collision times every gap is frac(±d t); a height interval of length u has each preimage measure u. Layer cake and L_h>= (maxgap−h)_+ give
+A >= ∫_0^(δ/L) (δ−Lu)du = δ²/(2L)=δ²/(4|Delta_+|).
+The upper integration endpoint is legitimate: W_1=0, so δ<=L(1−h). This is a uniform lower bound conditional on the archived strict witness margin, not a proof of that margin. One could use actual one-sided gap slopes for a sharper piecewise-affine integral. For a singleton E use A=(1−h)mu(G) directly. If P contains 0 then G empty, so the assumed δ>0 cannot hold.
+
+## 3. From independent phase area back to a literal affine-ray speed bank
+For integer M, the actual ray y=Mt gives the speed bank P∪(M+E). We may subtract integer c from every offset and increase M by c without changing the physical speeds. Torus area A is invariant under this shear, as is the conditional gap formula. For fixed y, the first t coordinate lies in a union of at most
+B(c)=sum_{e in E}|e−c| + sum_{p in P}|p|
+circular intervals, unless the slice is the whole circle (then sampling error zero). Indeed the two endpoints of each phase condition have at most 2|e−c| or 2|p| crossings respectively, and a nontrivial circle union alternates entries and exits. Degenerate zero coefficients introduce either a full/empty predicate without boundaries. Integration with t=(j+y)/(M+c) and standard shifted-grid counting on each half-open interval gives
+|A_ray−A|<=B(c)/(M+c).
+If M+c>0 and M+c> B(c)/A, the literal affine speed bank has positive safety measure; for nonzero speeds the threshold equality set is finite, so a strictly safe time exists. In particular M+c>4|Delta_+|B(c)/δ² suffices using only the source's δ. The median c minimizes B(c); choose one median (the larger for even cardinality improves the denominator at no increased cost). This is an explicit width/retained-speed finite-ruler cutoff with a gauge optimization, not a claim for arbitrary physical decompositions or all LRC. The sharper [Bernoulli endpoint formula](https://github.com/eliottcassidy2000/each-problem/commit/c3b91418bab9acce56416b3a56ffe53c60438efa) can replace this discrepancy bound when its hypotheses hold, but pure retained-speed boundaries make the generic linear estimate natural.
+
+Example E={0,...,11}, P={1}, q=7. Exact affine-cell integration gives δ_actual=10358/24255 and A=1039/13860. With smaller median c=5, B=37 and any M>=489 suffices (M+c>=494); with larger median c=6, same B and M>=488 suffices. Midpoint enumeration over all 11,865 literal cells for M=489 verifies a positive actual mass between 0.0750579298 and 0.0750579299, and a strict rational witness t=491467/6846000. The finite width14 derivative work and fixed cap theorem do not by themselves show this for every shape; the cutoff here is conditional on the exact area or witness mass.
+
+## Independent exact replay
+705 primitive anchored E within [0,8] of sizes 2..8, retained banks [1], [2], [1,3]. A total 41,839 phase cells independently integrate the gap surplus by exact trapezoids split at all collision, threshold and safe boundaries, and verify every layer-cake inequality. The gap multiset at collisions can include zero gaps because duplicates are kept in the list; zeros add nothing and the positive gaps agree with distinct-phase spacing. The physical example's separate exact direct ray integration checked all strict intervals using rational midpoints.
+
+~~~js
+const gcd=(a,b)=>b?gcd(b,a%b):a<0?-a:a,lcm=(a,b)=>a/gcd(a,b)*b;
+function mass(E,P){let dif=[...new Set(E.flatMap(a=>E.map(b=>b-a).filter(x=>x>0)))],D=[...dif.map(d=>7*d),...P.map(p=>14*Math.abs(p))].reduce(lcm,1),pts=new Set([0,D]);for(let d of dif)for(let k=0;k<=7*d;k++)if(k%7===0||k%7===1||k%7===6)pts.add(k*D/(7*d));for(let p of P)for(let i=0;i<Math.abs(p);i++)for(let a of [1,13])pts.add((14*i+a)*D/(14*Math.abs(p)));
+let s=[...pts].sort((a,b)=>a-b),total=0n,delta=0;function gaps(x,m){let a=E.map(e=>((e*x%m)+m)%m).sort((a,b)=>a-b);return a.map((v,i)=>i+1<a.length?a[i+1]-v:m+a[0]-v)}
+for(let j=0;j<s.length-1;j++){let a=s[j],b=s[j+1],m=2*D,x=a+b;if(!P.every(p=>{let r=((p*x%m)+m)%m;return 14*Math.min(r,m-r)>=m}))continue;
+if(gaps(x,m).some(g=>7*g>m))delta+=b-a;let L=gaps(a,D).reduce((v,g)=>v+Math.max(7*g-D,0),0),R=gaps(b,D).reduce((v,g)=>v+Math.max(7*g-D,0),0);total+=BigInt(b-a)*BigInt(L+R)}
+let den=14n*BigInt(D)**2n;if(total*BigInt(4*dif.length)*BigInt(D)**2n <BigInt(delta)**2n*den)throw Error("area bound");return {D,delta,area:[total.toString(),den.toString()],n:s.length-1,diffs:dif.length}}
+let checks=0,loops=0;for(let mask=1;mask<1<<8;mask++){let E=[0];for(let i=0;i<8;i++)if(mask>>i&1)E.push(i+1);if(E.length<2||E.length>8||E.reduce(gcd,0)!==1)continue;for(let P of [[1],[2],[1,3]]){let a=mass(E,P);loops+=a.n;checks++}}
+let example=mass(Array.from({length:12},(_,i)=>i),[1]);if(checks!==705||loops!==41839)throw Error("census");console.log({checks,loops,example});
+const G=(a,b)=>b?G(b,a%b):a,F=(a,b)=>{let g=G(a,b);return [a/g,b/g]},key=a=>a.join("/"),cmp=(a,b)=>a[0]*b[1]<b[0]*a[1]?-1:a[0]*b[1]>b[0]*a[1]?1:0,ad=(a,b)=>F(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),su=(a,b)=>ad(a,[-b[0],b[1]]),mu=(a,b)=>F(a[0]*b[0],a[1]*b[1]);
+let V=Array.from({length:12},(_,i)=>489+i).concat([1]),cut=[[0n,1n],[1n,1n]];for(let v of V)for(let j=0;j<v;j++)for(let e of [1,13])cut.push(F(BigInt(14*j+e),BigInt(14*v)));let s=[...new Map(cut.map(a=>[key(a),a])).values()].sort(cmp),z=[0n,1n],witness;
+for(let i=0;i<s.length-1;i++){let x=mu(ad(s[i],s[i+1]),[1n,2n]);if(V.every(v=>{let r=BigInt(v)*x[0]%x[1];return 14n*r>x[1]&&14n*(x[1]-r)>x[1]})){z=ad(z,su(s[i+1],s[i]));witness??=x}}
+console.log({cells:s.length-1,decimalFloor:(z[0]*10n**10n/z[1]).toString(),witness:witness.map(String)});
+~~~
+
+Archive concepts retained: [concrete empty arcs](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lean/TournamentH7/TournamentH7/LRCGoodSet.lean); [clamped-grid port](https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/01-canon/theorems/THM-667-clamped-grid-port.md); [far-runner decorrelation](https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/01-canon/theorems/THM-611-lrc14-covering-floor-far-runner-decorrelation.md). The physical shared shift volume is a finite measurable carrier, analogous to marked HN common shot and anchor tests: existence is not a count or positive volume unless that bridge is explicitly proved.

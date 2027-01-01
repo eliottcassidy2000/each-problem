@@ -5408,10 +5408,18 @@
       "output": "research/algebra/shannon-s116c-rapidity-phase-and-collatz-cylinders.md",
       "commit": "4210281d2f6afeb6778305fc3fa4c67dfdde0962",
       "proof": "Actual S116c commit and rapidity source. Corrected the false equidistribution claim with exact rotating density, uniform moving residue and Collatz parity-cylinder transport, and weighted Haar distinction."
+    },
+    {
+      "index": 368,
+      "raw_index": 369,
+      "id": "kind-pasteur:2026-03-15:S116c2",
+      "output": "research/number-theory/shannon-s116c2-rydberg-superparticular-divisor-law.md",
+      "commit": "fdf9a9165fca481fb0803261b69a6729af6dc011",
+      "proof": "Actual S116c2 source and primary physical formula. Exact ideal-spectrum divisor classification, uniqueness for prime-power lower levels, infinite composite double-solution family, 252 exact pairs."
     }
   ],
-  "next_index": 368,
-  "next_id": "kind-pasteur:2026-03-15:S116c2",
+  "next_index": 369,
+  "next_id": "kind-pasteur:2026-03-15:S116c3",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5440,6 +5448,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 369,
+  "raw_next_index": 370,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

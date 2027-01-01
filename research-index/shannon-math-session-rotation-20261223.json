@@ -5376,10 +5376,18 @@
       "output": "tournaments/shannon-s89c-joint-succession-poisson-finite-correction.md",
       "commit": "7b226567cd8cfda2f9ed5bd722dc8764d1827f7e",
       "proof": "Actual S89c source receipt, complete pi_a000255 and pi_pgf_moments scripts. Exact joint succession polynomial, uniform second-order conditional/size-biased Poisson correction and 200 direct checks."
+    },
+    {
+      "index": 364,
+      "raw_index": 365,
+      "id": "kind-pasteur:2026-03-15:S112",
+      "output": "research/algebra/shannon-s112-delannoy-exact-dyadic-valuation.md",
+      "commit": "dd76830111336100eaa05fc7f09327c5b9e273f0",
+      "proof": "Actual S112 handoff and full Cayley–Delannoy manuscript. Complete 2-adic valuation from Lipschitz binomial coefficients and reflection convolution, with 10,000 exact recurrence checks."
     }
   ],
-  "next_index": 364,
-  "next_id": "kind-pasteur:2026-03-15:S112",
+  "next_index": 365,
+  "next_id": "kind-pasteur:2026-03-15:S116b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5408,6 +5416,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 365,
+  "raw_next_index": 366,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

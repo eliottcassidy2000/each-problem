@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3051,
-  "next_id": "mac-mini:2026-07-05:S60",
+  "next_index": 3052,
+  "next_id": "opus:2026-07-05:S74",
   "completed": [
     {
       "index": 2283,
@@ -11989,6 +11989,19 @@
         "037ac5bcd00d8d242b6a7f181bb89608595b1833",
         "abstract-structures/concepts/divisor-symmetry-unit-quotient/README.md",
         "abstract-structures/concepts/shared-height/README.md"
+      ]
+    },
+    {
+      "index": 3051,
+      "id": "mac-mini:2026-07-05:S60",
+      "source": "4435dc62f5a9d346f0c2b5a338e1d843a4992e97",
+      "output": "lonely-runner/erdos-named-03051-s60-all-loose-counterexample.md",
+      "commit": "5624e881308fa4b14d91afbe81db98cef110f2b8",
+      "proof": "Infinite Farey counterexample to all-loose 2/23 conjecture; second exact finite witness 3/37",
+      "support": [
+        "5b392cf77b0d0253e1fd3a993f5bd48935a8b9b1",
+        "13415bfb9e62e383f7ef224b4f90b7998dc8661c",
+        "0d181b43d51f4d5f9031045961a41beca6bf8151"
       ]
     }
   ],

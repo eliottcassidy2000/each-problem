@@ -9389,11 +9389,16 @@
       "id": "codex:2026-06-21:S70",
       "source": "1698012dfa0c2e26aa48696c1494509611b69d3d",
       "commit": "ef888d321c00e1ea64abe2453418f6957ace9444"
+    },
+    {
+      "id": "codex:2026-06-21:S71",
+      "source": "1b700113cad81fde04704b9dd87f099d1425266d",
+      "commit": "9364b270664f63994d37208093cecbad89724a4e"
     }
   ],
-  "next_id": "codex:2026-06-21:S71",
-  "next_index": 2092,
-  "coverage_note": "2327/5407 unique verified sessions; exact all-depth hidden-origin extrapolation tax",
+  "next_id": "codex:2026-06-21:S72",
+  "next_index": 2093,
+  "coverage_note": "2328/5407 unique verified sessions; all-span triple singleton sector slab law",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9422,5 +9427,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "e1f49b5f1f2b9aebe289337559c6cd75c43bf3f1"
+  "next_source": "38ff5ca44c9f8070cbe18b47ea432c57689ec13d"
 }

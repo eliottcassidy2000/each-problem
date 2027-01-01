@@ -1,0 +1,32 @@
+# Every bad-card mask of weight <=3 is physically realizable; exact fixed-moment origin gap
+
+Transfer 941, [actual S51n archive](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633). The old finite scan of indicator patterns is exact in spirit, but here is a general construction and a sharp physical moment-cone consequence related to the peers' hidden-atom tax.
+
+**Support theorem.** For each n>=5, the set of realized positive-deletion masks of H1-zero n-tournaments is EXACTLY all subsets of [n] of size at most 3. In particular the named indicator span is the entire integer lattice Z^n (not merely R^n). The convex hull of indicators is {x in [0,1]^n: sum x<=3}; the only upper-weight obstruction is the proved nonlinear cardinality bound.
+
+Proof of necessity: the [all-order three-card gluing bound](https://github.com/eliottcassidy2000/each-problem/commit/f5342786efca6a5b7f74a4545c59707046ad31c5). For sufficiency here are explicit labeled n5 founders, lex edge bits (1 means i->j for i<j):
+    mask 0: bad {}
+    mask 4: bad {4}
+    mask 10: bad {2,3}
+    mask 41: bad {1,2,4}.
+All four parents have zero H1. Exact TT-boundary F2 rank test gives full rank6 for each parent; positive cards have rank2 and others rank3 on four sites. The integral cyclic-triangle presentation makes this exact in every characteristic. For independent replay, unordered transitive-triple vertex masks of the four boards are respectively
+    7,11,19,13,21,25,14,22,26,28;
+    7,19,21,25,14,22,26,28;
+    11,13,21,14,22,26,28;
+    7,19,13,22,26,28.
+Each founder has a good vertex (one with zero H1 deletion). Inflate such a good vertex by a transitive tournament of size n-4, with identical external arcs. Collapse this module to its last vertex: identity is joined to collapse-section by one pointwise-arrow homotopy (every other internal site points toward the last); projection and section are digraph maps and compose to identity in the quotient. The integral path-prism argument of the [carousel classification](https://github.com/eliottcassidy2000/proven-conjectures/commit/982f2365fac4bf3a6ae3fcb7fd6b1d35a0cb892e) proves H1 preserved. This also works after deletion outside the inflated module. Deleting one clone leaves a nonempty module if n>5 and hence still an H1-zero parent equivalent to the original founder. Therefore the bad labels are exactly preserved; any named subset of the chosen size follows by permutation. The convex-hull equality follows by elementary vertex test: the polytope has integral vertices (a fractional pair permits opposite perturbations; a lone fractional coordinate either permits perturbation or must sum to an integer). No assertion about all subsets in a single board.
+
+**Physical moment cone.** Consider arbitrary probability laws on these actual labeled tournaments, observing only the bad-card mask. Two such laws have matching named first and second marginals, and fixed common occupancy moments mu=E K and nu=E K(K-1), K=#bad. These moments, not the tournament distribution, are held fixed. Let delta be their maximal possible absolute difference in the probability of the EMPTY bad mask. For every feasible (mu,nu), the exact answer is
+
+    delta_max = min{1/4, nu/6, (nu-2mu+2)/2,
+                    (nu-4mu+6)/6, (2mu-nu)/6}.
+
+This is a sharp *physical tournament* law, because all the needed masks are realizable by the above construction. It is not a claim about physical runner sectors or the uniform tournament law.
+
+Proof: symmetrize the tournament laws by uniformly relabeling vertices. This preserves the two moments, named marginal equality and the origin gap. A law uniform within each mask weight layer has every j-th named marginal determined by E binom(K,j). Conversely any two laws with equal named marginals through degree2 have equal first two occupancy moments. Occupancy distributions on four layers 0,1,2,3 therefore differ by a scalar times the unique moment-kernel vector (1,-3,3,-1). Take its coefficient delta>=0, swapping laws if necessary. Its positive and negative parts both have mass4, first moment6, second factorial moment6. Subtract the shared signed difference (Jordan positive from the first, negative from the second); the common residual is nonnegative with mass s=1-4delta, mean total u=mu-6delta, second factorial total w=nu-6delta.
+
+Feasibility of a nonnegative measure of mass s supported on 0..3 is exactly s>=0 and its (u,w) lies in the scaled convex polygon with vertices (0,0),(s,0),(2s,2s),(3s,6s). The four facet inequalities are w>=0, w>=2u-2s, w>=4u-6s, w<=2u. Substitution gives exactly the five displayed bounds on delta, all attained by any residual convex combination at equality. Distribute each weight class uniformly on named masks and lift via the support theorem. This establishes the exact maximal gap, not merely a Chebyshev upper bound.
+
+Corollaries: if only the shared first moment mu is specified in the order-two-matched problem, the optimal gap is min{1/4,mu/6,(3-mu)/6} (the normalized Jordan parts have mean3/2, and add shared mass at 0 or3 as needed). If only first named marginals are matched with common mean mu, the maximal gap is (1-mu/3)-max(0,1-mu), because the extremal possible P(K=0) range follows from 1<=K<=3 on nonempty masks. With all third named marginals matched the origin gap is zero exactly by terminating inclusion-exclusion. If no moments have fixed numerical values, these give maxima 2/3 at degree1 and 1/4 at degree2. The usual n-color unrestricted tax is therefore replaced by a literal three-site occupancy support, not by a fixed-dimensional linear indicator subspace. At mu=12/7, the second-order-matched fixed-mean gap is 3/14 before specifying the second moment.
+
+Three archive lenses: [Vitali atom cone](https://github.com/eliottcassidy2000/math/commit/2ffabee7b7193cd6b7e1bf1648714f9dfb81488d), [Bonferroni4 guardrail](https://github.com/eliottcassidy2000/math/commit/1698012dfa0c2e26aa48696c1494509611b69d3d), [marked Vandermonde](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95). The peers' fixed-mean Chebyshev tax for abstract masks near full moment rank is complemented here by a fixed SECOND moment exact formula on a physical tournament carrier. The physical support proof uses only homotopy-equivalent clone inflation, not a claim that arbitrary runner histories realize this cone. No general H2, LRC or Chan-Pak conclusion.

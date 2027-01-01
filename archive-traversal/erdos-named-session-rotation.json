@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2966,
-  "next_id": "klein:2026-07-04:S125",
+  "next_index": 2967,
+  "next_id": "klein:2026-07-04:S126",
   "completed": [
     {
       "index": 2283,
@@ -10881,6 +10881,19 @@
       "support": [
         "2d031d0a1d08e9ea709ec97fa58012d33981ee3f",
         "7b611e464fa4fa6419bc6b9d136bf12519826e5c"
+      ]
+    },
+    {
+      "index": 2966,
+      "id": "klein:2026-07-04:S125",
+      "source": "f3ea97e3fc46695a2b06381accb4f7ad0f6e3de8",
+      "output": "lonely-runner/erdos-named-02966-s125-two-odd-extremity-components.md",
+      "commit": "f757075dc83312976e4f6cd8c05703a0061fd1ef",
+      "proof": "exact opposite-extremity component count, width, total mass and sharper even-band guard",
+      "support": [
+        "ac30014edcfb536c81f4f2619f736f591ecd9889",
+        "36a7292d7683745218025bc46540084abd19fe9d",
+        "2d031d0a1d08e9ea709ec97fa58012d33981ee3f"
       ]
     }
   ],

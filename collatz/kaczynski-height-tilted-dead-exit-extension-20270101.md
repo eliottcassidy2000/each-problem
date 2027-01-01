@@ -1,0 +1,9 @@
+# Include dead exits at the same 1.416 clock base
+
+Source: [physical mod27 quarter-power certificate](https://github.com/eliottcassidy2000/each-problem/commit/7debf329804a9409dc21e3bf57b4ccdbfb335671), with V_min=88026730, V_max=10^9, β=.472 on all fertile child rows. A dead child u≡0 mod3 has no further odd inverses, but may be the terminal first exit. For any unit parent y, the dead exponents satisfy 2^e y≡1 mod9, a single exponent class modulo 6. Hence their total tilted coefficient is at most
+ C_dead = 3^(-1/4)2^(-3/4)/(1−2^(-9/2)) < 1/2.
+For example use 3^(-1/4)2^(-3/4)< 23/50=.46 and 2^(-9/2)< 1/20=.05, giving ratio <46/95<1/2; both inequalities follow by raising to fourth or second powers. Let q≥1 bound the depth, and set the integer-unit potential at ALL zero residues to D=V_min/q (a positive rational, no integer rounding is required). Extend W(y)=V(y mod27)(y+1)^(1/4) to these zero residues with value D in place of V. The limiting upper transfer row ratio now is ≤β+1/(2q), since parent V≥V_min and the physical height ratio is bounded by 2^e/3. Dead parent rows are zero. Weighted prefix-free induction applies to any antichain, including terminal dead nodes.
+
+Using the exact telescope from the source and first-exit u≥(2M−1)/3 gives the count
+ #exits ≤ 12q (M/z)((z+1)/(M+1))^(1/4) (1.416)^q exp(125/118+q/(2M−1)).
+Indeed the maximum/minimum potential ratio in the residue part is <12q, and (β+1/2q)^q≤β^q exp(1/(2β)) with 1/(2β)=125/118. Thus the improved physical clock base 1.416 extends to all terminal exits for a polynomial-in-q factor, without claiming an improvement at every single finite q. The same argument extends any finite-depth power-tilted fertile certificate with finite dead-rail sum, including the peer's deeper mod729 bank once its exact vector is available. No all-time density or convergence claim.

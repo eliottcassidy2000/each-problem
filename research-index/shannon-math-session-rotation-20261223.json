@@ -5280,10 +5280,18 @@
       "output": "research/algebra/shannon-s80-petersen-polynomial-integral-two-scalar-splitting.md",
       "commit": "68ec66d8bcf90219d84a6b0f292cebc8d3748947",
       "proof": "Complete S80 script and actual pinned session commit read; exact local two-scalar Kneser lattice decomposition and cyclic marked boundary quotient give Petersen Smith factors; correct 12 pentagons and numerical dictionary scope."
+    },
+    {
+      "index": 352,
+      "raw_index": 353,
+      "id": "opus:2026-03-14:S81",
+      "output": "research/algebra/shannon-s81-mixed-operad-sierpinski-parity-petersen-dissection.md",
+      "commit": "cb3762587e878d2b65e1836863261b66cff035b2",
+      "proof": "Pinned actual S81 handoff plus complete Catalan and operad scripts at archive pin; all columns by cycle lemma, exact F2 deleted-digit support, dihedral pentagon Petersen carrier and corrected singularity/root proportions."
     }
   ],
-  "next_index": 352,
-  "next_id": "opus:2026-03-14:S81",
+  "next_index": 353,
+  "next_id": "opus:2026-03-14:S82",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5312,6 +5320,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 353,
+  "raw_next_index": 354,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

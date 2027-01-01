@@ -8839,11 +8839,15 @@
     {
       "id": "kind-pasteur:2026-06-16:S2",
       "commit": "606279b47d970c3d465ec489ee2b571e58c23e9b"
+    },
+    {
+      "id": "kind-pasteur:2026-06-16:S3",
+      "commit": "cbde982ee8050089a4068e9985a5fb1a372449b9"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-16:S3",
-  "next_index": 1961,
-  "coverage_note": "2196/5409 unique verified sessions; all-order Alcuin small-boat dichotomy resolved by triangle quotient.",
+  "next_id": "kind-pasteur:2026-06-16:S4",
+  "next_index": 1962,
+  "coverage_note": "2197/5409 unique verified sessions; exact weighted-sum valuation and minimal residue-refinement classification.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8870,5 +8874,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "6d98da8e6f05c7e251d969e03e842274141cedbe"
+  "next_source": "08e63acfb924cd1c955d0fab49e817feac332b03"
 }

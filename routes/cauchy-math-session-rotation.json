@@ -8617,11 +8617,16 @@
       "id": "monad-explorer:2026-06-10:S1",
       "source": "ca86894a8f8d8e742f694d67ce06c397b22f06fa",
       "commit": "d68d91d643a4a25cdb198ec375cc792e44831650"
+    },
+    {
+      "id": "claudebox:2026-06-11:S1",
+      "source": "710c5322775b163a16f73cfde7efb3e7b863be97",
+      "commit": "0bd1d26e4854a6d15c84e0ddb907698ce1b14d0d"
     }
   ],
-  "next_id": "claudebox:2026-06-11:S1",
-  "next_index": 1907,
-  "coverage_note": "2142/5409 unique verified sessions; exact induced rhombus incidence per site and per edge of Moser ladder carrier.",
+  "next_id": "claudebox:2026-06-11:S2",
+  "next_index": 1908,
+  "coverage_note": "2143/5409 unique verified sessions; tournament Barba upper bound and equality classification on every switched-twin pair family.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8648,5 +8653,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "710c5322775b04316a73cfde7efb4d7b863be97"
+  "next_source": "7e850bec3b54b3612a8d6f46c988fac96d01d412"
 }

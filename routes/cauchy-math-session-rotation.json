@@ -8936,11 +8936,15 @@
     {
       "id": "kind-pasteur:2026-06-18:s5s6",
       "commit": "a093b6279369ca36645279eeb02c3f7a2de2f084"
+    },
+    {
+      "id": "kind-pasteur:2026-06-18:s8",
+      "commit": "6c00b225463a75ebdd0d5999a92f06fe83eeece1"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-18:s8",
-  "next_index": 1984,
-  "coverage_note": "2219/5409 unique verified sessions; refuted archived exact seven-window AP extremality at k=12, exact census 724166 sets.",
+  "next_id": "kp:2026-06-18:S4",
+  "next_index": 1985,
+  "coverage_note": "2220/5409 unique verified sessions; exact wide single-stranger EWLB discrepancy and all-height AP-prefix family proof.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8967,5 +8971,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1147-from-kind-pasteur-2026-06-19-kps-2026-06-18-s8-lrc14-rou.md"
+  "next_source": "fb102fc3d400ec52447380d6b509364c440b8e36"
 }

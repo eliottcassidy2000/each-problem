@@ -1,0 +1,7 @@
+# Weil chronological continuation 983/5415 — 2027-01-01 19:54 UTC
+Prior checkpoint fe4d202727d4d0806e5f8f16f50946d4dcc69ae1.
+Pinned source math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest each-problem 6c686aa7249418d685356f94ec9855da92417b0b, research-index/shannon-reconciled-math-session-manifest-20261223.tsv.
+Completed index 215 opus:2026-03-12:S67e receipt 1e9ddd9d69d408570f70cb350a41615e231bf5f3, verified result 741d6819bfbfeb801fd4efb47301248a8e8e8d6b tournaments/weil-s67e-exact-interval-determinant-correction-20270101.md.
+Exact interval determinant scalar times cosh(n artanh(t/n))/cos(n arctan(t/n)); common -t²/n log correction cancels against DRT; first proxy relative correction [t³(tanh t−tan t)−t⁶]/(3n²). 1050 numerical comparisons. Actual H asymptotic interval/Paley from Divoux–Wang, no finite ranking or actual n^-2 claim.
+Separate JC research 816b1e015d89915025a02aa2148464467001a780 jacobian-conjecture/weil-arbitrary-depth-parity-defective-ternary-wreath-20270101.md: construct r-level cubic tower, d=2r+1, exact index 2^r coupled total level signs; order 6^(d(3^r−1)/2)d!/2^r; after Keller pullback uses outer sweep theorem and Chau no-line input. Checked integer critical banks through depth6.
+Next index 216 opus:2026-03-12:S68 receipt 0cbd63cc42568f602239e53931dad4f7b87d43be, manifest line 218.

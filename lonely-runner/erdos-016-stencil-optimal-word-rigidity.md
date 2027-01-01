@@ -51,3 +51,9 @@ for(let i=0;i<64;i++){
 ```
 
 This is the exact literal stencil, not a universal three-multiplier covering theorem or unrestricted LRC. It draws a distinction between the matrix law for the optimum value and the rigidity/defect geometry of all optimizing configurations. Analogous to our recent finite marked coherence and Gilbreath maximum-pattern banks: a numerical optimum alone is not a named template.
+
+## Exact fixed-defect enumeration as a quasipolynomial
+
+Let M(t) be the 64-state ordinary polynomial adjacency matrix, with t^c on each transition of reduced cost c>=0. Let A_s(N) count rooted length-N words of total defect s (trace M(t)^N coefficient t^s). Put M_0=M(0). The only cyclic SCC of M_0 is the simple length-11 cycle, hence det(I-z M_0)=1-z^11 (order the SCCs triangularly), and each entry of R=(I-z M_0)^-1 is rational with this denominator. Expand
+    (I-z M(t))^-1 = R + R z(M(t)-M_0) R + R z(M(t)-M_0) R z(M(t)-M_0) R + ... .
+At fixed t-degree s only terms with at most s positive factors survive. Therefore sum_(N>=0) A_s(N) z^N has denominator dividing (1-z^11)^(s+1), with polynomial numerator. It follows that for each residue N mod 11 the count A_s(N) is eventually an exact polynomial in N of degree at most s, since coefficients of (1-z^11)^(-k) are binomial polynomials. This determines the shape of the enumeration, not merely the maximum or the growth bound. In particular each minimum-cover residue class has fixed s=11C(N)-4N by the source recurrence; all minimum-cover counts are eventually quasipolynomial of period 11 and degree at most 21. The numerator can be computed from a finite defect-augmented transfer; no heuristic asymptotic inference. For s=0 this yields exactly eleven rooted words at positive multiples of eleven, and zero other lengths.

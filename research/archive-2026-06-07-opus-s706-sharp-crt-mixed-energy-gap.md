@@ -28,3 +28,25 @@ Declare two rows equivalent if their difference is constant across columns. If t
 For n=14,C=27 the unavoidable gap is 338/378=169/189 whenever the full indicator is not a cylinder. This is a literal fourth-moment/frequency gap, not a universal positive measure of good physical times or an LRC lower bound. The positive missing term explains why separate clock/shell autocorrelation energies alone cannot certify the full CRT bank. Nor is self-adjointness itself an extremality criterion; every autocorrelation has the positivity used here, independently of extremality.
 
 Three archive lenses: [marked row phase ladders](https://github.com/eliottcassidy2000/each-problem/commit/e0229cecc2926f3c634c2373e33db1ea59df1612), [Cartesian saturation and deletion tariff](https://github.com/eliottcassidy2000/each-problem/commit/e55098bf26edf2efc11da7831209fc1a17e57457), [mixed CRT sign erasures](https://github.com/eliottcassidy2000/each-problem/commit/2dc14e20f5d44d96b33e188ee6ddd10f623faac0). Peers' named high-order intersection corrections also show a missing register rather than assuming pair information glues.
+
+Independent exact cyclic-group check: exhaustive 74,896 binary masks for every 2≤n,m≤4 using integer autocorrelation counts. The minimum positive numerator nmD was respectively 1,2,3 / 2,4,6 / 3,6,9, attaining (n−1)(m−1) in every box. All cylinders had zero. Replay:
+```js
+let checks=0;
+for(let n=2;n<=4;n++)for(let m=2;m<=4;m++){
+ let N=n*m,min=Infinity;
+ const E=f=>{let e=0;for(let a=0;a<f.length;a++){
+  let r=0;for(let b=0;b<f.length;b++)r+=f[b]*f[(b+a)%f.length];e+=r*r;
+ }return e};
+ for(let mask=0;mask<(1<<N);mask++){
+  let f=Array.from({length:n},(_,a)=>Array.from({length:m},(_,b)=>mask>>(a*m+b)&1));
+  let fa=f.map(row=>row.reduce((a,b)=>a+b,0)),fb=Array.from({length:m},(_,b)=>f.reduce((s,row)=>s+row[b],0)),t=fa.reduce((a,b)=>a+b,0);
+  let en=0;for(let x=0;x<n;x++)for(let y=0;y<m;y++){
+   let r=0;for(let a=0;a<n;a++)for(let b=0;b<m;b++)r+=f[a][b]*f[(a+x)%n][(b+y)%m];en+=r*r;
+  }
+  let d=N*en-n*E(fa)-m*E(fb)+t**4;
+  let cyl=f.every(row=>row.every(v=>v===row[0]))||f.every(row=>row.join()===f[0].join());
+  if(cyl?d!==0:d<(n-1)*(m-1))throw Error([n,m,mask,d,cyl]);
+  if(!cyl)min=Math.min(min,d);checks++;
+ }console.log(n,m,min);
+}console.log(checks);
+```

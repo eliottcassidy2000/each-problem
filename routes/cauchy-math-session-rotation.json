@@ -8874,11 +8874,16 @@
       "id": "codex:2026-06-17:S2",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L54655",
       "commit": "c120d24eceb191c79c737963b4b48debba6dd7e6"
+    },
+    {
+      "id": "codex:2026-06-17:S3",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L54652",
+      "commit": "b50db5a0c4c36b6375e72c1afc4f9b28c6d1c364"
     }
   ],
-  "next_id": "codex:2026-06-17:S3",
-  "next_index": 1969,
-  "coverage_note": "2204/5409 unique verified sessions; complete multideletion Farey mouth compiler and exact all-height one/two AP13 replacement lanes (not unrestricted LRC).",
+  "next_id": "codex:2026-06-17:S4",
+  "next_index": 1970,
+  "coverage_note": "2205/5409 unique verified sessions; universal strict-open section Hall obstruction, reflection capacity quotient and exact modular wall count.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

@@ -1,0 +1,24 @@
+# Dilation is a stochastic transfer, not a residue permutation; equal conductance does not determine coverage
+Transfer 2401, actual mac-mini June21 S19 https://github.com/eliottcassidy2000/math/commit/f1a36d62619c7bd27d211a16ab93f32833e707fc. The literal finite residue-symmetry statement in HYP-2757 is fine: one duplicate in a full residue multiset over a prime P must be 0 if it is fixed by every unit. It does NOT imply the physical resonance widths permute, nor cover extremality. HYP-2756's finite minimum-representative fact and original Lean report are not new Lean verification here.
+
+## Exact marked dilation representation
+For P>=2 put N=2P and let H_i(E) be the measure of full cover in the half-sector I_i=[i/N,(i+1)/N), i mod N. For positive integer c, full cover at x for cE equals full cover at cx mod1 for E. Hence
+H_i(cE)=c^-1 sum_{j=0}^{c-1} H_{ci+j mod N}(E).
+This is exact for arbitrary clock sets. Define M_c by the right-hand side. These are doubly stochastic (the c consecutive blocks span c complete rounds), M_c M_d=M_cd by substitution, and M_c fixes constants. For c=Nq+r, each sum is q copies of the aggregate plus r remaining coordinates, so M_c= (Nq/c)J+(r/c)M_r with J the uniform averaging matrix; if r=0, M_c=J. In particular c congruent 1 mod N yields deviation from average divided by c, not a permutation. For c congruent -1 mod N the remaining N-1 coordinates are everything but i mapped to a single omitted coordinate, so the deviation is minus a permuted deviation divided by c. This invalidates the archived physical W_a(cE)=W_ca(E) even when c is a unit modulo P.
+
+For odd c the circular nearest-resonance W_a (center a/P, width 1/P, with the two wrap pieces combined) closes without half-marks:
+W_a(cE)=c^-1 sum_{j=-(c-1)/2}^{(c-1)/2} W_{ca+j mod P}(E).
+For even c its endpoints lie on sector centers, so the half-cell chart is the honest closed marked register, not merely the P whole-cell widths.
+
+Algebraic rank: complex Fourier mode v_k(i)=exp(2pi i k i/N) maps to v_{ck} times c^-1 sum_{j=0}^{c-1} exp(2pi i k j/N). At k=0 multiplier is one. For k≠0 it is zero exactly when ck≡0 mod N. Every nonzero multiple of gcd(c,N) occurs as image of a mode with nonzero multiplier. Thus rank(M_c)=N/gcd(c,N) including the constant line. This gives exact loss of labeled data even when aggregate measure is fully invariant. Direct tests through P=2..9, c=1..13, nine clock patterns: 10,296 exact half-cell comparisons.
+
+## Conductance collision with opposite ordering after common inflation
+Angle2 in the historical trawl claims the per-residue conductance vector c_r=sum_{e!=0,e≡r mod7}1/e exactly determines the width sum, citing zero collisions in a finite bank. Here is a primitive full-residue size-eight pair:
+B={0,2,3,4,5,6}, A={78,260}, A'={85,204}.
+All four extra clocks are 1 mod7. The sums 1/78+1/260 and 1/85+1/204 both equal 1/60. All other coordinates literally agree. However exact full-cover masses are 223/2730 vs 547/7140, a difference 157/30940. The archived six-cell sum also differs, since the two wrap half-cells are zero in both (independent sweep). These boards are primitive because B contains adjacent positive integers.
+
+For every d≡1 mod7, the boards B union dA and B union dA' have identical complete conductance vectors, with doubled-coordinate value 1/(60d). Their independent frozen limits are phi=1633/22050 and phi'=827/11025, difference -1/1050. To verify these fractions, build the exact sector-mask interval histogram of B and separately A,A'; sum products over masks whose union is all 7. Each base endpoint divides 420. For each base interval and its fixed mask, integrate a periodic fast-completion indicator against the d-scaled variable. Its mean term is the independent limit, and its centered primitive contributes a periodic numerator /d. Therefore whenever d≡1 mod420,
+p0(B union dA)-p0(B union dA') = -1/1050 + (2797/464100)/d.
+Indeed at d=1 it gives the directly evaluated difference. For all d=1+420j, j>=1, the sign reverses and remains strictly negative. This supplies infinitely many primitive full-residue conductance collisions with exact discrepancy, while both conductance arrays, number of clocks, and residue multiplicities agree. No appeal to numerical correlation or unrelated prime estimates.
+
+This is a concrete obstruction to the electrical-register identification, not to all possible minimax arguments. A Markov transfer preserves aggregate mass under dilation but also loses physical information; equality of harmonic coordinate sums is too coarse even on the minimal fixed six-clock core. Connections: 2395 periodic two-far transport; 2400 fixed-core marked width correction; 2399 composite-sector CRT. No assertion of unrestricted LRC extremality, tournament Hamilton extremality, or Lean replay.

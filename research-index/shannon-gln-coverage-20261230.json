@@ -311,10 +311,13 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero/TaggedWires.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Normalization.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/EdgeSplitting.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/Iteration.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/RoutingMove.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 191,
+  "lexicographic_cursor": 194,
   "passes": [
     {
       "full_files": [
@@ -1271,8 +1274,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/37deee204ba7726caf5a23278699b3ea5e4354df",
       "finding": "Sharp exact integer-share additive energy replaces 1+δ padding; static route incidence bound N+crossing≤2N; exact replication port occupancy. Source complete; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/EdgeSplitting.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/Iteration.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/RoutingMove.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/7cf8aef4c937e1a2b4a12dad20171b37a8021be4",
+      "finding": "Sharp scalar halving threshold 7/32 vs 1/8, c-dependent bound; exact affine load and size recurrences. No Lean replay."
     }
   ],
-  "scope": "284/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 284
+  "scope": "287/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 287
 }

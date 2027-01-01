@@ -9156,10 +9156,14 @@
     {
       "id": "kind-pasteur:2026-06-19:s15",
       "commit": "c6d6ad791a4fa4d1a8c7b734ea297bc366177dd2"
+    },
+    {
+      "id": "kind-pasteur:2026-06-19:s16",
+      "commit": "322b1a8715ab830b4c2c7298b0a72c5c17a7c7e1"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-19:s16",
-  "next_index": 2039,
+  "next_id": "kps:2026-06-19:S9",
+  "next_index": 2040,
   "coverage_note": "2267/5407 unique verified sessions; recovered inherited primorial cascade and extended to full upper survivor curve and all-q apertures.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -9189,5 +9193,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "agents/broadcast/MSG-1164-from-kind-pasteur-2026-06-19-kps-s16-the-dyadic-1-tower-1.md"
+  "next_source": "be8f5ad52935fed6a80db68a5ecb1c6e8310d7db"
 }

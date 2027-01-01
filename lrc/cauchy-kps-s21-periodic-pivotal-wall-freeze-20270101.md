@@ -1,5 +1,7 @@
 # Periodic signed pivotal-wall tariff for shifted consecutive runner blocks
 
+**Correction, 17:34 UTC:** the first JS replay initialized its grid denominator at 7 and then took an LCM; when 7 divides an offset, this omits an extra factor of 7. The theoretical grid and Python formula were correct. Recomputed using 7*lcm(1,...,m−1) and independently using exact rational wall cuts in Python. Corrected numerical tables below; two additional actual rows M=139,140 in m=8 also pass. The proof and strict maxima are unchanged. Original receipt 9bf129bc4d709c5911f3dd49b601942fe4386ef7.
+
 Chronological transfer 2309, kind-pasteur 2026-06-20 S21. Actual source [MSG-1180](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1180-from-kind-pasteur-2026-06-20-kps-s21-tournaments-and-runne.md), [THM-557](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-557-lrc-single-block-decorrelated-extremality.md) and its [actual exact algorithm](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/04-computation/lrc14_single_block_extremality_margin_codex_s61.py) read. The source is explicit that decorrelated cover is a limit, not an upper bound at finite carrier height, and tournament ordering of partitions is an analogy, not an equivalence of the two global conjectures. We refine the single-block discrepancy, not the full multi-far problem.
 
 ## 1. Signed periodic discrepancy
@@ -39,24 +41,24 @@ The exact T_m values, independent of M, and the integer cutoff for strict cap co
 |m|T_m|new cap cutoff (M>=)|archived sufficient cutoff|
 |---|---|---|---|
 |7|358/35|55|779|
-|8|229/15|81|1040|
-|9|277/15|97|1312|
-|10|569/28|89|1367|
-|11|4891/252|70|1369|
+|8|326/21|83|1040|
+|9|13477/735|96|1312|
+|10|19781/980|88|1367|
+|11|11315/588|69|1369|
 
-The source D_m values are 283/1470,629/2058,16969/41160,30551/61740,71111/123480 respectively. The cap margins are those in THM-557. For m=12,13 the same calculation gives T_m=1363/72,12797/770; no new cap conclusion is asserted for those two.
+The source D_m values are 283/1470,629/2058,16969/41160,30551/61740,71111/123480 respectively. The cap margins are those in THM-557. For m=12,13 the same calculation gives T_m=3977/210,53771/3234; no new cap conclusion is asserted for those two.
 
 Use the same exact bound against the actual M=1 value instead of the cap. Then the entire shifted consecutive family M>=1 has a unique maximum at M=1 for each m=7,...,11:
 
 |m|p0(M=1)|M cutoff for strict smaller value|
 |---|---|---|
 |7|481/1470|76|
-|8|2447/5880|139|
-|9|8899/17640|201|
-|10|3419/5880|235|
-|11|121103/194040|403|
+|8|2447/5880|141|
+|9|8899/17640|199|
+|10|3419/5880|234|
+|11|121103/194040|400|
 
-All 1,049 remaining actual rows M=1,...,cutoff-1 independently enumerated by exact rational sector-wall cuts; the unique maximum is M=1 in every row. Thus pinned versus sweeping is a proved statement in this actual shifted-consecutive one-parameter family, without extrapolating the finite observed maximum. This is a narrower result than the latest arbitrary single-far-bank certificates, and neither full LRC nor the general multi-cluster extremum.
+All 1,045 remaining actual rows M=1,...,cutoff-1 independently enumerated by exact rational sector-wall cuts; the unique maximum is M=1 in every row. Thus pinned versus sweeping is a proved statement in this actual shifted-consecutive one-parameter family, without extrapolating the finite observed maximum. This is a narrower result than the latest arbitrary single-far-bank certificates, and neither full LRC nor the general multi-cluster extremum.
 
 ## 4. Exact replay
 
@@ -101,10 +103,10 @@ for m,d,c in zip(range(7,12),D,C):
     cutoff=int(t/(peak-d))+1
     assert all(p0(m,M)<peak for M in range(2,cutoff))
     print(m,t,capcut,peak,cutoff)
-assert tariff(12)==F(1363,72)
-assert tariff(13)==F(12797,770)
+assert tariff(12)==F(3977,210)
+assert tariff(13)==F(53771,3234)
 ```
 
-The integer-mask and rational-sector replay was executed independently in JavaScript with BigInt fractions. The Python equivalent is supplied for ease of reproduction.
+The corrected integer-mask replay uses integer L divisible by every 7d; independently, the Python wall-only rational grid (union of all j/(7d)) reproduced all seven tariffs. Actual p0 rows were checked using exact BigInt fractions, including M=139,140 in the m=8 family. The Python equivalent is supplied for ease of reproduction.
 
 Concept bridge: [local update versus global read](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/local-update-global-read/README.md) charges only actually touched checks; here redundant covers make a wall nonpivotal. The source's score/cycle partition-function analogy is thus made concrete as a local signed correction budget. Compare the recent single-far gK8 proof [2b5f760](https://github.com/eliottcassidy2000/each-problem/commit/2b5f760fd336fbdf57d0ebbad937a02daa9063fe), which handles arbitrary anchored B and an actual single far point, a distinct family. No unrestricted Lonely Runner, Chan–Pak or Gilbreath conclusion.

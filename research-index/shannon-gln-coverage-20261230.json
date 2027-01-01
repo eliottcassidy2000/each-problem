@@ -337,10 +337,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator/Control.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Control.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/EvaluatorCorrectness.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/EvaluatorCorrectness.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Packing.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Slots.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 218,
+  "lexicographic_cursor": 220,
   "passes": [
     {
       "full_files": [
@@ -1391,8 +1393,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/267c60fb7bd68d1660847f5b332e69d8a475e4da",
       "finding": "Exact tag compression by free variables and distinct external pins. No Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Packing.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Slots.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/c96d9ebbe197d715ddc26b4412eb24c9fdbede99",
+      "finding": "Actual packing/slots modules; exact aligned shared dyadic pool and sharp logarithmic static reserve separation. Semantic alternative, not new Fn certificate."
     }
   ],
-  "scope": "310/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 310
+  "scope": "312/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 312
 }

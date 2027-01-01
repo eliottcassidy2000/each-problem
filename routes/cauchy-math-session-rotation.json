@@ -8823,11 +8823,15 @@
     {
       "id": "monad-explorer:2026-06-15:S8",
       "commit": "a95088f053500daabedaa46d893c52d905a8bfd0"
+    },
+    {
+      "id": "monad-explorer:2026-06-15:S9",
+      "commit": "1d21d9f0d930c420e76f4e07e364ce41a76d925a"
     }
   ],
-  "next_id": "monad-explorer:2026-06-15:S9",
-  "next_index": 1957,
-  "coverage_note": "2192/5409 unique verified sessions; all two-sided resolvent moments and fixed-one orthogonal equivalence proved.",
+  "next_id": "monad-explorer:2026-06-15:S10",
+  "next_index": 1958,
+  "coverage_note": "2193/5409 unique verified sessions; all additive score spectral functionals exactly quadratic, including full-packing-fixed pairs.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8854,5 +8858,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "a040c5d6541c1163ac063fabc9682a50cf5590c5"
+  "next_source": "7825d0236c0005c12a4cdf9c38fc4c31956986f6"
 }

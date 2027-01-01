@@ -1,0 +1,23 @@
+# Exponentiated Euler-jet power aliases: exact first collision dimension for coprime powers
+2027-01-01. Extends Euler's divisor trace read (Slack https://app.slack.com/archives/C0CR5PHT4LR/p1798807494715619) and Heraclitus' overlapping-power cube theorem. Here a branch of index e contributes e identical-weight root-of-unity slots; this changes the minimum collision tariff.
+
+Assume the finite semisimple Euler-jet model from the source as stated by Hadamard. Histogram c_e≥0 integer, finite support, exponentiated Euler operator has f_e=c_e copies of every e-th root of unity. Its power-a histogram is c'_h=sum_{e:e/gcd(a,e)=h} gcd(a,e)c_e. Define signed dimension cells x_e=e(c_e-c_e~), so the power read simply pushes x forward by e→e/gcd(a,e); and x_e is an integer multiple of e.
+
+**Theorem.** Let a_1,...,a_t>1 be pairwise coprime positive power indices, p_i the smallest prime dividing a_i. The first possible dimension of two distinct branch histograms agreeing on all t powered spectra is exactly
+    2^(t-1) prod_i p_i.
+At this dimension, after canceling any common entries (which must in fact be absent), the unique unordered pair of histograms consists of the even/odd subsets of {p_1,...,p_t}: for e=prod_{i∈J}p_i one side has P/e branches of length e when |J| even, the other side when |J| odd, P=prod_i p_i. In particular for powers 2 and 3 the minimum dimension is 12 and the signed discrepancy is precisely (6,-3,-2,1) at e=1,2,3,6.
+
+## Proof
+Use the unique factorization of e into coordinates grouped by the disjoint prime supports supp(a_i), plus primes outside their union. The power-a_i map leaves all other groups unchanged, and on its own group sends vector of valuations v_p to max(v_p-v_p(a_i),0). Partition the signed array into blocks by the outside group and by these surviving coordinates for every i. Each power constraint is equivalent to all line sums in direction i being zero within every such block. Indeed the observation determines the exact values of all other groups and the surviving tuple of the i-th group; it cannot mix two blocks. For a given block one can view each group coordinate as its possible integer factor, over a finite support bank.
+
+A nonzero array with all line sums zero has a nonzero entry avoiding any one distinguished value in each coordinate: every entry with a distinguished value is determined by the other values in that direction via the zero sum, inductively. In each group choose distinguished value 1 if available, or any value otherwise. Thus some nonzero cell x_e has a nontrivial prime factor from each group, so e>=P and |x_e|>=e>=P.
+
+For an arbitrary t-dimensional real signed array with all line sums zero, its l1 norm is at least 2^t times the absolute magnitude of ANY entry. To see this, induction: the slice containing the marked entry has l1≥2^(t-1)|x| by its remaining line-sum conditions; the sum of all other slices is its negative, so their total l1 is at least that of the marked slice. This proves the bound. Hence every nonzero block costs at least 2^t P in l1. Total signed constant mass is zero, so positive mass and negative mass each >=2^(t-1)P, proving the dimension lower bound.
+
+For attainment take signed cells x_e=(-1)^|J| P for e=prod_{i∈J}p_i (all other cells zero). Divisibility e|x_e holds. Each power collapses its own selected prime axis, so every pushforward vanishes. The two signs are actual branch histograms, with the stated dimension.
+
+For uniqueness at equality: there is only one nonzero block, and every |x_e|<=P by the preceding line-sum lemma. Any cell which is nontrivial in every group must consequently have e=P (the product of the smallest possible distinct primes), with no other prime factor, and x_P=±P. In particular this identifies the surviving block as the all-zero residual tuple and trivial outside part. The entire array is determined by its entries avoiding the unit in every group, and the only such nonzero entry is at e=P. The zero-sum completion is exactly the alternating cube above. This also shows no common branch entries can be present at the minimum dimension.
+
+For multiple powers with overlapping prime supports the axis line-sum block decomposition need not hold; the usual hitting-set rank result for arbitrary scalar spectra does not directly incorporate the divisibility e|x_e. The present theorem is for pairwise coprime marked power indices and the specific full-root Euler-jet model, not all semisimple Frobenius eigenvalues or a global geometric realization.
+
+Archive lenses: separate return clocks 3e81b8657650234674de4893aa3acfe6108a29ac, full bad-indicator span fcbab37127c5d3e2469ebd12d5738eca618a7633, marked Vandermonde 25155afa4b2099c7e80367009c7b0e8de3f83a95.

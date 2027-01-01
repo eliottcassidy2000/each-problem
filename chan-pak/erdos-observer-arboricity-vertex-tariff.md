@@ -41,3 +41,11 @@ There is also a sharp extremal scale for the purely Gaussian profile when a tend
  W\le (1+o(1))a n^2/2.
 \]
 Indeed set epsilon=(a/n)^(1/3), split degrees above epsilon*n (high) from the others. The high set has size h<=2a/epsilon, using 2m<=2an. Its degree sum is at most m+binom(h,2)<=an+O(a^2/epsilon^2)=an(1+O(epsilon)). The high squared-degree sum is at most n times this sum. The low squared-degree sum is at most epsilon*n*2m. Hence W<=a n^2/2*(1+O(epsilon)), uniformly. The complete bipartite graph K_(a,n-a) attains W~a n^2/2: a high-degree vertices each contribute binom(n-a,2), the remaining contribution (n-a)binom(a,2)=o(a n^2). The graph is a union of a stars, so respects the cap. Its max degree divided by sqrt(W) is asymptotic to sqrt(2/a), which tends to zero precisely when a→infinity. Thus in the sparse growing-cap regime the optimal purely diffuse size is n~sqrt(2W/a), along the extremal constructions, sharpening the unrestricted n~(2W)^(1/3) law. The argument is separate from the fixed-arboricity atomic tariff above and does not claim exact finite extremality.
+
+## Stability at the sharp sparse diffuse scale
+
+A near-maximizer in the same regime a=o(n) is close in actual edit distance to K_(a,n-a). Orient each forest toward roots, so outdegrees t_v<=a and indegrees s_v<=n-1. Then sum s_v=m<=an, and
+[
+ 2W\le \sum_v(s_v+t_v)^2\le \sum_v s_v^2+2am+a^2n.
+]
+If 2W=(1-o(1))an^2, it follows that m=(1-o(1))an and sum_v s_v(n-s_v)=o(an^2). Choose epsilon tending to 0 sufficiently slowly that the last deficit is o(epsilon*an^2). Outside H={v:s_v>=(1-epsilon)n}, sum s_v=o(an), while all s_v<=n and inside H every s_v>=(1-epsilon)n. Therefore |H|=(1+o(1))a. The number of edges with both ends outside H is o(an), since every such edge is charged to an indegree outside H; the number within H is O(a^2)=o(an). The cross edges thus number (1-o(1))an, while |H|(n-|H|)~an. Adding missing cross edges and deleting within-shore edges costs o(an). Finally move ||H|-a|=o(a) vertices between the shores, changing at most o(an) edges. This proves the claimed stability, including for fixed a with n→infinity, though in that case the limiting law is atomic. The sparse scale is consequently governed by approximately a almost-universal hubs, not merely by any diffuse spectrum.

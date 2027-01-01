@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2998,
-  "next_id": "kind-pasteur:2026-07-05:S2",
+  "next_index": 2999,
+  "next_id": "kind-pasteur:2026-07-05:S3",
   "completed": [
     {
       "index": 2283,
@@ -11297,6 +11297,19 @@
         "1b84a55518b549400b6022946c97ff5d70a78653",
         "d565ae0290ae72b31c239a7fef1a7853d92ca9ea",
         "1dea95b3fc9201faaa4b106c957b778730ae1847"
+      ]
+    },
+    {
+      "index": 2998,
+      "id": "kind-pasteur:2026-07-05:S2",
+      "source": "4485a79f50ab5b875e6788a5f6fa87f544ce45e1",
+      "output": "lonely-runner/erdos-named-02998-kps-s2-prime-harmonic-cycle-transfer.md",
+      "commit": "2ec03add3c615cd1d636c71d7282d8497550a74f",
+      "proof": "prime-denominator full harmonic obstruction hypergraph, two-state doubling-cycle transfer, exact 12-speed failure census",
+      "support": [
+        "f6001b35c48ca9428126a74f9f9bf220cf77934d",
+        "3b9f1d558ade85dec5e18fdc13547d74503de0fe",
+        "be7d578066b20fe448913c3df5e8fd3833258cfd"
       ]
     }
   ],

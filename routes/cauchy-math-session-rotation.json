@@ -8794,11 +8794,15 @@
       "id": "mac-mini:2026-06-15:S6",
       "commit": "2f5572e7d4de37f35ab18eec7666031f7c297d7e",
       "correction": "fd430ec9c0a8f126ea999fe8fcb0d745a9eb84c2"
+    },
+    {
+      "id": "monad-explorer:2026-06-15:S2",
+      "commit": "d10a05bfe7191e044a5d7536d1c23eec12e6ee77"
     }
   ],
-  "next_id": "monad-explorer:2026-06-15:S2",
-  "next_index": 1950,
-  "coverage_note": "2185/5409 unique verified sessions; exact unit-grid residue deficit opening counts and apertures.",
+  "next_id": "monad-explorer:2026-06-15:S3",
+  "next_index": 1951,
+  "coverage_note": "2186/5409 unique verified sessions; all-order marked determinant deconvolution and exact order-ten fugacity formula.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8825,5 +8829,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "8052cf644741d00ee4631f5b22ea0600d2496ef7"
+  "next_source": "b01752ac95b37df9c4b049f47dc1e160ef852e0c"
 }

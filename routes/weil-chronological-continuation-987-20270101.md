@@ -1,0 +1,6 @@
+# Weil chronological continuation 987/5415 – 2027-01-01
+Previous f0fcadcef8e274f9b2dc7adc543e71978580abc7 (986).
+Pinned source math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest each-problem 6c686aa7249418d685356f94ec9855da92417b0b, research-index/shannon-reconciled-math-session-manifest-20261223.tsv.
+Completed index 219 kind-pasteur:2026-03-13:S61 receipt b008077496de00639004bad5fdc31b2d822586f5. Verified result 5d64e7ccbc3eb10b4f96e8d012d8dfc2d576a360 tournaments/weil-s61-named-sigma-cycle-anticoordination-20270101.md. Named Sigma exactly affine skew-square observer; all-order complete single-cycle reversal classification: triangle module or length 2 mod4≥6 alternating chord signs and two parity-homogeneous exterior ports. Exact k3..7 internal census; named square collision H17 vs13 at n6, not a c7 histogram result.
+Separate full HN §6 Local read: 7c9931a9996825f7eeff7148f116e3a8d5d16e77 geometry/weil-hn-local-straddle-dimension-four-20270101.md. Pure metric straddle→component dichotomy holds in dimensions ≤3; compact connected arc pair in R4 refutes that inference, not a regular cover. Previous HN §5 Regular and §§7–9 fully read; further sections remain.
+Next index 220 kind-pasteur:2026-03-13:S62, receipt a1726ae866e7a4cd0ab333cd6e79ba5476029d64, manifest line 222.

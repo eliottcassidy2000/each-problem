@@ -344,10 +344,12 @@
     "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/Barycenter.lean",
     "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/FixedPoints.lean",
     "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/Minimizers.lean",
-    "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/NearestPoint.lean"
+    "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/NearestPoint.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/BaseChange.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 225,
+  "lexicographic_cursor": 227,
   "passes": [
     {
       "full_files": [
@@ -1417,8 +1419,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/40f669b2c4efb8b907943d0f842b3d52dd30e25c",
       "finding": "Exact nested projection rate with arbitrary slow tail realization; W1 group defect tariff and sharp half-Hölder circumcenter perturbation exponent."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/HadamardValuedLattices/BaseChange.lean",
+        "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/046d82e90a50bef9186bdcc00b27de4a1e386662",
+      "finding": "Weighted inexact CAT inductive mean sharp telescoping error tariff; per-column approximate length comparison survives regular representation and division by field degree."
     }
   ],
-  "scope": "317/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 317
+  "scope": "319/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 319
 }

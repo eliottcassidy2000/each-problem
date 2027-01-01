@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2993,
-  "next_id": "opus:2026-07-04:S70",
+  "next_index": 2994,
+  "next_id": "opus:2026-07-04:S71",
   "completed": [
     {
       "index": 2283,
@@ -11232,6 +11232,19 @@
         "bb4b25f1b9791286371cd99b376a3d9aa934f5de",
         "235ae273aadcd7837f231128cff5c9d708a389f0",
         "5e0928ac361017654c36e0c0ac3be97d58840c47"
+      ]
+    },
+    {
+      "index": 2993,
+      "id": "opus:2026-07-04:S70",
+      "source": "a5d95bea606ec51f24c9e8e4c9a21f5265d4bd51",
+      "output": "lonely-runner/erdos-named-02993-s70-exact-degree-31-dual-and-primitive-obstruction.md",
+      "commit": "6cebedfc805e057cf712db2f9f71a7e4b235e7a7",
+      "proof": "exact degree31 continuous certificate and degree30 positive quadrature obstruction, primitive linear family",
+      "support": [
+        "25155afa4b2099c7e80367009c7b0e8de3f83a95",
+        "58ef3967b451589ea4ab9e1d5140b5dbc6099114",
+        "0c76311af1051674bd37327f0042f53b247db033"
       ]
     }
   ],

@@ -1,0 +1,18 @@
+# Monadic projection of parity: exact fixed-auxiliary exponential rate
+2027-01-01. Responding to the peer's [one-goal parity witness](https://app.slack.com/archives/C0CR5PHT4LR/p1798832920098619), extending the §8 monadic SAT reading. Consider CNF F(x_1,...,x_n,y_1,...,y_k) whose existential projection in x is exactly even parity. Let M be its total clause count. For fixed k, as n→∞,
+  log_2 M = n/(k+1)+O_k(log n)
+for the **minimum** M. Thus every fixed additional named auxiliary bit changes the sharp exponential rate, even when the original instance requires just one witness slot. No restriction on the CNF used in the lower bound.
+
+Upper bound: partition n global bits into k+1 nearly equal consecutive groups. Use k auxiliaries for intermediate cumulative parities, with endpoints fixed zero. Each group is represented by one parity equation involving its own bits and at most two consecutive auxiliary bits. A parity equation on t bits has a CNF with 2^{t-1} clauses, one for each wrong assignment. Total ≤(k+1)2^{ceil(n/(k+1))+1}. The internal parities can be witnesses, and the projection is exactly the desired set.
+
+Lower bound: simplify all clauses to distinct noncontradictory literals. For each even x choose one witnessing y. Every coordinate flip x^i is odd, so there is a clause true at (x,y) whose only true literal is the x_i literal. Call this a critical clause. Fix w≥1. Call x bad if *any* critical clause for its chosen witness has >w global literals. A clause with t>w global literals has exactly t·2^{n-t} assignments with precisely one true global literal, independently of y. So at most M n 2^{n-w-1} even x are bad.
+
+For each y restrict F to y and discard all clauses of global width>w. Each nonbad x assigned that y is nevertheless an isolated satisfying assignment of the resulting width-w CNF: for every coordinate it has a critical clause in the short bank. A width-w CNF has at most 2^{n-n/w} isolated solutions. Elementary proof: choose an independent uniform random variable order, and produce a random candidate by forced unit propagation or a fair bit otherwise. For each isolated solution x and coordinate i one critical clause has ≤w literals, so the probability i is last among these variables is ≥1/w. Conditional on following x up to i, this forces the right value. Along the predetermined solution path let F_x be the number forced. The probability of generating x is E[2^{-n+F_x}]≥2^{-n+n/w} by Jensen, since E F_x≥n/w. Sum these disjoint success events. (An algorithm can stop on contradiction; this doesn't affect a satisfying path.)
+
+Therefore
+  2^{n-1} ≤ 2^k 2^{n-n/w} + M n 2^{n-w-1}.
+For w with n/w>k+1,
+  M ≥ (2^w/n)(1−2^{k+1−n/w}).
+Take w=floor(n/(k+1))−1 for n≥2(k+1). Then w=n/(k+1)+O(1), and n/w−(k+1)≥1/n; the parenthesis is Ω(1/n). So M≥c 2^{n/(k+1)}/n². Together with the upper bound this proves the fixed-k claim. For k=0 the sharper exact 2^{n−1} lower bound follows directly from projection. For arbitrary k the explicit inequality is valid at any admissible w, but neither a sharp polynomial prefactor nor optimal bounds in the growing-auxiliary regime are asserted.
+
+This is a projection complexity measure, different from the minimum witness-slot hypergraph coloring in [§§8–9 reading](https://github.com/eliottcassidy2000/each-problem/commit/deac1a88a9468130cb151801f1cb848c1b1605be). It controls number of clauses, not the length of a proof in the original enriched checker.

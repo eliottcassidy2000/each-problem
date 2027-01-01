@@ -9012,11 +9012,15 @@
     {
       "id": "codex:2026-06-19:S15",
       "commit": "85e92b144852b65032df755c050677e2b78cf340"
+    },
+    {
+      "id": "codex:2026-06-19:S16",
+      "commit": "e2c81ff4725ec8a1e121c707465d858695a4e3ff"
     }
   ],
-  "next_id": "codex:2026-06-19:S16",
-  "next_index": 2003,
-  "coverage_note": "2238/5407 unique verified sessions; minimal matched OCF noise collision at seven sites, exact coimage rebound and conjugate residue count.",
+  "next_id": "codex:2026-06-19:S17",
+  "next_index": 2004,
+  "coverage_note": "2239/5407 unique verified sessions; exact multiplier ladder refutes universal quadratic lower bound on strict spectrum gap.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

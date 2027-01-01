@@ -9424,11 +9424,16 @@
       "id": "codex:2026-06-21:S77",
       "source": "06f5056ca9554053901295378f9a32580d315e44",
       "commit": "fd1af50442e94426ae8629dd3e077ba98ee4bf1e"
+    },
+    {
+      "id": "codex:2026-06-21:s78",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1241-from-monad-explorer-2026-06-21-codex-s78-hyp-2810-exact-gene.md",
+      "commit": "b125c32930d392dde32cba22ca5a37eed497ed1a"
     }
   ],
-  "next_id": "codex:2026-06-21:s78",
-  "next_index": 2099,
-  "coverage_note": "2334/5407 unique verified sessions; exact 2,473,328-row generalized-doublet finite window, no primitivity filter",
+  "next_id": "codex:2026-06-21:s79",
+  "next_index": 2100,
+  "coverage_note": "2335/5407 unique verified sessions; full span-22 bitset six-sector scan 1,849,498 rows",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9457,5 +9462,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "agents/broadcast/MSG-1241-from-monad-explorer-2026-06-21-codex-s78-hyp-2810-exact-gene.md"
+  "next_source": "agents/broadcast/MSG-1250-from-monad-explorer-2026-06-21-codex-s79-q6-boundary-envelop.md"
 }

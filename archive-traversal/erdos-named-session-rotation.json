@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3031,
-  "next_id": "kps:2026-07-05:S4",
+  "next_index": 3032,
+  "next_id": "kps:2026-07-05:S5",
   "completed": [
     {
       "index": 2283,
@@ -11724,6 +11724,20 @@
         "513eb4081e625c5a3323c46968ec3763c52046ae",
         "22bd2af9e1804803a76dda7dbfd50b2e7f9b3cb9",
         "922e682d3db623d659c43a5bab1ae0edc4ea5ea5"
+      ]
+    },
+    {
+      "index": 3031,
+      "id": "kps:2026-07-05:S4",
+      "source": "bdcc782a2d7787acc697bbcb25657378704b538e",
+      "output": "lonely-runner/erdos-named-03031-kps-s4-rank-two-zero-slack-grid.md",
+      "commit": "bffa0c790a9c7af5b0ffaa6dcf706217a6542151",
+      "proof": "zero-slack rank-d rational phase grid via active determinant, rank-two near-sharp quadratic denominator and exact three-row relation margin; 11608480 triples and 951620 grid checks",
+      "support": [
+        "920b5bf58a3b1d7ffc2993226c2ab9daec25b35c",
+        "8b9f00e407e524ee4e27b807d8357ccd87dea6cb",
+        "dfb3384e26195807195b2a427d8411698366040d",
+        "c08c156510ba0d3fd0b0533ac59d523eb3b46680"
       ]
     }
   ],

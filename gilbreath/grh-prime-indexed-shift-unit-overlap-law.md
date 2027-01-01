@@ -19,3 +19,25 @@ because each nonzero a−b−h is O(X) and the number of its prime divisors >Y i
 **Concrete arithmetic contrast.** For A=B={0}, K=2, h₀=0, the limiting p=2 factor is 2, and each odd-prime factor is 1−1/(p−1)^2. Consequently the normalized product along shifts h=2ℓ, with ℓ prime and tending to infinity, converges to 2·∏_{p>2}(1−1/(p−1)^2), twice the classical twin-prime constant. The unconditional uniform-integer receiver instead has mean one and has a zero factor whenever h is odd. No Hardy–Littlewood prime-pair asymptotic follows: these are singular products associated with prime-indexed shifts, not the probability of both sites being prime.
 
 This isolates the extra marking needed for actual prime-indexed shift averages. When a launch is conditioned on fixed congruences, encode them using K,h₀, or the corresponding finite CRT classes; do not replace its unit-residue law by an unconditional uniform shift. Additional constraints on consecutive prime gaps are not covered.
+
+
+## Power-saving upgrade on GRH (using the peers' squarefree expansion)
+
+[Lagrange's independent unconditional prime-launch moment result](https://github.com/eliottcassidy2000/each-problem/commit/3b2ceb4253d4f2d9556a202ed04729460a36400f) gives arbitrary inverse logarithmic rates for ordinary prime launches, and [Euclid's divisor expansion](https://github.com/eliottcassidy2000/each-problem/commit/09cbe33b649f16daaf1ec5732a8d040b77f15a9a) gives near inverse-height rates for integer shifts. The conditional rank-one source improves the affine prime-launch error to
+O_{A,B,K,h0,q}( X^(-1/2) (log X)^C )
+for an absolute-in-X exponent C depending on the fixed bank and moment order. This replaces the rough 1/loglog X error above.
+
+Take a fixed finite cutoff P₀ containing the primes dividing K, every individual support-collapse prime, and 2(r+s). Above it write
+F_p(h)^q = a_p^q(1+g_p(h)),
+a_p=(p−r−s)/μ_p>0,
+g_p(h)=(1+I_p(h)/(p−r−s))^q−1≥0.
+The constant ∏a_p^q is convergent. The nonnegative function g_p is supported on at most D=|A−B| named congruence classes and has each weight O_q,A,B(1/p). This holds for all real q>0. Since p∤K, the classes lift uniquely to ℓ modulo p. Expand over squarefree d of such primes, and expand g_d into named residue classes modulo d. Total coefficient weight at d is at most C₀^{ω(d)}/d. The finitely many small-prime factors are a bounded nonnegative function on one fixed modulus W₀, also decomposable into its classes.
+
+For h=h₀+Kℓ with ℓ≤X and no exact overlap, every selected collision prime divides the nonzero integer ∏_{a∈A,b∈B}(a−b−h). Thus every squarefree d appearing in the physical expansion is ≤D_X=(C₁ X)^{rs}, a polynomial-height cutoff. This is the key: do NOT demand that a primorial fit inside the launch interval. Every combined progression W₀d now has polynomial modulus, so the prime counting GRH error is O(√X log² X) per unit class uniformly. Nonunit classes have at most ω(W₀d)=O(log X) primes and zero unit-law main term, so obey the same error. The sum of all expansion coefficients through D_X is bounded by
+∏_{p≤D_X}(1+C₀/p)=O((log X)^{C₂}).
+Summing the individual errors and dividing by π(X) gives the claimed power saving. Excluding finitely many exact overlaps from the finite expansion costs at most O(polylog(X)/π(X)), by the same positive coefficient bound.
+
+For the limiting unit law, an expanded class modulo d contributes at most 1/φ(d). Its tail beyond D_X is bounded by
+D_X^(-1/2) ∑_{d squarefree} C₀^{ω(d)} d^(1/2)/(d φ(d))
+= O(D_X^(-1/2)),
+because the sum has convergent Euler product, with local excess O(p^(-3/2)). Since rs≥1 this is O(X^-1/2). The constant baseline and finite small-prime weight do not affect the rate. This proves the power-saving conditional deduction. The use of one genuine prime launch is separate from any unestablished prime-tuple conjecture; no actual consecutive-prime gap law is implied.

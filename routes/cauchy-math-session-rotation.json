@@ -8996,11 +8996,15 @@
     {
       "id": "mac-mini:2026-06-18:S7-angleF",
       "commit": "66c641ae872f5027927a861487c7d66477a0bb9f"
+    },
+    {
+      "id": "codex:2026-06-19:S12",
+      "commit": "7bd623d99c03bf7b6e4e6f7505d3ee01ef178cfd"
     }
   ],
-  "next_id": "codex:2026-06-19:S12",
-  "next_index": 1999,
-  "coverage_note": "2234/5407 unique verified sessions; uniform signed relation-lattice tail and equal-covolume/shortest-shell collisions.",
+  "next_id": "codex:2026-06-19:S13",
+  "next_index": 2000,
+  "coverage_note": "2235/5407 unique verified sessions; exact periodic boundary law and sharp all-height one-large bounded core maxima.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

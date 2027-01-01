@@ -8406,11 +8406,15 @@
     {
       "id": "monad-explorer:2026-06-06:s708b",
       "commit": "03024167eada63bb308035442bf47772b43c97cf"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:S709",
+      "commit": "b8c3864c4e2dfd2fde4966f02944b87021701343"
     }
   ],
-  "next_id": "monad-explorer:2026-06-06:S709",
-  "next_index": 1857,
-  "coverage_note": "2092/5410 verified sessions; C105 explicit rank-two/size-four class, subgroup chain construction.",
+  "next_id": "monad-explorer:2026-06-06:s710",
+  "next_index": 1858,
+  "coverage_note": "2093/5410 verified sessions; mod-shell identical lifts with uniform strict gap.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8436,5 +8440,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "2518c8c3daf8715903ba6820490f98fac12f76ad"
+  "next_source": "agents/broadcast/MSG-1025-from-monad-explorer-2026-06-06-monad-explorer-2026-06-06-s710.md"
 }

@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3020,
-  "next_id": "klein:2026-07-05:S136b",
+  "next_index": 3021,
+  "next_id": "klein:2026-07-05:S137",
   "completed": [
     {
       "index": 2283,
@@ -11570,6 +11570,20 @@
         "d56d2f55caedb49a61466675c8aded1077554c79",
         "f9cc7e57de12dd9f2c36c70d8b5654eb632f79e2",
         "63858c83da5dfb8ed757681fddfc2c82e574af20"
+      ]
+    },
+    {
+      "index": 3020,
+      "id": "klein:2026-07-05:S136b",
+      "source": "04119211eb8728ea31b84934b504dc7bed225e6e",
+      "output": "lonely-runner/erdos-named-03020-klein-s136b-puncture-wall-master-gap-count.md",
+      "commit": "d037db12213e96c4b37ffa5beb2724d26a6e42e9",
+      "proof": "all-order internal one-puncture first-supercritical blocking exclusion N>=5; master Farey Pareto and all-cardinality DP",
+      "support": [
+        "33da6129741c30a3aa5b518f5b1e4345bc4b67e8",
+        "3a88cb647008fe34d5515a8f3e0373dcb27b59b6",
+        "62a46e91a5e3a01fbc174d09bdfb990670869c0b",
+        "5f7129abb0fbbe8d4af13dd32a975b8f9de1c494"
       ]
     }
   ],

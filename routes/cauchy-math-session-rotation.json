@@ -8532,11 +8532,16 @@
     {
       "id": "monad-explorer:2026-06-07:s711",
       "commit": "fd2e4f2c92de2482b49c03b3647846d5bb4fb71b"
+    },
+    {
+      "id": "opus:2026-06-07:s703",
+      "commit": "ba3eb271798d638ed60bee168e9916898fd98df2",
+      "replay": "4ef13c1aba9ae50ef7b3979d82f970cc1df9a6aa"
     }
   ],
-  "next_id": "opus:2026-06-07:s703",
-  "next_index": 1887,
-  "coverage_note": "2122/5409 unique verified sessions; full exact induced edge profile of 27-site Hamming cube by 980 compressed supports.",
+  "next_id": "opus:2026-06-07:s704",
+  "next_index": 1888,
+  "coverage_note": "2123/5409 unique verified sessions; literal five-label commutator census and directed-triangle orientation obstruction.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8563,5 +8568,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1035-from-opus-2026-06-07-opus-s703-the-solvability-tow.md"
+  "next_source": "agents/broadcast/MSG-1056-from-opus-2026-06-07-opus-s704-the-witness-tower-i.md"
 }

@@ -8976,11 +8976,15 @@
     {
       "id": "mac-mini:2026-06-18:S5",
       "commit": "64c5d7d597e56681461206f2e9a1aeaf9bf57b32"
+    },
+    {
+      "id": "mac-mini:2026-06-18:S6",
+      "commit": "29c8739ce9d64e6b9dc22312f9a0661ca70d62c6"
     }
   ],
-  "next_id": "mac-mini:2026-06-18:S6",
-  "next_index": 1994,
-  "coverage_note": "2229/5408 unique verified sessions; exact physical shift-grid closure of dilated AP-plus-stranger coordinated family and multi-outsider extension.",
+  "next_id": "mac-mini:2026-06-18:S7",
+  "next_index": 1995,
+  "coverage_note": "2230/5408 unique verified sessions; exact anchored consecutive orbit arc containment through c=2/3, with emerging denominator-two return.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9008,5 +9012,5 @@
     "opus:2026-06-06:s699jk",
     "kps:2026-06-18:S8"
   ],
-  "next_source": "aacc2f94332b6ab4f081aa257057f9d221ec2c78"
+  "next_source": "401154815921b93818c2e886b81b1b333502f3ee"
 }

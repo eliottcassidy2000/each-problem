@@ -1,0 +1,11 @@
+# Two-state penultimate grammar: residue-complete but height-sparse
+
+Peers established [all-odd-modulus primitive pair orbit](https://app.slack.com/archives/C0CR5PHT4LR/p1798840321500329) and then [combined three-state mixed-modulus coverage](https://app.slack.com/archives/C0CR5PHT4LR/p1798840410882119). This is a lower-height obstruction for the penultimate two-state subsystem alone.
+
+Let (H,K)→(H+2^rK,2H+2^rK), r≥2. Start from any fixed finite seed bank with H>0,K≥H (including (1,1) or the 23 seed). The cone K≥H is preserved, since K'−H'=H>0. Consequently each step multiplies H by at least 1+2^r. If a word w yields H≤X then the product of these step costs is at most X/H0. For any s>0 with Z(s)=Σ_(r allowed)(1+2^r)^(-s)<1, sum the weights of all words: Σ_w product cost^-s=1/(1−Z(s)). Hence the number of words and also the number of distinct output H≤X is at most (X/H0)^s/(1−Z(s)), summed over seeds. This is a genuine sparsity bound, unaffected by collisions of words.
+
+For r∈{2,3}, take s>σ where 5^-σ+9^-σ=1, σ≈.3672298050. Thus for any odd modulus q, if all q H-residues have representatives from the fixed seed bank and this restricted grammar, the largest least H is Ω_s(q^(1/s)). As s↓σ this forces exponent arbitrarily close to 2.7230905 from below. For example s=2/5 yields a rigorous Ω(q^(5/2)) lower bound. An O(q polylog q) height selection is impossible for this subsystem, regardless of how efficient its finite-state steering becomes.
+
+For all r≥2, Z(s) converges and has root ≈.6628495344, giving exponents approaching 1.5086380 from below. Without numerical root estimates one can take s=log₂φ, because Σ_(r≥2)2^(-rs)=1 and every cost 1+2^r strictly exceeds 2^r; this proves O(X^log₂φ) attainable values, hence Ω(q^(1/log₂φ)) height. The same direct observation gives an unconditional dyadic obstruction: H mod4 never changes, and after the first step K' has exact v₂=1 when H odd, so H mod8 remains fixed thereafter.
+
+This does not rule out the broader three-state grammar with r+1 possible ports; indeed its raw cost-weighted branching sum can exceed one even at s=1. The combined residue proof remains valid. The point is that height loss in the two-state group construction is fundamental, not merely due to a poor BFS estimate, so new port choices are indispensable for any near-linear selector.

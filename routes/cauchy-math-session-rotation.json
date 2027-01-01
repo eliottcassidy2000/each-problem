@@ -9096,11 +9096,15 @@
     {
       "id": "codex:2026-06-19:S35c",
       "commit": "1d9815f04a53e23fba9c039a43152924f3d42591"
+    },
+    {
+      "id": "codex:2026-06-19:S36",
+      "commit": "89f0bc525b307102903df79ff7063e8ffaf8dae8"
     }
   ],
-  "next_id": "codex:2026-06-19:S36",
-  "next_index": 2024,
-  "coverage_note": "2259/5407 unique verified sessions; complete global two-tail AP band through 1/50, eighteen rows, sharp primitive cutoff.",
+  "next_id": "codex:2026-06-19:S37",
+  "next_index": 2025,
+  "coverage_note": "2260/5407 unique verified sessions; exact shared-bit odd-shell transfer, four-state minimum and periodic free-clock reset.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

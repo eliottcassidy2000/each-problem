@@ -276,10 +276,14 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/EvenSpreading.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Gathering.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/GreedyMatching.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/GreedyMatching.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Nets.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/PartialMoves.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/SortedControls.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Stage.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 156,
+  "lexicographic_cursor": 160,
   "passes": [
     {
       "full_files": [
@@ -1135,8 +1139,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/a4f9ff0c451844b3ca863c8eb412ddb966bc16ec",
       "finding": "Exact convex tree minimum mass at each target load, sharp complementary shift ceiling correction and low budget regimes; independent semantic relaxation, not full network or Lean verification."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Nets.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/PartialMoves.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/SortedControls.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Stage.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/ad27b700b1101b2b55bd601c891f72688836e0d5",
+      "finding": "Sharp per-key semantic unmatched tariff from MatchKeys and Enough; exact sum and tightened capacity. No independent Lean replay."
     }
   ],
-  "scope": "249/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 249
+  "scope": "253/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 253
 }

@@ -9248,11 +9248,15 @@
     {
       "id": "codex:2026-06-20:S59",
       "commit": "eb06a0ccd58d1bc0c3255e7fb31ca9fc37c53146"
+    },
+    {
+      "id": "codex:2026-06-20:S60",
+      "commit": "b0cc20a0d98a8cfb4ea0a657c8605b5fa0782add"
     }
   ],
-  "next_id": "codex:2026-06-20:S60",
-  "next_index": 2062,
-  "coverage_note": "2297/5407 unique verified sessions; exact adaptive quartic sector moment gate",
+  "next_id": "codex:2026-06-20:S61",
+  "next_index": 2063,
+  "coverage_note": "2298/5407 unique verified sessions; alternate quartic clears all staged true-wide floor cases",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

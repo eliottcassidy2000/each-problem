@@ -1,0 +1,7 @@
+# Weil chronological continuation 982/5415 — 2027-01-01 19:49 UTC
+Prior checkpoint e25438ec8e2893e493135fb384d60d615807098a.
+Pinned source math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest each-problem 6c686aa7249418d685356f94ec9855da92417b0b, research-index/shannon-reconciled-math-session-manifest-20261223.tsv.
+Completed index 214 opus:2026-03-12:S67d receipt bb4b25f1b9791286371cd99b376a3d9aa934f5de, verified result 46704e5247dd02daf6d9efc087db569893ef5d2c tournaments/weil-s67d-interval-majorization-reciprocal-cassini-20270101.md.
+Exact padded interval spectral majorization ladder, TV exact missing-limit tail ~4/(pi² n), maximal weight 8/pi², IPR=2(n²+3)/(3(n²-1)); reciprocal monic polynomial Cassini x^(2m-1) distinct from B_m x, 50 exact comparisons, sqrt5 subfield p=5 only. No Hamilton-extremal claim.
+Separate HN (not counted): 37eb773542fa49e9eaf5a6892c9231baeb77d192 geometry/weil-hn-beams-cubic-2x3-port-gate-20270101.md, all §7 read; K2,2 zero-area identity all lengths, K2,3 sharp 8-step return cubic3, three physical sites ++-- sharp 4-step cubic3, 6144 exact coefficient checks.
+Next index 215 opus:2026-03-12:S67e receipt 1e9ddd9d69d408570f70cb350a41615e231bf5f3, manifest line 217.

@@ -5480,10 +5480,34 @@
       "output": "research/archive-2026-03-15-s116f-rapidity-unanimity-switching-p5-obstruction.md",
       "commit": "ea4f933edbf03e560d1481f659c7c30f91649863",
       "proof": "Actual 411-line rapidity program and 365-line output; exact hidden parity of proper marginal laws, biased unanimity odds, even/odd switching versus exchangeability and 3-wise independent finite P5 counterexample."
+    },
+    {
+      "index": 377,
+      "raw_index": 378,
+      "id": "kind-pasteur:2026-03-15:S116f2",
+      "output": "research/archive-2026-03-15-s116f2-f4-cayley-local-tree-and-half-ladder.md",
+      "commit": "f686f2a44338186a2171ad3b7497597797ca9b78",
+      "proof": "Actual ten-level program and output: Cayley local tree fixed sets; corrected group/compactness/KL claims."
+    },
+    {
+      "index": 378,
+      "raw_index": 379,
+      "id": "kind-pasteur:2026-03-15:S116f3",
+      "output": "research/archive-2026-03-15-s116f2-f4-cayley-local-tree-and-half-ladder.md",
+      "commit": "f686f2a44338186a2171ad3b7497597797ca9b78",
+      "proof": "Receipt-only commit: actual .session-state.json metadata inspected, no independent mathematical source."
+    },
+    {
+      "index": 379,
+      "raw_index": 380,
+      "id": "kind-pasteur:2026-03-15:S116f4",
+      "output": "research/archive-2026-03-15-s116f2-f4-cayley-local-tree-and-half-ladder.md",
+      "commit": "f686f2a44338186a2171ad3b7497597797ca9b78",
+      "proof": "Actual Mersenne-ladder program and output: corrected decreasing rapidity gap and exact Bayesian posterior odds and covariance."
     }
   ],
-  "next_index": 377,
-  "next_id": "kind-pasteur:2026-03-15:S116f2",
+  "next_index": 380,
+  "next_id": "kind-pasteur:2026-03-15:S116f5",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5512,6 +5536,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 378,
+  "raw_next_index": 381,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

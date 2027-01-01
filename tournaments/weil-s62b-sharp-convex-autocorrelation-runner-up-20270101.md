@@ -1,0 +1,23 @@
+# S62b transfer: sharp convex autocorrelation runner-up on prime circulant tournaments
+
+Source: [opus S62b](https://github.com/eliottcassidy2000/math/commit/fe6bba0ce285bda449a882088d854264c12cca28), specifically its sum-product and interval triangular-overlap claim. The earlier spectral runner-up is a separate invariant. Here we obtain simultaneous sharp bounds for every convex read of the difference histogram (not Hamilton extremality).
+
+Let p=2m+1 be prime, m>=3, A a skew connection set (one from each antipodal nonzero pair), C_A(t)=|A intersect (A+t)|. Let I={1,...,m} and J={1,...,m-1,m+1}, both skew. For every convex function f on integer 0,...,m,
+sum_t f(C_A(t)) <= sum_t f(C_I(t)).
+Unless A is a multiplier of I, the sharper bound is
+sum_t f(C_A(t)) <= sum_t f(C_J(t)).
+Both are attained, and their exact gap equals 2 sum_{s=1}^{m-2} (f(s+1)-2f(s)+f(s-1)) = 2[f(m-1)-f(m-2)-f(1)+f(0)].
+
+Proof: write P_s(A)=sum_t min(C_A(t),s). Pollard's inequality gives P_s>=s(2m-s), attained by I. The equality classification of Nazarewicz–O'Brien–O'Neill–Staples, [Theorem 3](https://www1.cmc.edu/pages/faculty/MONeill/papers/12/actarith1.pdf#page=2), applied to A,-A, excludes equality for 2<=s<=m-2 unless A is an arithmetic progression; the size exceptions do not apply. At s=1, Vosper gives the same conclusion. Since C(t)=C(-t) and C(0)=m, P_s minus its bound is even. Thus nonprogressions have P_s>=s(2m-s)+2 throughout 1<=s<=m-2. At s=m-1 equality is universal (no nonzero translation preserves a proper nonempty subset of a prime group). At s=m it is also universal. A skew progression of length m has to be a multiplier of I, because after scaling its step to 1, the two reflected disjoint intervals partition all nonzero sites and can only partition that path at its midpoint.
+
+Replacing m by m+1 removes one pair at each distance 1,...,m-1 and adds one at each distance 2,...,m. Hence for the half histogram (t=1,...,m) J differs from I only by C_J(1)=m-2 and C_J(m)=1, instead of m-1 and 0. Therefore P_s(J) is exactly the sharper lower bound for every s=1,...,m-2 and equal to I at s=m-1,m. Since sum C=m^2 is fixed, sum(C-s)_+ = m^2-P_s; discrete convex expansion expresses f(c) as an affine term plus a nonnegative weighted sum of (c-s)_+. This proves all assertions including the exact gap, with no assumption about uniqueness of second-place sets.
+
+For energy f(c)=c^2, E_I=(2m^3+m)/3 and second maximum E_J=E_I-4(m-2), for every odd prime p>=7. This is a sharp all-height energy gap rather than a spectral approximation. For p congruent 3 mod 4 the Paley difference set attains the lower convex bound using C(t)=(m-1)/2 for all nonzero t, giving E_P=(m^3+m)/2 and ratio (4m^2+2)/(3m^2+3). In particular the 4/3 asymptotic in the source is exact in this finite form. The new upper statement concerns every convex histogram statistic, not merely energy. Strict convex curvature at all inner levels forces the J histogram at second place, but an all-prime classification of its realizers is not shown.
+
+The archive lenses [complement-support overlap weight](https://github.com/eliottcassidy2000/math/commit/87533b9f8edbe2255f31a001ef9856b1eb6af4b0), [finite gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [shifted independence basis](https://github.com/eliottcassidy2000/math/commit/a1726ae866e7a4cd0ab333cd6e79ba5476029d64) each distinguish the weighted read from the raw threshold bank. A convex function weights every threshold separately, much as the half-ladder persistence distinction retains the full sequence rather than only its limiting mean.
+
+Replay 52,072 circulant words, 698,576 layer comparisons. For p=7,11,13,17,19,23,29,31 the counts of maxima/runner-up are respectively (6,2),(10,10),(12,12),(16,16),(18,18),(22,22),(28,28),(30,30). Finite counts do not constitute classification at arbitrary p.
+
+```javascript
+let total=0,levels=0,rows=[];for(let p of [7,11,13,17,19,23,29,31]){let m=(p-1)/2,full=(1n<<BigInt(p))-1n,tab=new Map(),top=0,second=0;for(let w=0;w<2**m;w++){let A=0n;for(let i=1;i<=m;i++)A|=1n<<BigInt(w>>(i-1)&1?p-i:i);let c=[m];for(let i=1;i<=m;i++){let B=A&(((A<<BigInt(i))|(A>>BigInt(p-i)))&full),s=0;while(B){B&=B-1n;s++}c.push(s)}let E=m*m+2*c.slice(1).reduce((s,v)=>s+v*v,0),E0=(2*m**3+m)/3;let ap=c.includes(m-1),isJ=true;for(let t=1;t<m;t++){let D=t+2*c.slice(1).reduce((s,v)=>s+Math.min(v,t),0)-t*(2*m-t);if(D<(ap||t===m-1?0:2))throw Error('gap');if(D!==(t===m-1?0:2))isJ=false;levels++}if(ap){if(E!==E0)throw Error('AP');top++}else if(E===E0-4*(m-2)){if(!isJ)throw Error('J');second++}else if(E>E0-4*(m-2))throw Error('runnerup');total++;}rows.push([p,top,second]);}text({total,levels,rows})
+```

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2968,
-  "next_id": "klein:2026-07-04:S127",
+  "next_index": 2969,
+  "next_id": "klein:2026-07-04:S128",
   "completed": [
     {
       "index": 2283,
@@ -10907,6 +10907,19 @@
         "f757075dc83312976e4f6cd8c05703a0061fd1ef",
         "82ddf19bbb780e46dc80acc5ac1e7210a3dcadd9",
         "7b611e464fa4fa6419bc6b9d136bf12519826e5c"
+      ]
+    },
+    {
+      "index": 2968,
+      "id": "klein:2026-07-04:S127",
+      "source": "9f1182303ad8f071e42314dfa6dd95ea36513c6f",
+      "output": "lonely-runner/erdos-named-02968-s127-all-height-one-swap-covering-minimum.md",
+      "commit": "1a421640b456d398512943c477a5072d39905872",
+      "proof": "complete all-height one-swap covering floor, unique minimizer, strict separation via 12 closed intervals and 15 finite cases",
+      "support": [
+        "e6e71510a8a1792e12084da12546c0de3e0780d2",
+        "88277a6c9257abc19f869a98a1603de88082f254",
+        "54bf376e5aadb5e08c02fa341990e66d5666c820"
       ]
     }
   ],

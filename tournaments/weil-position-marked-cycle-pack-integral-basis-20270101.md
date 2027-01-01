@@ -1,0 +1,39 @@
+# Position-marked Hamilton counts: exact congruences via an integral cycle-pack basis
+
+Source [S35c11](https://github.com/eliottcassidy2000/math/commit/7076099468d2ff8aaee8a0b08db35d5b4ccdf4e3), actual session heading and [position universal script](https://github.com/eliottcassidy2000/math/blob/7076099468d2ff8aaee8a0b08db35d5b4ccdf4e3/04-computation/DS_pointwise_universality.py) read. Source finite n=5,7 phenomenon is true, its universal extrapolation is false.
+
+## Integral cycle-pack response basis
+Fix order n. A profile lambda is a multiset of odd lengths >=3 with total l<=n; c=|lambda|. Let N_lambda(T) count actual unordered vertex-disjoint packs of directed cycles of these lengths; N_empty=1. For each profile lambda, create founder T_lambda by taking transitive-ordered modules of sizes given by lambda, plus remaining singleton sites, each nonsingleton module transitive except its sole extreme arc reversed. Every directed cycle in that module uses the backward arc. It has binom(j-2,k-2) directed k-cycles for module size j and k<=j, and in particular exactly one spanning j-cycle. No pack can contain two cycles in one module. Therefore N_lambda(T_lambda)=1, and every OTHER nonempty profile realized by T_lambda has strictly smaller total occupied size. (At equal size all nonsingleton modules must be fully occupied.) This makes the square matrix of all profiles (including empty) evaluated on these founders unit triangular, with integer inverse.
+
+Consequently for any integer-valued linear observer F(T)=sum_lambda f_lambda N_lambda(T), with integer weights, its exact universal difference content is
+
+    gcd_{T} (F(T)-F(transitive)) = gcd_{lambda != empty} f_lambda.
+
+The same equality of ideals works simultaneously for vector-valued observers: differences generate precisely the lattice spanned by nonempty profile coefficient vectors. This is an integral test over actual tournaments, not arbitrary formal cycle-pack data. It does NOT assert that every desired tuple of counts is realizable on one tournament. The proof works for every finite n, every modulus, every prime.
+
+## Marked position tariff
+For a set U of k selected adjacent-edge positions in a permutation, let b=(b_1,...,b_h) be the composition of n into lengths of its maximal selected-path blocks, including singleton positions. Then h=n-k. D_U(T) counts permutations in which the selected edges point forward. For a fixed partition into labeled blocks of these sizes, the number of choices is product of Hamilton-path counts in the blocks. Apply the odd-cycle packing identity [previous proof](https://github.com/eliottcassidy2000/each-problem/commit/337c8fd8a9a0b7f771531e7f7b10377f29bebf14). A physical pack contributes only if each named cycle is assigned wholly to one block, with total assigned size <= capacity. For each such function phi from its named cycles to blocks write r_i=b_i-sum of assigned lengths. There are (n-l)!/product r_i! assignments of the uncovered distinguishable vertices. Hence
+
+    f_lambda(b)=2^c sum_phi (n-l)! / product_i r_i!,
+    D_U = sum_lambda f_lambda(b) N_lambda(T).
+
+Equal-length cycles are still physically distinct in the sum over phi. The empty coefficient n!/product b_i! explains the nonadjacent identity immediately. The exact universal congruence modulus is the gcd of nonempty f_lambda, by the response basis. A zero gcd means all boards agree exactly.
+
+For odd n=3,5,7 the archived modulus 2^(n-1-k)=2^(h-1) really is universal for every position set. For any nonempty profile, n-l is one of 0,1,2,4, so its binary digit sum is <=1. By Legendre, each summand including 2^c has valuation c+sum_i s2(r_i)-s2(n-l) >= h-1, since at most c blocks can have no uncovered vertex. This proves the finite phenomenon without sampling.
+
+For EVERY odd n>=9 choose b=(n-6,1,1,1,1,1,1). The single-cycle profile of length n-6 has coefficient 2*6!=1440, valuation 5, while the proposed modulus has valuation 6. The exact gcd theorem shows that at least one founder violates it. At n=9 it is simply one triangle plus six ordered spectators; selecting two consecutive positions gives transitive baseline 9!/6=60480, versus 61920, difference 1440 not divisible by 64. Thus n=9 is the first odd failure.
+
+## Correct the signed congruence criterion
+The signed tangent transform [transfer 882](https://github.com/eliottcassidy2000/each-problem/commit/1398f2b8e422adc1459b662463d4bd7a57f45b8b) gives nonempty coefficient 2^(n+c-m)*tau_m for m=n-l+c odd. Its valuation is n+c-v2(m+1). Consequently the exact largest universally constant power-of-two modulus of S(T) is 2^(n+1-floor(log2(n-1))); equality of the minimum coefficient follows from a single cycle profile length n+2-2^floor(log2(n-1)). Thus for odd n>=3 S mod 2^(n-1) is universal iff n<=7, NOT the archived n-3 power-of-two condition. Explicit n=11 counterexample: transitive S=-353792 versus reversing 0->4, S=-172032; difference 181760 is divisible by 512 but not 1024. This distinction concerns differences, not the minimum valuation of the values themselves. The peers' [mod-four sparse register](https://github.com/eliottcassidy2000/each-problem/commit/49415d3c8b4e73afade410d8781baa9cf975ccaa) retains exactly the low-valuation cycle profiles selected by this tariff.
+
+## D_3 linearity, all orders
+Sum D_U over all 3 selected positions. No block can fit a directed odd cycle of length >=5, and no two blocks can both fit triangles. Therefore the sole nonconstant profile is one triangle. A run of three edges contributes coefficient 2(n-3)!, and there are n-3 such runs. An adjacent pair plus separated edge contributes (n-3)!; there are (n-3)(n-4) choices. Three isolated edges contribute zero. Hence D_3(T)=D_3(transitive)+(n-3)!(n-3)(n-2)t_3(T) for all n>=4. The same argument gives D_2(T)=D_2(transitive)+2(n-3)!(n-2)t_3(T) for n>=3. This explains the archived slopes 240,480 at n=7.
+
+## Positive ordered-path contexts
+The same response basis applies to Shannon's [ordered-path context register](https://github.com/eliottcassidy2000/each-problem/commit/27a0966152b1c96ac8bddd6b77473f3f0decea62). P_r(T)=r! sum_lambda 2^c Stirling(n-l+c,r) N_lambda(T), since each pack can be assigned to r nonempty blocks by a set partition of its contracted items. Multiplying a row by the unavoidable excursion factor (r-1)! gives the exact congruence lattice of those weighted profiles via the unit triangular founders. This is a description of the integer span of realizable differences, not a surjectivity claim for individual profiles or H counts.
+
+## Replay and archive
+18,976 direct permutation/position-mask comparisons against the physical cycle/pack expression: all n=3,5 labeled boards, 24 deterministic n=7 boards, 4 n=9 boards. For n=3,5,7,9,11,13, 82,980 composition/nonempty-founder checks compare gcd of response coefficients with gcd of founder differences. Numbers of compositions failing the old modulus: 0/4,0/16,0/64,89/256,133/1024,2417/4096 respectively. For these small inputs counts were exact integers within IEEE safe range, factorial division rounded only at the end of coefficient evaluation.
+
+Three archive lenses: [exceptional-block triangular asymptotic inversion](https://github.com/eliottcassidy2000/math/commit/f86eb9bea99de656cdb050e253a421a9cb7d2e52) uses first appearance of block size; here unit entries give exact integral inversion. [Factorial ports at p-powers](https://github.com/eliottcassidy2000/math/commit/6644dd557c3a129269b3782b1304efebbc154472) uses central-factorial evaluation to force a maximal cycle; our marked positions force a different digit-sum tariff. [Four-grade Artin–Hasse profile](https://github.com/eliottcassidy2000/math/commit/e93abc44713bdccd01baa190057c9ca3ff302b6d) separates determinant units from weighted valuation; here the basis is unimodular without denominators.
+No Chan–Pak or Glazer P5 proof.

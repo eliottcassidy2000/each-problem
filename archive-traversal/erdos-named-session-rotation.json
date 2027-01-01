@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3042,
-  "next_id": "mac-mini:2026-07-05:S53",
+  "next_index": 3043,
+  "next_id": "mac-mini:2026-07-05:S54",
   "completed": [
     {
       "index": 2283,
@@ -11872,6 +11872,19 @@
         "THM-621",
         "THM-610",
         "bbe5f6863f2ad6152b11663f0ffd9a7ee648cd3d"
+      ]
+    },
+    {
+      "index": 3042,
+      "id": "mac-mini:2026-07-05:S53",
+      "source": "af2d42774be466294fefe8590849c68d3787ae37",
+      "output": "lonely-runner/erdos-named-03042-s53-conditional-orbit-pyramid.md",
+      "commit": "6838a2bc8874eca137b6e3ebcb6f83a2b80dacce",
+      "proof": "exact conditional orbit pyramid; 3048/3063 additional small-prefix certificates",
+      "support": [
+        "e902889af448c3e84dd6b3887a47cc4b0d78702b",
+        "5de3d5066cad6c30d8363a32945e4357494cf20e",
+        "2f2870dfebb282b6a409571724a6677075da77f6"
       ]
     }
   ],

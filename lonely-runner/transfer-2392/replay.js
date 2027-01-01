@@ -1,0 +1,14 @@
+const text=x=>console.log(JSON.stringify(x)),store=()=>{};
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a/gcd(a,b)*b, C=(n,k)=>{if(k<0||k>n)return 0;let a=1;for(let j=1;j<=k;j++)a=a*(n-j+1)/j;return a};const D=7*Array.from({length:14},(_,i)=>i+1).reduce(lcm,1),N=1<<14,pop=new Uint8Array(N),pop7=new Uint8Array(128),mask=new Uint8Array(N),p=Array.from({length:7},()=>new Float64Array(N));
+for(let s=1;s<N;s++)pop[s]=pop[s>>1]+(s&1);for(let s=1;s<128;s++)pop7[s]=pop7[s>>1]+(s&1);
+let P=new Set([0,D]);for(let e=1;e<=14;e++)for(let j=1;j<7*e;j++)P.add(j*D/(7*e));let bp=[...P].sort((a,b)=>a-b);
+for(let i=0;i<bp.length-1;i++){let u=bp[i],v=bp[i+1],x=u+v,sign=Array.from({length:14},(_,j)=>1<<Math.floor((j+1)*x/(2*D/7))%7);mask[0]=1;for(let s=1;s<N;s++){let b=s&-s;mask[s]=mask[s^b]|sign[31-Math.clz32(b)];if(pop[s]>=7&&pop[s]<=12)p[7-pop7[mask[s]]][s]+=v-u}}
+const K=(j,t)=>Array.from({length:j+1},(_,i)=>(-1)**i*C(t,i)*C(6-t,j-i)).reduce((a,b)=>a+b,0), norm=(a,b)=>{let g=gcd(Math.abs(a),b);return a/g+"/"+b/g},E=s=>[0,...Array.from({length:14},(_,i)=>i+1).filter(e=>s>>(e-1)&1)];
+let out=[],negative=0,count=0;for(let k=8;k<=13;k++){let mins=Array(7).fill(Infinity),mx=Array(7).fill(-Infinity),who=[],neg=Array(7).fill(0),bestSlack=Infinity,bestSlackS=0,slackMax=0;
+let G=k===8?[10,0,0,1,0,0,10]:k<=10?[18,5,0,0,2,3,0]:[6,3,1,0,0,1,3],den=G[0];G[0]=0;
+for(let s=1;s<N;s++)if(pop[s]===k-1){count++;let moments=[];for(let j=0;j<=6;j++){let v=0;for(let t=0;t<=6;t++)v+=K(j,t)*p[t][s];if(v<mins[j]){mins[j]=v;who[j]=s}if(v>mx[j])mx[j]=v;if(v<0){neg[j]++;negative++}moments.push(v)}let sl=G.reduce((a,b,t)=>a+b*p[t][s],0);if(sl<bestSlack){bestSlack=sl;bestSlackS=s}slackMax=Math.max(slackMax,sl);}
+let ap=(1<<(k-1))-1, apMom=Array.from({length:7},(_,j)=>Array.from({length:7},(_,t)=>K(j,t)*p[t][ap]).reduce((a,b)=>a+b,0));
+out.push({k,mins:mins.map((x,j)=>({j,v:norm(x,D),E:E(who[j])})),neg,apMom:apMom.map(v=>norm(v,D)), bestSlack:norm(bestSlack,D*den),bestSlackE:E(bestSlackS), apSlack:norm(G.reduce((a,b,t)=>a+b*p[t][ap],0),D*den)})}
+text({D,cells:bp.length-1,count,negative,out});store("s11moments",{D,cells:bp.length-1,count,negative,out});
+// Independent iid digit law, probability numerators with denominator 7^(k-1).
+let iid=[1n,0n,0n,0n,0n,0n,0n];for(let k=2;k<=18;k++){let next=Array(7).fill(0n);for(let s=0;s<=6;s++){next[s]+=iid[s]*BigInt(s+1);if(s<6)next[s+1]+=iid[s]*BigInt(6-s)}iid=next;if(k>=8){let T=Array.from({length:7},(_,j)=>iid.reduce((a,b,s)=>a+b*BigInt(K(j,6-s)),0n));text({k,den:String(7n**BigInt(k-1)),K:T.map(String)});if((k<14)!==T.some(x=>x<0n))throw Error('unexpected iid sign')}}

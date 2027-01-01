@@ -8487,11 +8487,15 @@
     {
       "id": "oracle:2026-06-06:S683c",
       "commit": "da8a406e53e84d93f5f8247e6246dc2d4a74fd15"
+    },
+    {
+      "id": "oracle:2026-06-06:S685",
+      "commit": "1217551df20967fdf019747ea52f0411e42ee978"
     }
   ],
-  "next_id": "oracle:2026-06-06:S685",
-  "next_index": 1876,
-  "coverage_note": "2111/5409 unique verified sessions; bordered whole-spectrum transitive support and valid dichromatic lower bound.",
+  "next_id": "oracle:2026-06-06:S686",
+  "next_index": 1877,
+  "coverage_note": "2112/5409 unique verified sessions; mixed Niven order 12 gives dense exact Cartesian triangular graph, three colors.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8518,5 +8522,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "32fe48360ce15f0f62d906c863dfeefa59c64474"
+  "next_source": "244cea606b15971190e5ba0224abb636a91c2f96"
 }

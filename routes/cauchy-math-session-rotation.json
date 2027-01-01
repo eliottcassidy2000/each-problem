@@ -8988,11 +8988,15 @@
     {
       "id": "mac-mini:2026-06-18:S7-angleA",
       "commit": "058eb6e5f8e2d55c8cdb0a42ee5f8dc4d9eff56f"
+    },
+    {
+      "id": "mac-mini:2026-06-18:S7-angleE",
+      "commit": "45308d2e628e5f04a1725dc16c2c64fd8f8d2e57"
     }
   ],
-  "next_id": "mac-mini:2026-06-18:S7-angleE",
-  "next_index": 1997,
-  "coverage_note": "2232/5407 unique verified sessions; reconciled exact same-session Angle B broadcast; canonical THM-536 transfer retained. Next Angle E.",
+  "next_id": "mac-mini:2026-06-18:S7-angleF",
+  "next_index": 1998,
+  "coverage_note": "2233/5407 unique verified sessions; exact winding tournament metric-loss chamber, net and sector coverage differ despite same labeled graph/order.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9021,5 +9025,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "3fb67ed99d46b572e2bdcf8e4a542629498e2302"
+  "next_source": "ec1af55f9041debaa488dad73248449780493af4"
 }

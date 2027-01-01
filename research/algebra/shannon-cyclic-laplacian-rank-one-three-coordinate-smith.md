@@ -38,3 +38,26 @@ let count=0;for(let p of [2n,3n,5n,7n])for(let m=4;m<=30;m++)for(let c of [1n,2n
 }if(count!==2700)throw Error("count");
 ```
 Scope: cyclic rank-one perturbations with c a local unit. For p|c, extract common scalar gcd first; the remaining t-unit case need not have the same block. This is a local Smith computation, not an unrestricted LRC or Collatz proof.
+
+## All higher differences: full Smith layers, not only the first shelf
+
+The same argument actually works for K=cJ+t(P-I)^r P^j, 1<=r<=m-2, p not dividing c, t nonzero. Multiplying by P^{-j} leaves J unchanged. In the z-coordinate the relation is cU+t z^r. The exact local presentation is one unit, m-r-2 independent copies of t, and t times the (r+1)-square triangular block B:
+```
+B[0,j] = c*binom(m,j+1) + (j==r ? t : 0),  0<=j<=r
+B[i,j] = binom(m,j-i+1),                     1<=i<=j<=r
+B[i,j] = 0,                                  j<i.
+```
+In particular det B=c*m^(r+1). The entire local law for arbitrary polyharmonic order k with m>=2k+2 follows at once by r=2k and t replaced by (-1)^k t, since P^k L^k=(-1)^k(P-I)^(2k). This supplies the *remaining* Smith layers beyond Gauss's [first-shelf restriction](https://github.com/eliottcassidy2000/each-problem/commit/415dfd0c037aabb604f7c5d4bb64df8296a5e0c4), and complementary to Parmenides's unperturbed L^k compiler.
+
+Proof: z times the relation gives t z^(r+1), and multiples supply t z^(r+1),...,t z^(m-1). Reducing the r remaining multiples t z^m,...,t z^(m+r-1) using zU=0 yields exactly t times the truncations of zU,...,z^r U modulo z^(r+1) (successively adding multiples of earlier reduced relations). The unit coefficient c of z^(m-1) in cU+t z^r eliminates that generator; multiplying by t produces the top row of B modulo the other high scalar relations. Those m-r-2 remaining high generators give independent scalar copies of t. This proves the claimed presentation at every p where c is a unit. No p-adic approximation required.
+
+Exact replay: 5,060 further modular Smith comparisons m=4..20, r=1..min(8,m-2), p in {2,3,5,7}, c in {1,2,-1} with p not dividing c, t in {1,p,p²,-3}. Using local() and val() above, the following all match:
+```js
+function C(n,k){if(k<0||k>n)return 0n;let a=1n;for(let j=1;j<=k;j++)a=a*BigInt(n-j+1)/BigInt(j);return a}
+let count=0;for(let p of [2n,3n,5n,7n])for(let m=4;m<=20;m++)for(let r=1;r<=Math.min(8,m-2);r++)for(let c of [1n,2n,-1n])if(c%p)for(let t of [1n,p,p*p,-3n]){
+ let A=Array.from({length:m},(_,i)=>Array.from({length:m},(_,j)=>{let k=(i-j+m)%m;return c+t*C(r,k)*((r-k)%2===0?1n:-1n)}));
+ let B=Array.from({length:r+1},(_,i)=>Array.from({length:r+1},(_,j)=>j<i?0n:t*(i===0?(c*C(m,j+1)+(j===r?t:0n)):C(m,j-i+1))));
+ let got=local(A,p),expected=[0,...Array(m-r-2).fill(val(t,p)),...local(B,p)].sort((a,b)=>a-b);
+ if(got.join()!=expected.join())throw Error("mismatch");count++;
+}if(count!==5060)throw Error("count");
+```

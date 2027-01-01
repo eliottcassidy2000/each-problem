@@ -1,0 +1,29 @@
+# S4 transfer: half-tiling quotient vs fixed subcube; self-converse Hamilton congruences
+
+Actual [mac-mini 2026-06-20 S4](https://github.com/eliottcassidy2000/math/commit/04cbfa8b5326bc11b561a3a635e702122c52b8a9), THM-549, THM-551, HYP-2689. The source's complement-plus-label-reversal reflection is valid; the counting issue is the distinction between its quotient and fixed locus, and between an invariant objective and an objective determined by half the bits.
+
+Fix the ascending Hamilton spine on labels 0,...,n-1. The m=binom(n-1,2) remaining orientation bits correspond to pairs (i,j), j>=i+2. Let rho(i)=n-1-i. Converse-plus-rho acts on this bit cube by permuting the bits (i,j)<->(rho(j),rho(i)); the two reversals cancel in the bit convention. There are f=floor((n-1)/2) fixed bit addresses and h=(m+f)/2=floor((n-1)^2/4) orbits of bit addresses.
+
+Consequently exactly 2^h boards are reflection-fixed, but the number of board-orbits is (2^m+2^h)/2 by Burnside. One representative bit per address orbit determines a fixed board but does NOT in general determine H on all boards. Indeed when there is a nontrivial bit-address pair (n>=4), take the transitive board and reverse only the *unrecorded* edge i->j. All recorded bits unchanged, but H changes from 1 to 1+2^(j-i-1): every cycle includes that single backward edge, and the nontrivial odd cycles choose any odd-sized subset of the j-i-1 interior labels. This gives the exact information loss. Merely knowing H is reflection invariant justifies approximately a factor-two quotient, not enumeration over 2^h fixed boards. It does not resolve whether some H-maximizer can always be fixed.
+
+There is a stronger all-order *arithmetic* obstruction to using the fixed half-tiling as a Chan–Pak constructor.
+
+**Theorem 1.** Every even-order self-converse tournament (not necessarily admitting an involutory anti-automorphism) satisfies H=1 mod 4.
+
+Proof. If sigma is a vertex anti-automorphism, no odd vertex orbit of length >=3 is possible (its odd power would reverse the edge between two fixed vertices). At most one fixed vertex is possible. In even order all vertex orbits therefore have even length. On directed odd cycles modulo rotation, sigma acts by reversing the cycle order and applying sigma. If a cycle orbit under this action has odd length d, sigma^d restricts to a reflection of that odd cyclic order, so fixes one of its vertices. But an odd power of a permutation with all even orbit lengths fixes no vertices. Hence all odd-cycle orbits have even length, so their total number C is even. The [Rédei–Berge disjoint odd-cycle family formula](https://arxiv.org/abs/2307.05569) gives H=1+2C mod 4. This proves the claim.
+
+**Theorem 2.** If rho is an involutory anti-automorphism, let F be the number of directed odd cycles fixed by induced reversal-rho. Then H=1+2F mod 4. In odd order every such fixed cycle contains the unique fixed vertex, so distinct fixed cycles cannot coexist in an independent pack. In even order let Q be the number of *two-element odd-cycle orbits whose two cycles overlap*. Then H=1+4Q mod 8.
+
+Proof. Involution pairs nonfixed cycles, giving C=F mod 2. In even order F=0. Let K be the number of two-element orbits whose members are disjoint; C=2(K+Q). Let d2 count unordered disjoint pairs of odd cycles. The fixed points of the involution on disjoint pairs are exactly the K complementary orbit pairs, so d2=K mod 2. The formula H=1+2C+4d2 mod 8 for odd-cycle packings now gives H=1+4(K+Q)+4K=1+4Q mod 8. This is a named overlap read: the total odd-cycle count alone does not determine the mod-8 correction.
+
+## Finite independent replay
+Hamilton end-point DP over the full fixed-spine bit cube at n=3..7, 33,866 labeled boards (2+8+64+1024+32768). The exact numbers of distinct H values missing from the reflection-fixed locus are 0,1,1,10,23, respectively. The first missing values: n=4:3; n=5:5; n=6:3,11,13,15,19,23,25,27,31,43; n=7:5,17,19,23,29,35,37,39,43,47,53,55,57,59,73,89,97,101,103,109,113,121,131. The maximum H coincides within this finite bank (3,5,15,45,189), which does NOT prove extremal symmetrization.
+
+Direct enumeration of cycles and independent Hamilton DP on every rho-fixed board of n=3..8 gives the following histograms by H mod 8 and checks both theorems:
+n=3: {1:1,3:1}; n=4: {1:1,5:3}; n=5: {1:5,3:4,5:3,7:4}; n=6: {1:28,5:36}; n=7: {1:124,3:110,5:132,7:146}; n=8: {1:1852,5:2244}. Total 4694 fixed boards. All congruences pass.
+
+Reproduction algorithm: enumerate bit assignments (all m for full, otherwise h representative assignments and copy each bit to its partner), keep ascending consecutive edges. Hamilton DP D[{v},v]=1, D[S+u,u]+=D[S,v] for each v->u with u outside S. For each odd subset of size >=3 enumerate cycles by keeping its smallest vertex first and permuting other labels; retain only directed cycles. Reverse the cycle order, apply rho, rotate smallest vertex first. Count F when the canonical word is identical; otherwise count each orbit once by lex comparison, and Q if supports intersect. Assert H mod4=1+2(F mod2) and in even order H mod8=1+4(Q mod2). This was independently implemented in Javascript with exact integer values.
+
+A count realization using ONLY even-order self-converse boards misses all H=3 mod4, regardless of order; passing to unrestricted odd boards or nonfixed converse orbits matters. This is specifically a count-realizing obstruction; maxima and Glazer P5 independence are separate.
+
+Archive lenses: [rank and gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249), [transpose collisions](https://github.com/eliottcassidy2000/math/commit/2f275a84794e4216b22b74f1a56d6eb4b3357138), [odd/even landscape](https://github.com/eliottcassidy2000/math/commit/e7c1201b4e6ed4b79a97f531a800fcb29a51cbec). This combines the current odd-cycle overlap register with a concrete symmetry budget.

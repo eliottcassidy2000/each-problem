@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2986,
-  "next_id": "mac-mini:2026-07-04:S49",
+  "next_index": 2987,
+  "next_id": "mac-mini:2026-07-04:S50",
   "completed": [
     {
       "index": 2283,
@@ -11141,6 +11141,19 @@
         "945edceb0242d9b363fe5ba27d2b7a56fea62cf6",
         "9e3161b650d5271fc040b25d47f19b0a47ca32b3",
         "753116cc9d98c3e91f71a750f44c8306f3da4e9d"
+      ]
+    },
+    {
+      "index": 2986,
+      "id": "mac-mini:2026-07-04:S49",
+      "source": "5e14bd9d43e3d2622adeac7a09da120dfb749362",
+      "output": "lonely-runner/erdos-named-02986-s49-structured-sweep-and-two-outsider-peel.md",
+      "commit": "c3dbc945c17e53e504ca6ebd7ef6d68061e199af",
+      "proof": "all-height two-outsider gap peel, complete F1 unbounded height, deduplicated 1536 bases and 277 candidate rows, unique equality",
+      "support": [
+        "concepts/marked-integral-lattice/README.md",
+        "concepts/joint-switch-legality/README.md",
+        "concepts/fixed-fiber-ledger/README.md"
       ]
     }
   ],

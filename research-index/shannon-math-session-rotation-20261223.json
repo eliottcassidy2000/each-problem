@@ -5312,10 +5312,18 @@
       "output": "research/tournament/shannon-s84-matching-information-and-scc-threshold.md",
       "commit": "1927e7d6a0f9a171eea05a6bc6ce7b6e8b700229",
       "proof": "Actual handoff/log, full information and HC scripts, relevant operad passages. Matching iff joint H-information blindness, entropy fraction zero, exact SCC threshold; 1096 banks replayed."
+    },
+    {
+      "index": 356,
+      "raw_index": 357,
+      "id": "opus:2026-03-14:S85",
+      "output": "tournaments/shannon-s85-permanent-determinant-alternating-cycle.md",
+      "commit": "0325a93ba26dd441e3691ba38a2a043aa8688ed7",
+      "proof": "Actual session receipt and full permanent/determinant script; alternating-cycle iff criterion, all-order strong counterexamples, exact 33864 labeled boards, source normalization corrections."
     }
   ],
-  "next_index": 356,
-  "next_id": "opus:2026-03-14:S85",
+  "next_index": 357,
+  "next_id": "opus:2026-03-14:S86",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5344,6 +5352,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 357,
+  "raw_next_index": 358,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

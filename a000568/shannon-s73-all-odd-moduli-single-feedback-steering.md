@@ -33,7 +33,7 @@ The chronological commutator J=C D C^(-1) D^(-1) fixes s and adds -3/4 to t (the
 -2-3u/4-u(u-1)/4=-29/16.
 The two increments generate all of Z/m since gcd(12,29)=1 (written over denominator 16). They are fixed independently of the starting t. Starting (s,t)=(0,1), choose a,b in 0..m-1 with a(-3/4)+b(-29/16)=r-1 and concatenate J^a K^b. Then H=t=r mod m and s=d=0 mod m. The word is nonempty except potentially r=1; use J^m in that case. It begins in 1 and ends in 0. Appending ANY number of zeros leaves all three registers unchanged modulo m and preserves these endpoints. Thus each residue is realized at every sufficiently large fixed common order by a strong tournament whose deletion of the apex is transitive. Strength follows from p->first->all and all->last->p. An explicit crude common order bound is 20m^3+1, since each C,D length <=m+3, J length <=2m(m+3), K length <=m(m+3), and a,b<m. Replayed the two loops and all residues for 50 odd moduli 3..101.
 
-Consequently no fixed odd modulus, even composite, can exclude a residue from all sufficiently large strong tournaments. For any even modulus the only universal restriction is oddness: apply the argument to odd residue classes by a modified modulus construction? **Not asserted**: the proof uses inversion of 2 and only covers odd moduli. The stronger exact integer problem remains open; the construction word may be huge and H exponential.
+Consequently no fixed odd modulus, even composite, can exclude a residue from all sufficiently large strong tournaments. The stronger exact integer problem remains open; the construction word may be huge and H exponential.
 
 ## Archive repairs
 - c3=3 at order5 implies strength: any nonstrong tournament has ordered strong components; at most one nontrivial component of size3 or4, with at most two triangles (score formula). A strong tournament has a Hamilton cycle (Camion), so c5>=1. Likewise c3<=2 cannot have a spanning cycle: a strong tournament of order5 has at least 3 triangles, for example via a directed cycle extension chain of sizes3,4,5, each adding a new directed triangle (or use the scores: all degrees in 1..3; c3=10-sum binom(d,2), minimum3). Hence total odd-cycle count is never3. 
@@ -42,3 +42,11 @@ Consequently no fixed odd modulus, even composite, can exclude a residue from al
 - Finite mod holes at n<=6 are compatible with the all-modulus eventual construction above.
 
 This is a deterministic modular construction and a barrier to a residue-only disproof of unrestricted Chan–Pak. It does not imply integer density or realize a specified odd integer. 
+
+## Even moduli: independent dyadic reset
+
+Write M=2^k q with q odd. For k>=1 first realize the required H residue modulo q by the preceding construction (if q=1, start with any nonempty word beginning in 1 and ending in 0). Append k zeros, giving s=0 modulo M, d=0. For q>1 set o=ord_q(2), and for q=1 use o=1. Choose ell>=k with ell+3 divisible by o. The literal block F=110 followed by ell zeros acts as
+```
+s'=2^(ell+3)s+6*2^ell, t'=t-3s-2.
+```
+Mod q the first coordinate is a translation and the second a shear, hence F^q is the identity modulo q (same odd-order argument as for C,D). Mod 2^k, from s=0 the block returns s=0 and t decreases by 2. Consequently F^q resets the entire state and changes H by -2q modulo 2^k while fixing H modulo q. Repeating it 0..2^(k-1)-1 times realizes any odd residue with the prescribed mod q value, because q is odd. The final state again has s=0 modulo M and d=0, and edges give strength as above. Any further zeros pad without changing the residue. This proves **for every modulus M>=2 and all sufficiently large orders, every permitted residue (all residues if M odd, odd residues if M even) occurs on a strong single-feedback-vertex tournament**. Even residue exclusion is exactly Rédei parity. Bounds polynomial in M; no exact integer realization implied.

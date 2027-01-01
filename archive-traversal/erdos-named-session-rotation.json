@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3010,
-  "next_id": "kind-pasteur:2026-07-05:s14",
+  "next_index": 3011,
+  "next_id": "kind-pasteur:2026-07-05:s15",
   "completed": [
     {
       "index": 2283,
@@ -11443,6 +11443,17 @@
       "proof": "complete all-optima and first-optimum safe peel tally through height22; exact two thresholds and residual census",
       "support": [
         "89f0bc525b307102903df79ff7063e8ffaf8dae8"
+      ]
+    },
+    {
+      "index": 3010,
+      "id": "kind-pasteur:2026-07-05:s14",
+      "source": "agents/broadcast/MSG-1721-from-kind-pasteur-2026-07-05-kps-s14-loose-branch--extrem.md",
+      "output": "lonely-runner/erdos-named-03010-kps-s14-two-ap-clock-gap.md",
+      "commit": "6730d014d531395459b1ef7e6923ad037baf76e4",
+      "proof": "all-height two disjoint anchored AP blocks, sharp split minima and complete gap/equality; 1185 finite direction cases by two exact scans",
+      "support": [
+        "dd25c7495f3d1f227106fa2f1f91dee1609a4dc3"
       ]
     }
   ],

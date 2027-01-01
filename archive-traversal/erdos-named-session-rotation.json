@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2996,
-  "next_id": "opus:2026-07-04:S73",
+  "next_index": 2997,
+  "next_id": "kind-pasteur:2026-07-05:s1",
   "completed": [
     {
       "index": 2283,
@@ -11271,6 +11271,19 @@
         "29ec8c3b6d8b8cecf370715fd56ca0c38c987e61",
         "50abc7c1fec58d024e27a4873537771ecdcb3172",
         "038f84f49cfc4fdfac9b68877715b2b5426fbf02"
+      ]
+    },
+    {
+      "index": 2996,
+      "id": "opus:2026-07-04:S73",
+      "source": "2f711fc193f96613801500444d56a62334d45535",
+      "output": "lonely-runner/erdos-named-02996-s73-two-sided-unit-grid-rigidity.md",
+      "commit": "baa5afe741f85f51dc96bc320990023aee9e2c02",
+      "proof": "two-sided signed unit rigidity, quantitative missing-class gap, exact local residue mask count",
+      "support": [
+        "5353ab67024ebc700f152983b8cc9e2deb5f06da",
+        "77dffff5a6f8beab455bf5b8d1c4ff9b6e3e2fc1",
+        "476d846f89d7de3db0942eb86258582da710f367"
       ]
     }
   ],

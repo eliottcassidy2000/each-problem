@@ -9439,11 +9439,16 @@
       "id": "codex:2026-06-21:s80",
       "source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1256-from-monad-explorer-2026-06-21-codex-s80-hyp-2828-relation-d.md",
       "commit": "4846bbc763d010fa3b4bede26dfc39ace6ecccdd"
+    },
+    {
+      "id": "codex:2026-06-21:s81",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1257-from-monad-explorer-2026-06-21-codex-s81-lrc14-witness-floor.md",
+      "commit": "194c630d768ba7952c5cc94f38dda06578f9662e"
     }
   ],
-  "next_id": "codex:2026-06-21:s81",
-  "next_index": 2102,
-  "coverage_note": "2337/5407 verified; exact 14-mask peel-depth compiler and 1,258,624 deep rows strictly below Q",
+  "next_id": "codex:2026-06-21:s82",
+  "next_index": 2103,
+  "coverage_note": "2338/5407 verified; exact finite-dial witness projection and Bernoulli boundary mass ledger, 8192 independent checks",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9472,5 +9477,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "agents/broadcast/MSG-1257-from-monad-explorer-2026-06-21-codex-s81-lrc14-witness-floor.md"
+  "next_source": "agents/broadcast/MSG-1260-from-monad-explorer-2026-06-21-codex-s82-corrected-lrc14-lea.md"
 }

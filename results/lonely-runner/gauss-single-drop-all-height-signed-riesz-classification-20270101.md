@@ -78,7 +78,7 @@ function all(V){
  for(let s=1;s<B;s*=2)for(let j=0;j<B;j+=2*s)for(let k=j;k<j+s;k++){let l=k+s,a=lo[k],b=hi[k],c=lo[l],d=hi[l];lo[k]=a+c;hi[k]=b+d;lo[l]=a-d;hi[l]=b-c}
  return lo.every(x=>x>0n);
 }
-for(let r of replacements){let V=Array.from({length:13},(_,i)=>i+1).filter(v=>v!==r.j).concat(r.w);if(!r.neg){if(!all(V))throw Error('exception not certified')}else if(pair(poly(V,r.neg),h=>coeff(V,h,1))[1]>=0n)throw Error('replacement failed')}
+for(let r of replacements){let V=Array.from({length:13},(_,i)=>i+1).filter(v=>v!==r.j).concat(r.w);if(r.j===12&&(r.w===24||r.w===36)){if(!all(V))throw Error('exception not certified')}else if(pair(poly(V,r.neg),h=>coeff(V,h,1))[1]>=0n)throw Error('replacement failed')}
 for(let w of [24,36]){let best={a:0,d:1,min:0};let V=Array.from({length:13},(_,i)=>i+1).filter(v=>v!==12).concat(w);for(let d=1;d<=2*w;d++)for(let a=0;2*a<=d;a++){let m=Math.min(...V.map(v=>Math.min((v*a)%d,d-(v*a)%d)));if(m*best.d>best.min*d)best={a,d,min:m}}console.log(w,best)}
 ```
 The last finite maximum check is rigorous because the minimum of piecewise-affine distances can attain its maximum only at a breakpoint or a crossing of two affine pieces (or on a constant interval whose endpoint is such a point). All these times have form integer/d with d<=2 max V, including the boundary 0,1/2. It returns 1/14 and 3/41 respectively. For v24 absence of strict-safe region independently forbids the certificate; the other v36 proves the genuine gap.

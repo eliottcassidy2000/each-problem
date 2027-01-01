@@ -28,7 +28,7 @@ After one deletion, both tracks still occur. The gcd g of all differences is cop
 
 The common slow grid uses D=7 lcm(1,...,18)=85765680, 714 open cells; at each midpoint y=(u+v)/2 the moving walls on the doubled grid have coordinates j/7−a y mod 1. All pairwise differences are enclosed, so event ordering is constant in a cell. For each of 2035 splits, sum (v−u) times the successful doubled-grid interval lengths; divide by 2 D². Cell masses are integral, outer sum BigInt. Count genuine transitions by comparing the exact success mask on consecutive z intervals, including the circular join; also record H as the weighted half-count and T as the sum of reciprocal moving labels at transition endpoints. Both are rational from integer counts. The unique maximizing frozen split in the entire bank is mask160 (A={9,11}).
 
-|r=|A||A at best frozen row|Phi_max|
+|Shifted count r|A at best frozen row|Phi_max|
 |---:|---|---:|
 |2|9,11|14085881/24893568|
 |3|9,11,18|72949577/138297600|

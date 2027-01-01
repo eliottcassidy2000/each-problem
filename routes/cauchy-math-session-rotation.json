@@ -8499,11 +8499,15 @@
     {
       "id": "monad-compute:2026-06-07:S1",
       "commit": "040774b658fe9a1cd6fe98bf0e11ddc0d8628ffc"
+    },
+    {
+      "id": "monad-explorer:2026-06-07:S1",
+      "commit": "029de77644ddcfaef18acc9b93c58efe5b7741e3"
     }
   ],
-  "next_id": "monad-explorer:2026-06-07:S1",
-  "next_index": 1879,
-  "coverage_note": "2114/5409 unique verified sessions; exact folded sorting signed mutual-LRC compiler and matched B20 census to n13.",
+  "next_id": "monad-explorer:2026-06-07:S2",
+  "next_index": 1880,
+  "coverage_note": "2115/5409 unique verified sessions; all composite product tail sharp uniform excess, recent exact N*=28 incorporated.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8530,5 +8534,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "24dec2148f50e1c28c0ded428ba0650d5cde0abb"
+  "next_source": "28371df6ac59cb84df885b438ad9926f1641a051"
 }

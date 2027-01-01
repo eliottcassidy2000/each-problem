@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3027,
-  "next_id": "klein:2026-07-05:S142",
+  "next_index": 3028,
+  "next_id": "klein:2026-07-05:S143",
   "completed": [
     {
       "index": 2283,
@@ -11667,6 +11667,20 @@
         "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70659",
         "7e95f7e7017bc6d7580b6d028b81832474510e4d",
         "5e14bd9d43e3d2622adeac7a09da120dfb749362",
+        "3dde024de76654aec03f332ea5a82b1785ebfe11"
+      ]
+    },
+    {
+      "index": 3027,
+      "id": "klein:2026-07-05:S142",
+      "source": "829b774c31a44780e1ec9c2102807bd4f4382b49",
+      "output": "lonely-runner/erdos-named-03027-klein-s142-seven-prefix-all-height-gap.md",
+      "commit": "c984e89e365ccd222aab7c9e834a63a1240579d3",
+      "proof": "all-height exact 12-runner 2/25 gap for prefix1..7 plus five arbitrary outsiders, 11000 recursive nodes, only AP exception",
+      "support": [
+        "93986a085ee29f08ee76c5ab4afb7c38bf2c4d77",
+        "8b7338adc9de50363fc122ffc82e165f9fa7655b",
+        "754c876684b73e6c27f4dc4a1a74b2b1ad419364",
         "3dde024de76654aec03f332ea5a82b1785ebfe11"
       ]
     }

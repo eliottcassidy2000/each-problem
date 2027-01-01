@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2963,
-  "next_id": "kind-pasteur:2026-07-04:s6",
+  "next_index": 2964,
+  "next_id": "klein:2026-07-04:S123",
   "completed": [
     {
       "index": 2283,
@@ -10843,6 +10843,19 @@
         "e10c39fe6f6b75df244980076d9af6cd9823171e",
         "eb8d2580e1490f11ed06ad56f8729413be2b33d9",
         "4c942afd9ed5833f5ced034c7524e7048f5bb862"
+      ]
+    },
+    {
+      "index": 2963,
+      "id": "kind-pasteur:2026-07-04:s6",
+      "source": "4192c030c5d9dce16b5b6cd72d5e22a40cbaabd6",
+      "output": "lonely-runner/erdos-named-02963-s6-prime-double-cycle-residual-sieve.md",
+      "commit": "12f23a40348c3419bc44e5e4ec2d5cbaa725fda2",
+      "proof": "exact prime doubling-cycle cover, sharp safe residue count and failure polynomial",
+      "support": [
+        "65b672ae8e95fc61ee89f0a674b75b1333772859",
+        "128744bd4a5b4aeeb44a3f1b8b9e17bcbb22deef",
+        "e10c39fe6f6b75df244980076d9af6cd9823171e"
       ]
     }
   ],

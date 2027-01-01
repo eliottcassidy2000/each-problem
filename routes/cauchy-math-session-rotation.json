@@ -8516,11 +8516,15 @@
       "id": "monad-explorer:2026-06-07:s4",
       "commit": "8f926d6f121e12ffe541ba05f78f069b0a56201d",
       "replay": "45e053e5b985eac19220df295f796fc105cacc6c"
+    },
+    {
+      "id": "monad-explorer:2026-06-07:S5",
+      "commit": "5734af26407c8b37533b17cbbee2054764ec3f58"
     }
   ],
-  "next_id": "monad-explorer:2026-06-07:S5",
-  "next_index": 1883,
-  "coverage_note": "2118/5409 unique verified sessions; exact all-parameter Moser angle additive unit bank, Eisenstein splitting law plus ring distinction.",
+  "next_id": "monad-explorer:2026-06-07:s6",
+  "next_index": 1884,
+  "coverage_note": "2119/5409 unique verified sessions; first ternary-product failure at 81 derived from recent construction, polynomial genericity of H33 extension obstruction.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8547,5 +8551,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "1be4556f53b827b02633e5dfa84501581b3fcf1f"
+  "next_source": "agents/broadcast/MSG-1036-from-monad-explorer-2026-06-07-monad-explorer-s6-thm-437--t.md"
 }

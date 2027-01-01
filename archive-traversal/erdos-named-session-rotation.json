@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3001,
-  "next_id": "kind-pasteur:2026-07-05:S5",
+  "next_index": 3002,
+  "next_id": "kind-pasteur:2026-07-05:S6",
   "completed": [
     {
       "index": 2283,
@@ -11336,6 +11336,19 @@
         "157ded17f94464bbb52c5f1015921d1cc54dce42",
         "71bab4f14282e13f96e37b68770b8a67b18dfa0d",
         "22f06ea8c5216c826430ae444f1c3907657e3fc6"
+      ]
+    },
+    {
+      "index": 3001,
+      "id": "kind-pasteur:2026-07-05:S5",
+      "source": "ff3f579b487e20c9199bbab942a908e27f2ec5de",
+      "output": "lonely-runner/erdos-named-03001-kps-s5-height50-gap-exclusion.md",
+      "commit": "828aa68e53a349e64e33c4e588cfd14e63eb4691",
+      "proof": "exact open (1/13,2/25) spectral-gap exclusion for every 12-speed bank of height 50",
+      "support": [
+        "1f367044739a9f317f6dae15ef3413f4efde357a",
+        "fa1b3221f94fd9bc7729140f8fb5760c036d4251",
+        "2f50d1de89f01b199de8765f50ed3223f467ea8a"
       ]
     }
   ],

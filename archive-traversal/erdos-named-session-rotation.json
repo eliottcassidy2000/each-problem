@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3016,
-  "next_id": "klein:2026-07-05:S133",
+  "next_index": 3017,
+  "next_id": "klein:2026-07-05:S134",
   "completed": [
     {
       "index": 2283,
@@ -11516,6 +11516,20 @@
         "5dce0bc0e02f36cbb933c927cdb6561891c6481f",
         "77d49b2c8fff5460f5ef49005038effa62aa4775",
         "90fe344a650239151346d6e89dae64ed3e774507"
+      ]
+    },
+    {
+      "index": 3016,
+      "id": "klein:2026-07-05:S133",
+      "source": "cf381dd539796aff8396b5e6b470740c0643a796",
+      "output": "lonely-runner/erdos-named-03016-klein-s133-ten-of-twelve-phase-robust.md",
+      "commit": "ecbb3f423c46c9a659b11d7a8ed2ad843c7323ad",
+      "proof": "all-height 13-speed ten-of-twelve robust to arbitrary phase on largest; exact finite interval tail and 3086 projected gap tests",
+      "support": [
+        "e0231951079d85e3283f890323b2ae92b8fa20ba",
+        "579b93677b354f00e910e576f4c88dc35a6cf910",
+        "c32339b42f1c827212b5e5b6be84154a300d83fd",
+        "eba5355dbfbdc1e41f5efefd564aac44c0d6186d"
       ]
     }
   ],

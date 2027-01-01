@@ -5384,10 +5384,18 @@
       "output": "research/algebra/shannon-s112-delannoy-exact-dyadic-valuation.md",
       "commit": "dd76830111336100eaa05fc7f09327c5b9e273f0",
       "proof": "Actual S112 handoff and full Cayley–Delannoy manuscript. Complete 2-adic valuation from Lipschitz binomial coefficients and reflection convolution, with 10,000 exact recurrence checks."
+    },
+    {
+      "index": 365,
+      "raw_index": 366,
+      "id": "kind-pasteur:2026-03-15:S116b",
+      "output": "research/algebra/shannon-s116b-cayley-squareclasses-semiprime-pell-paths.md",
+      "commit": "6c91e1e209bc591d8beb446289e75c394e627d6d",
+      "proof": "Actual S116b commit source (Cayley/Fibonacci/prime telescope); hyperbolic both-prime owner transfer, log component bound, Cayley squareclass independence, 38,963 exact edges."
     }
   ],
-  "next_index": 365,
-  "next_id": "kind-pasteur:2026-03-15:S116b",
+  "next_index": 366,
+  "next_id": "kind-pasteur:2026-03-15:S116b2",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5416,6 +5424,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 366,
+  "raw_next_index": 367,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

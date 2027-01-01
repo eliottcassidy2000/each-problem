@@ -8483,11 +8483,15 @@
     {
       "id": "oracle:2026-06-06:S683b",
       "commit": "0cb409dd725686b1217a53902223556c191afd44"
+    },
+    {
+      "id": "oracle:2026-06-06:S683c",
+      "commit": "da8a406e53e84d93f5f8247e6246dc2d4a74fd15"
     }
   ],
-  "next_id": "oracle:2026-06-06:S683c",
-  "next_index": 1875,
-  "coverage_note": "2110/5409 unique verified sessions; induced spherical AG_n construction and exact marked-pair Hoffman eigenvalue.",
+  "next_id": "oracle:2026-06-06:S685",
+  "next_index": 1876,
+  "coverage_note": "2111/5409 unique verified sessions; bordered whole-spectrum transitive support and valid dichromatic lower bound.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8514,5 +8518,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L55562"
+  "next_source": "32fe48360ce15f0f62d906c863dfeefa59c64474"
 }

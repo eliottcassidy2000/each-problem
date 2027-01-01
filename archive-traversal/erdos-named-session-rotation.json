@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3021,
-  "next_id": "klein:2026-07-05:S137",
+  "next_index": 3022,
+  "next_id": "klein:2026-07-05:S138",
   "completed": [
     {
       "index": 2283,
@@ -11584,6 +11584,20 @@
         "3a88cb647008fe34d5515a8f3e0373dcb27b59b6",
         "62a46e91a5e3a01fbc174d09bdfb990670869c0b",
         "5f7129abb0fbbe8d4af13dd32a975b8f9de1c494"
+      ]
+    },
+    {
+      "index": 3021,
+      "id": "klein:2026-07-05:S137",
+      "source": "9217d623d1740f190dc8e38594022d7801f46d68",
+      "output": "lonely-runner/erdos-named-03021-klein-s137-global-merge-grid-deck.md",
+      "commit": "0c3d04b191d5c95db99d957d95ea8d50cad0bcdf",
+      "proof": "global all-deletion merge-grid max-count zeta transform, exact maximizing-time multiplicity and minimum denominator; 17404 checks",
+      "support": [
+        "9fd58192a0524fc2cd22cd364c6228e4a65e38d3",
+        "15c68948b98e6543df86a0d02a0c08299e1ec679",
+        "758388fb0bf78ad847a3cc361a72f9ff31dcba10",
+        "893e69b1c31656709a24094b2f103a200ca07f62"
       ]
     }
   ],

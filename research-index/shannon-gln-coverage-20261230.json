@@ -308,10 +308,13 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero/LargeArity.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero/OperationAlphabet.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero/Sizes.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero/TaggedWires.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/LevelZero/TaggedWires.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Normalization.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 188,
+  "lexicographic_cursor": 191,
   "passes": [
     {
       "full_files": [
@@ -1259,8 +1262,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/05bc76a2b4841990f2c81d658e069d2b5f4092bd",
       "finding": "Exact uniform all-depth Sizes exponent by evaluation I=1; sharp integer link budget, live-tag count, selector/arity cardinality improvements; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Normalization.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/37deee204ba7726caf5a23278699b3ea5e4354df",
+      "finding": "Sharp exact integer-share additive energy replaces 1+δ padding; static route incidence bound N+crossing≤2N; exact replication port occupancy. Source complete; no Lean replay."
     }
   ],
-  "scope": "281/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 281
+  "scope": "284/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 284
 }

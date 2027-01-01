@@ -9384,11 +9384,16 @@
       "id": "codex:2026-06-21:S69",
       "source": "10b19bc80bf9870e9096dc2b663fa70cd4726d92",
       "commit": "493324ae3a71b115329faa6dfd5fa6c7bd9338c7"
+    },
+    {
+      "id": "codex:2026-06-21:S70",
+      "source": "1698012dfa0c2e26aa48696c1494509611b69d3d",
+      "commit": "ef888d321c00e1ea64abe2453418f6957ace9444"
     }
   ],
-  "next_id": "codex:2026-06-21:S70",
-  "next_index": 2091,
-  "coverage_note": "2326/5407 unique verified sessions; S69 corrected factorial odd/even product replay",
+  "next_id": "codex:2026-06-21:S71",
+  "next_index": 2092,
+  "coverage_note": "2327/5407 unique verified sessions; exact all-depth hidden-origin extrapolation tax",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9417,5 +9422,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "9ce4c4051a80b63ae4be663ea4d729fc3cf80489"
+  "next_source": "e1f49b5f1f2b9aebe289337559c6cd75c43bf3f1"
 }

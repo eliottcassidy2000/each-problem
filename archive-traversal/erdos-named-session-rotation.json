@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3022,
-  "next_id": "klein:2026-07-05:S138",
+  "next_index": 3023,
+  "next_id": "klein:2026-07-05:S139",
   "completed": [
     {
       "index": 2283,
@@ -11598,6 +11598,20 @@
         "15c68948b98e6543df86a0d02a0c08299e1ec679",
         "758388fb0bf78ad847a3cc361a72f9ff31dcba10",
         "893e69b1c31656709a24094b2f103a200ca07f62"
+      ]
+    },
+    {
+      "index": 3022,
+      "id": "klein:2026-07-05:S138",
+      "source": "de89be2a7cb992937fad8716e5e70e29411c8884",
+      "output": "lonely-runner/erdos-named-03022-klein-s138-optimal-threshold-bank.md",
+      "commit": "ef4db3d68f4a8a08cd59d99eb220b2193e8fed3f",
+      "proof": "exact minimum all-card threshold witness bank, entry-only maximal-mask compiler and dyadic first merger, 3577+950 checks",
+      "support": [
+        "27c7649673b46b265476145366a9f014ed260681",
+        "d868b91afb98d80325717f841acc62f3d3bb88be",
+        "a71f42076f8d30119664d4cf884a972374c95c0d",
+        "24928e1871b18fccee74a103f3161de666b260ff"
       ]
     }
   ],

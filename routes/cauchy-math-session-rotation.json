@@ -8789,11 +8789,16 @@
     {
       "id": "mac-mini:2026-06-15:S5",
       "commit": "801e6a60ea4a1e6fd30b3ff19b3131685b119915"
+    },
+    {
+      "id": "mac-mini:2026-06-15:S6",
+      "commit": "2f5572e7d4de37f35ab18eec7666031f7c297d7e",
+      "correction": "fd430ec9c0a8f126ea999fe8fcb0d745a9eb84c2"
     }
   ],
-  "next_id": "mac-mini:2026-06-15:S6",
-  "next_index": 1949,
-  "coverage_note": "2184/5409 unique verified sessions; exact Riesz amplitude corner theorem and certified three extremizer ratios <1.",
+  "next_id": "monad-explorer:2026-06-15:S2",
+  "next_index": 1950,
+  "coverage_note": "2185/5409 unique verified sessions; exact unit-grid residue deficit opening counts and apertures.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8820,5 +8825,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "112b3e0faeb0a85191ac64bdc377a67c1086184e"
+  "next_source": "8052cf644741d00ee4631f5b22ea0600d2496ef7"
 }

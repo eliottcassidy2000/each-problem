@@ -300,10 +300,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterUniversalTable.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterWords.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RowCut.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/WordNets.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/WordNets.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Defs.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/IndexFunctions.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 180,
+  "lexicographic_cursor": 182,
   "passes": [
     {
       "full_files": [
@@ -1225,8 +1227,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/0cc5a1b342bd8d10f340549733dc24380b4fecc0",
       "finding": "Linear one-hot summation via local parent/children tree truth tables; source size accounting, no Lean rebuild."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/Defs.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/IndexFunctions.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/09a312f80ec20fe43c65216fa45d8ca7d70d389e",
+      "finding": "Direct literal Fn graph gives O(2,1) and IsShortObservable.read at context index 0; no Lean replay."
     }
   ],
-  "scope": "273/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 273
+  "scope": "275/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 275
 }

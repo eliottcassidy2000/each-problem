@@ -18,7 +18,7 @@ The four A witnesses in the linked certificate have rejecting sets exactly the t
     31,6190747 or A:213
     11,17446651 or A:213.
 
-Call the union of these four sets W. The only double hit is A:213. We use the following consequence of the published E,F tests. All of W except 31 fails on E and all of W except 11 fails on F. Moreover no *single* observation outside W rescues both of these respective failures. An endpoint query cannot do so since the local failing tapes splice into the literal tape on disjoint regions. For a guard the intersection has 49 candidates, only 181 rescues the F test and it fails the E test. These are separate tests; we are not erasing two guards simultaneously in this claim.
+Call the union of these four sets W. The only double hit is A:213. We use the following consequence of the published E,F tests. All of W except 31 fails on E and all of W except 11 fails on F. Moreover no *single* observation outside W rescues both of these respective failures. An endpoint query cannot do so since the local failing tapes splice into the literal tape on disjoint regions. Correction: both 43 and 181 rescue F, not just 181. The [new literal witnesses](six-witness-row230-complete-erasure-curve.md) force any common rescue to be one of these, and E fails even with both. They also sharpen the two-erasure cost to exactly 15. These are separate tests; we are not erasing two guards simultaneously in this claim.
 
 Without A:213 a bank of ≤4 needs one per row and then E and F force 31 and 11. With A:213 it needs two other hits in the first two displayed rows, leaving only one free observation. If this is 31 or 11 the other region fails; if neither, even both failures together cannot be cured. This proves necessity.
 

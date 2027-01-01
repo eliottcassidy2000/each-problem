@@ -8670,11 +8670,15 @@
     {
       "id": "monad-explorer:2026-06-12:S711",
       "commit": "97df32fbebb4897feda2adbb36450119d9c00e19"
+    },
+    {
+      "id": "monad-explorer:2026-06-12:S712",
+      "commit": "c9b67c9c8264c021fa346cd675b211b3f52b92d8"
     }
   ],
-  "next_id": "monad-explorer:2026-06-12:S712",
-  "next_index": 1920,
-  "coverage_note": "2155/5409 unique verified sessions; signed pairwise entire n-grid residue witness exactly exponentially sparse.",
+  "next_id": "monad-explorer:2026-06-12:S713",
+  "next_index": 1921,
+  "coverage_note": "2156/5409 unique verified sessions; triangular tower overlap joint distribution and full split-ratio law with logarithmic discrepancy.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8702,5 +8706,5 @@
     "opus:2026-06-06:s699jk"
   ],
   "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
-  "next_source_line": 55373
+  "next_source_line": 55365
 }

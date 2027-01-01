@@ -1,0 +1,29 @@
+# Quadric grid defect: arithmetic parity and ruling descent
+2027-01-01. Theorem (characteristic zero), geometric preprocessing only. Extends [ASTRA's projection](https://github.com/elliotglazer/astra-6-3-math/blob/cubic-surfaces-v1.0.0/cubic-surfaces/manuscript/cubic-surfaces.tex#L1931-L1970), Heraclitus's near-grid genus count, Parmenides's defect-two classification, Neményi's cusp correction and [Fermat's octic node bank](https://github.com/eliottcassidy2000/each-problem/commit/2dbf0b4672b531c6136e4a2c091af875a8cc778f).
+
+Let Q be a smooth quadric surface over a characteristic-zero field k, C a reduced k-curve of geometric type (d,d), s its number of geometric singular sites, and j=d²−s. Write A,B for the sums of the two bidegrees of the geometrically irreducible nonfiber components, so Q has d−A and d−B ruling fibers in C.
+
+## 1. Exact arithmetic mark
+
+Let K/k be the discriminant field of Q (K=k for square discriminant). Over K each ruling is parameterized by a smooth genus-zero conic F. Any K-invariant odd-cardinality set of lines in one ruling gives an effective odd-degree divisor D on F. Its degree can be reduced to one by tensoring O_F(D) with a suitable positive power of the canonical bundle, of degree −2. By Riemann–Roch a line bundle of degree one on a genus-zero conic has a nonzero section, yielding a K-point of F. Thus Q has a K-line. If K=k, Q is split. Otherwise its conjugate line belongs to the opposite ruling; their unique intersection is k-rational. In both cases Q(k) is nonempty. In particular an odd value of either d−A or d−B proves isotropy.
+
+In fact ANY k-stable finite set of odd cardinality on Q proves isotropy. It has an odd-degree closed point with residue field L. Over KL a point uniquely determines the line of the first marked ruling through it. That line gives a point of F over the odd-degree extension KL/K (since [L:k] is odd). Its divisor pushed to F has odd degree, so the preceding proof applies. This is an elementary ruling proof of the odd-degree principle for quadric surfaces. It applies to singular sites irrespective of nodality. Thus anisotropy forces j≡d²≡d (mod 2), and both A,B≡d (mod 2). The ruling criterion can be stronger than the total site parity.
+
+## 2. Geometric defect budget and consequences
+Normalization Euler characteristic and adjunction give
+j = sum_nonfiber(a_i+b_i−1) + sum_i g_i + sum_singular(δ_P−1).
+In particular the nonfiber bank has at most j components, each coordinate total A,B≤j, and combined degree A+B≤2j. This is a bounded core even as d grows; the discarded fibers need not have rational individual labels.
+
+For j=0 the whole grid is fibers. If d is odd, Q is isotropic. For j=1 the sole nonfiber is a smooth (1,1), with d−1 distinct fibers of each ruling and no triple junctions. If d is even, Q is isotropic.
+
+For j=2 either there is one smooth irreducible (2,1)/(1,2) or two smooth (1,1). Indeed excess one would be a single (1,1); it meets each ruling fiber transversely once, and any collision at a grid crossing has three transverse branches and costs two, not one. Excess two forces δ=1 at every site and genus zero. If the unique asymmetric component is present, its Galois-invariant bidegree forces the discriminant square. One of the two fiber counts d−2,d−1 is odd, so Q is split over k, for ALL d. If instead two conics appear, both counts are d−2; for odd d the quadric is isotropic, but the ruling swap is not ruled out. In particular every reduced (3,3) section with seven geometric singular sites forces Q(k) nonempty, and its asymmetric subtype forces a split quadric. This is additional arithmetic information beyond the octic node-orbit bound, not a claim that a rational projection node always exists.
+
+For completeness at j=3 the rational (2,2) geometric subtype may have a cusp (δ=1) rather than a node; the parity proof is unaffected. For anisotropic Q, d must be odd at j=3, and A,B odd, so only a one-conic grid with one triple junction, three conics, or a single (3,1)/(1,3) residual can survive the component budget. The last asymmetric subtype has split discriminant but both fiber counts even, and no odd-fiber argument forces a point.
+
+## 3. Sharpness over Q
+Take Q: x_0²+x_1²+x_2²+x_3²=0, an anisotropic quadric with square discriminant. Both ruling conics have effective degree-two divisors (hyperplane sections in their anticanonical conic embeddings). For every even count 2m there is a basepoint-free degree-2m linear system on each ruling. Choose general rational members, giving distinct geometric lines. Independently choose one or two generic rational hyperplane sections of Q, smooth curves of type (1,1). Over the algebraic closure generic selections make every intersection transverse with no triple sites; the open parameter conditions are nonempty, defined over Q, and have rational choices since the parameter spaces are products of projective spaces over the infinite field Q. Hence:
+* d even: defect zero and defect two (two conics with d−2 fibers each) arise on anisotropic Q.
+* d odd: defect one (one conic with d−1 fibers each) arises on anisotropic Q.
+This realizes the adjacent parity-allowed strata and shows the odd-cardinality cutoff is sharp. At d even, defect two nevertheless separates the asymmetric and symmetric banks, which have equal geometric site counts.
+
+Archive lenses: [Shannon's exact flow-defect quotient](https://github.com/eliottcassidy2000/math/commit/8769031019ccec253f1f16032340e0059ba3c4e0) retains the component register after removing edges; [rational spectral orbit sign](https://github.com/eliottcassidy2000/math/commit/b4fc050ac2022056a09325d99fd874e9e409cccb) retains Galois orbit multiplicity; [marked Bézout gluing](https://github.com/eliottcassidy2000/math/commit/e2843226f04312b0951c21a49c44147fffb79e9a) keeps named phases rather than a scalar invariant. Here an odd divisor in a named ruling yields an actual rational point, not just a genus count.

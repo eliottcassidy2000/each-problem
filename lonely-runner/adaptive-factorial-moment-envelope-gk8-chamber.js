@@ -1,0 +1,17 @@
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),lcm=(a,b)=>a/gcd(a,b)*b,frac=(a,b)=>{let g=gcd(a,b);return a/g+"/"+b/g},pop=x=>{let c=0;while(x){x&=x-1;c++}return c};
+const W=18,N=1<<W,ALL=N-1,D=7*Array.from({length:W},(_,i)=>i+1).reduce(lcm,1);
+let S=Array.from({length:7},()=>new Float64Array(N)),bp=new Set([0,D]);
+for(let e=1;e<=W;e++)for(let j=1;j<7*e;j++)bp.add(j*D/(7*e));
+let q=[...bp].sort((a,b)=>a-b);
+for(let i=0;i<q.length-1;i++){let l=q[i],r=q[i+1],x=l+r,w=r-l,m=Array(7).fill(0);for(let e=1;e<=W;e++)m[Math.floor(7*(e*x%(2*D))/(2*D))]|=1<<(e-1);let u=new Int32Array(64);for(let j=1;j<64;j++){let s=j&-j;u[j]=u[j^s]|m[32-Math.clz32(s)]}for(let j=0;j<64;j++)S[pop(j)][ALL^u[j]]+=w;}
+for(let A of S)for(let j=0;j<W;j++){let t=1<<j;for(let l=0;l<N;l+=2*t)for(let u=l;u<l+t;u++)A[u]+=A[u+t]}
+const banks={};for(let d=2;d<=4;d++){let b=[];for(let m=0;m<64;m++)if(pop(m)===d){let R=Array.from({length:6},(_,i)=>i+1).filter(i=>m&(1<<(i-1)));let g=Array.from({length:7},(_,i)=>R.reduce((p,r)=>p*(r-i),1));if(g.some(x=>x<0))continue;let den=g[0],y=[];for(let h=g.slice();h.length;h=h.slice(1).map((x,i)=>x-h[i]))y.push(h[0]);b.push({R,den,y:y.slice(0,d+1),g})}banks[d]=b}
+function best(d,s){let z=null;for(let b of banks[d]){let v=b.y.reduce((a,y,i)=>a+y*s[i],0);if(!z||v*z.den<z.v*b.den)z={...b,v}}return z}
+const caps={8:[2243,5880],9:[9895,20020],10:[55,91],11:[66,91],12:[6,7],13:[1,1]},out={};let checks=0,seed=37;
+function direct(E){let h=Array(7).fill(0);for(let i=0;i<q.length-1;i++){let x=q[i]+q[i+1],m=1;for(let e of E)m|=1<<Math.floor(7*(e*x%(2*D))/(2*D));h[7-pop(m)]+=q[i+1]-q[i]}return h}
+for(let m=0;m<N;m++){let k=pop(m)+1;if(k<8||k>13)continue;let E=[0];for(let u=m;u;u&=u-1)E.push(32-Math.clz32(u&-u));if(E.reduce(gcd)!==1)continue;let s=S.map(A=>A[m]),p=s.reduce((a,v,i)=>a+(i%2?-v:v),0),old=10*s[0]-10*s[1]+10*s[2]-9*s[3]+6*s[4],r=out[k]??={n:0,oldBest:0,improve:0,fail:[0,0,0],count:{},max:{},pMax:0,largestImprovement:null};r.n++;r.pMax=Math.max(r.pMax,p);let [cn,cd]=caps[k];
+for(let d=2;d<=4;d++){let z=best(d,s);if(z.v<0||p*z.den>z.v)throw Error("dual");if(z.v*cd>=cn*D*z.den)r.fail[d-2]++;let key=d+":"+z.R.join(",");r.count[key]=(r.count[key]||0)+1;if(!r.max[d]||z.v*r.max[d].den>r.max[d].v*z.den)r.max[d]={v:z.v,den:z.den,E,R:z.R};if(d===4){if(10*z.v===old*z.den)r.oldBest++;else {r.improve++;let g=old*z.den-10*z.v;if(!r.largestImprovement||g*r.largestImprovement.den>r.largestImprovement.g*z.den)r.largestImprovement={g,den:z.den,E,R:z.R}}}}
+seed=(Math.imul(seed,1664525)+1013904223)>>>0;if(seed%431===0){let h=direct(E);for(let d=2;d<=4;d++)for(let b of banks[d]){let v=b.y.reduce((a,y,i)=>a+y*s[i],0),w=b.g.reduce((a,g,i)=>a+g*h[i],0);if(v!==w)throw Error("direct")}checks++}}
+for(let r of Object.values(out)){r.pMax=frac(r.pMax,D);for(let z of Object.values(r.max))z.ratio=frac(z.v,z.den*D);let z=r.largestImprovement;if(z)z.ratio=frac(z.g,10*z.den*D)}
+console.log(JSON.stringify({D,cells:q.length-1,banks,checks,out}));
+const E=[0,1,2,4,8,16,32,64],D2=448;let cuts=new Set([0,D2]);for(let e of E.slice(1))for(let j=1;j<7*e;j++)cuts.add(j*D2/(7*e));let b=[...cuts].sort((a,b)=>a-b),h=Array(7).fill(0);for(let i=0;i<b.length-1;i++){let x=b[i]+b[i+1],m=1;for(let e of E)m|=1<<Math.floor(7*(e*x%(2*D2))/(2*D2));h[7-pop(m)]+=b[i+1]-b[i]}if(h.join(",")!=="31,122,161,99,31,3,1")throw Error("escape histogram");let a=banks[4].map(z=>({R:z.R,g:frac(z.g.reduce((n,v,j)=>n+v*h[j],0),z.den*D2)}));console.log({escape:E,h,a});

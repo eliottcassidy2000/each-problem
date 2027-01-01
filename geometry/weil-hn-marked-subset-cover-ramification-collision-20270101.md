@@ -1,0 +1,83 @@
+# Marked subset lifts of the Hadwiger–Nelson orbit surface
+
+2027-01-01. Independently derived extension of the attached OpenAI manuscript, *The chromatic number of the Euclidean plane is seven*, §§2.4, 44.3–44.6, in particular the 5/10-valent orbit cover and the sharp degree-seven example. [Public manuscript](https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf). Read the actual PDF sections, not a replay of the computer-assisted classification. The following is a theorem about the auxiliary covers, not a new proof of the coloring theorem or of Chan–Pak.
+
+## The exact higher-observer tariff
+
+Let a connected finite triangular branched cover of the icosahedral sphere have degree d, local degrees one or two, and mutually nonadjacent ramified vertices. Write b_v for the number of double lifts over v. The manuscript's curvature lemma gives a sphere, and so sum b_v=2d-2. Over the interior of a base edge uv identify the d sheets. The two peripheral permutations at its endpoints, defined by entering the two adjacent vertex stars along this edge, are products of b_u and b_v transpositions on DISJOINT supports: a shared moved sheet would give an edge joining two ramified lifts. This is stronger than knowing the conjugacy classes independently.
+
+Replace each sheet by a k-element subset of sheets and apply the same transport. This is an honest, possibly disconnected cover on the punctured sphere, uniquely filled over the punctures by cycles of the induced peripheral permutations. Every local degree is still 1 or 2. Define
+F_k(d,b) = [x^k](1+x)^(d-2b)(1+x^2)^b.
+A subset is fixed iff it is a union of cycles, so the number of double lifts over v in the new cover is (C(d,k)-F_k(d,b_v))/2. Because the two edge-end supports are disjoint, a subset is fixed by both iff it is fixed by their product. By inclusion-exclusion the exact number of lifted edges over uv joining TWO ramified vertices in this subset cover is
+
+C(d,k)-F_k(d,b_u)-F_k(d,b_v)+F_k(d,b_u+b_v).
+
+Here edges are physical transports, counted with multiplicity; neither a scalar branch histogram nor a choice of independent conjugation suffices to derive this identity without the named disjoint-support condition.
+
+In particular at k=2 the double-lift count is b_v(d-b_v-1), and the mixed-branch edge count is 4 b_u b_v. Direct explanation: a pair moved by both involutions contains one point from each of two different endpoint transpositions, giving exactly four choices per pair of transpositions. The all-order total is therefore 4 sum_{uv in E(I)} b_u b_v. This is the precise obstruction to transporting the paper's independent-center hypothesis through a two-witness observer. For connected subset cover its genus is
+g=1-C(d,2)+(1/2)sum_v b_v(d-b_v-1).
+Without connectedness the Euler-characteristic formula still holds for the union.
+
+## Two distinct six-sheet candidate profiles and the seven-sheet realization
+
+The local load constraint and face constraint used by collaborators are b_v>=0, 2b_v+sum_{u~v}b_u<=d, and sum_{v in triangle} b_v <= floor(d/2). At d=6 the deficit vector delta=6*1-(2I+A)b has sum 2. The inverse (2I+A)^(-1)=A+2P-(4/7)J, P the antipodal permutation, gives b=2*1-A delta-2P delta. A repeated deficit site or a distance-two pair makes a negative entry at the opposite site. Hence only the 30 adjacent pairs and six antipodal pairs pass the vertex test; substitution verifies the face test too. This agrees independently with the peer census; it is not a realization assertion.
+
+If a six-sheet cover exists, its monodromy is S6. Here is an independent short deduction. Its nontrivial block system would yield an intermediate branched cover of degree 2 or 3, again with local degree <=2 and nonadjacent branch vertices. Degree 3 is impossible: summing the face inequalities forces every face to attain its integer cap, and the odd pentagonal links force all b equal, incompatible with sum b=4. If the intermediate degree is 2, one of its ramified base values would have three double lifts in the composite, contrary to the six-sheet profiles above (all b<=2). Thus the action is primitive. Both allowed profiles have at least one b=1, giving a transposition. Its conjugates generate the symmetric groups on components of their edge graph; components are blocks, so primitivity makes the graph connected and gives S6. This argument is conditional on existence, as is the resulting connected pair cover.
+
+An antipodal deficit pair has b=1 away from the pair and b=0 at the pair. Its edge product sum is 20, the pair cover has exactly 80 bad edges and genus 6. An adjacent deficit pair has two 2s, six 1s, four zeros, edge product sum 15, exactly 60 bad edges and genus 4. The physical two-witness lift separates both classes even though each original cover would have no bad edges.
+
+At d=7, b=1 everywhere. The paper's actual 7-cover therefore has connected pair cover (monodromy S7, generated by transpositions), genus 10, and exactly 120 edges joining ramified vertices. This is an unconditional example: taking pairs destroys the positive-curvature interface even though the original cover satisfies it. The pair cover remains finite but fails the independent-center hypothesis; its negative Euler characteristic prevents the same positive-curvature argument. If one uses the exceptional outer S6 action instead of subsets, single transpositions become triple transpositions while double transpositions remain double transpositions, so the hypothetical two types give genus 10 and 6 respectively. The subset argument does not depend on this exceptional automorphism.
+
+## Why this matters for the tournament constructor
+
+The Chan–Pak marked-cycle grammar retains actual overlapping cycles. A local separation condition on single witnesses is not preserved by moving to pair or pack witnesses. This is an exact geometrical instance of that observer failure: the first induced pair observer sees cross products of the two endpoint ramification loads, not just their sum. A tournament version must build a coherent marked transport and check these new pair conflicts before invoking the curvature theorem. No tournament or Collatz trajectory is claimed isomorphic merely from vertex counts.
+
+Archive perspectives: [overlap weight](https://github.com/eliottcassidy2000/math/commit/87533b9f8edbe2255f31a001ef9856b1eb6af4b0), [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871).
+
+## Replay (stdlib Python)
+
+```python
+from itertools import combinations
+from math import comb
+A=[set() for _ in range(12)]
+def edge(i,j): A[i].add(j);A[j].add(i)
+for i in range(5):
+    u,v=1+i,6+i
+    edge(0,u);edge(11,v)
+    edge(u,1+(i+1)%5);edge(v,6+(i+1)%5)
+    edge(v,u);edge(v,1+(i+1)%5)
+E=[(i,j) for i in range(12) for j in A[i] if i<j]
+F=[(i,j,k) for i,j,k in combinations(range(12),3)
+   if j in A[i] and k in A[i] and k in A[j]]
+P=[next(j for j in range(12) if i!=j and j not in A[i]
+        and not A[i]&A[j]) for i in range(12)]
+M=[[2*(i==j)+int(j in A[i]) for j in range(12)] for i in range(12)]
+B=[[7*int(j in A[i])+14*(j==P[i])-4 for j in range(12)] for i in range(12)]
+assert all(sum(M[i][l]*B[l][j] for l in range(12))==7*(i==j)
+           for i in range(12) for j in range(12))
+for sites in combinations(range(12),2):
+    delta=[int(i in sites) for i in range(12)]
+    b=[2-sum(delta[j] for j in A[i])-2*delta[P[i]] for i in range(12)]
+    ok=min(b)>=0
+    assert ok==(sites in E or P[sites[0]]==sites[1])
+    if ok:
+        assert max(sum(b[i] for i in f) for f in F)<=3
+        ed=4*sum(b[i]*b[j] for i,j in E)
+        genus=1-comb(6,2)+sum(x*(5-x) for x in b)//2
+        assert (ed,genus)==((80,6) if P[sites[0]]==sites[1] else (60,4))
+# Exact fixed subset intersection identity for disjoint involutions.
+for d in range(2,13):
+    for a in range(d//2+1):
+        for b in range(d//2-a+1):
+            sa=set(range(2*a));sb=set(range(2*a,2*a+2*b))
+            for k in range(d+1):
+                S=list(combinations(range(d),k))
+                def moved(q,lo,hi):
+                    return any((j in q)!=((j^1) in q) for j in range(lo,hi,2))
+                actual=sum(moved(q,0,2*a) and moved(q,2*a,2*a+2*b) for q in S)
+                def fixed(r):
+                    return sum(comb(r,t)*comb(d-2*r,k-2*t)
+                       for t in range(r+1) if 0<=k-2*t<=d-2*r)
+                assert actual==comb(d,k)-fixed(a)-fixed(b)+fixed(a+b)
+                if k==2: assert actual==4*a*b
+```

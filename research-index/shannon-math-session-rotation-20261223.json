@@ -5144,10 +5144,18 @@
       "output": "research-index/math-transfer-0641-hamilton-edge-bank-independence.md",
       "commit": "b4eb2c430cb8098143c3ee3e0360eb346d83d56d",
       "proof": "Exact matching criterion for Hamilton-count independence, conditional even-path mean, mutual-information lower bound and entropy rate correction"
+    },
+    {
+      "index": 335,
+      "raw_index": 336,
+      "id": "opus:2026-03-14:S71n",
+      "output": "a000568/shannon-s71n-binary-coefficient-three-adic-reset-blocks.md",
+      "commit": "c00f162bbc03ae0f2212868a2453a16121d15380",
+      "proof": "signed block formula; degree-three coefficient -2*3^(n-5); 33,864 masks and 88 cards replayed"
     }
   ],
-  "next_index": 335,
-  "next_id": "opus:2026-03-14:S71n",
+  "next_index": 336,
+  "next_id": "opus:2026-03-14:S71o",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5176,6 +5184,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 336,
+  "raw_next_index": 337,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

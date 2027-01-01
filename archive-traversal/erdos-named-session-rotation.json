@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3006,
-  "next_id": "kind-pasteur:2026-07-05:S10",
+  "next_index": 3007,
+  "next_id": "kind-pasteur:2026-07-05:S11",
   "completed": [
     {
       "index": 2283,
@@ -11399,6 +11399,17 @@
       "proof": "sharp first-repeat comb balance 21/8 even for zero-phase integers; exact reciprocal and higher balanced rung condition",
       "support": [
         "1d9815f04a53e23fba9c039a43152924f3d42591"
+      ]
+    },
+    {
+      "index": 3006,
+      "id": "kind-pasteur:2026-07-05:S10",
+      "source": "ec46d55aeead984ca0efd941fc350ee5334b2507",
+      "output": "lonely-runner/erdos-named-03006-kps-s10-twelve-way-template-height.md",
+      "commit": "79f0aa0e322b8cc37f6d2c2a26640d0413c15b43",
+      "proof": "sharp 12 log H lower denominator obstruction via prime-power bin packing, actual primitive compressed loose families",
+      "support": [
+        "b6f667bcffb9200e5c4dd66e1f4f6455598fef0c"
       ]
     }
   ],

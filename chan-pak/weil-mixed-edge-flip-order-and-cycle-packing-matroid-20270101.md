@@ -5,7 +5,7 @@ Source Opus S45 https://github.com/eliottcassidy2000/math/commit/734f84508b788f9
 For E a nonempty set of distinct underlying edges in the complete graph on n sites, let Delta_E=product_(e in E)(I-R_e), where R_e flips that arc. For the forward-edge polynomial F_T(x), write y=x-1. Then:
 - If E is not a linear forest, Delta_E F is identically zero for every board.
 - Include isolated vertices as path components of length 0. If every component of E has an even number of vertices (all paths have odd edge length), Delta_E F is again identically zero.
-- Otherwise let e=|E| and o count components with ODD edge length. The largest power of y dividing Delta_E F_T(1+y) for every board T is exactly e+o. This includes the second case of one marked arc only when n>=3: its difference is divisible by (x-1)^2 and the exponent is sharp.
+- Otherwise let e=|E| and o count components with ODD edge length. The largest power of y dividing Delta_E F_T(1+y) for every board T is exactly e+o. For one marked arc and n>=3, the nonzero-case exponent is 1+1=2: its difference is divisible by (x-1)^2 and the exponent is sharp.
 
 Proof in the signed Walsh representation. Choose an orientation sign for each unordered arc, and for a given permutation its consecutive weight is 1+y/2+(y/2) a_(ij), with a_(ji)=-a_(ij). Expand and group by the named underlying selected edges W. Every such W is a linear forest. For W with f edges and c nontrivial paths, contract each path in the permutation; reverse its internal orientation independently. Reversal multiplies its selected sign by (-1)^length, hence a Walsh coefficient is zero if any path is odd. Otherwise it is exactly
   +/- 2^c (n-f)! (y/2)^f (1+y/2)^(n-1-f),

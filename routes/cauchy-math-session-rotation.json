@@ -8884,11 +8884,15 @@
       "id": "codex:2026-06-17:S4",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L69184",
       "commit": "a295a3007e7a936d84bb5ec113c55fdf096a6cc7"
+    },
+    {
+      "id": "codex:2026-06-17:S5",
+      "commit": "1f5358d47cf03b36c65356d25f86a7bdb859005b"
     }
   ],
-  "next_id": "codex:2026-06-17:S5",
-  "next_index": 1971,
-  "coverage_note": "2206/5409 unique verified sessions; current u22–28 source status, exact rank-four 24-unit-step module requires five physical generators.",
+  "next_id": "kind-pasteur:2026-06-17:S1",
+  "next_index": 1972,
+  "coverage_note": "2207/5409 unique verified sessions; three exact all-height two-parked AP13 private-q residual counterexamples, all certified by nonparked width tests.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8915,5 +8919,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "67d53a3048f694df480a2b240c837758b62a944e"
+  "next_source": "b40125f07ac90d17aa6fbee3e8f3367eb6948f2e"
 }

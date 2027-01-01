@@ -20,7 +20,7 @@ Exact tuple table (old lower, base z, min lift lower, minimizing lift):
 125658037 2604626 125665986 45651347
 ```
 
-Hence the new rounded lower-bank minimum is 125661871/Q, uniquely at z227049875 among the tested lifts (uniqueness not needed; global min certified by pruning). The conditional coefficient is 2(1+2W)/3=0.834215828, strictly above 0.83419859866. This is not a claim of unconditional c, or of passage to an unbounded bank.
+Hence the new rounded lower-bank minimum is 125661871/Q, attained at z227049875 among the tested lifts (uniqueness not asserted; global min certified by pruning). The conditional coefficient is 2(1+2W)/3=0.834215828, strictly above 0.83419859866. This is not a claim of unconditional c, or of passage to an unbounded bank.
 
 Exact JavaScript replay:
 ```js

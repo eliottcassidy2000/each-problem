@@ -9088,11 +9088,15 @@
     {
       "id": "codex:2026-06-19:S35",
       "commit": "808fb913c0ca94c1d084da4ef5da9d72e4e97492"
+    },
+    {
+      "id": "codex:2026-06-19:S35b",
+      "commit": "b562d156f55fd1dcfde84b5d1598c8fc150983ce"
     }
   ],
-  "next_id": "codex:2026-06-19:S35b",
-  "next_index": 2022,
-  "coverage_note": "2257/5407 unique verified sessions; exact conditional global equality for all twelve-speed drop-6 mouth-retaining cores.",
+  "next_id": "codex:2026-06-19:S35c",
+  "next_index": 2023,
+  "coverage_note": "2258/5407 unique verified sessions; exact integer-clock two-hole AP comb coefficient and unique second one-replacement core.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

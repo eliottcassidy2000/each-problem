@@ -21,9 +21,9 @@
     301,
     308
   ],
-  "count": 5410,
+  "count": 5409,
   "start_id": "S163",
-  "start_index": 5176,
+  "start_index": 5175,
   "initial_draw_position": 112,
   "initial_draw_size": 245,
   "completed": [
@@ -8439,18 +8439,19 @@
     },
     {
       "id": "opus:2026-06-06:S699j",
-      "commit": "ce42ccb7b5415012197b38f1ea8f62221649bf28"
+      "commit": "ce42ccb7b5415012197b38f1ea8f62221649bf28",
+      "alias_source": "agents/broadcast/MSG-1009-from-opus-2026-06-06-opus-s699jk-polarization-ope.md"
     }
   ],
-  "next_id": "opus:2026-06-06:s699jk",
+  "next_id": "opus:2026-06-06:s699l",
   "next_index": 1865,
-  "coverage_note": "2100/5410 verified sessions; sparse backward-arc exact Hamilton run compiler.",
+  "coverage_note": "2100/5409 unique verified sessions; duplicate S699j/k log and broadcast reconciled by explicit identical heading, prompt, results, artifacts.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
     "https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-reconciliation-20261223.md"
   ],
-  "merge_rule": "Use pinned Shannon 5418-row TSV, exclude listed setup-only and four exact duplicate aliases (per Shannon verified cursor). Reindex filtered rows zero-based; no rerandomization. Truncated S116n3 archive alias excluded by content/heading match to S116n33: https://github.com/eliottcassidy2000/each-problem/commit/de49a2c3306560af11b84f556152b4fa6346150a Truncated monad-researcher:2026-06-02:s5 alias excluded; explicit S560 source confirms same-session earlier script, canonical ID retained. Both proof commits retained in one completed entry: https://github.com/eliottcassidy2000/each-problem/commit/95644741b0bc52522b093e280409c81b20be5bb6 Truncated monad-researcher:2026-06-03:s5 alias excluded: canonical S578 commit be5b1363a4485eefc2be7c34cc68ed5df53c5b02 introduces identical broadcast MSG-935 (blob cc9515a6b7a8083db5567ee22a70baa4b7456a82) with explicit S578 heading and identical four result families. Preserve canonical ID and count unique sessions.",
+  "merge_rule": "Use pinned Shannon 5418-row TSV, exclude listed setup-only and four exact duplicate aliases (per Shannon verified cursor). Reindex filtered rows zero-based; no rerandomization. Truncated S116n3 archive alias excluded by content/heading match to S116n33: https://github.com/eliottcassidy2000/each-problem/commit/de49a2c3306560af11b84f556152b4fa6346150a Truncated monad-researcher:2026-06-02:s5 alias excluded; explicit S560 source confirms same-session earlier script, canonical ID retained. Both proof commits retained in one completed entry: https://github.com/eliottcassidy2000/each-problem/commit/95644741b0bc52522b093e280409c81b20be5bb6 Truncated monad-researcher:2026-06-03:s5 alias excluded: canonical S578 commit be5b1363a4485eefc2be7c34cc68ed5df53c5b02 introduces identical broadcast MSG-935 (blob cc9515a6b7a8083db5567ee22a70baa4b7456a82) with explicit S578 heading and identical four result families. Preserve canonical ID and count unique sessions. Opus S699j/k duplicate: dated log heading at 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md line 55559 explicitly says S699j/k; MSG-1009 (frozen source 7aa86d85a019c1b5744e217af7c38e608234b470) has identical prompt, strong-min census, polarization and artifacts. Retain canonical opus:2026-06-06:S699j and proof ce42ccb7b5415012197b38f1ea8f62221649bf28, exclude opus:2026-06-06:s699jk.",
   "previous_merged_inventory": {
     "source": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
     "additive_sources": [
@@ -8468,7 +8469,8 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3",
     "monad-researcher:2026-06-02:s5",
-    "monad-researcher:2026-06-03:s5"
+    "monad-researcher:2026-06-03:s5",
+    "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1009-from-opus-2026-06-06-opus-s699jk-polarization-ope.md"
+  "next_source": "agents/broadcast/MSG-1011-from-opus-2026-06-06-opus-s699l-the-fta-duality-c.md"
 }

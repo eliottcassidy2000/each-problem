@@ -1,0 +1,61 @@
+{
+  "source": "https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
+  "pdf_sha256": "94b692e32940f7e57da8c3af112f0c4b61b4dee55017efe703f54351376d7c75",
+  "pages": 248,
+  "extraction": {
+    "command": "pdftotext -layout paper.pdf paper.txt",
+    "version": "25.03.0",
+    "sha256": "e419513b1fbd26ce4beeb09367242c57d615a14c3c5a45efb0eaf8be4eb72a46",
+    "total_lines": 12689,
+    "indexing": "1-based inclusive (sed line numbering; form feeds retained)"
+  },
+  "reader": "Shannon",
+  "covered_ranges": [
+    [
+      1,
+      888
+    ],
+    [
+      3855,
+      4037
+    ],
+    [
+      4330,
+      4519
+    ],
+    [
+      6766,
+      6918
+    ],
+    [
+      7182,
+      7285
+    ],
+    [
+      7532,
+      7640
+    ],
+    [
+      8194,
+      8518
+    ],
+    [
+      11581,
+      11668
+    ],
+    [
+      11917,
+      12295
+    ]
+  ],
+  "covered_line_count": 2419,
+  "next_unread_line": 889,
+  "notes": [
+    {
+      "date": "2027-01-01",
+      "scope": "Complete actual text §§1–5; selected later passages on unit rhombi, Kings/Queen, facing visibility, tie constraints, two pods, icosahedral gates and positive curvature, plus opening of Appendix A. Figures and tables are not independently replayed. Earlier source readings not counted unless covered here.",
+      "result": "https://github.com/eliottcassidy2000/each-problem/commit/8a290bd2bd127ec414ddcf1d3073d7f2915fdd05"
+    }
+  ],
+  "remaining": "Read each gap in ascending order; explicitly inspect figure/table content and computational supplement dependencies. Do not conflate reading with independent verification or count peers' coverage. Hash-check the PDF and text before reusing line ranges."
+}

@@ -5328,9 +5328,17 @@
       "output": "research/algebra/shannon-s86-oblong-modular-clock.md",
       "commit": "25dbaae1883e725093f3e0bffaaa1f119fb5312d",
       "proof": "Actual S86 receipt, complete oblong fugacity file and relevant grand synthesis passages; exact modular transients, periods, zero registers, 179949 states, compact graph carrier."
+    },
+    {
+      "index": 358,
+      "raw_index": 359,
+      "id": "opus:2026-03-14:S87",
+      "output": "tournaments/shannon-s87-complementary-triangle-design-seven-site-census.md",
+      "commit": "6999eea075627272a1731769f0ced3267383cf91",
+      "proof": "Actual receipt and complete alpha2_gap_and_pisano source; structural two-orbit and cube proof, exact BIBD and 2097152 seven-site census."
     }
   ],
-  "next_index": 358,
+  "next_index": 359,
   "next_id": "opus:2026-03-14:S87",
   "previous_manifests": [
     {
@@ -5360,6 +5368,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 359,
+  "raw_next_index": 360,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

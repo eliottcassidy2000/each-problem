@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3034,
-  "next_id": "kps:2026-07-05:S7",
+  "next_index": 3035,
+  "next_id": "kps:2026-07-05:S8",
   "completed": [
     {
       "index": 2283,
@@ -11765,6 +11765,19 @@
         "38bf103295074c2fb5a6c53c53bd666b83e065b5",
         "feb66dbe98df471083c08b5ef25ea142469eda55",
         "495fcccb8cb4b41e76c831600902edd0226ab6c5"
+      ]
+    },
+    {
+      "index": 3034,
+      "id": "kps:2026-07-05:S7",
+      "source": "1ce03ffa8295e31aa55e3e52f6d2c76e91cf8836",
+      "output": "lonely-runner/erdos-named-03034-kps-s7-exact-last-comb-clock.md",
+      "commit": "23aed3c355e92e0f6615dc93b0f1956977bc2bb8",
+      "proof": "Exact phase-uniform comb remainder and last-bad clock; strict six-rung constants 24,44/3,12,144/7,320/9,1764/11, product 495452160; 260000 rational placement checks; source retained-margin hypotheses preserved",
+      "support": [
+        "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/01-canon/theorems/THM-1246-resonant-needle-bank-corridor.md",
+        "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/01-canon/theorems/THM-1176-seven-wall-slow-gap-harmonic-crowding.md",
+        "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/04-computation/lrc14_ap_window_single_hole_certificate_codex_s34.py"
       ]
     }
   ],

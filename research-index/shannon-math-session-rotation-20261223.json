@@ -5464,10 +5464,18 @@
       "output": "collatz/shannon-s116e-critical-zipf-benford-residue-law.md",
       "commit": "301c40da5d44fba2ea63aa746c5e4d1f40518639",
       "proof": "Actual four scripts and outputs; critical Zipf–Benford weighted phase-height law, uniform over arbitrary residue cylinders and affine Collatz transport."
+    },
+    {
+      "index": 375,
+      "raw_index": 376,
+      "id": "kind-pasteur:2026-03-15:S116e2",
+      "output": "research/archive-2026-03-15-s116e2-integral-h1-surviving-triangle-component.md",
+      "commit": "ce82d0bef1d2c5a36c7fb3ce8a78afb3cb043637",
+      "proof": "Actual topology program and output read. Correct covering rapidity and prove integral tournament H1=0 or Z using directed triangle components, with exact labeled n<=6 census."
     }
   ],
-  "next_index": 375,
-  "next_id": "kind-pasteur:2026-03-15:S116e2",
+  "next_index": 376,
+  "next_id": "kind-pasteur:2026-03-15:S116f",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5496,6 +5504,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 376,
+  "raw_next_index": 377,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

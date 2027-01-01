@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3023,
-  "next_id": "klein:2026-07-05:S139",
+  "next_index": 3024,
+  "next_id": "klein:2026-07-05:S140",
   "completed": [
     {
       "index": 2283,
@@ -11612,6 +11612,20 @@
         "d868b91afb98d80325717f841acc62f3d3bb88be",
         "a71f42076f8d30119664d4cf884a972374c95c0d",
         "24928e1871b18fccee74a103f3161de666b260ff"
+      ]
+    },
+    {
+      "index": 3023,
+      "id": "klein:2026-07-05:S139",
+      "source": "3dc8dd1cad3356181c9fa7e92669d5df07dbeaea",
+      "output": "lonely-runner/erdos-named-03023-klein-s139-exact-denominator-prescription.md",
+      "commit": "8519d2d568497647d82ad122d07b3590d64753e2",
+      "proof": "exact least witness denominator prescription for all Q>=32 with omega<=11; sharp literal-zero owner count omega(Q); 169 replays",
+      "support": [
+        "19783fcab79942e94f241e1f044ae627c470e11e",
+        "6069004e6f0b31de39ddfb5a495d23d11ec7bec0",
+        "7cc19ee72b9c6081183a04e0e94fb3bdc5196803",
+        "9dab990f09fdc450ae1dba484cea2ede9b062f3c"
       ]
     }
   ],

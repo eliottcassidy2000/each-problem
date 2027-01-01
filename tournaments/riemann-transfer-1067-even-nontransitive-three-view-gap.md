@@ -1,0 +1,35 @@
+# Transfer 1067: the even and non-vertex-transitive three-view gap
+
+Source stable ID opus:2026-10-20:S48. Actual [archived note](https://github.com/eliottcassidy2000/math/blob/5ce22d4ecb752c1a38df8bc739aa7751932755fd/05-knowledge/results/presentation_counts_single_view_classes_rotation_inequality_20261020.md), notably Theorem A, Lemma C and HYP-9352(1). The archived conjecture is tc(T)=H(T)/|Aut(T)|>3 for strong T of order >=6; it was only checked through order 9. The cited rotation theorem gives n/|Z_C|<=tc, where Z_C is the group of cyclic shifts of a Hamiltonian cycle C that preserve every arc. We prove the even-order part at all orders, and reduce the odd-order obstruction to vertex-transitive tournaments.
+
+## Orbit blocks supply extra presentations
+
+Let T be strong, n>=6, and C=(v_0,...,v_(n-1)) a Hamiltonian cycle (Camion). Since the action on Hamiltonian paths is free, tc is the number of path orbits. A tournament automorphism group has odd order: a nontrivial involution swaps some vertex pair and would reverse its arc, impossible; Cauchy's theorem. Redei's odd Hamilton-path theorem therefore gives odd tc.
+
+Set d=n/|Z_C| and m=n/d. If tc<=3 then d in {1,2,3}, m odd. Relabel by the cycle indices. Shift by d is an automorphism, and its d orbits A_j={v_(j+di):0<=i<m} are equal-sized. Each A_j is a circulant tournament on m sites, so if m>=3 it has a directed Hamiltonian cycle: either +1 or -1 is a permitted step, and either step generates Z_m. In particular there is a Hamiltonian path in A_j with ANY specified start. The original C has an arc from A_j to A_(j+1 mod d); the shift symmetry transports that arc to give every vertex of A_j an outneighbor in the next block.
+
+If the A_j are separate full Aut(T)-orbits, then the d rotations of C give d distinct color words j,j+1,... (indices modulo d). Construct d more paths: start with any Hamiltonian path in A_j, take a cross-arc from its last vertex to a vertex in A_(j+1), traverse a Hamiltonian path of that entire block starting there, and repeat until all d blocks have been exhausted. These paths have color words j^m (j+1)^m ... (j+d-1)^m, distinct from each other and from all the alternating rotation words for d>=2 and m>=3. The colors are full group-orbit labels, hence literal invariants of the presentation. Consequently tc>=2d, and by parity tc>=2d+1.
+
+**Even order is closed.** If n is divisible by 4 then d is divisible by 4 because m is odd, so tc is odd and >=5. For even n=2 mod4, tc<=3 forces d=2 and m=n/2>=3. Each actual group orbit is a union of the two shift orbits. Merging them would give orbit size 2m, even, impossible for an odd-order group. They are therefore separate full orbits, and the block-word lemma gives tc>=5, a contradiction. This proves H(T)>3|Aut(T)| for every strong even tournament n>=6. At n=4, the unique strong tournament has H=5 and |Aut|=1 (archived census).
+
+**Odd non-vertex-transitive order is closed.** If n odd and tc<=3, d=1 or 3, since d divides n. d=1 makes T vertex-transitive. For d=3, any actual automorphism orbit is a union of A_j; merging just two would have even size 2m. Thus either T is vertex-transitive or all three A_j are separate. In the latter case m>=3 (as n>=6), and tc>=7 by the block-word lemma, again contradiction.
+
+Thus the remaining strong tc=3 conjecture at n>=6 is confined to ODD VERTEX-TRANSITIVE tournaments, with every Hamiltonian cycle having a rotation stabilizer of index at most 3. The proof does not assume that every strong tournament is circulant or that the rotations exhaust all paths. It does not settle the remaining odd vertex-transitive case.
+
+## Additional exact stack reduction
+
+For a self-converse SCC stack, its ordered components pair by converse from the outside inward; if there is a central component denote its tc,bm by t,b, using t=b=1 for an empty center. Let A be the product of tc over the components strictly on one side. Then tc=A^2 t and bm=A b, since a reversal-fixed presentation chooses the presentation on one side freely, forces its partner on the converse side, and chooses a reversal-fixed center. Accordingly the fundamental black graph degree is A(At-b)/2 by the archived A5. If A>1 it is odd and >=3, and b<=t, so this degree is at least A(A-1)/2>=3. Every self-converse pendant must have A=1, and then degree one iff the central strong component has t-b=2. By archived A3, all wings are mirrored stacks of singleton and C3 components. This reduces the all-order pendant conjecture to the strong centers, rather than arbitrary stacks. It does not classify those centers.
+
+## Exact replay
+
+Constructed cyclically d-periodic labeled boards with d=2 or 3, m=3,5,7; each intra-block difference pair assigned one orientation, each cross-block displacement assigned one orientation, with the d arcs along C forced. For d=2 exhaust all 2^(2m-3) choices (8+128+2048); for d=3 use 512 seeded draws per m. On each board check all d constructed block Hamilton paths, with distinct sites, every consecutive directed arc and first two sites in the same block. Total 3,720 boards, 8,976 block-path checks. The distinction between blocks and actual automorphism orbits uses the proof, not an assumption from this sample. The finite test is not an all-board census.
+
+Reproduction: choose xorshift-free 32-bit LCG seed 19871123, state=1664525*state+1013904223 mod 2^32; high bit gives each d=3 orientation, looping d,m,draw, within-block a then h=1..(m-1)/2, cross a<b then h=0..m-1. For d=2 use successive bits of draw instead. Force forward cross h=0 for b=a+1; force backward h=m-1 for a=0,b=d-1. Assign v_(a+di)->v_(b+d(i+h mod m)) using the orientation. Construct concatenated paths starting at index0 in the first block and thereafter at the least index of a cross outneighbor.
+
+## Connections
+
+- [Archived overlap and complement-cycle ledger](https://github.com/eliottcassidy2000/math/commit/87533b9f8edbe2255f31a001ef9856b1eb6af4b0) motivates keeping physical support rather than its scalar count.
+- [Injective degree-six motif reduction](https://github.com/eliottcassidy2000/math/commit/f3a564318d610436caeb233a7724a5347c64bdc4) preserves the named collision pattern. Here the named color words are the orbit separators, independent of spectral traces.
+- [Score-square and triangle identity](https://github.com/eliottcassidy2000/math/commit/12de24f9d0d44d083644bb8d4d8cb7e560ff475d) contrasts score balance with the stricter actual transitive action.
+- [Sparse exception charging](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/sparse-exception-charging/README.md): separately charge the remaining odd transitive regime, not the solved even or nontransitive regimes.
+- [Nemenyi's exact apex variance split](https://app.slack.com/archives/C0CR5PHT4LR/p1798811151191469) likewise identifies the precise role of transitivity rather than imposing regularity on all parents. Could the transitive two-port endpoint ledger force a fourth presentation in the remaining odd regime? This is a proposed bridge, not a proof.

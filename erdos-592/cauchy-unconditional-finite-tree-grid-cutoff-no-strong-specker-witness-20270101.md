@@ -34,10 +34,10 @@ Thus the cutoff is unconditional. If one uses the archive's exact R(2,2)=5 as th
 
 ## 3. General clique versus branching recursion
 
-The same proof gives explicit finite tree-grid Ramsey bounds for every fixed excluded clique K_r and every branching b≥2. Define T(2,n,b)=b (an edge-free graph), and T(r,0,b)=1 (one leaf, no branching constraints). For r≥3,n≥1 set
+The same proof gives explicit finite tree-grid Ramsey bounds for every fixed excluded clique K_r and every branching b≥2. Define T(2,n,b)=b for n≥1 (an edge-free graph), and T(r,0,b)=1 (one leaf, no branching constraints). For r≥3,n≥1 set
   q=T(r−1,n,b), u=T(r,n−1,b),
   **T(r,n,b)=max{b,q,u, 2+binom(b,2)n(q−1)u^(2(n−1))}.**
-This nested recursion is well-founded on (r+n,r). If a K_r-free graph contains no independent b-branching subgrid, each vertex-neighborhood is K_(r−1)-free and cannot contain a full branching-q subgrid of height n. Hence its size is at most M(n,t,q)≤n(q−1)t^(n−1), provided t≥q. The mean cross density over first-level pairs is ≤n(q−1)/(t−1). Pick b root branches whose sum of pair densities is at most binom(b,2) times the mean (uniform b-subset averaging). In each choose independent successful binary-now-b subgrids via the random u-branch sample as above. The total expected red edges between them is <1 by the displayed recursion. Combining them gives the contradiction. The n=1 case is handled by u=1 and the same argument with each branch just a leaf.
+This nested recursion is well-founded on (r+n,r). If a K_r-free graph contains no independent b-branching subgrid, each vertex-neighborhood is K_(r−1)-free and cannot contain a full branching-q subgrid of height n. Hence its size is at most M(n,t,q)≤n(q−1)t^(n−1), provided t≥q. The mean cross density over first-level pairs is ≤n(q−1)/(t−1). Pick b root branches whose sum of pair densities is at most binom(b,2) times the mean (uniform b-subset averaging). In each choose independent b-branching subgrids via the random u-branch sample as above. The total expected red edges between them is <1 by the displayed recursion. Combining them gives the contradiction. The n=1 case is handled by u=1 and the same argument with each branch just a leaf.
 
 ## 4. Implication and limits for Erdős #592
 

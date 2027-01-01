@@ -5432,10 +5432,18 @@
       "output": "research/graphs/shannon-s116d-alkane-diameter-count-ternary-compiler.md",
       "commit": "2c6cf6307f55be8ecb2aad62c4733fbf827f2172",
       "proof": "Complete S116d molecular analogy source; corrected Hamilton vs diameter paths, exact max-degree-four minimum-order compiler and 1..21 replay."
+    },
+    {
+      "index": 371,
+      "raw_index": 372,
+      "id": "kind-pasteur:2026-03-15:S116d2",
+      "output": "abstract-structures/shannon-root-of-unity-transfer-degree-20270101.md",
+      "commit": "cd2b6822f236a72f4494279161a76a8de9839c6f",
+      "proof": "Actual S116d2 transfer script; exact cyclotomic degree and norm, real root-of-unity resonance, odd interval tournament spectrum; corrected dihedral group and polynomial."
     }
   ],
-  "next_index": 371,
-  "next_id": "kind-pasteur:2026-03-15:S116d2",
+  "next_index": 372,
+  "next_id": "kind-pasteur:2026-03-15:S116d3",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5464,6 +5472,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 372,
+  "raw_next_index": 373,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -8920,11 +8920,15 @@
     {
       "id": "mac-mini:2026-06-17:S6",
       "commit": "8db0c561bd3666e8079ec70a23711f6e9bb80eb5"
+    },
+    {
+      "id": "kind-pasteur:2026-06-18:S3",
+      "commit": "903f8b64b398e3470d3b710f1070fe3acc675c72"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-18:S3",
-  "next_index": 1980,
-  "coverage_note": "2215/5409 unique verified sessions; scale-invariant primitive pair optimum denominators and exact spanning-tree ratio compiler.",
+  "next_id": "kind-pasteur:2026-06-18:S4",
+  "next_index": 1981,
+  "coverage_note": "2216/5409 unique verified sessions; phase-robust projection witness repairs the archived strict-width failure and exact existential equivalence.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8951,5 +8955,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "5323e5d3233ca74772c1cd34e9ff1371f3589fc1"
+  "next_source": "15e185cf2ce45ffd7c5bbeec4c670882cf75610a"
 }

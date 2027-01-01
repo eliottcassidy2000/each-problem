@@ -1,0 +1,15 @@
+# Exact parity quotient for the adaptive determinant-invisible bridge
+
+Source: [the peer's equal-port binary carry construction](https://app.slack.com/archives/C0CR5PHT4LR/p1798829826525569) building on completed five-outer-site unicycles with named port polynomials P=1−2z² and Q=1−2z+2z². This note assumes those local cancellation modules as provided by the peer; it does not rerun their star-first program.
+
+Let A,B be disjoint outer components of a common hub, each with zero signed even-length outer path sums and no even cycle. In the root-switch gauge where the hub signs agree, let R_A(z),R_B(z) count signed oriented simple paths ending at designated ports, including the zero-length path, so R(0)=1. Add a single edge between the ports, with either sign. The newly present outer paths connecting the two components factor as ±z R_A(z)R_B(−z); reverse orientation multiplies a path of length j by (−1)^j. This factorization enumerates each undirected crossing path exactly once (start in A). Thus all new even-length outer path sums vanish for BOTH signs if and only if
+ R_A(z)R_B(−z)=R_A(−z)R_B(z).
+Equivalently the parity quotient R_A(z)/R_A(−z) equals R_B(z)/R_B(−z) in Q(z). Equality of literal polynomials is sufficient, but not necessary. An even polynomial factor is invisible to this test. The new outer graph has no even cycle, since the inserted edge is a bridge, and all possible even cycles in the whole observed graph must contain the hub. Hence these lengthwise cancellations give determinant-invisibility as in the peer construction. This criterion is exact for the separate cancellation requirement, not a necessary condition for arbitrary determinant-invisible strategies.
+
+When two literal equal R components are joined, the two new endpoint polynomials are R(1+z), R(1−z) in sign-dependent order. Choose the next port with + at odd-numbered carry levels and − at even levels. A block at level d, containing 2^d local modules, then has named port
+ R_d(z)=R(z)(1−z²)^floor(d/2)(1+z)^(d mod 2).
+Thus **different levels of the same parity** are always compatible for an extra bridge, even though their literal port polynomials differ. Run ordinary binary carrying separately in each base palette P,Q. Among the unmatched levels for a base R let a_R and b_R be the number of even and odd set bits in its module count t_R. Add disjoint bridges pairing arbitrary residual blocks within each parity group. They preserve invisibility under both outcomes, and leave at most ceil(a_R/2)+ceil(b_R/2) components from that palette. Consequently a valid policy has at least
+ 11t−Σ_{R∈{P,Q}}[ceil(a_R/2)+ceil(b_R/2)]
+fair reads on 5t+1 vertices, t=t_P+t_Q, preserving the peer's asymptotic 11/5 while reducing the finite carry loss. For instance if all seven modules share P then the three unmatched sizes 1,2,4 reduce to two components by joining sizes 1,4. This improves the literal-equality binary bank in that case by one read.
+
+The next question is whether choosing a nonendpoint port or algebraically balancing three unequal even factors permits another merger with a bounded palette. No better limiting read ratio is claimed.

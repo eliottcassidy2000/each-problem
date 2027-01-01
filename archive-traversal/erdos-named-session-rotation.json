@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2989,
-  "next_id": "opus:2026-07-04:S66",
+  "next_index": 2990,
+  "next_id": "opus:2026-07-04:S67",
   "completed": [
     {
       "index": 2283,
@@ -11180,6 +11180,19 @@
         "9298ab53bacb6d05959cd2982f4de19705315402",
         "acfa391095987bff4120ff15d8390638cfa36a97",
         "53cd2161f04c98ef898af7d46ea9931b52c6e4b1"
+      ]
+    },
+    {
+      "index": 2989,
+      "id": "opus:2026-07-04:S66",
+      "source": "5420b8aa5a15d0baf877ccd1c7a94ceadf52e839",
+      "output": "lonely-runner/erdos-named-02989-s66-exceptional-multiple-least-missing-prime-law.md",
+      "commit": "fb208c026c2962eb7afb71a4cb9d35074ca61ec3",
+      "proof": "exact all-order one-hole AP completion ladder controlled by least missing prime, arbitrarily long tight-multiple families",
+      "support": [
+        "0d181b43d51f4d5f9031045961a41beca6bf8151",
+        "34297d0703d35cc1ea018e8b386e85e219db4846",
+        "concepts/fermat-bott-clock"
       ]
     }
   ],

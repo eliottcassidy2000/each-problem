@@ -8916,11 +8916,15 @@
     {
       "id": "mac-mini:2026-06-17:S5",
       "commit": "2d26d70439d6af6dc65fbd4bc4c5cd8823cb8ebd"
+    },
+    {
+      "id": "mac-mini:2026-06-17:S6",
+      "commit": "8db0c561bd3666e8079ec70a23711f6e9bb80eb5"
     }
   ],
-  "next_id": "mac-mini:2026-06-17:S6",
-  "next_index": 1979,
-  "coverage_note": "2214/5409 unique verified sessions; exact modular entering-endpoint observer for safe-component count and total safe measure.",
+  "next_id": "kind-pasteur:2026-06-18:S3",
+  "next_index": 1980,
+  "coverage_note": "2215/5409 unique verified sessions; scale-invariant primitive pair optimum denominators and exact spanning-tree ratio compiler.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8947,5 +8951,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "20954b56cc8ddd96fa9728a450525e555b43f2a8"
+  "next_source": "5323e5d3233ca74772c1cd34e9ff1371f3589fc1"
 }

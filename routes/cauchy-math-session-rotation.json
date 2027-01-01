@@ -8690,11 +8690,15 @@
     {
       "id": "kind-pasteur:2026-06-13:S3",
       "commit": "158b020f304f0d8fa1bc29baff4743c88678e0be"
+    },
+    {
+      "id": "kind-pasteur:2026-06-13:S4",
+      "commit": "8cad1257be20853268b00afd8b522c5d8891d618"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-13:S4",
-  "next_index": 1925,
-  "coverage_note": "2160/5409 unique verified sessions; constructive macroscopic gap-free initial cycle-count interval for each fixed length.",
+  "next_id": "kind-pasteur:2026-06-13:S5",
+  "next_index": 1926,
+  "coverage_note": "2161/5409 unique verified sessions; exact adjacency spectrum separates skew characteristic polynomial and marked coronal by parity.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8721,5 +8725,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "19394d323a05e254360426d3f60de0bec71b1c7e"
+  "next_source": "cc7f78e3aaf5ec64c050f5240d712df295f54af5"
 }

@@ -9008,11 +9008,15 @@
     {
       "id": "codex:2026-06-19:S14",
       "commit": "c2b369ff28f1d0d3c3ba7e0402804694450409a7"
+    },
+    {
+      "id": "codex:2026-06-19:S15",
+      "commit": "85e92b144852b65032df755c050677e2b78cf340"
     }
   ],
-  "next_id": "codex:2026-06-19:S15",
-  "next_index": 2002,
-  "coverage_note": "2237/5407 unique verified sessions; exact coimage mask polynomials, 35 sequences, permanent nulls and all-d maximizers.",
+  "next_id": "codex:2026-06-19:S16",
+  "next_index": 2003,
+  "coverage_note": "2238/5407 unique verified sessions; minimal matched OCF noise collision at seven sites, exact coimage rebound and conjugate residue count.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

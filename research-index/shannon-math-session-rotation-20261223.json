@@ -5552,10 +5552,18 @@
       "output": "research/archive-2026-03-15-s116g5-odd-cycle-overlap-defect-kernel.md",
       "commit": "37837b6834f16e05b45577aeb9dacccec5e7df98",
       "proof": "Actual full 452-line program and 270-line output; exact 4δ kernel, OCF classification through δ=14, all 33,864 boards n=3–6."
+    },
+    {
+      "index": 386,
+      "raw_index": 387,
+      "id": "kind-pasteur:2026-03-15:S116h",
+      "output": "chan-pak/shannon-s116h-exact-global-23-hamilton-fiber.md",
+      "commit": "9124bcb9a3c7bcef77de7d153780199ef9afbd1c",
+      "proof": "Full 439-line program and 332-line output; corrected support deduplication; exact 137,897 normalized strong boards n=3–7, four rigid six-vertex cores, all 408 direct H=23 checks and exact global 4(N−5)N! count."
     }
   ],
-  "next_index": 386,
-  "next_id": "kind-pasteur:2026-03-15:S116h",
+  "next_index": 387,
+  "next_id": "kind-pasteur:2026-03-15:S116h2",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5584,6 +5592,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 387,
+  "raw_next_index": 388,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3007,
-  "next_id": "kind-pasteur:2026-07-05:S11",
+  "next_index": 3008,
+  "next_id": "kind-pasteur:2026-07-05:S12",
   "completed": [
     {
       "index": 2283,
@@ -11410,6 +11410,17 @@
       "proof": "sharp 12 log H lower denominator obstruction via prime-power bin packing, actual primitive compressed loose families",
       "support": [
         "b6f667bcffb9200e5c4dd66e1f4f6455598fef0c"
+      ]
+    },
+    {
+      "index": 3007,
+      "id": "kind-pasteur:2026-07-05:S11",
+      "source": "cdac14b3bf853cc311954c72ccefcb9bec546eb4",
+      "output": "lonely-runner/erdos-named-03007-kps-s11-joint-prime-double-prime-parity-deck.md",
+      "commit": "5ff5772c3e429275c61dc612d1321d93ca8fa55c",
+      "proof": "joint prime/double-prime parity edge-cover deck, exact minimum p29 and31, parity-rigid simultaneous banks",
+      "support": [
+        "30678056dc4193690fc67874cf9fbe56ad4c8d39"
       ]
     }
   ],

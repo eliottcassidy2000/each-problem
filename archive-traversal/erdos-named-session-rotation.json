@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3043,
-  "next_id": "mac-mini:2026-07-05:S54",
+  "next_index": 3044,
+  "next_id": "mac-mini:2026-07-05:S54b",
   "completed": [
     {
       "index": 2283,
@@ -11885,6 +11885,19 @@
         "e902889af448c3e84dd6b3887a47cc4b0d78702b",
         "5de3d5066cad6c30d8363a32945e4357494cf20e",
         "2f2870dfebb282b6a409571724a6677075da77f6"
+      ]
+    },
+    {
+      "index": 3043,
+      "id": "mac-mini:2026-07-05:S54",
+      "source": "9fdd6d2c42a98ded5ea11f1d60ad9f13e37f16f5",
+      "output": "lonely-runner/erdos-named-03043-s54-zero-branch-pruning-obstruction.md",
+      "commit": "1f62192bb2baf67ce5e362e7222eeb01b0eca562",
+      "proof": "literal missed profile in mod-23/25 DFS; exact two-modulus matching guard, no absolute CRT height anchor",
+      "support": [
+        "bbe77d8f972fd6d8ec35c7c435b1c451f23fed6c",
+        "976adf50c88cbdd9b8d07468f80e900ec1c0445f",
+        "7bc7919a7d1d8ccfa66c63cad600a488beba9ada"
       ]
     }
   ],

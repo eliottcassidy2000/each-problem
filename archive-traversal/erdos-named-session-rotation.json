@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2987,
-  "next_id": "mac-mini:2026-07-04:S50",
+  "next_index": 2988,
+  "next_id": "opus:2026-07-04:S65",
   "completed": [
     {
       "index": 2283,
@@ -11154,6 +11154,19 @@
         "concepts/marked-integral-lattice/README.md",
         "concepts/joint-switch-legality/README.md",
         "concepts/fixed-fiber-ledger/README.md"
+      ]
+    },
+    {
+      "index": 2987,
+      "id": "mac-mini:2026-07-04:S50",
+      "source": "95f6f8cc83e59de1b0706e8e28e7855e1b35d232",
+      "output": "lonely-runner/erdos-named-02987-s50-multi-comb-discrepancy-peel-eight-core.md",
+      "commit": "e88be51d93712a69b4ae2d07c12608ce181dd204",
+      "proof": "sharp scalar comb excess and recursive geometric cutoff, all-height five outsider covering theorem for {1..8}",
+      "support": [
+        "ed51f04db88b4b540a640bdddeaac013505823ec",
+        "9298ab53bacb6d05959cd2982f4de19705315402",
+        "4bbd9be5fb45622523b4be1142e4701f30f7f0b4"
       ]
     }
   ],

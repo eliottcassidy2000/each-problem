@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3036,
-  "next_id": "kps:2026-07-05:S9",
+  "next_index": 3037,
+  "next_id": "kps:2026-07-05:S10",
   "completed": [
     {
       "index": 2283,
@@ -11792,6 +11792,19 @@
         "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/04-computation/lrc14_r5_toothpick_self_similarity_exact_codex_S73.py",
         "https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/01-canon/theorems/THM-2182-endpoint-grid-product-and-tail-overlap-sidecar.md",
         "eb8d2580e1490f11ed06ad56f8729413be2b33d9"
+      ]
+    },
+    {
+      "index": 3036,
+      "id": "kps:2026-07-05:S9",
+      "source": "698eb6890fed5d302188d958c14d9299b24f1bab",
+      "output": "lonely-runner/erdos-named-03036-kps-s9-sharp-harmonic-no-revisit.md",
+      "commit": "4f481db413b305c0e9f3a362dd902c6511e34099",
+      "proof": "sharp arbitrary-independent-phase no-revisit duty harmonic threshold and six balanced rungs; minimal obstruction bank",
+      "support": [
+        "9f052ff5326c397f2ad4acab752b682d805f5923",
+        "830a3e0a544bacc63ea0ad4ff0d84c9bc95952f7",
+        "research/collatz-negative-shadow-height-length-rigidity-and-terminal-charge.md"
       ]
     }
   ],

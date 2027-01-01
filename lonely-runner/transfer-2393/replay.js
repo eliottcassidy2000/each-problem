@@ -1,0 +1,16 @@
+const text=x=>console.log(JSON.stringify(x)),store=()=>{};
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a/gcd(a,b)*b, C=(n,k)=>{if(k<0||k>n)return 0;let a=1;for(let j=1;j<=k;j++)a=a*(n-j+1)/j;return a};const D=7*Array.from({length:14},(_,i)=>i+1).reduce(lcm,1),N=1<<14,pop=new Uint8Array(N),pop7=new Uint8Array(128),mask=new Uint8Array(N),p=Array.from({length:7},()=>new Float64Array(N));
+for(let s=1;s<N;s++)pop[s]=pop[s>>1]+(s&1);for(let s=1;s<128;s++)pop7[s]=pop7[s>>1]+(s&1);
+let P=new Set([0,D]);for(let e=1;e<=14;e++)for(let j=1;j<7*e;j++)P.add(j*D/(7*e));let bp=[...P].sort((a,b)=>a-b);
+for(let i=0;i<bp.length-1;i++){let u=bp[i],v=bp[i+1],x=u+v,sign=Array.from({length:14},(_,j)=>1<<Math.floor((j+1)*x/(2*D/7))%7);mask[0]=1;for(let s=1;s<N;s++){let b=s&-s;mask[s]=mask[s^b]|sign[31-Math.clz32(b)];if(pop[s]>=7&&pop[s]<=12)p[7-pop7[mask[s]]][s]+=v-u}}
+const K=(j,t)=>Array.from({length:j+1},(_,i)=>(-1)**i*C(t,i)*C(6-t,j-i)).reduce((a,b)=>a+b,0), norm=(a,b)=>{let g=gcd(Math.abs(a),b);return a/g+"/"+b/g},E=s=>[0,...Array.from({length:14},(_,i)=>i+1).filter(e=>s>>(e-1)&1)];
+const det=A=>A.length===1?A[0][0]:A[0].reduce((s,v,i)=>s+(-1)**i*v*det(A.slice(1).map(r=>r.filter((_,j)=>j!==i))),0);
+function *choose(n,k,start=0,a=[]){if(k===0){yield a;return}for(let i=start;i<=n-k;i++)yield*choose(n,k-1,i+1,a.concat(i))}
+const vec=(d,pos)=>{let rows=Array.from({length:6},(_,i)=>Array.from({length:d+1},(_,j)=>K(j,i+1)));if(pos)for(let j=0;j<=d;j++)rows.push(Array.from({length:d+1},(_,i)=>Number(i===j)));
+let vals=new Map();for(let ids of choose(rows.length,d)){let A=[Array.from({length:d+1},(_,j)=>K(j,0)),...ids.map(i=>rows[i])],den=det(A);if(!den)continue;let n=A.map((_,j)=>det(A.map((r,i)=>r.map((x,l)=>l===j?Number(i===0):x))));if(den<0){den=-den;n=n.map(x=>-x)}if(rows.some(r=>r.reduce((s,v,j)=>s+v*n[j],0)<0))continue;let g=n.reduce((a,b)=>gcd(a,Math.abs(b)),den);den/=g;n=n.map(x=>x/g);let f=Array.from({length:7},(_,t)=>n.reduce((s,x,j)=>s+x*K(j,t),0));vals.set(n.join(',')+'/'+den,{n,den,f})}return [...vals.values()]}
+let bank={};for(let d of [2,3,4]){bank[d]={raw:vec(d,false),pos:vec(d,true)};text({d,raw:bank[d].raw,pos:bank[d].pos})}
+function best(V,s){let b=null;for(let j=0;j<V.length;j++){let r=V[j],n=r.f.reduce((a,x,t)=>a+x*p[t][s],0);if(!b||n*b.den<b.n*r.den)b={n,den:r.den,j};}return b}
+let out=[];for(let k=8;k<=13;k++){let d=k===8?4:k<=10?3:2,B=bank[d],orig=k===8?{f:[10,0,0,1,0,0,10],den:10}:k<=10?{f:[18,5,0,0,2,3,0],den:18}:{f:[6,3,1,0,0,1,3],den:6};let improve=0,improvePos=0,tax=0,maxGain={n:0,den:1},maxTax={n:0,den:1},counts=Array(B.raw.length).fill(0),posCounts=Array(B.pos.length).fill(0),ap;
+for(let s=1;s<N;s++)if(pop[s]===k-1){let o=best([orig],s),r=best(B.raw,s),v=best(B.pos,s);counts[r.j]++;posCounts[v.j]++;if(r.n*o.den<o.n*r.den)improve++;if(v.n*o.den<o.n*v.den)improvePos++;if(r.n*v.den<v.n*r.den)tax++;let a={n:o.n*r.den-r.n*o.den,den:o.den*r.den,s},b={n:v.n*r.den-r.n*v.den,den:v.den*r.den,s};if(a.n*maxGain.den>maxGain.n*a.den)maxGain=a;if(b.n*maxTax.den>maxTax.n*b.den)maxTax=b;if(s===(1<<(k-1))-1)ap={orig:o.n/(D*o.den),raw:r.n/(D*r.den),pos:v.n/(D*v.den),rawRoots:B.raw[r.j].f,posPoly:B.pos[v.j].f}}
+out.push({k,improve,improvePos,tax,counts,posCounts,maxGain,maxTax,ap})}
+text({out});store("s12adaptive",{bank,out,D});

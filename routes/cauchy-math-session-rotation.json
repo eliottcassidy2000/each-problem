@@ -8650,11 +8650,15 @@
     {
       "id": "kind-pasteur:2026-06-11:S1",
       "commit": "c0de09cf4fbd5d093f794c30c6fc14bad1d9411d"
+    },
+    {
+      "id": "kind-pasteur:2026-06-11:S2",
+      "commit": "8f922cf56aedd9a476ff4d7e19ff5fb5110bdd5e"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-11:S2",
-  "next_index": 1915,
-  "coverage_note": "2150/5409 unique verified sessions; exact palette cost k times modular Schur chromatic number for p-adic leading-digit registers.",
+  "next_id": "kind-pasteur:2026-06-11:S3",
+  "next_index": 1916,
+  "coverage_note": "2151/5409 unique verified sessions; Paley prime-power marked punctures and exact cross-translate overlap parity.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8681,5 +8685,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "de6328d6cab5768b587133ad2b703d55259cb29f"
+  "next_source": "623cb7dd93f66d7266e3ddaf0c9c08783addaeee"
 }

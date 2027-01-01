@@ -1,0 +1,34 @@
+# An explicit coinvariant witness for odd-prime exterior nonsplitting
+2027-01-01. Independent proof of the missing two-orbit case in [all-degree marked exterior nonsplitting](https://github.com/eliottcassidy2000/each-problem/commit/22acc1941fc986709c2f170ebfc6ca4f4984decf), alongside Neményi's cyclic classification and Lagrange's [minimum detector theorem](https://github.com/eliottcassidy2000/each-problem/commit/0e85197eaf66313818cce00a9f2e80962b646a51).
+
+Let k=F_p, p odd. W=augmentation kernel of k^n, u=sum e_i and J=W/ku. Consider the marked exterior extension E_d: 0→Λ^(d−1)J→Λ^dW→Λ^dJ→0, where the left map is wedge with u. Suppose n=mp and p does not divide m. The minimal detecting subgroup order is p for d mod p in 1,...,p−2, and p² for d≡0,−1 mod p (1≤d≤n−2). In the latter cases m≥2. The additional contribution here is an explicit element of the left augmentation quotient killed in the middle, valid for every odd p, avoiding huge rank banks.
+
+## Two p-orbits, weighted mark
+
+Let G=C_p×C_p=〈g,h〉 acting on two disjoint p-orbits A,B, with g regular on A and h regular on B. Take a_0,b_0 coordinate basis vectors, a_i=(g−1)^i a_0, b_i=(h−1)^i b_0, i=1,...,p−1. Then W has basis t=a_0−b_0, a_1,...,a_(p−1), b_1,...,b_(p−1). The marked line can be any u=α a_(p−1)+β b_(p−1) with α,β both nonzero. Let I=(g−1,h−1) be the augmentation ideal. For degree d=p−1 take
+
+ z=t∧a_1∧...∧a_(p−3) in Λ^(p−2)W.
+
+Its image in Λ^(p−2)J is NONZERO in coinvariants. Indeed projection W→k^A followed by quotient by the constant vector a_(p−1) factors through J. The target basis is a_0,...,a_(p−2), and projection sends z to a_0∧...∧a_(p−3). The coefficient of that unique minimum-index-sum wedge is a G-invariant functional: g sends each a_i to a_i+a_(i+1), with last fixed, hence every nonidentity term strictly increases index sum; h acts trivially on A. The coefficient reads 1 on z. This gives a named functional annihilating IΛ^(p−2)J.
+
+In contrast u∧z lies in IΛ^(p−1)W.
+
+* The first term a_(p−1)∧z lies in Λ^(p−1)L_A, where L_A=span(t,a_1,...,a_(p−1)) is a regular g-module. This exterior power is dual to L_A via the invariant determinant (the p-cycle has sign +1). Its coinvariant functional is wedging with the unique invariant vector a_(p−1) of L_A. That functional is zero on a_(p−1)∧z, so the term lies in (g−1)Λ^(p−1)L_A.
+* The second term b_(p−1)∧z lies in (h−1)Λ^(p−1)W: sum_{i=0}^{p−1} h^i t=−b_(p−1), so b_(p−1)∧t is minus sum_i h^i t∧t. In coinvariants of Λ²span(t,b_1,...,b_(p−1)) the terms for i and p−i cancel: applying h^(−i) sends h^i t∧t to t∧h^(−i)t. The i=0 term is zero and p is odd. Wedge with the h-fixed a_1,...,a_(p−3) preserves this difference image.
+
+Thus the inclusion in E_(p−1) is NOT injective on coinvariants. Split exact sequences remain exact after coinvariants (indeed direct sums are preserved), contradiction. This shows E_(p−1) nonsplit by an explicit kernel element. Duality Λ^dW ≅ (Λ^(dim W−d)W)^*⊗det W exchanges the marked submodule and quotient; hence E_p also nonsplit.
+
+## Other degrees and enlargement
+
+For a fixed-point-free order-p permutation on n=mp, W≅J_(p−1)⊕k[C_p]^(m−1) with the marked u in the first summand: the diagonal compression is valid because m is a unit in k. Explicitly, put all augmentation in the sum of the m regular modules and subtract its average from the other coordinates. The distinguished line then lies solely in the first augmentation ideal, as the regular norm vector.
+
+For 1≤r≤p−2, Λ^r J_(p−1) has precisely one nonprojective indecomposable (alternating J_(p−1), J_1). To see this, use 0→Λ^r W_p→Λ^r k^p→Λ^(r−1)W_p→0. The middle module is free, since all r-subsets run in orbits of p and the signed action along each orbit closes with sign +1. Classification of k[C_p]=k[t]/t^p modules (or Schanuel's lemma) gives the stated single nonprojective summand by induction. Both outside terms of the marked extension have dimensions binom(p−2,r−1) and binom(p−2,r), nonzero modulo p. Splitting would require at least two nonprojective summands. For r=0,p−1 the exterior sequence is trivially split. In Λ^j of a direct sum of regular permutation modules, the only fixed subset basis elements are unions of full p-orbits, requiring p|j. They give trivial summands; all remaining orbit spans are free. Tensoring any short exact sequence with a free k[C_p] module splits by projectivity of the resulting quotient. Decompose by j: this proves exact cyclic order-p detection iff d mod p in 1,...,p−2. An order-p group with a fixed coordinate splits the original line by that coordinate functional.
+
+For the elementary abelian detector at n=mp, m≥2, choose a,b>0 with a+b=m and both a,b nonzero mod p (possible as p odd and p does not divide m). Give a orbits type A and b orbits type B. Average each repeated family to isolate its diagonal, leaving a−1 and b−1 free orbit modules in E, with augmentation entirely in the diagonals. Scaling the two diagonal coordinates by a,b identifies the core W with the standard two-orbit augmentation kernel but the distinguished vector with weighted mark α=a,β=b on its two constant vectors. The preceding coinvariant witness handles p−1 and p. The cyclic diagonal subgroup handles all remaining core degrees because α+β=m≠0; in the two regular summands add coordinates to isolate the augmentation, then eliminate the regular marked component by subtracting a scalar times the inclusion of the augmentation ideal. Thus the entire weighted core extension is nonsplit in every degree 1..2p−2 on C_p².
+
+For all 1≤d≤mp−2 choose a multiple j of p in [0,p(m−2)] with 1≤d−j≤2p−2. The exterior degree j of E contains a trivial direct summand from top exterior powers on j/p whole regular orbit modules (determinants are trivial) and degree zero on the others. The exterior extension splits by E-degree and projects to the nonsplit core block tensored with this trivial line. Hence the whole extension cannot split.
+
+Finally any subgroup with order less than p² either has prime-to-p order or a cyclic order-p Sylow subgroup. If the sequence splits on that Sylow, average the equivariant projection over its cosets (index a unit), obtaining a projection for the subgroup. This proves minimality p² in the exceptional residues, p otherwise.
+
+## Scope and source links
+This is a modular representation theorem for the marked exterior sequence, not an integral lifting result nor a claim about arbitrary Kneser complexes. [Frobenius Gram rank versus integral gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249), [atomic descent and integral wedge coordinates](https://github.com/eliottcassidy2000/math/commit/62ee3645d4574f80bb2bd821ac29f83e51c1a30c), [phase-specific minima vs full clock](https://github.com/eliottcassidy2000/math/commit/01fb0116d5b3689c51895a5e48a83a8acf16e7e): actual joint ideal images, not individual cyclic ranks, detect this obstruction.

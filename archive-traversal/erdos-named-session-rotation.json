@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2985,
-  "next_id": "mac-mini:2026-07-04:S48",
+  "next_index": 2986,
+  "next_id": "mac-mini:2026-07-04:S49",
   "completed": [
     {
       "index": 2283,
@@ -11128,6 +11128,19 @@
         "e89af5ec9fe113a652735599f5f2b884fe56a005",
         "0baba769757cec940c861d932f0c8b1ac1954012",
         "e4e5ef1c496213328ac9e52685bc59fee1860b9b"
+      ]
+    },
+    {
+      "index": 2985,
+      "id": "mac-mini:2026-07-04:S48",
+      "source": "05b1b1785b6289e26588c9b5b4656419e1a3e83c",
+      "output": "lonely-runner/erdos-named-02985-s48-compact-base-all-height-alignment-census.md",
+      "commit": "fc4a10812184c58e878d290a3ba5fba8d8b521f7",
+      "proof": "all-height one-killer strict escape for 125969 non-AP compact bases max20, exact 5580 candidate pairs, singleton safe-set correction",
+      "support": [
+        "945edceb0242d9b363fe5ba27d2b7a56fea62cf6",
+        "9e3161b650d5271fc040b25d47f19b0a47ca32b3",
+        "753116cc9d98c3e91f71a750f44c8306f3da4e9d"
       ]
     }
   ],

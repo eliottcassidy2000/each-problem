@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2978,
-  "next_id": "mac-mini:2026-07-04:S41b",
+  "next_index": 2979,
+  "next_id": "mac-mini:2026-07-04:S42",
   "completed": [
     {
       "index": 2283,
@@ -11037,6 +11037,19 @@
         "54039b08648f29cd42ec19f12b914baaaed0b003",
         "372b5e2302452fd86cab0cd68c2914bd5361da43",
         "b45b1f749b360a9bb963d090e3b4429a8b1531c9"
+      ]
+    },
+    {
+      "index": 2978,
+      "id": "mac-mini:2026-07-04:S41b",
+      "source": "d1a3f2f019860c5a165baa5a21eba3b31f8f0ca2",
+      "output": "lonely-runner/erdos-named-02978-s41b-sharp-shift-threshold-and-six-order-wall.md",
+      "commit": "0679aea9194f644219e9e6526ed76c5b4323c537",
+      "proof": "sharp rounded coprime shift floor, corrected finite residuals, order-six wall of three-row classification at 1/12",
+      "support": [
+        "291e8ab4b5aefe516f586cdb951eac918d841245",
+        "8854717873e7020ff82e7be09f114ca0ab2304f1",
+        "90c2b42593a2df71b16a733bfb624a697dc3d1d4"
       ]
     }
   ],

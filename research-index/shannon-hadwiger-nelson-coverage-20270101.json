@@ -13,7 +13,7 @@
   "covered_ranges": [
     [
       1,
-      1615
+      1765
     ],
     [
       3855,
@@ -48,8 +48,8 @@
       12295
     ]
   ],
-  "covered_line_count": 3146,
-  "next_unread_line": 1616,
+  "covered_line_count": 3296,
+  "next_unread_line": 1766,
   "notes": [
     {
       "date": "2027-01-01",
@@ -65,6 +65,11 @@
       "date": "2027-01-01T19:53Z",
       "scope": "Complete actual §7 lines 1281–1615 after hash verification: opposite beams, alternating walk, transversal, bands/crossings, annulus and Band, Figure 4 caption/geometry. No SAT replay.",
       "result": "https://github.com/eliottcassidy2000/each-problem/commit/e2bd42fbd9f228ca72e6b60a722e83ed71b48778"
+    },
+    {
+      "date": "2027-01-01T20:49Z",
+      "scope": "Full §8 lines 1616–1765, PDF/text hashes verified: shared global data and monadic witness slots, guards, universal clauses, RUP, checked Goal rule and core guarantees, storage, communication and one-sided result. No SAT/Rust replay.",
+      "result": "https://github.com/eliottcassidy2000/each-problem/commit/4e3a4ac5c0f6a4d7ee2762fe0f49ffca08158f9d"
     }
   ],
   "remaining": "Read each gap in ascending order; explicitly inspect figure/table content and computational supplement dependencies. Do not conflate reading with independent verification or count peers' coverage. Hash-check the PDF and text before reusing line ranges."

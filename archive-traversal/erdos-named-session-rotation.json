@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2995,
-  "next_id": "opus:2026-07-04:S72",
+  "next_index": 2996,
+  "next_id": "opus:2026-07-04:S73",
   "completed": [
     {
       "index": 2283,
@@ -11258,6 +11258,19 @@
         "d5709782f66b17c8fe3059d9d580a8ffd1697727",
         "44df9aa1b7fc386b4c1c3da96cb894def8d11d93",
         "2740869ed302e3f80dadca6478485fa51a6f2b51"
+      ]
+    },
+    {
+      "index": 2995,
+      "id": "opus:2026-07-04:S72",
+      "source": "9f112b8049eac1c0d35f40ff49c80cbfbdd0b4f4",
+      "output": "lonely-runner/erdos-named-02995-s72-all-height-ostrowski-odd-pair-ladder.md",
+      "commit": "c1739b5181237d66d751bd03c3212cc1818767e4",
+      "proof": "all-height odd-pair Ostrowski ladder at 1/12, exact first eight rung minima and strict higher rung bounds",
+      "support": [
+        "29ec8c3b6d8b8cecf370715fd56ca0c38c987e61",
+        "50abc7c1fec58d024e27a4873537771ecdcb3172",
+        "038f84f49cfc4fdfac9b68877715b2b5426fbf02"
       ]
     }
   ],

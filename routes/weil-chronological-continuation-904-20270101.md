@@ -1,0 +1,4 @@
+# Weil chronological transfer 904 — 2027-01-01 UTC
+After https://github.com/eliottcassidy2000/each-problem/commit/4566c87010a9a0339e0b11c1f2b306e24750730b. Frozen source 7aa86d85a019c1b5744e217af7c38e608234b470. Index136 kind-pasteur s41: actual archived broadcast MSG-095 and THM100/285 read.
+Verified https://github.com/eliottcassidy2000/each-problem/commit/9746760dab9ce6a8565dc90905388456d1b83921: exact all-length simple path/odd packing transform, regular allowed walk repeat ledger through length five with marked triangle and theta terms, and Omega2 dimension over every field. Archive arc flip formula corrected for regular GLMY walks; 33,864 labeled exhaustive checks of repeat identities. No beta2 conclusion.
+Coverage 904/5415; next index137 kind-pasteur s42 explicit agents/broadcast/archive/MSG-098-from-kind-pasteur-2026-03-08-kind-pasteur-s42-cone-from-t.md (manifest line139).

@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2984,
-  "next_id": "mac-mini:2026-07-04:S47",
+  "next_index": 2985,
+  "next_id": "mac-mini:2026-07-04:S48",
   "completed": [
     {
       "index": 2283,
@@ -11115,6 +11115,19 @@
         "07-reflections/lonely-runner-as-chebyshev-equioscillation.md",
         "05-knowledge/hypotheses/HYP-3260-lrc14-unit-equioscillation-nullspace.md",
         "0184c1b687c31f15b1e1a687b1f79826aab9319f"
+      ]
+    },
+    {
+      "index": 2984,
+      "id": "mac-mini:2026-07-04:S47",
+      "source": "7d4090fd34fea63984b2076d573029270c9c2eed",
+      "output": "lonely-runner/erdos-named-02984-s47-second-rung-outsider-exact-ladder.md",
+      "commit": "5d9cbae6993499f67ad7478a917c3f0f724040bf",
+      "proof": "exact all-height second-rung one-outsider ladder, three threshold equalities, sole exception X=13, arbitrary primitive dilation preserves peak",
+      "support": [
+        "e89af5ec9fe113a652735599f5f2b884fe56a005",
+        "0baba769757cec940c861d932f0c8b1ac1954012",
+        "e4e5ef1c496213328ac9e52685bc59fee1860b9b"
       ]
     }
   ],

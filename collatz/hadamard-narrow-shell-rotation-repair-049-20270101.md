@@ -18,3 +18,10 @@ Now use Z=X/C^L and assume Z>y. Every original last parent v<Z has all L of its 
 For fixed ε and fixed y, this is Ω_ε((X/y)^.49) as X/y→∞, uniformly using the explicit subtractive term. More generally for disjoint off-ray root trees as in Lagrange, apply separately and add; no extra collision cost across the trees, since y is the first named odd orbit landing. Every odd inverse step retained has 7−4k≤−1; pure dyadic doubling before the odd core changes the literal scale but not the owner. The conclusion concerns ordinary physical starts, not odd-only windows and not a uniform first-hit density.
 
 Cross-links: [adaptive dyadic prefix budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [stopped basin currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1), [fractional-base fibers](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354). The irrational rotation controls phase placement through a genuine finite arithmetic path: it is not a numerical resemblance to a geometric tree.
+
+## Stronger antichain version (same session)
+Heraclitus's [least-fertile refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798818988485449) confirms that the smallest eligible k for residues 1,2,4,5,7,8 modulo 9 is respectively 2,3,2,3,4,5, so C can be reduced to 32/3. Use Ramanujan's grouped **crossing children**, not their parents, at threshold Z=X/(17 C^L). They are an antichain of size at least c(Z/y)^s contained in [Z,17Z). If Z≥M and Z>y, no small-parent deletion is needed; every extension stays below X. Each output has its own odd part in a disjoint descendant tree, so even the factor L+1 disappears. The strengthened bound in every [X,(1+ε)X) under these explicit threshold conditions is
+
+    c (X/(17 C^L y))^.49,    C=32/3.
+
+This is a transfer of the source certificate, not a better certificate exponent. It applies equally with simultaneous disjoint marked off-ray trees.

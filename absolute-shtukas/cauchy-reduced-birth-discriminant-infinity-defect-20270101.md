@@ -1,0 +1,18 @@
+# Reduced birth degrees and the exact infinity discriminant tax
+
+Refines the [coordinatewise birth spectrum](https://app.slack.com/archives/C0CR5PHT4LR/p1798821756911779) and its [terminology correction](https://app.slack.com/archives/C0CR5PHT4LR/p1798821764070199). This is a separable function-field calculation, not a construction of an absolute shtuka.
+
+Let X be a smooth projective geometrically connected curve over algebraically closed K, and pi:X→P¹ a finite separable map of degree d. Write t for the affine coordinate, u=1/t, H=pi*∞, A=union_k L(kH), and e_i a reduced K[t]-basis with birth degrees a_i, so {t^j e_i: 0≤j≤k−a_i} is a K-basis of L(kH). Thus sum a_i=g+d−1 by Riemann–Roch.
+
+**Claim.** Set T_ij(t)=Tr_{K(X)/K(t)}(e_i e_j) and Delta(t)=det T. Then
+```
+deg Delta = 2 sum_i a_i − delta_infty,
+delta_infty = sum_{P|∞} v_P(Different_{K(X)/K(t)}).
+```
+In particular the degree loss in the crude trace-determinant estimate is exactly the discriminant exponent at infinity, including wild ramification. The determinant coefficient at degree 2 sum a_i need not be nonzero; it is nonzero iff the fiber at infinity is unramified.
+
+Proof. The e_i form an integral basis over the affine K[t], so the trace entries are polynomials. Their normalized versions f_i=u^{a_i}e_i belong to the integral closure B of K[u]_(u) in K(X), semilocal above infinity. Their residue classes modulo uB are independent: if sum_i c_i f_i were zero in B/uB with c_i∈K, choose k≥max a_i and multiply by t^k. Then sum_i c_i t^{k−a_i}e_i∈ L((k−1)H), a contradiction to the birth-basis description of L(kH) unless all c_i=0. The finite free DVR module B has rank d, hence Nakayama gives that f_i form its integral basis. Consequently the normalized trace determinant is u^{2 sum a_i} Delta(1/u), with valuation 2 sum a_i−deg Delta. For the separable integral closure its discriminant exponent is the norm exponent of the different. Since the base is algebraically closed, every residue degree is one, giving the formula. Ramification or wild inseparability of residue-field extensions is not an issue under these assumptions; the map itself must be separable. The formula also agrees with Riemann–Hurwitz.
+
+**Sharp elementary examples.** In characteristic zero, y^d=t gives a_i=0,1,...,1 (d−1 ones) for the basis 1,y,...,y^(d−1). Its affine discriminant is a nonzero scalar times t^(d−1), the infinity different has exponent d−1, and the degree sum is exactly 2d−2. The same genus-zero source with map t=(y^d−1)/(y^d+1) has d distinct unramified points over infinity; total different 2d−2 is finite and the normalized leading trace matrix is invertible. Thus the same birth spectrum can have distinct infinity deficits; the trace determinant with the infinity marking supplies the missing register. Both examples are tame in characteristic zero.
+
+Atlas inputs: [marked integral lattice](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/marked-integral-lattice/README.md) and [shared height](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/shared-height/README.md). The local leading blocks must be compared in one common reduced frame. Historical lenses: [higher Smith strata](https://github.com/eliottcassidy2000/math/commit/fa4d65b2fe7ca575bca4f60a3c5aaa09922e7803), [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f), [Frobenius rank versus gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249). No global descent or rank reconstruction from unmarked degrees alone is asserted.

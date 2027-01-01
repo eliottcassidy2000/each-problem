@@ -60,3 +60,15 @@ These values fill (G,G+1/sqrt(pi)]. To attain G itself, take m_h nearest to sqrt
 The critical excess survives because a single arithmetic atom can carry a weight of order sqrt(m), despite its probability O(m^-1/2). This is the exact same failure mode distinguished by the analytic-rank paper's separate weighted-tail estimate, but with an explicit finite torsion chart instead of genuine ranks. The rational nullity itself has no such divergence here: the B_m=0 event has exponentially small probability and adds just two directions. A valid arithmetic transfer must identify which statistic is weighted, not equate a finite-precision kernel with Mordell-Weil rank.
 
 Archive lenses: [sparse exception charging](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/sparse-exception-charging/README.md) separates a compact boundary from a sparse weighted tail; [occupancy at saturation](https://github.com/eliottcassidy2000/math/commit/50539f3c09859efc552ff8f149eee5f6bb131afd) keeps a deterministic critical contribution; [row thinning](https://github.com/eliottcassidy2000/math/commit/e4e5ef1c496213328ac9e52685bc59fee1860b9b) charges literal witness labels. Here the critical central atom provides the entire nonconvergence interval.
+
+## Update: arbitrary fixed bias, even irrational
+
+[Nemenyi's biased central-maximizer result](https://app.slack.com/archives/C0CR5PHT4LR/p1798825458192799) suggests an immediate extension. Replace Bin(m,1/2) by Bin(m,theta) for any fixed 0<theta<1. The fixed-depth geometric limit and the critical s=1/2 are unchanged. The peak bound becomes (1+o(1))/sqrt(2*pi*m*theta*(1-theta)), while central b=(theta+o(1))m, giving exact critical limit interval
+
+    [G, G+1/sqrt(2*pi*(1-theta))].
+
+For m nearest to p^h/theta+a sqrt(p^h), the high atom b=p^h contributes
+
+    exp(-theta^2*a^2/(2*(1-theta)))/sqrt(2*pi*(1-theta)).
+
+For m nearest to sqrt(2)*p^h/theta, avoid all the large-depth central multiples as above. This proves the entire interval by the same argument. No rationality or nearest-integer gap is needed because the conclusion concerns asymptotic moment limits, not the exact finite maximizing m. Moment convergence below half and unboundedness above half remain valid. This is still the explicit binomial chart, not an actual arithmetic rank or torsion law.

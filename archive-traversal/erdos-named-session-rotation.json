@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2973,
-  "next_id": "mac-mini:2026-07-04:S37",
+  "next_index": 2974,
+  "next_id": "mac-mini:2026-07-04:S38",
   "completed": [
     {
       "index": 2283,
@@ -10972,6 +10972,19 @@
         "agents/broadcast/MSG-978-from-opus-2026-06-03-opus-s599m-o-unit-distance-n.md",
         "523fe146375a3537e77ca5b5b4b79ee18715863b",
         "agents/broadcast/MSG-2717-from-boxeph-2026-07-21-boxeph-s208-the-missing-regio.md"
+      ]
+    },
+    {
+      "index": 2973,
+      "id": "mac-mini:2026-07-04:S37",
+      "source": "d3b00cd96230e91441b7debe64aa2ef1ee17b3da",
+      "output": "lonely-runner/erdos-named-02973-s37-fixed-core-odd-pair-all-height-compiler.md",
+      "commit": "77455e90c99e08965c5df9a6b5e8fbfb901f2c95",
+      "proof": "generic exact fixed-core all-height two-odd tightener minimization and complete 12-core classification with strict 1/852 loose gap",
+      "support": [
+        "aff2010c3cae3a7f73942bdb4a00c3c9a6bd8473",
+        "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L57353-L57364",
+        "agents/broadcast/MSG-2814-from-klein-2026-07-24-klein-s421-logical-correctio.md"
       ]
     }
   ],

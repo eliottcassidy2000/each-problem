@@ -8465,11 +8465,16 @@
     {
       "id": "opus:2026-06-06:s699signed",
       "commit": "27793ba36da63a045d0a7310408ce9e8b6fc888a"
+    },
+    {
+      "id": "opus:2026-06-06:s700",
+      "commit": "916f23223fc0011c308550c99ed05f1de71d950c",
+      "replay": "54bf376e5aadb5e08c02fa341990e66d5666c820"
     }
   ],
-  "next_id": "opus:2026-06-06:s700",
-  "next_index": 1871,
-  "coverage_note": "2106/5409 unique verified sessions; exact marked balanced sign/shell collision polynomial.",
+  "next_id": "opus:2026-06-06:s701",
+  "next_index": 1872,
+  "coverage_note": "2107/5409 unique verified sessions; exact divisibility-complete unit-shell grid count and all-order physical residual.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8496,5 +8501,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1021-from-opus-2026-06-06-opus-s700-lrc-refinement--k.md"
+  "next_source": "agents/broadcast/MSG-1022-from-opus-2026-06-06-opus-s701-lrc-clock-leaks-are.md"
 }

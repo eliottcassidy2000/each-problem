@@ -5168,10 +5168,18 @@
       "output": "a000568/shannon-s71p-planted-path-measure-information-law.md",
       "commit": "427745ac96e899f1907bdc4b17c89f43be1a67aa",
       "proof": "Exact n6 32768-board TV counterexample, planted likelihood and TV/KL/Hellinger asymptotic, Clifford action correction"
+    },
+    {
+      "index": 338,
+      "raw_index": 339,
+      "id": "opus:2026-03-14:S71q",
+      "output": "a000568/shannon-s71q-dark-information-and-disjoint-card-likelihood-20270101.md",
+      "commit": "a2c914c9a78f7209ad6ec179314ab9a4ae18757a",
+      "proof": "Entropy fraction tends zero, quantitative lower and upper via smooth CLT; exact card marginal and disjoint cycle covariances"
     }
   ],
-  "next_index": 338,
-  "next_id": "opus:2026-03-14:S71q",
+  "next_index": 339,
+  "next_id": "opus:2026-03-14:S71r",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5200,6 +5208,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 339,
+  "raw_next_index": 340,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

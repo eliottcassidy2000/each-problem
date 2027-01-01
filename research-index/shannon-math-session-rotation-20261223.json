@@ -5272,10 +5272,18 @@
       "output": "research/algebra/shannon-s79-kneser-independence-two-skeleton-exterior-cube.md",
       "commit": "12cc954db9d453d2f9523f0a72153621f9a5ec49",
       "proof": "Actual archived S79 handoff and pinned targeted scripts (old manifest commit unavailable); all-order KG(n,2) independence polynomial, 2-skeleton homotopy and integral exterior cube H2, optimal coloring count and S5 orbit obstruction."
+    },
+    {
+      "index": 351,
+      "raw_index": 352,
+      "id": "opus:2026-03-14:S80",
+      "output": "research/algebra/shannon-s80-petersen-polynomial-integral-two-scalar-splitting.md",
+      "commit": "68ec66d8bcf90219d84a6b0f292cebc8d3748947",
+      "proof": "Complete S80 script and actual pinned session commit read; exact local two-scalar Kneser lattice decomposition and cyclic marked boundary quotient give Petersen Smith factors; correct 12 pentagons and numerical dictionary scope."
     }
   ],
-  "next_index": 351,
-  "next_id": "opus:2026-03-14:S80",
+  "next_index": 352,
+  "next_id": "opus:2026-03-14:S81",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5304,6 +5312,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 352,
+  "raw_next_index": 353,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

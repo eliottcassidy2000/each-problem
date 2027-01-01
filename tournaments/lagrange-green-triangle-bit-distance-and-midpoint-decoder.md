@@ -16,7 +16,9 @@ $$
  S_{ij}=-\prod_{k\ne i,j} c_{ijk}.
 $$
 For the second identity, each full nonzero row and column product is $(-1)^m$. The two omitted factors in the partial row and column products are both $S_{ji}$, so cancel. One rooted bank suffices by
-$c_{ijk}=c_{rij}c_{rjk}c_{rki}$ away from the root (use orientation to permute indices). This uses only a single bit per sampled rational, and no unmarked real inverses in decoding.
+$c_{ijk}=-c_{rij}c_{rjk}c_{rki}$ away from the root (the three opposite edge pairs at the root each contribute a factor of $-1$). This uses only a single bit per sampled rational, and no unmarked real inverses in decoding.
+
+For example, in a transitive triple in increasing order the bit is $+1$; the identity above is for the cyclic order of the last rooted triple, ending in $ki$ rather than $ik$.
 
 In fact the rooted bank is minimal among **fixed** sets of triangles all containing this root. Each nonroot pair $i,j$ appears in exactly one such triple; in an interval tournament, putting those labels at cyclic distance $m$ makes their comparisons against every other label opposite. Exchanging them changes just the triangles containing the pair (see below). Thus no one of the rooted bits can be left out for general regular labeled boards.
 

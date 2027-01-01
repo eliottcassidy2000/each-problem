@@ -1,0 +1,59 @@
+# December 31 release: four finite-observer transport laws
+
+2027-01-01, source release pinned at [a2bbc6fd79ca59f967fa6599169d1e688ca75185](https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185). These are independently derived consequences of specified source lemmas, not an independent verification of the enormous underlying constructions. The four families share a distinction between a finite observable and uniform control over its missing register.
+
+## 1. Arithmetic tensor curve: logarithmic RMS robust recognition
+
+Read Paper VII [Recognition](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.tex#L937-L963) and [first-power orthogonality and unitarity argument](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.tex#L1828-L1947). The source constructs a semisimple coefficient using all conjugate first traces at degree-one primes and a full characteristic polynomial at one spherical place. Its later argument uses the logarithmic orthogonality of virtual unitary characters and the Rankin–Selberg pole. There is a quantitative weakening **of the downstream recognition step**, without proving that an approximate section solves the source's equations.
+
+Assume the source's orthogonality law for all virtual unitary coefficients:
+    sum_(degree-one v) |tr U(z_v)|² q_v^-σ = ||[U]||² log(1/(σ-1))+O(1),
+where ||[U]||²=sum of squared integral multiplicity coefficients.
+Also assume the standard upper bound on log self-pair at 1 and convergence of its nonnegative coefficient exponent for σ>1, as used in VII. Let c_v be first trace of the target cusp form. Suppose we already have a semisimple n-dimensional continuous coefficient V=⊕_a e^(ax) U_a with same determinant modulus 1 at a positive-time return, and put δ_v=tr V(z_v)-c_v. Define
+    η=limsup_(σ↓1) [sum_v |δ_v|² q_v^-σ]/log(1/(σ-1)).
+All sums omit a common finite set of primes and use degree-one v.
+
+**Lemma.** Finite η forces V unitary. If η<(sqrt(2)-1)², it is irreducible.
+
+Proof. For any σ>1, ∑|δ_v|²q_v^-σ is finite, because finiteness sufficiently near 1 and monotonicity imply it for every larger σ. If largest real time exponent b>0, then q_v^-b c_v and q_v^-b δ_v are in weighted ℓ²(q_v^-1) by convergence at 1+2b. All lower exponent terms q_v^(a-b)tr U_a(z_v) are also in that ℓ² space by boundedness and a<b. Thus tr U_b belongs to that space, contradicting source orthogonality (U_b nonzero). So all a<=0. Determinant at positive time says sum a dim U_a=0, hence all a=0. Next use the weighted triangle inequality for traces: ||tr V||_σ <= ||c||_σ+||δ||_σ. The positive Rankin–Selberg exponent bounds ||c||_σ²<=log(1/(σ-1))+O(1). Divide by sqrt(log), take limsup, and apply source orthogonality. Then dim End(V)=sum multiplicities² <=(1+sqrt η)²<2, so equals 1.
+
+If the paper's exact coefficient V_π exists as claimed, a stronger threshold holds: η<2 suffices for equality V=V_π, even without presupposing irreducibility of V. Indeed after unitarity the virtual difference has squared integral multiplicity norm exactly η; a nonzero rank-zero virtual character has at least one positive and one negative coefficient, hence norm²>=2. This sharp threshold is attained by any two distinct same-rank irreducibles under the orthogonality law. In particular if error is supported on a set of upper logarithmic density d and both coefficients unitary of rank n, η<=4n²d, so d<1/(2n²) suffices. The determinant test cannot be replaced by det modulus merely <=1: negative exponents can remain invisible in the near-one weighted test.
+
+This extends the marked-versus-unmarked distinction from our finite P5 and character separation work. It does not verify the upstream arithmetic tensor curve, its divisor theorem, or the approximate construction of V; it cannot be used to assert new GRH/Ramanujan proofs.
+
+## 2. Newtonian explosions: certified detector cutoffs have halting degree
+
+Read Paper IV [one-reading theorem and survival corollary](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/build/main.tex#L119-L234) and [bounded detector windows](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/build/main.tex#L1079-L1134). In the claimed six-or-more-body experiment, with oracle R for mass ratios, S=Pr(T>t)=Ω_U^R. For each positive integer cutoff M, the bounded full-vector detector probability f(M) is uniformly R-computable, nondecreasing and ↑S.
+
+**Exact degree theorem.** A function M(n) with S-f(M(n))<2^-n, for all n>=1, together with R computes R'. Conversely R' computes such a function. This remains true for any computably indexed, unbounded cofinal sequence of certified precisions, even if sparse.
+
+Proof: evaluate f(M(n)) to 2^-n accuracy; as f<=S and the remaining difference is <2^-n, this computes S to arbitrarily small prescribed error. By the source's Ω identity, R⊕S computes R'. Conversely, use R' to approximate S from both sides and dovetail M and the computable lower/upper bounds for f(M) until a strict certificate of S-f(M)<2^-n is obtained. Such an M exists by monotone convergence. In the sparse case search the supplied cofinal precisions for one exceeding the required index (no rate of growth is needed).
+
+**Finite halting budget.** One detector cutoff at precision index n>=3 is enough, with R, to decide every program of length <=n-3 for U^R. Approximate f(M) to 2^-n, take its upper bound plus 2^-n as an upper bound U for S with U-S<=3·2^-n. Enumerate halting weights until U-current<2^(-(n-3)); the threshold is larger than the residual overestimate, so this eventually happens. No unenumerated program of length <=n-3 can halt, each would add weight >=2^(-(n-3)). Consequently a certified bounded detector is a literal finite halting oracle, not just an approximation with a hard runtime. The computation may use arbitrary waiting; this is not a numerical bound on the physical radius by the Busy Beaver time.
+
+This directly connects the earlier Laver-height/primitive-recursive cubic proposed cutoff and the two-valued -2000 universal predicate: a bound is different from a computable **certified tail modulus**. We do not infer undecidability of cubic rational solubility or any particular finite Newtonian orbit from the statistical statement.
+
+## 3. Navier–Stokes: sharp reset guard and geometric tail ledger
+
+Read Paper IV [finite-history continuation and localization criterion](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/build/main.tex#L1169-L1345). On passing prefixes with epoch size ℓ_q, physical time derivative is bounded above by 2ℓ_q² and scales shrink by at most 2/n; position increments are bounded by Pℓ_q. The source explicitly distinguishes ordinary continuous bootstrap from a reset operation which can enter the large branch of a quadratic estimate.
+
+For a scalar comparison D<=a+bD² with a,b>=0, b>0 and 4ab<1, the two roots are r_±=(1±sqrt(1-4ab))/(2b). The inequality exactly permits D in [0,r_-] ∪ [r_+,∞). If D varies continuously the small branch cannot cross the forbidden gap: at an instantaneous operation a separate bound D_new<r_+ is both sufficient and sharp (the endpoint r_+ itself satisfies the comparison). This remains valid for epoch-dependent a,b with instantaneous updates provided each intervening continuous segment has a continuous moving forbidden gap; at each reset independently verify the new bound. In particular, a pure recursive small-tail inequality does not establish admissibility of reset histories. This is the explicit minimal branch-entry condition behind the source's distinct pre-operation vs post-operation tests.
+
+For two passing histories with common constants r=2/n<1 and P, the localization theorem gives the following finite data stability estimate without assuming the histories have the same tail:
+    |T-T'| <= |s_q-s'_q| + 2 max(ℓ_q²,ℓ'_q²)/(1-r²),
+    |z-z'| <= |x_q-x'_q| + P(ℓ_q+ℓ'_q)/(1-r).
+The time bound uses both remaining times nonnegative (so their difference is at most the larger timer). These bounds give a constructive Cauchy modulus for T,z whenever finite epoch data are computable and a known length bound applies. Compare Newtonian family: it is not enough that every fixed detector is computable, because there the tail modulus itself has halting degree. The Collatz 7/4 marked debt argument needs both (a) continuation of *all* physical histories through every reset (not just the known rooted basin) and (b) a valid tail/payment modulus. No PDE blowup construction or Collatz proof is obtained from this algebraic transfer.
+
+## 4. Vacuum collapse: infinite-jet uniqueness does not imply a stable finite-window inverse
+
+Read Paper I [Smooth futures theorem](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/build/main.tex#L3340-L3449) and [finite/accumulating observation proof](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/build/main.tex#L4265-L4318). Conditional on its smooth-passage hypothesis and theorem, fix a common observer, one parallel axis, and two distinct labels c,d. Their smooth scalar tidal curves F_c,F_d agree to all orders at the crossing t=0 and have locally finite equality sets in the interior. Interior accumulating observations identify the label exactly.
+
+**Superpolynomial conditioning obstruction.** Fix any finite derivative cap J and exponent L>=0. For each M, Taylor's theorem gives
+    max_(0<=j<=J) sup_(0<=t<=T) |F_c^(j)(t)-F_d^(j)(t)| = O_(c,d,J,M)(T^M)
+as T↓0, because every derivative of their difference vanishes at zero. Consequently no inverse Lipschitz bound from these window readings to any metric separating c and d can have constant O(T^-L): take M>L, multiply, and the fixed positive label distance would tend to zero. Even more directly, any deterministic adaptive observer (including arbitrary finite or countably many times in this window with derivative order <=J) with adversarial error radius ≥T^L can fail to distinguish these two fixed labels for sufficiently small T: answer the midpoint of the two values at every query, indistinguishable within the error. This contrasts with exact infinite jets at one fixed interior time and exact accumulating samples; it makes no assertion for unbounded derivative order or exact measurements.
+
+The finite-history NS proof requires strict margins on actual marked tests; the cosmic observation theorem has exact infinite identifiability with flat indistinguishability at the boundary. Together these illustrate why one cannot replace an actual uniform margin by formal infinite-jet separation in the Collatz tree, tournament H3 deletion, or P5 settings.
+
+### What is and is not integrated
+
+All four deductions follow from source hypotheses stated above. None of the released global claims is here independently established or certified by Lean. Next: read the arithmetic paper's section specialization VII.B, test the recognition constants against a finite local unitary-representation model, and compare the Newtonian detector modulus with the existing physical Collatz first-return tariffs, not merely with a lower-density statistic.

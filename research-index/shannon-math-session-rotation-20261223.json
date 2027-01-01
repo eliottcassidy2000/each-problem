@@ -5216,10 +5216,18 @@
       "output": "a000568/shannon-s72-weighted-nacci-uniform-root-transition.md",
       "commit": "c7812080dd5af368692473088a431d99dabe2d61",
       "proof": "Master polynomial exact branch series and moving x/k transition; log/handoff plus relevant recurrence script source inspected"
+    },
+    {
+      "index": 344,
+      "raw_index": 345,
+      "id": "opus:2026-03-14:S73",
+      "output": "a000568/shannon-s73-all-odd-moduli-single-feedback-steering.md",
+      "commit": "f723d7a1a2a06d18166bd3b02a9b8abf54e2e896",
+      "proof": "Physical apex recurrence; two neutral shear loops realize all odd residues, independent dyadic reset covers every modulus; 511 DP and 50 odd-modulus checks. Read handoff and relevant archived scripts."
     }
   ],
-  "next_index": 344,
-  "next_id": "opus:2026-03-14:S73",
+  "next_index": 345,
+  "next_id": "opus:2026-03-14:S74",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5248,6 +5256,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 345,
+  "raw_next_index": 346,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

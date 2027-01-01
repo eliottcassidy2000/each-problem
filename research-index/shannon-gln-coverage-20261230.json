@@ -282,10 +282,14 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/SortedControls.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Stage.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/TwoRounds.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Words.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Words.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rewriting.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rewriting/Flags.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rewriting/Pushforward.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rewriting/TransferMatrices.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 162,
+  "lexicographic_cursor": 166,
   "passes": [
     {
       "full_files": [
@@ -1159,8 +1163,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/eae74085c5b3c290f0301466c22bcdeaa831f774",
       "finding": "Two-round scalar capacity without coarse factor B, sharp empty-port and payload-rounding budgets; semantic source argument, no Lean replay"
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rewriting.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rewriting/Flags.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rewriting/Pushforward.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rewriting/TransferMatrices.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/ab2bf4323707b4f82c30a842e1511db9dd74afb2",
+      "finding": "Exact geometric epoch rank tariff, norm envelope using actual marked transfer rows; no Lean replay."
     }
   ],
-  "scope": "255/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 255
+  "scope": "259/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 259
 }

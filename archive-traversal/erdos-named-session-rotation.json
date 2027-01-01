@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3004,
-  "next_id": "kind-pasteur:2026-07-05:S8",
+  "next_index": 3005,
+  "next_id": "kind-pasteur:2026-07-05:S9",
   "completed": [
     {
       "index": 2283,
@@ -11375,6 +11375,19 @@
         "e2a36dfe224ef09857bb5b80262c700b6470bd7f",
         "92e16a3d20a83418c3dd472497ff41868500a373",
         "1b0f5cecef53a6a77093919504106ce6d860eb9e"
+      ]
+    },
+    {
+      "index": 3004,
+      "id": "kind-pasteur:2026-07-05:S8",
+      "source": "e19c12415f1d902392224c9125b2396f275cf5f5",
+      "output": "lonely-runner/erdos-named-03004-kps-s8-exact-zero-phase-pair-component.md",
+      "commit": "01413058f364f803d7dbb10bfe7f978c217c6a43",
+      "proof": "exact largest zero-phase two-comb connected component, four-cut O(1) residue compiler; sharp min-only supremum 8/25",
+      "support": [
+        "3f58d3cff4224c6ef96ba2fd19ab79b53e294ca1",
+        "8bf5c568338f3deb1b526c823beb88d609d26698",
+        "e78b7f828e23b861641da3a56ee9a163df21b4a5"
       ]
     }
   ],

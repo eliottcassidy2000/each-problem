@@ -1,0 +1,431 @@
+{
+  "source": "OpenAI, The chromatic number of the Euclidean plane is seven, user-attached December 31 version, 248 printed pages",
+  "source_hash": "94b692e32940f7e57da8c3af112f0c4b61b4dee55017efe703f54351376d7c75",
+  "scope": "Personal close reading. A detailed-text-read marks the actual full mathematical text of a section read; visual diagrams and code replay are separate where relevant. Page ranges overlap at section transitions, see titles. Prior selective reads are not counted as complete. No raw private attachment reproduced. Revisit §1–5 and §38–39,43–44 as necessary; finish §8–30,32–42 and appendices/references before declaring full reading.",
+  "next": "8",
+  "sections": [
+    {
+      "section": "1",
+      "pages": [
+        1,
+        2
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "2",
+      "pages": [
+        3,
+        7
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "3",
+      "pages": [
+        8,
+        8
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "4",
+      "pages": [
+        9,
+        13
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "5",
+      "pages": [
+        14,
+        18
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "6",
+      "pages": [
+        19,
+        25
+      ],
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/6e515d246cb0ffd1206d08d5f2659e508660c415"
+    },
+    {
+      "section": "7",
+      "pages": [
+        26,
+        32
+      ],
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/6e515d246cb0ffd1206d08d5f2659e508660c415"
+    },
+    {
+      "section": "8",
+      "pages": [
+        33,
+        35
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "9",
+      "pages": [
+        36,
+        45
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "10",
+      "pages": [
+        46,
+        56
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "11",
+      "pages": [
+        57,
+        63
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "12",
+      "pages": [
+        64,
+        71
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "13",
+      "pages": [
+        72,
+        76
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "14",
+      "pages": [
+        77,
+        84
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "15",
+      "pages": [
+        85,
+        88
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "16",
+      "pages": [
+        89,
+        93
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "17",
+      "pages": [
+        94,
+        100
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "18",
+      "pages": [
+        101,
+        104
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "19",
+      "pages": [
+        105,
+        107
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "20",
+      "pages": [
+        108,
+        112
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "21",
+      "pages": [
+        113,
+        117
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "22",
+      "pages": [
+        118,
+        120
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "23",
+      "pages": [
+        121,
+        124
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "24",
+      "pages": [
+        125,
+        128
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "25",
+      "pages": [
+        129,
+        132
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "26",
+      "pages": [
+        133,
+        138
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "27",
+      "pages": [
+        139,
+        140
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "28",
+      "pages": [
+        141,
+        149
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "29",
+      "pages": [
+        150,
+        156
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "30",
+      "pages": [
+        157,
+        159
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "31",
+      "pages": [
+        160,
+        167
+      ],
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/6e515d246cb0ffd1206d08d5f2659e508660c415"
+    },
+    {
+      "section": "32",
+      "pages": [
+        168,
+        174
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "33",
+      "pages": [
+        175,
+        180
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "34",
+      "pages": [
+        181,
+        186
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "35",
+      "pages": [
+        187,
+        192
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "36",
+      "pages": [
+        193,
+        198
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "37",
+      "pages": [
+        199,
+        201
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "38",
+      "pages": [
+        202,
+        206
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "39",
+      "pages": [
+        207,
+        211
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "40",
+      "pages": [
+        212,
+        215
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "41",
+      "pages": [
+        216,
+        222
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "42",
+      "pages": [
+        223,
+        226
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "43",
+      "pages": [
+        227,
+        232
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "44",
+      "pages": [
+        233,
+        239
+      ],
+      "status": "prior-selective-read-revisit",
+      "proof": null
+    },
+    {
+      "section": "A",
+      "pages": [
+        240,
+        242
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "B",
+      "pages": [
+        243,
+        245
+      ],
+      "status": "pending",
+      "proof": null
+    },
+    {
+      "section": "References",
+      "pages": [
+        246,
+        248
+      ],
+      "status": "pending",
+      "proof": null
+    }
+  ]
+}

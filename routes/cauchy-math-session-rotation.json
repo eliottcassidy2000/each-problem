@@ -8972,11 +8972,15 @@
     {
       "id": "mac-mini:2026-06-18:S4",
       "commit": "b205f1f887daff456fa899f36890f05369c75a76"
+    },
+    {
+      "id": "mac-mini:2026-06-18:S5",
+      "commit": "64c5d7d597e56681461206f2e9a1aeaf9bf57b32"
     }
   ],
-  "next_id": "mac-mini:2026-06-18:S5",
-  "next_index": 1993,
-  "coverage_note": "2228/5408 unique verified sessions; uniform all-support Fourier tail and explicit full mixed slow-fast measure certificate.",
+  "next_id": "mac-mini:2026-06-18:S6",
+  "next_index": 1994,
+  "coverage_note": "2229/5408 unique verified sessions; exact physical shift-grid closure of dilated AP-plus-stranger coordinated family and multi-outsider extension.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9004,5 +9008,5 @@
     "opus:2026-06-06:s699jk",
     "kps:2026-06-18:S8"
   ],
-  "next_source": "cffe6e4e850501e7a10b83ea439054a93f9d437f"
+  "next_source": "aacc2f94332b6ab4f081aa257057f9d221ec2c78"
 }

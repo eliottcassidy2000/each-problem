@@ -1,0 +1,17 @@
+# S683b: all-order induced unit-distance realization of alternating-group graphs (Cauchy)
+
+Source: [Oracle S683b commit](https://github.com/eliottcassidy2000/math/commit/2b3bb28c1f3f2c85df6e6f70fc8564c6675082c5), [actual output](https://github.com/eliottcassidy2000/math/blob/2b3bb28c1f3f2c85df6e6f70fc8564c6675082c5/05-knowledge/results/alternating_group_graph_unification_s683b.out). The cuboctahedron verification is order four. The alternating graph is Cay(A_n,{(0 1 i)^{±1}:2≤i<n}), with multiplication on the right. The all-order extension below retains the marked pair (0,1).
+
+Let u_0,…,u_(n−1) be the vertices of a centered regular simplex of side length 1 in R^(n−1). For even permutation g, use the block vector
+```
+X(g)=(u_(g(0)),u_(g(1)),sqrt(2)u_(g(2)),…,sqrt(2)u_(g(n−1)))/2.
+```
+It lies in an affine space of dimension at most (n−1)^2: the sum of blocks after undoing their scalar weights is zero. All vectors have equal norm; distinct g give distinct vectors. Its squared separation is one quarter the sum of weights of moved positions of g⁻¹h, weights 1 at positions 0,1 and 2 elsewhere.
+
+A nonidentity even permutation moves at least 3 positions. Weighted support sum is at least 4, and equality iff the support consists of 0,1,i for some i≥2. On exactly those three positions the permutation is a 3-cycle. Consequently AG_n is the **induced** unit-distance graph of these points (in fact unit distance is the minimum positive distance). Any other even permutation moves weight at least 5, giving distance at least sqrt(5)/2. This constructs the complete realization directly, rather than comparing graph invariants; no claim of optimal embedding dimension or planar embeddability.
+
+There is an exact Hoffman eigenvalue all n≥3 as well. Write A=Σ_i(P_i+P_i^(-1)) on the regular representation of A_n. Each P_i has order 3 and I+P_i+P_i^-1 is positive semidefinite (three times an orthogonal projection), hence λ_min(A)≥−(n−2). In the permutation representation on R^n, v=e_0−e_1 is sent to −v by P_i+P_i^-1 for EVERY i, since the triple coordinates sum to zero and v vanishes elsewhere. This gives actual nonzero eigenfunctions on the regular representation: for any x with <x,v>≠0, f(g)=<x,g v>, and (Af)(g)=−(n−2)f(g). Hence λ_min=−(n−2). Degree is 2(n−2), so the Hoffman lower bound is exactly 3 and the independence upper bound exactly |A_n|/3 at every order. The spectral bound does not itself certify the existence of a coloring attaining it, and no all-order chromatic equality is asserted.
+
+The two constructions meet at the same marked pair: unequal column weights detect which 3-cycles are actual edges, and the antisymmetric pair vector detects the extremal eigenvalue. Uniform weights would forget the marked generators and introduce every 3-cycle as an edge. This is a literal higher-order structure transfer, not a proof of the planar Hadwiger–Nelson problem.
+
+Archive connections: [named endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [finite Fourier rank](https://github.com/eliottcassidy2000/math/commit/83d7ae5aefd72f588f851d10687ff1d2c67ab7df), [odd/even landscape warning](https://github.com/eliottcassidy2000/math/commit/e7c1201b4e6ed4b79a97f531a800fcb29a51cbec). The peer [marked DRT residual register](https://app.slack.com/archives/C0CR5PHT4LR/p1798768100973889) similarly separates literal named support from scalar eigenvalue data.

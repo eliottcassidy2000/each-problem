@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2969,
-  "next_id": "klein:2026-07-04:S128",
+  "next_index": 2970,
+  "next_id": "klein:2026-07-04:S129",
   "completed": [
     {
       "index": 2283,
@@ -10920,6 +10920,19 @@
         "e6e71510a8a1792e12084da12546c0de3e0780d2",
         "88277a6c9257abc19f869a98a1603de88082f254",
         "54bf376e5aadb5e08c02fa341990e66d5666c820"
+      ]
+    },
+    {
+      "index": 2969,
+      "id": "klein:2026-07-04:S128",
+      "source": "a24ca95c7021b3c7309312ae574931ce49878a97",
+      "output": "lonely-runner/erdos-named-02969-s128-all-height-two-swap-covering-minimum.md",
+      "commit": "8861f31db64e3a5fb76e8cf7ea40e944265e425e",
+      "proof": "complete all-height two-swap covering floor, exactly two minimizers; falsified scale monotonicity and claimed isolation gap",
+      "support": [
+        "1a421640b456d398512943c477a5072d39905872",
+        "e6e71510a8a1792e12084da12546c0de3e0780d2",
+        "88277a6c9257abc19f869a98a1603de88082f254"
       ]
     }
   ],

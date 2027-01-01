@@ -38,3 +38,16 @@ We separately enumerated exact rational event walls plus section boundaries for 
 These finite checks support the compactified conjecture but do not prove the general matching or the universal existence of a nonzero wall. The open failure and reflection/CRT reductions are unconditional. They identify a specific stronger necessary property than ordinary individual runner loneliness. A proof of the original LRC for every runner does not automatically assign its lonely position to the required distinct sections.
 
 Cross-topic lenses: [marked integral lattice](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/marked-integral-lattice/README.md), [shared endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [conditional exact kink menu](https://github.com/eliottcassidy2000/each-problem/commit/38e2d28a864b78d7be937618a1eefbbe6c0946b3). This is an exact physical wall register, complementary to the AP aperture and zero-subtorus covering filters; it is not a tournament-extremal conclusion or a proof of LRC.
+
+The one-opponent modular count was independently verified in 48,000 exact cases, n=3..14, v=1..40, signed d=-50..50 (excluding zero), direct period ell enumeration versus floor-ceiling formula: zero mismatches. Reproduce:
+```js
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+let checks=0;
+for(let n=3;n<=14;n++)for(let v=1;v<=40;v++)for(let d=-50;d<=50;d++)if(d){
+ let g=gcd(Math.abs(d),v),l=v/g,e=d/g,actual=0;
+ let predicted=Math.floor((l-1-e)/n)-Math.ceil((-l+1-e)/n)+1;
+ for(let k=0;k<l;k++){let r=(e*(n*k+1)%(n*l)+n*l)%(n*l);if(Math.min(r,n*l-r)<l)actual++}
+ if(actual!==predicted)throw Error("count mismatch");checks++;
+}
+console.log(checks); // 48000
+```

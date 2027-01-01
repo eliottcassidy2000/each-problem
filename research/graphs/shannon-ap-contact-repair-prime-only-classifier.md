@@ -14,3 +14,17 @@ For each odd j>1, choose its parent independently among its proper positive divi
 For n even≥4, take any saturating odd-label tree on [1,n−1] and attach the terminal even n by one added edge n--j, 1≤j≤n−2. This repair is saturating iff gcd(j,n−1)=1. Necessity: if p divides both j and n−1, the p-unit sublevel contains n but neither neighbor. Sufficiency: if n−1 survives it provides the original attachment; if p divides n−1 then j survives by coprimality. Any surviving even interior label already attaches to the odd prefix as above. By the prime-only reduction this holds at every depth. There are exactly φ(n−1) choices of j for each such prefix tree; each yields an optimal bank of n/2 extra edges. There may also be optimal banks whose prefix tree is not itself saturated, because the terminal path supplies an extra bridge on some sublevels. We do not assert completeness for that even case.
 
 Archive lenses: [ordered path covers](https://github.com/eliottcassidy2000/math/commit/9702e2861533e6620121f4914b1b8dc9ffa7260e), [shared endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f). This is exact joint-prime classification for the odd AP path and a constructive even subclass, not a global polynomial exact solution to Set Cover.
+
+## Prüfer replay
+Enumerated all labelled odd trees via Prüfer words; for each prime p≥3, tested the quotient connectivity by union-find. No general tree search algorithm claimed, just exact counts to n=17.
+
+|n|all odd-label trees|optimal banks|
+|---:|---:|---:|
+|3|1|1|
+|5|3|2|
+|7|16|7|
+|9|125|34|
+|11|1296|297|
+|13|16807|3648|
+|15|262144|27089|
+|17|4782969|506013|

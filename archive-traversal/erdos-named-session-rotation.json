@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2979,
-  "next_id": "mac-mini:2026-07-04:S42",
+  "next_index": 2980,
+  "next_id": "mac-mini:2026-07-04:S43",
   "completed": [
     {
       "index": 2283,
@@ -11050,6 +11050,19 @@
         "291e8ab4b5aefe516f586cdb951eac918d841245",
         "8854717873e7020ff82e7be09f114ca0ab2304f1",
         "90c2b42593a2df71b16a733bfb624a697dc3d1d4"
+      ]
+    },
+    {
+      "index": 2979,
+      "id": "mac-mini:2026-07-04:S42",
+      "source": "a45272910698062272a72ba94c9ff8a8a4cd45c5",
+      "output": "lonely-runner/erdos-named-02979-s42-whole-argmax-unit-bank-consecutive-core.md",
+      "commit": "f6469359e3e6ea0d1772afd10843a53b7ef294e0",
+      "proof": "all-height consecutive AP cores with two or three outsiders retain exact core maximum; whole argmax unit-bank and CRT modulus-cover compiler",
+      "support": [
+        "e04c64f9395cc9bb99160656e5a4c2ba7468c3c9",
+        "e0fd6b907640a40f69a58554ed16b7ccc2c5a016",
+        "2392439c7009d61cef262ba625091b10c2badd54"
       ]
     }
   ],

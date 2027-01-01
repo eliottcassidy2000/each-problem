@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3018,
-  "next_id": "klein:2026-07-05:S135",
+  "next_index": 3019,
+  "next_id": "klein:2026-07-05:S136",
   "completed": [
     {
       "index": 2283,
@@ -11544,6 +11544,19 @@
         "495af135a95a71d959b850ad7851212add7122dc",
         "65acfd06364a72ff7b8c3273f5d65037c5302a00",
         "99b0b220c1a1497f54d17adaa991a4b7896f314a"
+      ]
+    },
+    {
+      "index": 3018,
+      "id": "klein:2026-07-05:S135",
+      "source": "2512434d564a2d541826fcb3fa540bb4d85880f7",
+      "output": "lonely-runner/erdos-named-03018-klein-s135-seven-killer-period-refresh.md",
+      "commit": "4b25991e9a2cd13755dfd34408b05db5bb5eb105",
+      "proof": "frequency-adapted discrete period refresh, seven-killer linear cutoff 43/7 and explicit positive good mass",
+      "support": [
+        "d9801ff791fab259185f8f0d9357aacc84b52380",
+        "d46a143655c063aa094159bd81a27c04729d52da",
+        "8ca4adba6fdc2dad65062bbc6e4d0cc36e16fe62"
       ]
     }
   ],

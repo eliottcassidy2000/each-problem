@@ -331,10 +331,13 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/Stages.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/UpperBoundCost.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/States.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/WeightNormAntitone.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/WeightNormAntitone.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 213,
+  "lexicographic_cursor": 215,
   "passes": [
     {
       "full_files": [
@@ -1355,8 +1358,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/a607453b93e3e2dc5b3c589069321ce4f01f895c",
       "finding": "Exact contextual half-evaluation ideal, signed L1-ball support and sparse digit budget, improved weighted truncation estimate."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/8e426f06d38c2a2e2786b418ef517af8632e6eca",
+      "finding": "Actual Windows evaluator, computed functions and piece systems; exact free-tag quotient, active-site norm and interaction component factorization."
     }
   ],
-  "scope": "304/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 304
+  "scope": "307/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 307
 }

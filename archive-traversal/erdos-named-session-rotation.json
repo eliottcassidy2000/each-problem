@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2983,
-  "next_id": "mac-mini:2026-07-04:S46",
+  "next_index": 2984,
+  "next_id": "mac-mini:2026-07-04:S47",
   "completed": [
     {
       "index": 2283,
@@ -11102,6 +11102,19 @@
         "05-knowledge/hypotheses/HYP-4019-thirteen-ratio-peel-shrinks-compressed-gap.md",
         "05-knowledge/hypotheses/HYP-2955-lrc14-packet-migration-gauntlet.md",
         "05-knowledge/hypotheses/HYP-2966-lrc14-nork-pinch-template-atlas.md"
+      ]
+    },
+    {
+      "index": 2983,
+      "id": "mac-mini:2026-07-04:S46",
+      "source": "0184c1b687c31f15b1e1a687b1f79826aab9319f",
+      "output": "lonely-runner/erdos-named-02983-s46-dilated-ap-argmax-count-and-slope.md",
+      "commit": "ed155bae67f678174038409104977a66472914fe",
+      "proof": "exact prime dilated AP top-bank count, per-residue multiplicity, binding exceptions and near-top safety mass slope",
+      "support": [
+        "07-reflections/lonely-runner-as-chebyshev-equioscillation.md",
+        "05-knowledge/hypotheses/HYP-3260-lrc14-unit-equioscillation-nullspace.md",
+        "0184c1b687c31f15b1e1a687b1f79826aab9319f"
       ]
     }
   ],

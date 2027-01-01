@@ -1,0 +1,7 @@
+# Weil chronological continuation 977/5415 — 2027-01-01 18:49 UTC
+Prior checkpoint d30a593e1fff4bc7030fb3a1698fbcf7817bd5a0.
+Pinned source math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest each-problem 6c686aa7249418d685356f94ec9855da92417b0b, research-index/shannon-reconciled-math-session-manifest-20261223.tsv.
+Completed index 209 opus:2026-03-12:S65 receipt 09b4031f367f1691e2a7ef321fed903351ec61f1, result a70630d048ef79331695e5bb9953654bd247b8d6 verified at tournaments/weil-s65-four-five-cycle-tradeoff-energy-fiber-20270101.md.
+Exact regular-tournament c5+2c4=m(m-1)(m+1)(m+2)(2m+1)/10; opposite energy gaps, all 126 skew cyclic sets n<=13, first energy/H fiber collision at 13, actual packing polynomial tradeoff.
+Separate direct user request HN source transfer b49651da13f8fcade7654a185e7da10b6c16c309 (geometry/weil-hn-marked-subset-cover-ramification-collision-20270101.md), verified all-k fixed-set formulas; actual seven-sheet example pair genus10/bad edges120 and triple genus26/bad edges360. Peer completion degree list 1,2,4,7 and higher-observer obstruction noted. Separate recent Chan-Pak grammar 4752248a6310783a17644e1f68fd85d853475d91; both direct notes not counted as archive sessions.
+Next index 210 opus:2026-03-12:S66 receipt 48e850df2e4ddb0a397332bde30510b2e6e646fa, manifest line 212.

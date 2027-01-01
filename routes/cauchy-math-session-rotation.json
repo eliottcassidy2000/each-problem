@@ -9180,10 +9180,14 @@
     {
       "id": "codex:2026-06-20:S40",
       "commit": "fab4da3687b615d400a289d734a9979757360e81"
+    },
+    {
+      "id": "codex:2026-06-20:S43",
+      "commit": "347a16f8f7e6a2fd4e81ecb772233768a75960a5"
     }
   ],
-  "next_id": "codex:2026-06-20:S43",
-  "next_index": 2045,
+  "next_id": "codex:2026-06-20:S44",
+  "next_index": 2046,
   "coverage_note": "2267/5407 unique verified sessions; recovered inherited primorial cascade and extended to full upper survivor curve and all-q apertures.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [

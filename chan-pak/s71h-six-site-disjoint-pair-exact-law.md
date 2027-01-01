@@ -1,0 +1,17 @@
+# Archive transfer 619: six-site complementary triangles
+
+Actual [S71h source](https://github.com/eliottcassidy2000/math/commit/f5a136589f467138572a1a136052f8d95a5a897d) read: corrected odd-cycle multiplicity by rotation instead of support, completeness of Ω through order 5, H=21 search at order 6, Fibonacci/Jacobsthal bridge, and cuboid/ternary comparison. The source's scripts contain speculative graph classification and skipped large independent-set cases: do not treat the print statements as proof. The prior S71g transfer and existing filed H≠21 proof cover that full result; here is a separate analytic census.
+
+Let p be the number of partitions of a labeled six-vertex tournament into two directed triangles. These are exactly the independent pairs in the odd-cycle conflict graph Ω, and its complement is a matching of size p plus isolated vertices. Condition on one partition, orient both triangles cyclically as A_0,A_1,A_2 and B_0,B_1,B_2. Set X_ij=1 iff A_i→B_j. A distinct partition is obtained uniquely by exchanging A_i and B_j. It succeeds iff, indices mod3,
+
+X_{i,j+1}=1, X_{i,j+2}=0, X_{i+1,j}=0, X_{i+2,j}=1.
+
+Each row and each column can support at most one such exchange (a cyclic binary triple has at most one descent or ascent respectively). If two exchanges succeed, rotate labels and exchange the ordering of the two successful pairs so they sit at (0,0),(1,1) or (0,0),(1,2). The latter forces X_10=0 and =1. The former forces the conditions for (2,2). Thus there are 0,1,3 successful additional exchanges, never two. The all-three successes correspond to the 3 cyclic permutation matrices of exchange locations, each fixing 6 cross-arcs and leaving 3 free bits. Therefore p∈{0,1,2,4}.
+
+For a fixed partition 4 choices of internal cycle orientation and 24 cross-matrices yield p=4. Count incidences with the 10 partitions to get n_4=10·4·24/4=240. Each two distinct partitions has exactly two shared internal edges and each of the four triangles includes exactly one; condition on these edges, and four disjoint pairs of remaining arcs complete cycles independently with probability 1/4 each. Hence the probability both partitions work is 1/256. Summing binomial(p,2) over all 2^15 tournaments yields binom(10,2)·128=5760, so n_2=5760−6·240=4320. Each partition works in 2^15/16=2048 tournaments; n_1=20480−2·4320−4·240=10880. Finally n_0=17328. Exact probability p>0 is 15440/32768=965/2048≈.4711914.
+
+All 32768 masks independently enumerated using 20 named triples and the complement mask test; histogram agrees exactly. The independent-pair graph complement being a matching is the lossless six-site register; at larger order independent cycles can have multiple disjoint partners. This is not a universal order-six reduction.
+
+## Correction to abstract I(G,2)=21 classification
+
+When α≥3 the minimum from an independent triple alone is (1+2)^3=27, impossible. Thus m+2p=10, where m is vertex count and p is the number of nonedges. A triangle-free complement with m=4,p=3 is a path or star (complements P4 or K1+K3). At m=6,p=2 the two missing edges may be adjacent or disjoint in a general graph: two types, not one. At order-six tournament realization they must be disjoint by the unique complementary triangle. m=8,p=1 and m=10,p=0 each have a single type. Lower m=0,2 cannot supply enough pairs. Thus the archive's four-type shorthand hides an extra graph isomorphism type unless it already imposes the tournament-specific matching constraint. No new proof of the unrestricted H=21 exclusion is asserted here.

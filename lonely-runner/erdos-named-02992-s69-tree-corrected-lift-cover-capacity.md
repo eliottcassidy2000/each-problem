@@ -18,7 +18,7 @@ The map from the grid parameter j mod r_i to the outsider phase index is multipl
 
 Now root a spanning tree and list rows after their parent. Adding each row contributes at most its size minus its intersection with its parent. Subtract the lower bounds, which hold simultaneously for every enlarged bank, to get B_T. Since the original union lies in that enlarged union the same upper bound applies. At a core maximizer, any site outside the union supplies the asserted clearance. No statistical independence is used.
 
-As a separate CRT refinement, partition the rows into connected components of the graph joining pairs with gcd(r_i,r_j)>1. Their lcm orders are relatively prime. Covering the whole shift grid is then possible iff at least one component covers its own quotient. Thus a single tightener in a coprime component cannot tighten any other components' already-safe witness; apply the tree bound separately in each component for greater strength.
+As a separate CRT refinement, partition the rows into connected components of the graph joining pairs with gcd(r_i,r_j)>1. Their lcm orders are relatively prime. Covering the whole shift grid is then possible iff at least one component covers its own quotient. Thus at h<=1/4 a single tightener in a coprime component cannot tighten any other components' already-safe witness; apply the tree bound separately in each component for greater strength.
 
 ## Censuses at the archived target
 

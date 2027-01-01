@@ -294,10 +294,14 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/Crossing.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterBlockNet.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterCodes.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterCodes.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterSizes.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterTables.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterUniversalTable.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterWords.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 174,
+  "lexicographic_cursor": 178,
   "passes": [
     {
       "full_files": [
@@ -1201,8 +1205,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/507d628d4d519e65a2fd7d98785da43e0db26f13",
       "finding": "Binary menu selector logarithmic and exact disconnected broadcast orbit factorization; no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterSizes.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterTables.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterUniversalTable.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RouterWords.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/0debf1f97fc301f4074f48ad2b2693e1390859d3",
+      "finding": "Exact logarithmic state-count threshold and improved literal layout capacity; no Lean replay."
     }
   ],
-  "scope": "267/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 267
+  "scope": "271/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 271
 }

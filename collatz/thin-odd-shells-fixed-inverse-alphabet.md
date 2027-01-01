@@ -14,11 +14,11 @@ For h such steps, keeping 1 mod 9 until the last, every total I=Σi in
 
     [2(h−1), 5(h−1)+7]
 
-is possible. The last step is free. Induct backwards: the remaining uniform interval has ≥8 integers, so its translates by the allowed first indices overlap, even though the next lift depends on the actual input. For terminal residue 2 mod 3 instead take k=6+6i, 0≤i≤6 on the last step (64≡1 mod 9); the same argument has 6 instead of 7 at the right.
+is possible. The last step is free. Induct backwards: the remaining uniform interval has ≥8 integers, so its translates by the allowed first indices overlap, even though the next lift depends on the actual input. For terminal residue 2 mod 3 instead take k=4+6i, 0≤i≤6 on the last step (16≡7 mod 9); the same argument has 6 instead of 7 at the right.
 
 ## Logarithmic phase and affine error
 
-Put α=log₆₄(4/3), γ=0 or log₆₄(16) for the two choices. The uncorrected product endpoint is
+Put α=log₆₄(4/3), γ=0 or log₆₄(4) for the two choices. The uncorrected product endpoint is
 
     u · 64^(I + hα + γ).
 

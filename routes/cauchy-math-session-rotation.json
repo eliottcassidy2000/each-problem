@@ -8964,11 +8964,15 @@
     {
       "id": "mac-mini:2026-06-18:S2f",
       "commit": "655f02bb2bb45e4569b79a61a9a05a58842d1494"
+    },
+    {
+      "id": "mac-mini:2026-06-18:S3",
+      "commit": "ed7ea4ada763e2e7adbb685fd6537529f2b3131d"
     }
   ],
-  "next_id": "mac-mini:2026-06-18:S3",
-  "next_index": 1991,
-  "coverage_note": "2226/5408 unique verified sessions; corrected discrete phase-grid limit and constructive fixed-modulus obstruction.",
+  "next_id": "mac-mini:2026-06-18:S4",
+  "next_index": 1992,
+  "coverage_note": "2227/5408 unique verified sessions; cardinality-aware rational gaps close all relative-scale fixed-small-part cluster shapes; q=14V obstruction independently confirmed.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8996,5 +9000,5 @@
     "opus:2026-06-06:s699jk",
     "kps:2026-06-18:S8"
   ],
-  "next_source": "dd73ea9ba5e977e3680683749d20389b79ba5f5c"
+  "next_source": "94a3897c59aeeb0cee79072e274f9363c86fb53c"
 }

@@ -8814,11 +8814,16 @@
     {
       "id": "monad-explorer:2026-06-15:S6",
       "commit": "e86c65eb89c9e176d9d3c7a2e825c854169b90b5"
+    },
+    {
+      "id": "monad-explorer:2026-06-15:S7",
+      "commit": "d8926995749885a6f5a3a79f0b8f7be1fbded9ee",
+      "correction": "cf0004930943aea5cd00b937a9f7737c9f27f008"
     }
   ],
-  "next_id": "monad-explorer:2026-06-15:S7",
-  "next_index": 1955,
-  "coverage_note": "2190/5409 unique verified sessions; all-order permanent coefficient rank theorem and exact order-eight functional fingerprint correction.",
+  "next_id": "monad-explorer:2026-06-15:S8",
+  "next_index": 1956,
+  "coverage_note": "2191/5409 unique verified sessions; spectral all-walk and affine pencil formula, exact skew information-loss characterization.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8845,5 +8850,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "d7c35a661aa5663bb792fc470ee9c20b2215830c"
+  "next_source": "08a67e2a86ef689f0512b58c7dc6c46f78efa98a"
 }

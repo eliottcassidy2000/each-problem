@@ -53,3 +53,26 @@ for p in grid, norm(p)>=16:
 ```
 
 Three transferable marks: [fixed-depth Pell square clock](https://github.com/eliottcassidy2000/math/blob/8cbe801a47a75d4252a65e59696523b2e9b30c7c/research/collatz-pell-square-clock-prime-powers-and-delayed-lifts.md) emphasizes that the squared clock may hide intrinsic period, [two-root binary stall](https://github.com/eliottcassidy2000/math/blob/753116cc9d98c3e91f71a750f44c8306f3da4e9d/research/project03-two-root-all-precision-binary-stall-and-noise.md) separates the sum valuation from the difference, and [marked coefficient contact](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f) reads prime determinant orders. The two exceptional rational primes here are exactly where a naive uniform lift could fail. This is a source-level local theorem, not a proof of any larger ATC claim.
+
+
+## Concurrent strengthening: exact period at every Gaussian prime, including 3
+
+After the initial local proof, [Hadamard's binomial proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798792845032269), [Parmenides's subgrid proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798792831351759), and [Hardy's full D nilpotent decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1798792853388179) removed the need for the weaker two-adic exclusion. Here is a strictly stronger exact period law, retaining the exceptional 3-adic digit rather than throwing it out.
+
+Write D=p²−1. At every Gaussian prime pi|D other than 3 with v_3(D)=1, the binomial leading term m p^(m−1) in s_m has valuation v_pi(m). The other terms indexed by k>=1 have valuation >=v_pi(m)+k v_pi(D)−v_pi(2k+1), which is strictly greater. Indeed 2k+1 is odd, ell^k>2k+1 at ell>=5, and 3^(2k)>2k+1 if v_3(D)>=2. Thus v_pi(s_m)=v_pi(m), including the prime above 2. Negative m follows by inversion. This is Hadamard's exact refinement, now applied to D.
+
+Suppose 3|D with e=v_3(D)=1. Set t=v_3(4p²−1)=v_3(s_3)>=1. Then for all nonzero m,
+v_3(s_m)=0 if 3∤m, and v_3(s_m)=v_3(m)+t−1 if 3|m.
+Proof. The first assertion follows by the binomial reduction mod3. For the second, let sigma in {±1} reduce to p mod3 (p²=1 in F_9). From x_3²−D s_3²=1 and x_3≡sigma mod3, the other factor x_3+sigma is a unit and v_3(x_3−sigma)=1+2t. Hence sigma lambda³−1 has valuation t+1/2 in a valued splitting extension. This lies strictly above the 3-adic binomial threshold 1/2. Lifting to exponent m/3 and dividing the conjugate difference by 2u gives t+v_3(m/3), proving the formula. No exceptional case at 3 is approximated.
+
+For conductor height r define the Gaussian divisor
+G_r = D^r / 3^min(t−1,r−1) if v_3(D)=1,
+G_r = D^r otherwise.
+The exact order of lambda=p+u in (R/D^r R)^× is
+**P_r = lcm(2, N(G_r)/gcd(|Re G_r|,|Im G_r|)).**
+
+Proof: lambda^m=1 in the quotient implies m even (reduce at p+1, with |p+1|>2), and G_r|m exactly when s_m is divisible by D^r from the valuation formula. Conversely with even m and D^r|s_m, at odd pi|D use x_m≡1 mod pi, giving x_m−1=D s_m²/(x_m+1), divisible by D^r. At pi=1+i if present, e_pi=v_pi(D)>=2 because p is odd at pi and each p±1 is divisible by pi. Since m=2k, x_m−1=2D s_k²; v_pi(s_k)=v_pi(k)=v_pi(m)−2, so valuation >= e_pi+2r e_pi−2 >=r e_pi. Thus x_m−1 is divisible too. Finally a positive ordinary integer K is in the ideal (G_r) iff N(G_r) divides both K Re G_r and K Im G_r, equivalently iff K is a multiple of N(G_r)/gcd(|Re G_r|,|Im G_r|). This is the exact ordinary exponent period, not its complex modulus lower bound.
+
+Example p=4: D=15, t=2, the exact periods at r=1,2,3 are 30,150,2250. At p=5: D=24, t=2, they are 24,192,4608. In non-real Gaussian directions the ordinary integer period can be much larger than |G_r| because of the rational intersection ideal. This is an exact upgrade to the mere lower bound and prices the exceptional digit.
+
+An independent modular replay across the Gaussian grid coordinates −7..7 with |p|>=4, exponents 0..100 and r=1..3 checked all 54,540 congruence decisions; 56 nonzero exponent matches and 38 exceptional-prime inputs. Target residues can now use Hardy's compact alpha²=1+2u alpha, alpha^j=alpha^(j mod2) sum_{k<2r} binom(floor(j/2),k)(2u alpha)^k modulo D^r. The separate analytic step has since been addressed by [Ramanujan's entire Chebyshev-coordinate sampling](https://app.slack.com/archives/C0CR5PHT4LR/p1798792877538009); the exact period proof is independent of that analytic method.

@@ -8634,11 +8634,15 @@
     {
       "id": "claudebox:2026-06-11:S4",
       "commit": "2c9729163ab1fc1ef6e8462d57bc371e05734f80"
+    },
+    {
+      "id": "claudebox:2026-06-11:S5",
+      "commit": "7a5269b1ab76d3c4aa5454c7f6b5da2a6c1eb18a"
     }
   ],
-  "next_id": "claudebox:2026-06-11:S5",
-  "next_index": 1911,
-  "coverage_note": "2146/5409 unique verified sessions; exact Type-II switching gauge classification and order-72 search reduction.",
+  "next_id": "claudebox:2026-06-11:S6",
+  "next_index": 1912,
+  "coverage_note": "2147/5409 unique verified sessions; exact Fibonacci fixed-vector Smith invariants and full-period density 7/10 at 24×5^k.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8665,5 +8669,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "ac8eb90fedeb9636644cfbafd05886549655386b"
+  "next_source": "549a4ef140da2ce801bc511543c95d6122f0bedf"
 }

@@ -1,0 +1,21 @@
+# WordNets one-hot summation: a linear-size local tree gate
+
+Source read in full at constantterm/gln 9924a353b78b2920c20fdf585ae0e302d6206451:
+- AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/RowCut.lean
+- AbcConjecture/Foundations/DiagonalArgument/Splitting/CrossingRouterGadget/WordNets.lean
+
+The source pc_sum_oneHot and IsWordNet.add pay card J + 8*2^card J + 10*s*card J to add a finite family of size-s nets. The exponential term is the global truth table of the one-hot indicator. The following exact replacement uses the same local plain-net primitives (mathematical size accounting; no Lean rebuild).
+
+Let N=card J>=2 and take any rooted full binary tree with N labeled leaves. Give every vertex except the root a Boolean summation coordinate, including the leaf labels J, and fix root value 1. There are 2N-2 summation coordinates (N leaves, N-2 nonroot internal sites). For each internal vertex p with children a,b impose the literal truth-table relation
+(p,a,b) in {(0,0,0),(1,1,0),(1,0,1)}.
+Equivalently p is the integer sum of the children, interpreted as a combinatorial test, NOT as a field sum in characteristic two. The root constraint uses the fixed literal 1 (or specialize the three-bit table). Each local table has at most three Boolean inputs and is sign-or-zero. By the same isPlainNet_of_isSignOrZero bound as the source, it costs at most 8*2^3=64. Compose/rename its three inputs to the literal coordinates, take the product over N-1 internal nodes, and multiply the existing source's leaf switches (Phi_c when leaf c is 1, one otherwise). The source budgets at most 10s for each leaf switch.
+
+For any satisfying assignment, descending from the root shows there is exactly one active leaf and every ancestor bit is forced by that leaf. Conversely any leaf choice has exactly one assignment, with precisely its root path active. Thus the product sum over 2N-2 bits is exactly sum_c Phi_c, with no multiplicity factor and no characteristic restriction on the Boolean check. The source's sum rule charges one unit per summed Boolean wire. Total size <=66(N-1)+10Ns, replacing exponential term by linear.
+
+For IsWordNet.add, VariablesInRange.sum is unchanged because the resulting function is the same finite sum, and the norm bound follows from the source nrm_sum_pow: N*2^(2s) <=2^(2(66(N-1)+10Ns)) for N>=2,s>=0. N=1 simply use the single original net; empty case is separate zero. This is a source-compatible construction, not a formal proof term or global abc claim.
+
+A balanced tree can have depth ceil(log2 N) and still N-1 internal nodes. No external single global selector remains. Unlike the previous binary menu technique, which compresses the number of variables used to select among fixed tables, this removes the exponential truth-table tariff for actual finite *summation*. In fact any tree with arity at most k gives an analogous local parent/one-child truth check at each node. This is an explicit instance of the user's parent-plus-children conservation principle: the rooted local marks enforce a unique global leaf, not just a count.
+
+RowCut.exists_slots is a different compression: free physical slots are reindexed by actual nonzero carrier support. Its universal sum-preservation proof requires that every omitted coordinate is literally zero on nonzero terms; tree conservation cannot replace this premise. For a finite field test cardinality of a general affine support of dimension r can instead be handled by any actual affine isomorphism from r free coordinates, but the source's word-literal substitution may not permit arbitrary linear mixtures.
+
+Archive lenses: [perfect label packing](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/research/masked-gauge-perfect-label-packing-and-binary-horner-radicals.md) keeps the physical occurrence budget; [binary menu versus component broadcast](https://github.com/eliottcassidy2000/each-problem/commit/507d628d4d519e65a2fd7d98785da43e0db26f13) distinguishes selection from actual connectivity; [neutral Hamilton register](https://github.com/eliottcassidy2000/each-problem/commit/f723d7a1a2a06d18166bd3b02a9b8abf54e2e896) distinguishes locally finite controls from integer realization.

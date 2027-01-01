@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3024,
-  "next_id": "klein:2026-07-05:S140",
+  "next_index": 3025,
+  "next_id": "klein:2026-07-05:S141",
   "completed": [
     {
       "index": 2283,
@@ -11626,6 +11626,20 @@
         "6069004e6f0b31de39ddfb5a495d23d11ec7bec0",
         "7cc19ee72b9c6081183a04e0e94fb3bdc5196803",
         "9dab990f09fdc450ae1dba484cea2ede9b062f3c"
+      ]
+    },
+    {
+      "index": 3024,
+      "id": "klein:2026-07-05:S140",
+      "source": "8757c59b33b690d48b38d05f206b46fa03609b94",
+      "output": "lonely-runner/erdos-named-03024-klein-s140-signed-multiplier-obstruction.md",
+      "commit": "3283c5335c72d924c89eb9834c334431f4eb8569",
+      "proof": "all-multiplier signed local-peak exact weighted cover; r=1 prime-grid correction and all nine initial Farey candidates survive",
+      "support": [
+        "48b846d76be930761c6678216c5e223d28248eac",
+        "4371653d47abe329645b987c5ab8ecbc06b07305",
+        "7fbb8112606f3ecb701df7b429b292189aed4d8b",
+        "8e3363eb355ce1b6323a7a7f45a4ce6c1a0d5e38"
       ]
     }
   ],

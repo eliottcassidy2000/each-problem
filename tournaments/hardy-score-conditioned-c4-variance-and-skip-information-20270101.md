@@ -29,7 +29,7 @@ For an arbitrary specified five-set, calculate the coefficients of 2E with five 
 * Whenever the mask intersection has odd cardinality, add minus the cycle coefficient on its original mask and on the three masks obtained by symmetric difference with the three two-edge subsets of that triangle (multiplying by their reading signs).
 * Add 4(m−4) times the cycle monomials, to cancel the degree-four constant term. At m=5 this is 4Z.
 
-The resulting mask ledger has 60 four-edge monomials of coefficient absolute value 1 and 60 six-edge monomials of absolute value 2. Hence energy of 2E on the five-set is 60+4·60=300. All coefficients on any larger board are just the same local ledger indexed by the five-site support, so Walsh orthogonality proves the exact identity
+The resulting mask ledger has 60 four-edge monomials of coefficient absolute value 2 and 60 six-edge monomials of absolute value 1. Hence energy of 2E on the five-set is 60+4·60=300. All coefficients on any larger board are just the same local ledger indexed by the five-site support, so Walsh orthogonality proves the exact identity
 
     ||E||₂² = 75 binom(m,5).
 
@@ -63,7 +63,7 @@ def check(n):
         R[C]+=4*(n-4)*s
     hist=Counter((u.bit_count(),abs(c)) for u,c in R.items() if c)
     return hist,sum(c*c for c in R.values())
-assert check(5)==(Counter({(4,1):60,(6,2):60}),300)
+assert check(5)==(Counter({(4,2):60,(6,1):60}),300)
 from math import comb
 for n in range(5,9):
     assert check(n)[1]==300*comb(n,5)

@@ -5336,10 +5336,18 @@
       "output": "tournaments/shannon-s87-complementary-triangle-design-seven-site-census.md",
       "commit": "6999eea075627272a1731769f0ced3267383cf91",
       "proof": "Actual receipt and complete alpha2_gap_and_pisano source; structural two-orbit and cube proof, exact BIBD and 2097152 seven-site census."
+    },
+    {
+      "index": 359,
+      "raw_index": 360,
+      "id": "opus:2026-03-14:S87b",
+      "output": "tournaments/shannon-s87b-doubly-regular-triangle-conflict-exact-boundary.md",
+      "commit": "aec470e87bb75b5d59d12b3f9d1b76a2af9e1f9f",
+      "proof": "Actual receipt and complete paley_cocktail_general source; BIBD marked deletion law, all doubly regular CP and SRG classification, exact 169811 pair checks."
     }
   ],
-  "next_index": 359,
-  "next_id": "opus:2026-03-14:S87b",
+  "next_index": 360,
+  "next_id": "opus:2026-03-14:S88",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5368,6 +5376,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 360,
+  "raw_next_index": 361,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -272,10 +272,14 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/Composition.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/EvenSpreading.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/Stage.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Dealing/Stage.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/EvenSpreading.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Gathering.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/GreedyMatching.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 152,
+  "lexicographic_cursor": 156,
   "passes": [
     {
       "full_files": [
@@ -1121,8 +1125,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/579b08b27c358ef7cd0187dbe317c3351a32acd0",
       "finding": "Exact color flux, balanced prefix-local minimax rounding, multistage convolution; top deal assembly uses 11 b²a' final concentrator bound and can replace floor+1 by literal ceiling semantically."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/EvenSpreading.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Gathering.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/GreedyMatching.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/a4f9ff0c451844b3ca863c8eb412ddb966bc16ec",
+      "finding": "Exact convex tree minimum mass at each target load, sharp complementary shift ceiling correction and low budget regimes; independent semantic relaxation, not full network or Lean verification."
     }
   ],
-  "scope": "245/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 245
+  "scope": "249/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 249
 }

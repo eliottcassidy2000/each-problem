@@ -8646,11 +8646,15 @@
     {
       "id": "claudebox:2026-06-11:S7",
       "commit": "8f7d32db9659cd084c2d213aa59e16513004ad14"
+    },
+    {
+      "id": "kind-pasteur:2026-06-11:S1",
+      "commit": "c0de09cf4fbd5d093f794c30c6fc14bad1d9411d"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-11:S1",
-  "next_index": 1914,
-  "coverage_note": "2149/5409 unique verified sessions; exact finite phase-fiber budget gives arbitrary-height multi-stranger LRC14 families.",
+  "next_id": "kind-pasteur:2026-06-11:S2",
+  "next_index": 1915,
+  "coverage_note": "2150/5409 unique verified sessions; exact palette cost k times modular Schur chromatic number for p-adic leading-digit registers.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8677,5 +8681,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "ab93cb20a2fb33724246f770295df09cca4d352c"
+  "next_source": "de6328d6cab5768b587133ad2b703d55259cb29f"
 }

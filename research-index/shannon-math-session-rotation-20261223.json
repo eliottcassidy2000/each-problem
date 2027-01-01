@@ -5352,10 +5352,18 @@
       "output": "tournaments/shannon-s88-baer-disjointness-spectrum-determinant.md",
       "commit": "4b475bcfbce4bf97d849269a0013c3f3d18b9aab",
       "proof": "Actual S88 receipt/log and hypothesis diff; exact 360-subplane enumeration, equitable quotient, full spectrum, sharp independent set bound and point-plus-determinant Boolean reduction."
+    },
+    {
+      "index": 361,
+      "raw_index": 362,
+      "id": "opus:2026-03-14:S89",
+      "output": "tournaments/shannon-s89-upset-monotonicity-exact-failure-and-morse-census.md",
+      "commit": "51076fce89db1e6928e8f72ac7068b014d05c2ae",
+      "proof": "Actual S89 handoff/log and full upset_monotonicity_deep_89.py; exact all 7,410 classes orders 3–8, minimal tie and increase, strong counterexample, all-order score-potential correction."
     }
   ],
-  "next_index": 361,
-  "next_id": "opus:2026-03-14:S89",
+  "next_index": 362,
+  "next_id": "opus:2026-03-14:S89b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5384,6 +5392,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 362,
+  "raw_next_index": 363,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

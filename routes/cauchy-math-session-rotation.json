@@ -8343,11 +8343,15 @@
       "id": "monad-compute:2026-06-06:S1",
       "commit": "523bb97f7197ec190a12b60b14b8805b384ace23",
       "correction": "e4e9dee1f1bf839b318f7f1afecc59b5ee943b4a"
+    },
+    {
+      "id": "monad-compute:2026-06-06:S5",
+      "commit": "d367876ed1b9330aa8da0ff88a0d6d4208d071fd"
     }
   ],
-  "next_id": "monad-compute:2026-06-06:S5",
-  "next_index": 1842,
-  "coverage_note": "2077/5410 verified sessions; S1 HYP-1732 counterexample and existential repair.",
+  "next_id": "monad-compute:2026-06-06:s5s6",
+  "next_index": 1843,
+  "coverage_note": "2078/5410 verified sessions; S5 exact joint strong-component minimum.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8373,5 +8377,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "d82ab5f223d4470a1da8998cb652f1bcfa3b62ab"
+  "next_source": "agents/broadcast/MSG-1014-from-monad-compute-2026-06-06-monad-compute-s5s6-strong-mi.md"
 }

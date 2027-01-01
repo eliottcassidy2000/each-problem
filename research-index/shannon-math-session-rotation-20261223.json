@@ -5544,10 +5544,18 @@
       "output": "research/archive-2026-03-15-s116g4-cyclic-cut-ranking-entropy.md",
       "commit": "b0629d200bdce2f69199fe4194cb5d036a83efbd",
       "proof": "Actual full 379-line program and 264-line output; connected circular-cut entropy theorem, equality and nonstar gap, exact matching bound, 27,475 connected forward inputs."
+    },
+    {
+      "index": 385,
+      "raw_index": 386,
+      "id": "kind-pasteur:2026-03-15:S116g5",
+      "output": "research/archive-2026-03-15-s116g5-odd-cycle-overlap-defect-kernel.md",
+      "commit": "37837b6834f16e05b45577aeb9dacccec5e7df98",
+      "proof": "Actual full 452-line program and 270-line output; exact 4δ kernel, OCF classification through δ=14, all 33,864 boards n=3–6."
     }
   ],
-  "next_index": 385,
-  "next_id": "kind-pasteur:2026-03-15:S116g5",
+  "next_index": 386,
+  "next_id": "kind-pasteur:2026-03-15:S116h",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5576,6 +5584,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 386,
+  "raw_next_index": 387,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

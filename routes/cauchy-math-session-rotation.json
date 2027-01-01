@@ -8864,11 +8864,16 @@
     {
       "id": "mac-mini:2026-06-16:S3",
       "commit": "1d9ae814692dea084e3886d066203e0d113f63ed"
+    },
+    {
+      "id": "codex:2026-06-17:S1",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L54658",
+      "commit": "c840cb637e20af52c91850acbcd690a72eee6c5a"
     }
   ],
-  "next_id": "codex:2026-06-17:S1",
-  "next_index": 1967,
-  "coverage_note": "2202/5409 unique verified sessions; finite exact rational/CRT decision of strict covering zero locus and equivalence pointwise/uniform looseness. Full LRC remains open.",
+  "next_id": "codex:2026-06-17:S2",
+  "next_index": 1968,
+  "coverage_note": "2203/5409 unique verified sessions; exact all-order AP deletion marked safe components, sharp drop6 at N13 and logarithmic migration of extremizer at large N.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

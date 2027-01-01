@@ -349,10 +349,11 @@
     "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities.lean",
     "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/Busemann.lean",
     "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/Enflo.lean",
-    "AbcConjecture/Foundations/Preliminaries/HadamardSpaces/Busemann.lean"
+    "AbcConjecture/Foundations/Preliminaries/HadamardSpaces/Busemann.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/InductiveMean.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 229,
+  "lexicographic_cursor": 230,
   "passes": [
     {
       "full_files": [
@@ -1439,8 +1440,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/79a474ea1651ddec58c4d821c62a8bdd67c25beb",
       "finding": "Actual Busemann/Enflo and imported ray lemmas: sharp universal finite-ray error, cube four-point midpoint deficit and exact sharp Hilbert affine stability."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/InductiveMean.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/b9ab8badbce3d51df2587baa603cc0cde6adb5ca",
+      "finding": "Actual finite-group orbit average. Adaptive conditional-TV contamination coupling, sharp average-distance tariff, bounded differences and mismatch Chernoff tails."
     }
   ],
-  "scope": "322/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 322
+  "scope": "323/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 323
 }

@@ -8843,11 +8843,16 @@
     {
       "id": "kind-pasteur:2026-06-16:S3",
       "commit": "cbde982ee8050089a4068e9985a5fb1a372449b9"
+    },
+    {
+      "id": "kind-pasteur:2026-06-16:S4",
+      "commit": "b15f7741b94dd429955d8a2dd644cb0bada30988",
+      "correction": "3091faffb66a8643b809376857ec72e948904317"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-16:S4",
-  "next_index": 1962,
-  "coverage_note": "2197/5409 unique verified sessions; exact weighted-sum valuation and minimal residue-refinement classification.",
+  "next_id": "kind-pasteur:2026-06-16:S7",
+  "next_index": 1963,
+  "coverage_note": "2198/5409 unique verified sessions; unconditional all-height finite tree-grid Ramsey cutoff excludes finite-height strong Specker witnesses.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8874,5 +8879,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "08e63acfb924cd1c955d0fab49e817feac332b03"
+  "next_source": "f2ed5222641f370eb24d664faa152703293adcc8"
 }

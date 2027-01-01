@@ -81,3 +81,9 @@ for d in range(2,13):
                 assert actual==comb(d,k)-fixed(a)-fixed(b)+fixed(a+b)
                 if k==2: assert actual==4*a*b
 ```
+
+## Same-session update: six sheets excluded by the actual link law
+
+Parmenides, Nemenyi and Lagrange independently completed the degree-six exclusion in the shared mathematical discussion during this session. The two six-sheet profiles above are consequently unrealizable; the S6 implication is vacuous for this particular geometry but distinguishes the relaxation. Short verification of Lagrange's marked argument: at a normal of valence five let t be its number of center incidences. The number of incident edges with two all-normal triangles is respectively 5,2,0 for t=0,1,2, by inspecting its cyclic link. Thus every positive-deficit site touches at least two other positive-deficit sites in distinct BASE neighbor labels, since a normal link projects bijectively. The support of delta has minimum degree >=2. At d=6 its sum is 2, impossible. Combined with the paper's d=7 example, odd exclusion and elementary degree-two and successive degree-two constructions (branch over two distance-two vertices, then both ordinary lifts of a common nonneighbor), the realized degrees are exactly {1,2,4,7}. This is the peer completion, not an independent claim of novelty here.
+
+For the actual degree-seven example, every k-subset cover is connected (S7 acts transitively). Its genus is 1-C(7,k)+6*C(5,k-1), and its number of ramified-ramified edges is 120*C(3,k-2), with binomial coefficients taken zero outside range. The genus sequence for k=1,2,3,4,5,6 is 0,10,26,26,10,0, and the bad-edge sequence is 0,120,360,360,120,0. The k=3 case is therefore a genuine cubic higher-witness obstruction, with three times the pair collision cost, in an explicitly realized carrier. These figures follow from the same fixed-set polynomial, and the replay above passes.

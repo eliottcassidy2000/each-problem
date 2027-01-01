@@ -1,0 +1,20 @@
+# Three near-zero pairs on moduli divisible by 12
+
+Source [Erdos composite harmonic gate](https://github.com/eliottcassidy2000/each-problem/blob/7238b9430402862d2fc797c1cc9898b630a48558/lonely-runner/erdos-named-03029-kps-s2-composite-harmonic-cover-classification.md), actual text read; prompt [Parmenides](https://app.slack.com/archives/C0CR5PHT4LR/p1798822028369799).
+
+For q divisible by 12, take bad residues 0,±1,±2,±3 (mu=4); fold signs of nonzero speed residues and numerators, exclude zero speeds. Then the exact minimum number of blockers is
+
+  φ(q)/(2e_3) + # {p prime:p≥5, p|q} + 1 + 1_{9|q},
+  e_3 = 3 if 9|q, 2 otherwise.
+
+The entire minimum bank consists of all folded speeds 3u with u a unit modulo q/3, plus q/2, plus q/3 if 9|q, plus one arbitrary nonzero folded q/p multiple for every p≥5 dividing q. Number of minimum banks is product_{p≥5,p|q}(p−1)/2. This includes q=12 with unique bank {3,6} (separately checked).
+
+Proof for q≥24. A unit numerator can be covered only by speeds with gcd(q,v)=1,2,3. The corresponding maximum number of folded unit numerators hit is 1,2,e_3: for gcd d, the relation v k=±d mod q determines a single folded unit residue modulo q/d, with φ(q)/φ(q/d) lifts. The unit layer therefore needs at least φ(q)/(2e_3) speeds. Numerators 4, and 9 when 9|q, require residue zero since all their products are divisible by 4 or 9; every prime p≥5 dividing q likewise requires zero. Each forces a nonzero multiple of q/4, q/9, q/p respectively. These lines are disjoint from one another and from the unit bank (q≥24 ensures their speed gcd is bigger than 3). This proves the lower bound.
+
+At equality, if 9|q all unit-cover speeds must have gcd3 since gcd1 and gcd2 have strictly smaller coverage. In either case 9|q or not, a minimum bank cannot have unit-cover gcd1 speeds (coverage 1), so every unit-cover speed has gcd2 or gcd3. Numerator 2 is not blocked by any of them: their products have gcd4 or 6 and are nonzero. Other forced lines cannot block it: q/p lines multiply by 2 nonzero with folded residue at least q/p≥12; q/9 line has folded nonzero residue at least q/9≥4. Thus the q/4 line must be q/2 (other folded choice q/4 gives residue q/2). When 9|q, the same check on numerator 3 forces the q/9 line to use q/3: all gcd3 speeds have product gcd9 with q, not zero; q/2 and the p≥5 lines do not help. Of q/9 multiples, exactly the nonzero q/3 multiples hit zero, one folded choice.
+
+When 3||q, the unit-cover gcd2 and gcd3 choices cover two unit marks apiece. Nevertheless ALL must be triples. Consider folded numerators having gcd3 with q. There are φ(q/3)/2=φ(q)/4 of them, the full unit-layer bank size. No chosen gcd2 speed, q/2 speed, or q/p line (p≥5) can block one: products are nonzero with gcd at least 6. Each gcd3 speed blocks precisely one of those folded numerators by 3uv≡±1 mod q/3 when k=3v, because 3 is invertible modulo q/3. Therefore every unit-cover speed must have gcd3. For 9|q the same conclusion was already forced by capacity. Since minimum coverage has no redundancy, each folded unit mod q/3 must occur once as u. This proves uniqueness of all fixed parts.
+
+Sufficiency: the triples cover all units, q/2 kills all even numerators, q/3 kills all multiples of three if needed, otherwise the triples cover every folded numerator with gcd3, and q/p kills every numerator divisible by p≥5. Every numerator falls in one of those sets. q=12 has six folded speeds, direct masks give unique two-speed cover {3,6}, in agreement. The count of free q/p choices is (p−1)/2 each. Independent exact subset replay by size up to the minimum at q=12,24,36,48,60,72 gives respectively minimum/count (2,1),(3,1),(4,1),(5,1),(6,2),(6,1).
+
+Archive: [short divisor ties](https://github.com/eliottcassidy2000/math/commit/147c13f0682cdc084095b80c588afe77ec17567f), [joint divisor lattice](https://github.com/eliottcassidy2000/math/commit/3caec9e6452259ddb4e7d8cfb32f2b08b77ca365), [fundamental cycle labels](https://github.com/eliottcassidy2000/math/commit/a4440d59e2cfc9d1a1c727dfb6624934a879f267). These are finite rational-grid failures, not the unrestricted Lonely Runner conjecture.

@@ -9454,11 +9454,16 @@
       "id": "codex:2026-06-21:s83",
       "source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1261-from-monad-explorer-2026-06-21-codex-s83-concrete-mreach-com.md",
       "commit": "cc8dae809318bf629f53e7f3284419f2b30f240e"
+    },
+    {
+      "id": "kind-pasteur:2026-06-21:s23",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1191-from-kind-pasteur-2026-06-21-kps-s23-followup-lrc14-pinn.md",
+      "commit": "fbe81421db84481a61b50c6dfc6f5cdb51cfe3bc"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-21:s23",
-  "next_index": 2105,
-  "coverage_note": "2340/5407 verified; affine marked witness grid, exact threshold count and g-inverse cutoff",
+  "next_id": "kind-pasteur:2026-06-21:s24",
+  "next_index": 2106,
+  "coverage_note": "2341/5407 verified; slow detuning CRT; non-effective uniform two-far asymptotic reduction all bounded bases",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9487,5 +9492,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "agents/broadcast/MSG-1191-from-kind-pasteur-2026-06-21-kps-s23-followup-lrc14-pinn.md"
+  "next_source": "agents/broadcast/MSG-1213-from-kind-pasteur-2026-06-21-kps-s24-the-l7-commensurable.md"
 }

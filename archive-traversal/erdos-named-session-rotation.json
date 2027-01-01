@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2990,
-  "next_id": "opus:2026-07-04:S67",
+  "next_index": 2991,
+  "next_id": "opus:2026-07-04:S68",
   "completed": [
     {
       "index": 2283,
@@ -11193,6 +11193,19 @@
         "0d181b43d51f4d5f9031045961a41beca6bf8151",
         "34297d0703d35cc1ea018e8b386e85e219db4846",
         "concepts/fermat-bott-clock"
+      ]
+    },
+    {
+      "index": 2990,
+      "id": "opus:2026-07-04:S67",
+      "source": "754c876684b73e6c27f4dc4a1a74b2b1ad419364",
+      "output": "lonely-runner/erdos-named-02990-s67-three-outsider-cover-normal-forms.md",
+      "commit": "602ca8c81c3b2244ed95fac8e844b506f1453621",
+      "proof": "exact low-threshold three-outsider cover normal forms and primitive m>4 reduction",
+      "support": [
+        "8c4ba32ba95d9188a6a8465afd8f91b8e56bc5b9",
+        "8cbe801a47a75d4252a65e59696523b2e9b30c7c",
+        "753116cc9d98c3e91f71a750f44c8306f3da4e9d"
       ]
     }
   ],

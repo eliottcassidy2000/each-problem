@@ -9399,11 +9399,16 @@
       "id": "codex:2026-06-21:S72",
       "source": "38ff5ca44c9f8070cbe18b47ea432c57689ec13d",
       "commit": "ef4a75da5252f304216dd0ed8d14242d68b66d57"
+    },
+    {
+      "id": "codex:2026-06-21:S73",
+      "source": "024ad64d70093797feb57980893d3910c0667022",
+      "commit": "05c92b99286d1dc2edb65603ca81f32b3a4d3403"
     }
   ],
-  "next_id": "codex:2026-06-21:S73",
-  "next_index": 2094,
-  "coverage_note": "2329/5407 unique verified sessions; exact torus-grid discrepancy all primitive pairs",
+  "next_id": "codex:2026-06-21:S74",
+  "next_index": 2095,
+  "coverage_note": "2330/5407 unique verified sessions; signed dual switching obstruction and path independence complex",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9432,5 +9437,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "024ad64d70093797feb57980893d3910c0667022"
+  "next_source": "874c6213bfb18f1f536b83a63ec1ad17e4227891"
 }

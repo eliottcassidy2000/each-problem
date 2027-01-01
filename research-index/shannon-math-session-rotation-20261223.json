@@ -5304,10 +5304,18 @@
       "output": "research/algebra/shannon-s83-partition-roundtrip-classification.md",
       "commit": "a7256e6fb30e7d53fe3eaae8ab3935283cf5d62a",
       "proof": "Actual handoff/log plus full partition_bridge_23.py, complete bounded-multiplicity reciprocal partition fixed point classification, restricted count corrections. Other sporadic-group script not read."
+    },
+    {
+      "index": 355,
+      "raw_index": 356,
+      "id": "opus:2026-03-14:S84",
+      "output": "research/tournament/shannon-s84-matching-information-and-scc-threshold.md",
+      "commit": "1927e7d6a0f9a171eea05a6bc6ce7b6e8b700229",
+      "proof": "Actual handoff/log, full information and HC scripts, relevant operad passages. Matching iff joint H-information blindness, entropy fraction zero, exact SCC threshold; 1096 banks replayed."
     }
   ],
-  "next_index": 355,
-  "next_id": "opus:2026-03-14:S84",
+  "next_index": 356,
+  "next_id": "opus:2026-03-14:S85",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5336,6 +5344,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 356,
+  "raw_next_index": 357,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

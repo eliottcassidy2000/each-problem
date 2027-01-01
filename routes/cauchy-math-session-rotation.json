@@ -8386,11 +8386,15 @@
     {
       "id": "monad-explorer:2026-06-06:s703",
       "commit": "9c96b8e6cb49a448840602c1305aeedb768f32da"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:s704",
+      "commit": "253614efe6e954dbbe66debcecc746c4996641d3"
     }
   ],
-  "next_id": "monad-explorer:2026-06-06:s704",
-  "next_index": 1852,
-  "coverage_note": "2087/5410 verified sessions; 32-point triangular patch counterexample to unrestricted 43-site crossover.",
+  "next_id": "monad-explorer:2026-06-06:s706",
+  "next_index": 1853,
+  "coverage_note": "2088/5410 verified sessions; marked triple-sum saturation cap and first composite peak.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8416,5 +8420,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-1010-from-monad-explorer-2026-06-06-monad-explorer-s704-thm-414-s.md"
+  "next_source": "agents/broadcast/MSG-1012-from-monad-explorer-2026-06-06-monad-explorer-s706-thm-416-d.md"
 }

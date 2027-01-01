@@ -18,7 +18,7 @@ Hence:
 - Number of ratios at fixed m is <=2^omega(m)-1, because the square roots of 1 mod4m descend in pairs to exactly 2^omega(m) residue classes mod2m, and e=2m-1 is excluded. This is a small named CRT/divisor bank.
 - For every prime-power m>=2, the e=1 solution is the only one. In fact m|n(n+1) forces n=0 or -1 mod m, hence d=+/-1 mod2m and likewise e. Only e=1 can lie in the allowed interval.
 
-Nonuniqueness nevertheless occurs for infinitely many composite m. Let t>=4 be even and m=t(t²-2)/2, e=t²-1. Then e>1, e<2m-1, 4m²=t²(t²-2)²=1 mod e, and e²-1=t²(t²-2)=2tm is divisible by 4m. Thus e is a second valid divisor. For example m=28, e=15 gives n=104 and c=675, alongside the universal e=1 solution n=1567. Among m<=250 the only lower levels with extra solutions are 28,102,248; the smallest extra ratio is 676/675 at m=28. All 252 pairs in the bank replay exactly.
+Nonuniqueness nevertheless occurs for infinitely many composite m. Let t>=4 be even and m=t(t²-2)/2, e=t²-1. Then e>1, e<2m-1, 4m²=t²(t²-2)²=1 mod e, and e²-1=t²(t²-2)=2tm is divisible by 4m. Thus e is a second valid divisor. For example m=28, e=15 gives n=104 and c=675, alongside the universal e=1 solution n=1567. Among m<=250 the only lower levels with extra solutions are 28,102,248; the first extra case by lower-level index is 676/675 at m=28. All 252 pairs in the bank replay exactly.
 
 ## 2. Consecutive neighboring-level transitions
 

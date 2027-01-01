@@ -8503,11 +8503,15 @@
     {
       "id": "monad-explorer:2026-06-07:S1",
       "commit": "029de77644ddcfaef18acc9b93c58efe5b7741e3"
+    },
+    {
+      "id": "monad-explorer:2026-06-07:S2",
+      "commit": "e55098bf26edf2efc11da7831209fc1a17e57457"
     }
   ],
-  "next_id": "monad-explorer:2026-06-07:S2",
-  "next_index": 1880,
-  "coverage_note": "2115/5409 unique verified sessions; all composite product tail sharp uniform excess, recent exact N*=28 incorporated.",
+  "next_id": "monad-explorer:2026-06-07:s3",
+  "next_index": 1881,
+  "coverage_note": "2116/5409 unique verified sessions; exact Cartesian independence saturation and homomorphism deletion tariff.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8534,5 +8538,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "28371df6ac59cb84df885b438ad9926f1641a051"
+  "next_source": "agents/broadcast/MSG-1026-from-monad-explorer-2026-06-07-monad-explorer-s3-thm-427-two.md"
 }

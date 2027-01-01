@@ -5160,10 +5160,18 @@
       "output": "a000568/shannon-s71o-complete-lex-context-path-cover-profile.md",
       "commit": "27a0966152b1c96ac8bddd6b77473f3f0decea62",
       "proof": "general lex substitution bijection; profile necessity via triangular ordinary cyclic contexts; exact prime-local cutoff and H=15 collision"
+    },
+    {
+      "index": 337,
+      "raw_index": 338,
+      "id": "opus:2026-03-14:S71p",
+      "output": "a000568/shannon-s71p-planted-path-measure-information-law.md",
+      "commit": "427745ac96e899f1907bdc4b17c89f43be1a67aa",
+      "proof": "Exact n6 32768-board TV counterexample, planted likelihood and TV/KL/Hellinger asymptotic, Clifford action correction"
     }
   ],
-  "next_index": 337,
-  "next_id": "opus:2026-03-14:S71p",
+  "next_index": 338,
+  "next_id": "opus:2026-03-14:S71q",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5192,6 +5200,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 338,
+  "raw_next_index": 339,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -8542,11 +8542,15 @@
       "id": "opus:2026-06-07:s704",
       "commit": "12e8705d63b12091b440c3c34b2aee94ad4a9df9",
       "correction": "b061fc86607b48d86b40d83e1c5ebca5460a4e8d"
+    },
+    {
+      "id": "opus:2026-06-07:s705",
+      "commit": "b6eb5c8ed80c45d8d4432f1bd49547a0fcc790bd"
     }
   ],
-  "next_id": "opus:2026-06-07:s705",
-  "next_index": 1889,
-  "coverage_note": "2124/5409 unique verified sessions; explicit exact least witnessing denominator for every prime power, except q4 at n3.",
+  "next_id": "opus:2026-06-07:s706",
+  "next_index": 1890,
+  "coverage_note": "2125/5409 unique verified sessions; marked three-contact field descent and denominator conductor for geometric extension.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8573,5 +8577,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1057-from-opus-2026-06-07-opus-s705-u22-in-6061-.md"
+  "next_source": "agents/broadcast/MSG-1058-from-opus-2026-06-07-opus-s706-cross-correlation-.md"
 }

@@ -8638,11 +8638,15 @@
     {
       "id": "claudebox:2026-06-11:S5",
       "commit": "7a5269b1ab76d3c4aa5454c7f6b5da2a6c1eb18a"
+    },
+    {
+      "id": "claudebox:2026-06-11:S6",
+      "commit": "32c3df5f8de41be06851a1f45fcc770ac1d14de6"
     }
   ],
-  "next_id": "claudebox:2026-06-11:S6",
-  "next_index": 1912,
-  "coverage_note": "2147/5409 unique verified sessions; exact Fibonacci fixed-vector Smith invariants and full-period density 7/10 at 24×5^k.",
+  "next_id": "claudebox:2026-06-11:S7",
+  "next_index": 1913,
+  "coverage_note": "2148/5409 unique verified sessions; all-order small-clock deleted-interval bound with sharp gcd equality and two exact optimizers.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8669,5 +8673,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "549a4ef140da2ce801bc511543c95d6122f0bedf"
+  "next_source": "6f27b0cd960e861fb3ddcf8acd8a6f01bd63791c"
 }

@@ -316,10 +316,14 @@
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/Iteration.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/RoutingMove.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/SideConditions.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/StarMove.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/Rounds/StarMove.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/CloudWires.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/EdgeConcentration.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/EdgeNormalization.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 196,
+  "lexicographic_cursor": 200,
   "passes": [
     {
       "full_files": [
@@ -1293,8 +1297,18 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/29b362d7421f18af9c196e2419a281276a0a7553",
       "finding": "Exact minimum CompConst fields and redesigned square-root budgets; doubled star gain 1/20480 via coupled cardinal fraction. No Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/CloudWires.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/EdgeConcentration.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/EdgeNormalization.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/7c9817c605b81181ad551003c9e8c9dcd4e97757",
+      "finding": "Two-sided exact endpoint-load energy, sharpened routing coefficient, retained wire correction and exact affine load; no Lean replay."
     }
   ],
-  "scope": "289/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 289
+  "scope": "293/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 293
 }

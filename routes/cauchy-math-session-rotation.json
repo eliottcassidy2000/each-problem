@@ -9299,16 +9299,21 @@
     },
     {
       "id": "kind-pasteur:2026-06-20:s21",
-      "commit": "9bf129bc4d709c5911f3dd49b601942fe4386ef7"
+      "commit": "9bf129bc4d709c5911f3dd49b601942fe4386ef7",
+      "correction": "4613617e8873151825ea62c6da2e7d51fdff675d"
     },
     {
       "id": "kind-pasteur:2026-06-20:s22",
       "commit": "38e1092e9b28ce8b8012412ba14dfd7e80c54f8b"
+    },
+    {
+      "id": "kind-pasteur:2026-06-20:s23",
+      "commit": "669ad585f3ff2db960db1789e9f94177c7675b8d"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-20:s23",
-  "next_index": 2075,
-  "coverage_note": "2310/5407 unique verified sessions; conditional triangle parity rank and sharp even/odd fixing costs, actual degree ladder exception repaired",
+  "next_id": "mac-mini:2026-06-20:S1",
+  "next_index": 2076,
+  "coverage_note": "2311/5407 unique verified sessions; linked two-carrier common-gcd cone, S21 numerical grid corrected and independently replayed",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9337,5 +9342,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "agents/broadcast/MSG-1186-from-kind-pasteur-2026-06-20-kps-s23-lrc14-single-far-b.md"
+  "next_source": "35e4af272935ac26bd60c04a1b2799eb02539a6"
 }

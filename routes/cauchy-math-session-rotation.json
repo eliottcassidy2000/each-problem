@@ -8749,11 +8749,15 @@
     {
       "id": "kind-pasteur:2026-06-15:S2",
       "commit": "4d05ca5af85aa5e056ff384d20eb6fb723c61d5c"
+    },
+    {
+      "id": "kind-pasteur:2026-06-15:S3",
+      "commit": "08eb96e71a17b0e1e1282405ffd65ba356d61eb6"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-15:S3",
-  "next_index": 1939,
-  "coverage_note": "2174/5409 unique verified sessions; weighted tiling Mahler crossover and all-order log concavity.",
+  "next_id": "kind-pasteur:2026-06-15:S4",
+  "next_index": 1940,
+  "coverage_note": "2175/5409 unique verified sessions; sharp all-height single-drop multiple14 safe density minimum.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8780,5 +8784,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "ac7c493f00d293d1551ef574d633481c369f17a8"
+  "next_source": "a6836357fdb6e98f0e88de3a2e4321a855c38e10"
 }

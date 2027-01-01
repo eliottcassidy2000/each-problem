@@ -1,0 +1,10 @@
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),lcm=(a,b)=>a/gcd(a,b)*b,frac=(a,b)=>{let g=gcd(a,b);return a/g+"/"+b/g},pop=x=>{x=x-((x>>>1)&0x55555555);x=(x&0x33333333)+((x>>>2)&0x33333333);return (((x+(x>>>4))&0x0f0f0f0f)*0x01010101)>>>24},W=14,D=7*Array.from({length:W},(_,i)=>i+1).reduce(lcm,1),T=2*D;
+let bp=new Set([0,D]);for(let e=1;e<=W;e++)for(let j=1;j<7*e;j++)bp.add(j*D/(7*e));let q=[...bp].sort((a,b)=>a-b),cells=[];for(let i=0;i<q.length-1;i++){let x=q[i]+q[i+1],p=Array.from({length:W+1},(_,e)=>e*x%T),rows=p.map(a=>p.map(b=>1<<Math.floor(7*((b-a+T)%T)/T)));cells.push({w:q[i+1]-q[i],p,rows})}
+let out={},checks=0,seed=77;
+for(let m=0;m<1<<W;m++){let E=[0,...Array.from({length:W},(_,i)=>i+1).filter(e=>m>>(e-1)&1)],k=E.length;if(k<8||k>13||E.reduce(gcd)!==1)continue;let N=1<<k,A=new Float64Array(N),r=out[k]??={n:0,hist:{},minBankMax:0,by:Array(k+1).fill(0),Emax:null,witness:{}};r.n++;for(let {w,p,rows}of cells){let M=0;for(let i=0;i<k;i++){let z=0,R=rows[E[i]];for(let b of E)z|=R[b];if(z===127)M|=1<<i}A[M]+=w;}
+let dense=A[N-1];for(let j=0;j<k;j++){let t=1<<j;for(let a=0;a<N;a+=2*t)for(let b=a;b<a+t;b++)A[b]+=A[b+t];}
+let min=Array(k+1).fill(D+1),saves=Array(k+1).fill(0),small=k;for(let a=1;a<N;a++){let b=pop(a);if(A[a]<min[b]){min[b]=A[a];saves[b]=a}if(A[a]===dense&&b<small)small=b;}
+r.hist[small]=(r.hist[small]||0)+1;if(small>r.minBankMax){r.minBankMax=small;r.Emax=E;r.exampleBank=E.filter((_,j)=>saves[small]>>j&1);r.dense=frac(dense,D);}
+for(let b=1;b<=k;b++)if(min[b]>r.by[b]){r.by[b]=min[b];r.witness[b]={E,bank:E.filter((_,j)=>saves[b]>>j&1)}}
+seed=(Math.imul(seed,1664525)+1013904223)>>>0;if(seed%71===0){let direct=0,b=1+seed%k,chosen=E.filter((_,j)=>saves[b]>>j&1);for(let {w,p}of cells){let all=chosen.every(a=>{let z=0;for(let e of E)z|=1<<Math.floor(7*((p[e]-p[a]+T)%T)/T);return z===127});if(all)direct+=w;}if(direct!==min[b])throw Error("direct");checks++}}
+for(let r of Object.values(out)){r.by=r.by.map(x=>frac(x,D));}console.log(JSON.stringify({D,cells:cells.length,checks,out}));

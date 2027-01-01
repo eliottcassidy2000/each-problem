@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3028,
-  "next_id": "klein:2026-07-05:S143",
+  "next_index": 3029,
+  "next_id": "kps:2026-07-05:S1",
   "completed": [
     {
       "index": 2283,
@@ -11682,6 +11682,20 @@
         "8b7338adc9de50363fc122ffc82e165f9fa7655b",
         "754c876684b73e6c27f4dc4a1a74b2b1ad419364",
         "3dde024de76654aec03f332ea5a82b1785ebfe11"
+      ]
+    },
+    {
+      "index": 3028,
+      "id": "klein:2026-07-05:S143",
+      "source": "b670bfed02b4f03e43889316b735cb54eabe4496",
+      "output": "lonely-runner/erdos-named-03028-klein-s143-exact-conditioned-steering-classification.md",
+      "commit": "54afefee1e54160fe6e784a0d6ae251354741f9c",
+      "proof": "exact conditioned orbit rates, all-height finite expensive orders; full b9-12 grid classification plus primitive exceptional global closure, 569167 grids and 231 interval nodes",
+      "support": [
+        "6cdf5d39e624856085c6185372f74a9196ff3825",
+        "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1521-from-mac-mini-2026-07-01-mac-mini-s79-the-lrc-witness.md",
+        "a3a7eadaa26a01409fe18f23bcff65cefc3a5c7d",
+        "69be7a9e0418eaa13b91dceacc077d93b329caf3"
       ]
     }
   ],

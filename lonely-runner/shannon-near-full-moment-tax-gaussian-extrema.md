@@ -24,3 +24,23 @@ Explicit γ_d:
 For each fixed d, optimal omitted nodes lie at M/2 + (√M/2) times these Gaussian roots up to o(√M). This gives a new continuum counterpart of the size-biased-binomial median at d=1. It is an asymptotic statement for the abstract signed moment cone, not a physical LRC construction or lower bound.
 
 Archive links: [Vitali atom cone](https://github.com/eliottcassidy2000/math/commit/2ffabee7b7193cd6b7e1bf1648714f9dfb81488d), [degree-sensitive tails](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033), [finite score corrections](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8). The omitted-node product and fixed-depth signed null moments are literal marks, not independent Bernoulli approximations.
+## Exact omitted-support replay
+Enumerated every d-subset with BigInt numerator and denominator cross-products. Values below are displays only; choices are exact (first minimizer in case of ties).
+
+|M|d|omitted nodes|scaled tax|supports|
+|---:|---:|---|---:|---:|
+|20|1|10|0.787977171|20|
+|20|2|9, 12|0.804723104|190|
+|20|3|8, 10, 13|1.046962675|1140|
+|40|1|20|0.792913849|40|
+|40|2|18, 23|0.842261964|780|
+|40|3|17, 20, 24|1.079446496|9880|
+|60|1|30|0.794567111|60|
+|60|2|28, 33|0.840001543|1770|
+|60|3|26, 30, 35|1.085940669|34220|
+|80|1|40|0.795395128|80|
+|80|2|38, 43|0.854188857|3160|
+|100|1|50|0.795892374|100|
+|100|2|47, 54|0.846940632|4950|
+
+56390 candidate supports. The scaled tax need not approach the limit monotonically because nodes are integral.

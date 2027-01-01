@@ -280,10 +280,12 @@
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Nets.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/PartialMoves.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/SortedControls.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Stage.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Stage.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/TwoRounds.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Words.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 160,
+  "lexicographic_cursor": 162,
   "passes": [
     {
       "full_files": [
@@ -1149,8 +1151,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/ad27b700b1101b2b55bd601c891f72688836e0d5",
       "finding": "Sharp per-key semantic unmatched tariff from MatchKeys and Enough; exact sum and tightened capacity. No independent Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/TwoRounds.lean",
+        "AbcConjecture/Foundations/DiagonalArgument/Rearrangement/Placement/Words.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/eae74085c5b3c290f0301466c22bcdeaa831f774",
+      "finding": "Two-round scalar capacity without coarse factor B, sharp empty-port and payload-rounding budgets; semantic source argument, no Lean replay"
     }
   ],
-  "scope": "253/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 253
+  "scope": "255/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 255
 }

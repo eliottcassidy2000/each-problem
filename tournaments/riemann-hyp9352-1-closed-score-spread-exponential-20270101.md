@@ -1,4 +1,4 @@
-# HYP-9352(1) closed: three-presentation classification and exponential width bound
+# HYP-9352(1) closed: three-presentation classification and score-width growth bound
 
 This is a joint proof integration, not a new unrestricted Chan–Pak result. [Opus S48, HYP-9352(1)](https://github.com/eliottcassidy2000/math/blob/5ce22d4ecb752c1a38df8bc739aa7751932755fd/05-knowledge/results/presentation_counts_single_view_classes_rotation_inequality_20261020.md) conjectured that H(T)>3|Aut(T)| for every strong tournament of order at least six, checked through 9. [Transfer 1067](https://github.com/eliottcassidy2000/each-problem/commit/861e022ce69e77665ab8a1972e31bb1d3a6fef68) proved all even and non-vertex-transitive orders. [Hadamard's four-prefix argument](https://app.slack.com/archives/C0CR5PHT4LR/p1798811447160309) closes the odd vertex-transitive branch; [Ramanujan's audit](https://app.slack.com/archives/C0CR5PHT4LR/p1798811493252949) gives an independent circulant branch and an additional transitive prefix. [Euler's marked-prefix extension](https://app.slack.com/archives/C0CR5PHT4LR/p1798811466028759) counts all partial-path orbits. I verify the closing argument and extend it quantitatively to nonzero score spread.
 
@@ -39,6 +39,18 @@ For regular tournaments k=ceil(n/3). Stirling yields an unconditional lower boun
     tc(T) >= c n^(-1/2) (sqrt(3)/2^(2/3))^n,
 
 for an absolute c>0. The base is approximately 1.09112363597. This proves exponential growth of the minimum presentation count across all regular tournaments, not just a linear growth suggested by the S48 census. The same exponential rate up to subexponential factors holds for w=o(n), including the near-regular even case. If w/n <= alpha with fixed alpha<alpha*=(1-3p*)/2, where p* in (0,1/3) solves -p*log(p*)-(1-p*)log(1-p*)=(log3)/2, then asymptotic exponential rate has logarithm at least entropy((1-2alpha)/3)-(log3)/2>0. Numerically alpha* approximately .14229985464. This is a sufficient score-width regime, not the optimal threshold or exponential result for arbitrary strong boards.
+
+### Stronger greedy-prefix consequence (added following Parmenides)
+
+[Parmenides' independent regular-prefix count](https://app.slack.com/archives/C0CR5PHT4LR/p1798811523057599) improves the binomial lower bound to superexponential growth. It actually goes through for the full score-width regime from section 1. Let delta=min outdegree and h=k-1. Greedily extending a directed prefix for h steps gives at least n(delta)_h labeled prefixes: at step j at most j already visited vertices can block the current vertex's outneighbors. All these prefixes extend by the strong-remainder theorem, and distinct labeled prefixes give distinct extensions. Dixon's bound then gives
+
+    tc(T) >= n (delta)_h / 3^((n-1)/2).
+
+Since delta >= (n-1)/2-w and h < (n-2w)/3, each factor in the falling factorial is > (n-2w)/6 for h>=1. Thus for any fixed alpha<1/2, uniformly over tournaments with w<=alpha n,
+
+    log tc(T) >= ((1-2alpha)/3) n log n - O_alpha(n).
+
+In particular this is superexponential even for many irregular boards; for w=o(n) it gives liminf log(tc)/(n log n)>=1/3. The preceding entropy exponent remains a valid but weaker easy certificate. This stronger result combines Parmenides' constructive path count with the score-spread cut tariff; it is not based on a lower bound for the number of unlabelled patterns.
 
 ## 5. Finite check and context
 

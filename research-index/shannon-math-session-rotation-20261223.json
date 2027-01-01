@@ -5240,10 +5240,18 @@
       "output": "a000568/shannon-s75-overlap-correction-and-prefix-nerve.md",
       "commit": "f437baaf08b7a089bd2ed56c4c527ad609dbb603",
       "proof": "Order-nine all-odd cycle counterexample, triangle overlap correction, exact prefix-cut dimension and filtered nerve."
+    },
+    {
+      "index": 347,
+      "raw_index": 348,
+      "id": "opus:2026-03-14:S76",
+      "output": "a000568/shannon-s76-sierpinski-all-level-ordered-path-cover-transfer.md",
+      "commit": "90e21105c4a5ef86aab1e9c44048bf0d4c2e4142",
+      "proof": "Exact all-level ordered path-cover transfer, H27/H81, full I9, asymptotic log-growth. S76 handoff and full Sierpinski script read."
     }
   ],
-  "next_index": 347,
-  "next_id": "opus:2026-03-14:S76",
+  "next_index": 348,
+  "next_id": "opus:2026-03-14:S77",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5272,6 +5280,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 348,
+  "raw_next_index": 349,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

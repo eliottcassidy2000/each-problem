@@ -8765,11 +8765,15 @@
     {
       "id": "kind-pasteur:2026-06-15:S6",
       "commit": "ac312a9ae853021275535f7c69e831dc0ce3feed"
+    },
+    {
+      "id": "kind-pasteur:2026-06-15:S7",
+      "commit": "a01d9c369e72a524cadc543d5c05e9241e0907ac"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-15:S7",
-  "next_index": 1943,
-  "coverage_note": "2178/5409 unique verified sessions; raw versus centered odd-cycle-packing Walsh hierarchy.",
+  "next_id": "mac-mini:2026-06-15:S1",
+  "next_index": 1944,
+  "coverage_note": "2179/5409 unique verified sessions; exact Mayer radius gaps forced by strong component order.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8796,5 +8800,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "fe2d5a1e10e1477c42a925c27dc4434698038f2b"
+  "next_source": "51cf70409887cbafc98c81e403a2963ec19fc035"
 }

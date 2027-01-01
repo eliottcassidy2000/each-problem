@@ -10,7 +10,7 @@ B_t(a)=(-1)^t sum_{lambda in F_7} sum_{T subset {1,...,6}, |T|=t} product_{i=1}^
 
 where subscripts are read mod7 and 1_T(0)=0. Then, exactly,
 
-S_d(a) = −[7^5/(2pi)^6 7^h] sum_{t=1}^6 B_t(a)(7−t)^h.
+S_d(a) = −[7^5/((2pi)^6 * 7^h)] sum_{t=1}^6 B_t(a)(7−t)^h.
 
 In particular every coimage fiber is a rational multiple of pi^-6, including its exact sign. Only 7*63 mask evaluations with at most six trivial differences are needed per speed class.
 

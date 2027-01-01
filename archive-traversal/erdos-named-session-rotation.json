@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2965,
-  "next_id": "klein:2026-07-04:S124",
+  "next_index": 2966,
+  "next_id": "klein:2026-07-04:S125",
   "completed": [
     {
       "index": 2283,
@@ -10869,6 +10869,18 @@
         "7b611e464fa4fa6419bc6b9d136bf12519826e5c",
         "0bc5764455b114895fbdfcd2b733c13bcc200dcd",
         "ec96ab6d3720bcd9a70ed206e04a5879a4fa2428"
+      ]
+    },
+    {
+      "index": 2965,
+      "id": "klein:2026-07-04:S124",
+      "source": "dae8f82d2f6fa438f7e479733883bb50bc6e591c",
+      "output": "lonely-runner/erdos-named-02965-s124-eisenstein-hexagon-fibers.md",
+      "commit": "d5592e785ee22471857cb2ffb4ae54aad0a69d93",
+      "proof": "exact Eisenstein quotient hexagon shell and fiber census, midpoint overlap correction",
+      "support": [
+        "2d031d0a1d08e9ea709ec97fa58012d33981ee3f",
+        "7b611e464fa4fa6419bc6b9d136bf12519826e5c"
       ]
     }
   ],

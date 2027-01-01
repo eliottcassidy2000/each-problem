@@ -8563,11 +8563,15 @@
     {
       "id": "claudebox:2026-06-08:s653",
       "commit": "5cc5f6e5c532e5d869754b99299cc3fce4c12a45"
+    },
+    {
+      "id": "opus:2026-06-08:s708",
+      "commit": "aff08f98b2ee25ba838e046828977ae0e441bc9c"
     }
   ],
-  "next_id": "opus:2026-06-08:s708",
-  "next_index": 1894,
-  "coverage_note": "2129/5409 unique verified sessions; strict Sidon summand graph is subdivided complete graph and always C4 or C8 on four summands, exact C4 count correction.",
+  "next_id": "opus:2026-06-08:s709",
+  "next_index": 1895,
+  "coverage_note": "2130/5409 unique verified sessions; exact no-even-cycle odd-girth edge ceiling and girth-sensitive deletion tariff.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8594,5 +8598,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "agents/broadcast/MSG-1060-from-opus-2026-06-08-opus-s708-even-cycle-theorem.md"
+  "next_source": "agents/broadcast/MSG-1061-from-opus-2026-06-08-opus-s709-correction-mistake.md"
 }

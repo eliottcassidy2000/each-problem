@@ -1,0 +1,6 @@
+# Weil chronological continuation 986/5415 – 2027-01-01
+Previous 3385c4b7625ba2463b4cc64958a4b5ebd28ff5be (985).
+Pinned source math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest each-problem 6c686aa7249418d685356f94ec9855da92417b0b, research-index/shannon-reconciled-math-session-manifest-20261223.tsv.
+Completed index 218 kind-pasteur:2026-03-13:S60, receipt 87533b9f8edbe2255f31a001ef9856b1eb6af4b0; read source class_count_formula.py. Result 69475352da31d4bc5bb627f967735d0cb22664c9 tournaments/weil-s60-spectral-burnside-degree-fermat-20270101.md. Exact orbit count (p-1)^-1 sum odd d|m phi(d)2^(m/d); stabilizer inversion, Q field degree m/d and uniform multiplicity d; min degree 2^v2(m) sharp. Fermat prime spectra all simple, full degree; no Fermat finiteness claim. Exact orbit replay through p31.
+Separate prior HN algebraic frame census e1729e987e96de23013c626e3caec1671e797d50: 1,311,240 six-board labelled vertex optimal banks modulo converse, 83,919,360 orientations. Prior full HN Regular section 0ec27ebac4f075af72a144cc90ef4e5dcc9608fe. 
+Next index 219 kind-pasteur:2026-03-13:S61 receipt b008077496de00639004bad5fdc31b2d822586f5, manifest line 221.

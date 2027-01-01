@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2992,
-  "next_id": "opus:2026-07-04:S69",
+  "next_index": 2993,
+  "next_id": "opus:2026-07-04:S70",
   "completed": [
     {
       "index": 2283,
@@ -11219,6 +11219,19 @@
         "63f7b9f03cc32885d49cfff0aed862e87d9ce611",
         "5de87a2ccc46624e6033c9945558d6cb1bffe32c",
         "e89af5ec9fe113a652735599f5f2b884fe56a005"
+      ]
+    },
+    {
+      "index": 2992,
+      "id": "opus:2026-07-04:S69",
+      "source": "1371f69a727b16c39b0bfe73b21a07d24977ee40",
+      "output": "lonely-runner/erdos-named-02992-s69-tree-corrected-lift-cover-capacity.md",
+      "commit": "94d67d933ff45ae74449bdf18abea4f435e0c456",
+      "proof": "sharp pair-overlap lower bound, maximum spanning tree certificate and CRT component separation",
+      "support": [
+        "bb4b25f1b9791286371cd99b376a3d9aa934f5de",
+        "235ae273aadcd7837f231128cff5c9d708a389f0",
+        "5e0928ac361017654c36e0c0ac3be97d58840c47"
       ]
     }
   ],

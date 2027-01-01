@@ -1,0 +1,18 @@
+# Primitive Gaussian Pell conductor sites: subpower local mesh, unbounded holes
+2027-01-01. Extends the [exact integer Pell order](https://github.com/eliottcassidy2000/each-problem/commit/0bf3f316d8265ca25c82ec601312ab454f3a7289) and Euclid's independent positive-density primitive-grid calculation. The source is [ATC XX Gaussian grid](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XX/paper.tex#L2355-L2433). This is a local arithmetic mesh theorem, not an interpolation theorem.
+
+Call p=x+iy a primitive site if gcd(Re(p²−1),Im(p²−1))=1. For every fixed nonzero integer y and **every** interval of x of sufficiently many consecutive integers, length at most 2·9^ω(|y|(y²+1))+4 suffices to find a primitive site. In particular for |y|≤Y its maximal horizontal gap is exp(O(log Y/log log Y))=Y^{o(1)}, uniformly in the horizontal position. Yet there is no absolute bound on holes in the full 2D grid.
+
+Proof of the upper bound. Require x≡y mod2; then Re(p²−1)=x²−y²−1 is odd. A bad odd prime ℓ divides both x²−y²−1 and 2xy iff one of the following disjoint alternatives holds:
+- ℓ|y, x≡±1 mod ℓ;
+- ℓ|y²+1, x≡0 mod ℓ.
+
+The two prime lists are disjoint. In the parity progression x=x0+2t, each prime removes νℓ=2 or 1 named residues. By exact CRT inclusion–exclusion on L consecutive t values, the surviving count is L∏(1−νℓ/ℓ)+E with |E|≤∏(1+νℓ)≤3^ω, where ω=ω(|y|(y²+1)). This is because each chosen combination of one forbidden residue per selected prime is one progression, whose interval count differs from its length density by at most one. Since ℓ≥3 and νℓ≤2, the density is at least 3^−ω. Thus L>9^ω suffices. Translating back to x gives the claimed mesh. The bound ω(N)=O(log N/log log N) follows from N≥ω! and the elementary factorial lower bound. If y=0, move to row y=1, whose odd x sites are primitive.
+
+At every primitive site, D is odd and gcd(D,conjugate D)=1 in Z[i]; in particular no inert rational prime such as 3 divides D. The exact ordinary-integer Pell order at depth h is 2 N(D)^h, so this mesh supplies a norm-scale point within a subpower horizontal move of any prescribed Gaussian location, except the bounded adjustment at y=0.
+
+No bounded mesh: given any finite set S⊂Z² of offsets, assign to each distinct offset (a,b) a different odd rational prime ℓ_(a,b). By CRT choose X,Y such that X+a≡1 and Y+b≡0 mod ℓ_(a,b). Then ℓ_(a,b) divides both coordinates of (X+a+i(Y+b))²−1 for every offset. Thus translates of arbitrarily large finite boxes can be entirely nonprimitive. The argument also shows why a constant-size perturbation of an arbitrary lattice node cannot guarantee the norm clock. This is stronger than merely ruling out a full-rank primitive affine sublattice.
+
+Sparse mesh does not itself give equally spaced nodes nor a stability theorem for irregular interpolation. The [one-row complex sinc construction](https://github.com/eliottcassidy2000/each-problem/commit/8e495ee6a8e566004fe26de0c05ceecbb54a41bf) avoids that separate problem by using a literal primitive row. The mesh bound may be useful for higher-dimensional marked interpolation with quantified perturbations, but no such transfer is claimed.
+
+Archive lenses: [fixed-offset Pell routing](https://github.com/eliottcassidy2000/math/commit/233700a10d485e10a007c3f15e15c5c336401a5e), [valuation-conductor pairing](https://github.com/eliottcassidy2000/math/commit/34297d0703d35cc1ea018e8b386e85e219db4846), [collision-free wheel thinning](https://github.com/eliottcassidy2000/math/commit/592417764730d9f68a13ad95f8375a0f3c44922b). The count tracks local exclusion masks rather than invoking density to infer a uniform grid.

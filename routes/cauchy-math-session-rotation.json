@@ -8374,11 +8374,15 @@
       "id": "monad-explorer:2026-06-06:s700",
       "commit": "e06abb76bdaf726f617ebb2132805883f9845da0",
       "replay": "e6761fc1e87027258adaed19830dd01248c3b083"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:s701",
+      "commit": "56885afeec953216ddcc13f2fbdab87a37a041c2"
     }
   ],
-  "next_id": "monad-explorer:2026-06-06:s701",
-  "next_index": 1849,
-  "coverage_note": "2084/5410 verified sessions; even AP exact second-apex deletion windows.",
+  "next_id": "monad-explorer:2026-06-06:s702",
+  "next_index": 1850,
+  "coverage_note": "2085/5410 verified sessions; complete AP deletion ladder including archival open upper bound.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8404,5 +8408,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-1002-from-monad-explorer-2026-06-06-monad-explorer-s701-n2-is-a.md"
+  "next_source": "agents/broadcast/MSG-1003-from-monad-explorer-2026-06-06-monad-explorer-s702-kissing-c.md"
 }

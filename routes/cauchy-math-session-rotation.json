@@ -9116,11 +9116,15 @@
     {
       "id": "codex:2026-06-19:S40",
       "commit": "4c4487364a59fe78fc1bbd9370f1d8eacf97eb6e"
+    },
+    {
+      "id": "codex:2026-06-19:S41",
+      "commit": "e9ce24c0b584e813ede91af0296ee9a9f2ff3711"
     }
   ],
-  "next_id": "codex:2026-06-19:S41",
-  "next_index": 2029,
-  "coverage_note": "2264/5407 unique verified sessions; quarter-p1 shell-gated far tax for base heights 37–60, all higher far clocks.",
+  "next_id": "codex:2026-06-19:S42",
+  "next_index": 2030,
+  "coverage_note": "2265/5407 unique verified sessions; complete B13 all-height far discrepancy maximum and exception counts.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

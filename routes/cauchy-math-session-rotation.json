@@ -8908,11 +8908,15 @@
     {
       "id": "mac-mini:2026-06-17:S3",
       "commit": "f01d3b76a3f3c47cb7f27044f190d0457a6404bf"
+    },
+    {
+      "id": "mac-mini:2026-06-17:S4",
+      "commit": "2fa8582795c050b38135fc09b88bdc9ddd05c759"
     }
   ],
-  "next_id": "mac-mini:2026-06-17:S4",
-  "next_index": 1977,
-  "coverage_note": "2212/5409 unique verified sessions; fixed-core eventual exact peeling dip formula with literal peak-side slopes and periodic phase register.",
+  "next_id": "mac-mini:2026-06-17:S5",
+  "next_index": 1978,
+  "coverage_note": "2213/5409 unique verified sessions; exact primitive endpoint width tariff, inclusive escape and quadratic bounded-height cutoff.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8939,5 +8943,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "ff4d8152bb92a45bd367b6bac6110dcd70803152"
+  "next_source": "2a17e5ac05157b3d685302416f0c81721bea8cf6"
 }

@@ -8694,11 +8694,15 @@
     {
       "id": "kind-pasteur:2026-06-13:S4",
       "commit": "8cad1257be20853268b00afd8b522c5d8891d618"
+    },
+    {
+      "id": "kind-pasteur:2026-06-13:S5",
+      "commit": "c3b9bc41e52d9d2c03ff4611db7ddd365bf864e2"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-13:S5",
-  "next_index": 1926,
-  "coverage_note": "2161/5409 unique verified sessions; exact adjacency spectrum separates skew characteristic polynomial and marked coronal by parity.",
+  "next_id": "kind-pasteur:2026-06-14:S2",
+  "next_index": 1927,
+  "coverage_note": "2162/5409 unique verified sessions; exact Hamilton switching orbit conditional mean and spine size-biased error.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8725,5 +8729,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "cc7f78e3aaf5ec64c050f5240d712df295f54af5"
+  "next_source": "8d9999211ad109d19f2c0bcb2575021652c84f7b"
 }

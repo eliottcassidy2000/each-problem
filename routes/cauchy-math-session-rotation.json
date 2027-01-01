@@ -8984,11 +8984,15 @@
     {
       "id": "mac-mini:2026-06-18:S7",
       "commit": "5e64e884e5a362a5f5f4c3d1f52f30f166f93f3b"
+    },
+    {
+      "id": "mac-mini:2026-06-18:S7-angleA",
+      "commit": "058eb6e5f8e2d55c8cdb0a42ee5f8dc4d9eff56f"
     }
   ],
-  "next_id": "mac-mini:2026-06-18:S7-angleA",
-  "next_index": 1996,
-  "coverage_note": "2231/5408 unique verified sessions; exact all-sector consecutive AP rational collars N>=L^2 and limiting 7-sector deficit constant 127/35.",
+  "next_id": "mac-mini:2026-06-18:S7-angleB",
+  "next_index": 1997,
+  "coverage_note": "2232/5408 unique verified sessions; exact six-dual adaptive moment envelope and physical counterexample to fixed dual identity.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9016,5 +9020,5 @@
     "opus:2026-06-06:s699jk",
     "kps:2026-06-18:S8"
   ],
-  "next_source": "c9d5330a8941904c73cd122f3a57b621bee6eb58"
+  "next_source": "20704eb6db9d47890ca1865064d0c8ed5d336aed"
 }

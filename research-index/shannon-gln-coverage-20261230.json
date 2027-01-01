@@ -339,10 +339,15 @@
     "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Control.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/EvaluatorCorrectness.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Packing.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Slots.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Slots.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/Barycenter.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/FixedPoints.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/Minimizers.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/NearestPoint.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 220,
+  "lexicographic_cursor": 225,
   "passes": [
     {
       "full_files": [
@@ -1401,8 +1406,19 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/c96d9ebbe197d715ddc26b4412eb24c9fdbede99",
       "finding": "Actual packing/slots modules; exact aligned shared dyadic pool and sharp logarithmic static reserve separation. Semantic alternative, not new Fn certificate."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/HadamardValuedLattices.lean",
+        "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/Barycenter.lean",
+        "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/FixedPoints.lean",
+        "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/Minimizers.lean",
+        "AbcConjecture/Foundations/HadamardValuedLattices/Barycenters/NearestPoint.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/40f669b2c4efb8b907943d0f842b3d52dd30e25c",
+      "finding": "Exact nested projection rate with arbitrary slow tail realization; W1 group defect tariff and sharp half-Hölder circumcenter perturbation exponent."
     }
   ],
-  "scope": "312/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 312
+  "scope": "317/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 317
 }

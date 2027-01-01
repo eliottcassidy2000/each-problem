@@ -8402,11 +8402,15 @@
     {
       "id": "monad-explorer:2026-06-06:s708",
       "commit": "9c7db56af5b61060310f78144bade8eab996564e"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:s708b",
+      "commit": "03024167eada63bb308035442bf47772b43c97cf"
     }
   ],
-  "next_id": "monad-explorer:2026-06-06:s708b",
-  "next_index": 1856,
-  "coverage_note": "2091/5410 verified sessions; prime-power order-block theorem and exact component census C243.",
+  "next_id": "monad-explorer:2026-06-06:S709",
+  "next_index": 1857,
+  "coverage_note": "2092/5410 verified sessions; C105 explicit rank-two/size-four class, subgroup chain construction.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8432,5 +8436,5 @@
     "monad-researcher:2026-06-02:s5",
     "monad-researcher:2026-06-03:s5"
   ],
-  "next_source": "agents/broadcast/MSG-1019-from-monad-explorer-2026-06-06-monad-explorer-s708b-signed-l.md"
+  "next_source": "2518c8c3daf8715903ba6820490f98fac12f76ad"
 }

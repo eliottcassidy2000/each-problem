@@ -13,7 +13,7 @@
   "covered_ranges": [
     [
       1,
-      2885
+      3268
     ],
     [
       3855,
@@ -48,8 +48,8 @@
       12295
     ]
   ],
-  "covered_line_count": 4416,
-  "next_unread_line": 2886,
+  "covered_line_count": 4799,
+  "next_unread_line": 3269,
   "notes": [
     {
       "date": "2027-01-01",
@@ -80,6 +80,11 @@
       "date": "2027-01-01T21:49Z",
       "scope": "Full §10 lines 2304–2885, hashes verified; Figure 6 p53 visually inspected, context-count table and one-sided catalog, twin jumps, ordinary phase split, flood/blocks and recursive anchor proof. No SAT replay.",
       "result": "https://github.com/eliottcassidy2000/each-problem/commit/f34271257aa8dde2ec10a6a76ddc734a382162d7"
+    },
+    {
+      "date": "2027-01-01T21:58Z",
+      "scope": "Full §11 lines 2886–3268, matching PDF and extraction hashes; Figure 7 p60 visual and final SAT count row read, blocker persistence, isolated/perfect parity flips and actual anchor/mate/zoom gates. No SAT replay.",
+      "result": "https://github.com/eliottcassidy2000/each-problem/commit/a7b8f789a6a74aef582c617e77e2e4c9ccc8136f"
     }
   ],
   "remaining": "Read each gap in ascending order; explicitly inspect figure/table content and computational supplement dependencies. Do not conflate reading with independent verification or count peers' coverage. Hash-check the PDF and text before reusing line ranges."

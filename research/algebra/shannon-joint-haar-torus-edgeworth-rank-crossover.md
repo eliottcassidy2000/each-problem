@@ -21,3 +21,15 @@ This proves A_H,B_H; h=0 is just finite Fourier exponential convergence. On K do
 In particular rank 1 has a universal negative *relative k^(-1/2)* origin subtraction before the Edgeworth term. Rank 2 combines the geometric quartic tariff with subtraction at the same order, B_H−A_K/A_H. Rank≥3 has the quartic coefficient B_H as its first possible integer-power relative correction. Thus the origin subtraction must not be absorbed into a generic O(1/k) in rank1, nor omitted at rank2. These coefficients still do not name the whole relation lattice.
 
 Archive lenses: [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f), [degree-sensitive tails](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033), [finite score corrections](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8). The named quotient and its torsion enter the exact leading volume, whereas the fourth cumulant sees the actual projected weight distribution. This is an abstract compact torus theorem, conditional on GLn's stated Haar premise for prime data.
+## Named collision at the first two asymptotic tariffs, distinguished at sixth cumulant
+
+Take d=3 and uniform weight steps {0,±e₁,±e₂,±e₃}. Consider annihilator lattices Λ_a=ker(a·)∩Z³ and Λ_b=ker(b·)∩Z³, with primitive positive normals a=(4,9,13), b=(1,11,12). Both H=Ann Λ are subdirect one-dimensional tori, all coordinates nonzero. Their exact power registers are
+Σ a_i²=Σ b_i²=266; Σa_i⁴=Σb_i⁴=35378; Σa_i⁶=5362346, Σb_i⁶=4757546.
+
+The quotient is the ordinary integer walk of steps {0,±a_i} or {0,±b_i}, each with multiplicity1. Both variance σ²=76, fourth raw moment 10108; the sixth raw moment gap is exactly 172800. Therefore these different named lattices agree on covolume, variance, and first normalized Edgeworth coefficient. In the one-dimensional Fourier expansion, the second relative coefficient is
+C₂=−κ₆/(48σ⁶)+35κ₄²/(384σ⁸),
+where σ² denotes variance and κ_{2j} cumulants. This follows by integrating the sixth log-characteristic term and square of the fourth term, using Gaussian sixth/eighth moments 15 and105. Since σ² and κ₄ tie while Δκ₆=Δμ₆, their k^-2 relative coefficient differs by −172800/(48·76³)=−225/27436. The ambient root-return contribution to the excess is exactly the same, not merely asymptotically. Thus
+Δ_k(a)−Δ_k(b) ~ −225/[27436√(152π)] k^(−5/2).
+Both subgroups agree on the two leading tariff coefficients and differ strictly at the next order.
+
+Independent BigInt convolution of the seven steps through degree32 confirms the two exact scalar moment sequences also agree at every k≤11; the first difference is k=12, return counts 358198369 vs 358198393 (gap−24); at k=13 counts 2320794087 vs 2320794711 (gap−624). Recurrence: C_(k+1)(t)=C_k(t)+Σ_i[C_k(t−a_i)+C_k(t+a_i)] and start C₀(0)=1; use b for the second bank. Denominator is 7^k and the equal ambient count cancels. All computations integral. This is a particularly low-dimensional instance of matching quartic scalar observers while retaining distinct higher signed return data.

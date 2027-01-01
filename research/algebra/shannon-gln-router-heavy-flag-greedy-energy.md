@@ -1,0 +1,17 @@
+# GLN router-use epoch: exact named heavy-flag energy
+
+Complete pinned source modules read: [IterationStep](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/IterationStep.lean), [Packing](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/Packing.lean), [RouterUses](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/DiagonalArgument/Splitting/RoutingMove/RouterUses.lean). This is arithmetic analysis, not a kernel replay.
+
+For cloud o write x_o=|H|min(r_o,z), L=ld+1, B=2β|H|. There are x_o active sites with one light and two heavy bits. By wid and st3 the exact load M_o=L l_o+B f_o with 0≤l_o≤x_o,0≤f_o≤2x_o. Good gives Σf_o≤2σ. Source cost_sum_sq_loads_le_light_add_heavy uses 2Σ(Lx_o)^2+8|H|B²zσ (with r≤z). Expanding directly instead gives
+
+ΣM_o²≤Σ L²x_o² +4|H|zσ B(L+B).
+
+Indeed the cross term ≤2LB x_max Σf, and Σf²≤2x_max Σf, with x_max≤|H|z. This removes the factor 2 on light energy at no larger heavy cost whenever L≤B. Equality in the increment is possible on one maximal cloud with all three flags set and σ=x_max. Crucially the inequality holds even for invalid one-hot codes, as required by the ALL Good premise. With L≤B the preceding RoutingMove energy calculation may use concentration κ=1 rather than 2, with the retained heavy tariff; no new witness is needed.
+
+Exact named envelope: sort x decreasing, set F=min(2σ,2Σx) and f_i=min(2x_i,max(0,F−Σ_{j<i}2x_j)). The maximum relaxed flag energy is exactly Σ(Lx_i+B f_i)^2. Set every light bit, then take total heavy count F. If x_i≥x_j and f_i<f_j, swap to increase objective (both counts fit). After sorting f this way move one heavy unit from later j to earlier unsaturated i; gain is 2B[L(x_i−x_j)+B(f_i−f_j)+B]≥0. Filling in order gives the exact expression. Each f_i can be split between two color classes of capacity x_i with global totals ≤σ by evenly splitting each and balancing odd extras. This is realizable when old labels do not consume quota; otherwise still upper bounds.
+
+When flags obey the one-hot guard, l_o=x_o−f_o, f_o≤x_o. Put δ=max(0,B−L); same formula with capacity x_i instead of 2x_i and δ instead of B. When B<L take no heavy flags. Thus ΣM²≤ΣL²x²+2|H|zσ(2Lδ+δ²). Cannot simply substitute this conditional bound into the current epoch because invalid profiles can be Good. A possible guarded normalization sets load zero on invalid charts (guard already annihilates that chart's weight); this needs a separate static-gadget proof and observable bookkeeping.
+
+Independent brute replay: for up to four clouds x_i in {0,1,2,3}, L,B=1..4, σ=0..5, enumerate every f-vector with Σf≤2σ using either capacity 2x or x for both versions. Compared exact maximum to prefix-filled objective in 65,280 parameter cases and 2,675,984 eligible vectors, zero mismatches.
+
+Archive lenses: [pair-normalized Pascal caps](https://github.com/eliottcassidy2000/math/commit/7867ec3aa498c1a68967acccda4676c941193122), [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [named boundary tariff](https://github.com/eliottcassidy2000/math/commit/72a7a56a6e1e16bdf4d0b4b0451b44b8c8ad11b3). Packing already provides the literal bijection onto the live interval; the added result is optimal named capacity energy before uniformizing the load. No new global abc conclusion.

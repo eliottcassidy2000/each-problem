@@ -335,10 +335,11 @@
     "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator.lean",
     "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems.lean",
-    "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator/Control.lean"
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator/Control.lean",
+    "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Control.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 216,
+  "lexicographic_cursor": 217,
   "passes": [
     {
       "full_files": [
@@ -1375,8 +1376,15 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/b0feb5789474d65bdf4544252aedd6ed006a1680",
       "finding": "Exact duplicated control-tag shift rank and conditional joint signed Walsh alias law; equality consistency and pairwise-to-full fairness when data/control tags disjoint. Semantic result, no Lean replay."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/DiagonalArgument/Windows/PieceSystems/Control.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/e788b7efdbcd4dde4df860b756239f4801abd432",
+      "finding": "Actual piece-control selector/cardinal budget: arithmetic bounds Nq^1001; proposed local q^4 compression implies Nq^401 subject to exact imported-lemma replay."
     }
   ],
-  "scope": "308/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 308
+  "scope": "309/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 309
 }

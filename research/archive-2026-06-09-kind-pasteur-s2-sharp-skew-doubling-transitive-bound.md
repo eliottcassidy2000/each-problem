@@ -3,10 +3,8 @@
 Source: [THM-455, kind-pasteur S2](https://github.com/eliottcassidy2000/math/blob/f0abaf9bdcfa7aa43a1a4a84322c60dada02d3e8/01-canon/theorems/THM-455-trans-subtournament-doubling-and-tower.md). HYP-2360 proposes t+1 ≤ trans(D(T)) ≤ t+2, with the exact n≤6 census confirming it. Here is a sharp all-order replacement and explicit first counterexample.
 
 Let t=trans(T)≥2, and D(T) have skew matrix [[M,M+I],[M−I,−M]]. Then
-[
-t+1\le\operatorname{trans}(D(T))\le 2t-1.
-]
-The lower bound is the source's marked twin append. For the upper bound, take a transitive subset in D, with top and bottom index sets A,B. Both have size ≤t: bottom is the converse of T. Two different indices cannot both be doubled: if x→y in T, the vertices x_bottom,y_top,y_bottom form a directed triangle (x_bottom→y_top→y_bottom→x_bottom). If a transitive subset had size 2t, both |A|=|B|=t. As t≥2, B cannot be contained in A. Choose b in B\A. The induced tournament on A∪{b} in T is exactly the transitive order inherited from the top copies of A and bottom copy of b, since all cross orientations on distinct indices match M. This contradicts t. Hence 2t−1 is an absolute upper bound.
+**t+1 ≤ trans(D(T)) ≤ 2t−1.**
+For the lower bound append the bottom twin of the final vertex of a maximum top transitive chain. For the upper bound, take a transitive subset in D, with top and bottom index sets A,B. Both have size ≤t: bottom is the converse of T. Two different indices cannot both be doubled: if x→y in T, the vertices x_bottom,y_top,y_bottom form a directed triangle (x_bottom→y_top→y_bottom→x_bottom). If a transitive subset had size 2t, both |A|=|B|=t. As t≥2, B cannot be contained in A. Choose b in B\A. The induced tournament on A∪{b} in T is exactly the transitive order inherited from the top copies of A and bottom copy of b, since all cross orientations on distinct indices match M. This contradicts t. Hence 2t−1 is an absolute upper bound.
 
 ## Every upper bound is attained by a literal alternating marked word
 

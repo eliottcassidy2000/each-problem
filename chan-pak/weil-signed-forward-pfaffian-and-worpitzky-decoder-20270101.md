@@ -1,0 +1,31 @@
+# Signed forward-edge polynomial: sharp Pfaffian factor; exact Worpitzky decoder
+Source Opus S46b https://github.com/eliottcassidy2000/math/commit/9298ab53bacb6d05959cd2982f4de19705315402 (actual THM084-086 and session read). AI-assisted proof. The source's reversal law is correct, but signed quotient parity and regular variance corollary are not. Both open coefficient questions admit clean exact answers.
+
+## Signed Walsh support and a nonzero Pfaffian leading term
+For a labeled tournament let A be the skew sign matrix, A_ij=+1 iff i beats j and -1 otherwise, A_ii=0. Define SF_T(x)=sum over permutations sign(P) x^(forward arc count). This changes by sign of relabeling, unlike F. Write y=x-1 and m=floor(n/2).
+
+**Theorem:** SF_T(1+y) has exact order m at y=0 for EVERY tournament (n>=1), with coefficient
+ [y^m] SF_T(1+y) = ceil(n/2)! Pf(B),
+where B=A for even n, and B is A bordered by a column of ones and row of minus ones, zero corner, for odd n. Both Pfaffians are odd integers: every perfect matching product is odd and the number of matchings is odd. In particular no individual tournament can have a higher order at 1. The quotient by (x-1)^m is always palindromic, of degree budget n-1-m.
+
+Proof: expand each adjacent factor as 1+y/2+(y/2) A_ij. For each named selected edge set W, only linear forests can appear; include singletons as components. Reverse a path with s vertices. Its permutation sign changes by (-1)^binom(s,2), and its selected sign product by (-1)^(s-1). Therefore the two orientations cancel unless s≡1,2 mod4. Next permute the contracted blocks: swapping two blocks of sizes s,t changes permutation sign by (-1)^(st). If at least two blocks have odd size, interchanging those named blocks pairs opposite terms (blocks crossed in between contribute each twice in parity when both exchanged sizes are odd). Otherwise every block permutation has the same sign. The complete signed Walsh support is thus exactly linear forests with all component sizes congruent to 1 or 2 mod4, and at most one odd-sized component, singletons included. For such W of f edges and c nontrivial paths, its coefficient is
+ +/- 2^c (n-f)! (y/2)^f (1+y/2)^(n-1-f),
+with sign determined by concatenating any reference orientations of the blocks. Distinct W are distinct characters.
+
+For n=2m the largest number of legal blocks is m, attained only by perfect matchings; for n=2m+1 it is m+1, attained only by m pairs plus a singleton. In either case minimum f=m and c=m. For even n the residual signs are precisely the matching Pfaffian signs. For odd n place the singleton v last; its sign relative to the remaining ordered labels is (-1)^v (zero-based). The matching sum is exactly expansion of the bordered Pfaffian along its last column. This proves the formula. Since all off-diagonal entries are +/-1, the number of matching terms (2m-1)!! or (2m+1)!! is odd, hence the coefficient is never zero. n=1 follows directly. Reversal gives SF(x)=(-1)^binom(n,2) x^(n-1) SF(1/x); dividing by (x-1)^m cancels the parity because binom(n,2)≡m mod2. Thus the quotient is palindromic; the source's claim that division once always makes it anti-palindromic is false.
+
+**Sharp universal order at -1.** The full signed support formula gives the smallest possible power of x+1 on some board as n-1 minus the largest possible f. A spanning path is legal exactly n≡1,2 mod4. For n≡0,3 mod4 two blocks are necessary and sufficient (sizes 2,n-2 in the first case, 1,n-1 in the second). Distinct Walsh characters prevent identically zero leading sum. Hence the universal factors at ±1 are precisely (x-1)^m (x+1)^eta, eta=1 for n≡0,3 mod4 and 0 otherwise. This is a universal -1 order, not an individual exact assertion there.
+
+At n=4 the archive's c(T) is Pf(A) times a factor? The displayed formula SF=c(x-1)^2(x+1) gives y² coefficient 2c. Our theorem gives 2! Pf(A), so c=Pf(A) exactly. This answers OPEN-Q-016 in degree four and extends its first nonzero coefficient to every order. It is not a determinant expression for the entire signed polynomial.
+
+## Exact all-degree Worpitzky expansion
+Use unsigned F's complete coalesced odd-pack basis from https://github.com/eliottcassidy2000/proven-conjectures/commit/4e644f541ca493ee7fbd16d49e8c4891be14cb5c: q_d=sum 2^c over packs with occupied size l, cycle count c, (l-c)/2=d. Then
+ a_j(T)=[x^j] F_T(x)/(1-x)^n
+       =sum_d q_d [(j+1)^(n-2d)-j^(n-2d)].
+Indeed (x-1)^(2d) cancels the denominator to (1-x)^(n-2d), and ordinary Eulerian Worpitzky applies. Thus the coefficient of j^k is exactly sum_{d:n-2d>k} q_d binom(n-2d,k), for every k>=0. Top two n and binom(n,2) are universal (no factorial division); third and fourth corrections are q1(n-2) and q1 binom(n-2,2), q1=2t3. At n=6 the remaining new register is precisely q2=2c5+4 d33, not t4 or an unmarked local score statistic. This completely answers OPEN-Q-015 for all n, without regression. The coefficient map is triangular by degree, so it recovers exactly the same coalesced q as F.
+
+There is a literal coloring interpretation: assign vertices colors 0..j, require that color j appears, and choose a directed Hamilton path inside every nonempty color class (empty classes factor 1). Apply odd-pack identity within the fibers. Each pack must lie wholly in one color per cycle; contraction leaves n-l+c items freely assigned colors with j used, yielding (j+1)^(n-l+c)-j^(n-l+c). This is a colored path-cover count, not a claim of an ordinary lattice polytope's Ehrhart h* vector.
+
+Variance follows from the d=1 term: F_T(1+y) difference at y² is 2 t3 (n-2)!, so factorial second moment increases by 4t3/[n(n-1)]. For odd regular boards t3=n(n²-1)/24, giving Var=(n+1)/4, correcting the source's regular corollary. For even n balanced scores maximize t3. No global Hamilton extremal claim.
+
+Independent direct replay: all labeled boards n=2..5 and 50 deterministic boards each at n=6,7 (1198 boards). Enumerate literal permutations including sign, binomial-shift SF to y coefficients, compute Pf(B) by recursive expansion. All lower signed coefficients vanish and [y^m] agrees with ceil(n/2)! Pf(B) on every board, with no zero. This verifies the exact all-board assertion rather than merely a modulus. No Chan-Pak, P5 or unrestricted Collatz proof.

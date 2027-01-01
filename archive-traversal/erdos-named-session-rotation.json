@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3045,
-  "next_id": "mac-mini:2026-07-05:S55",
+  "next_index": 3046,
+  "next_id": "mac-mini:2026-07-05:S55b",
   "completed": [
     {
       "index": 2283,
@@ -11911,6 +11911,19 @@
         "24a4dd4e3c4ad634d66ed1cd9046f83b7e85ac60",
         "2740869ed302e3f80dadca6478485fa51a6f2b51",
         "83d7ae5aefd72f588f851d10687ff1d2c67ab7df"
+      ]
+    },
+    {
+      "index": 3045,
+      "id": "mac-mini:2026-07-05:S55",
+      "source": "a30ff22e73ebd638ea749b3566ce99f40c30aa25",
+      "output": "lonely-runner/erdos-named-03045-s55-q50-refutation-full-residue-lift.md",
+      "commit": "26a869e581802d5060dec9087ff0abfc78b95018",
+      "proof": "Q50 refuted on full residue lift; every q<=50 has margin<=1/13",
+      "support": [
+        "14f7f1f9c355edbea023ecb2adf77d42d43306e3",
+        "667096e303b485bff4861a4d8849595133dbc354",
+        "24a4dd4e3c4ad634d66ed1cd9046f83b7e85ac60"
       ]
     }
   ],

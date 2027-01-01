@@ -23,7 +23,7 @@ The lost part can be recovered from the **marked** skew coronal η(t)=1^T(tI−S
   2^n p((t−1)/2)=det(tI−S−J)=det(tI−S)(1−η(t)).
 Since S is real skew, its orthogonal real decomposition into a kernel and two-dimensional rotation-frequency blocks gives
   η(t)=||P_0 1||²/t + Σ_(distinct μ>0) ||P_μ 1||² t/(t²+μ²).
-Here P_μ is the orthogonal projection to the entire real frequency-μ eigenspace of −S². Thus the skew eigenvalues plus their aggregate weights on the all-ones vector determine the ordinary spectrum, whereas the eigenvalues alone do not. The weights are uniquely specified by residues, and the squared weights sum to n. This is a precise marked spectral completion.
+Here P_μ is the orthogonal projection to the entire real frequency-μ eigenspace of −S². Thus the skew eigenvalues plus their aggregate weights on the all-ones vector determine the ordinary spectrum, whereas the eigenvalues alone do not. The weights are uniquely specified by residues, and the weights (squared projection norms) sum to n. This is a precise marked spectral completion.
 
 ## Directed parity versus undirected skew-cover signs
 

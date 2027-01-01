@@ -24,3 +24,20 @@ Proof: if the mean bounded, monotone convergence gives integrable F∞=max(1,PF�
 Equivalently the criterion is a strictly positive uniform lower cylinder ratio ν(B)/μ(B) over every nonempty unit residue cylinder. If the infimum c is positive, ν dominates cμ. The IFS maps preserve both absolute continuity and singularity (each is an affine homeomorphism onto a clopen subset); thus the normalized nonzero parts of a stationary measure's Lebesgue decomposition would each be stationary. Uniqueness rules out a mixed AC/singular law. Hence lower domination forces an AC density h≥c, and differentiation or conditional expectations on the refining cylinders identifies c=ess inf h. Conversely such h implies the ratio bound.
 
 The contraction in U gives no uniform lower cylinder ratio by itself: it controls coupling distances, not local masses relative to the rapidly shrinking μ(B). Each depth-k cylinder probability is stationary after k common contractions modulo3^k, so the minimum cylinder ratio is an exact finite residue test, decreasing with k, yet a positive limit is a separate analytical question. Even a positive limit would bound the abstract reciprocal weight mean, not certify the UniformLowLandingLowerBound on a named physical escape ray or justify unguarded inverse depth. The mean vs uniform physical residue distinction remains essential.
+
+## Actual stationary cylinder checks
+
+The stationary mod3 density is (2/3,4/3) since y≡2 for odd e and y≡1 for even e. One application of P lifts the exact stationary density from mod3^k to mod3^(k+1). Using the cyclic rail update from the preceding work gives minima, maxima, and one minimizing residue below (displayed decimals rounded down):
+
+```
+1 0.6666666666666666 1.3333333333333333 1
+2 0.190476190476 2.095238095238 7
+3 0.109726370721 3.197720328217 25
+4 0.096610742831 4.84569245811 34
+5 0.072022613401 7.318518288841 79
+6 0.060261680203 11.01798862246 565
+7 0.051400806898 16.565732886967 2023
+8 0.050044526379 24.889866493399 2023
+9 0.044442785917 37.384061250046 14902
+```
+These are stationary cylinder ratios, not the different finite obstacle weights F_j. The maxima grow at least geometrically: the fixed point S_1(-1)=-1 gives ν(y≡-1 mod3^k)≥2^-k by k consecutive e=1 moves, while μ of that cylinder is 3^(1-k)/2. Hence its density ratio is ≥(2/3)(3/2)^k. The stationary density, if it exists, cannot have a uniform upper bound; this does not imply that its essential LOWER bound is zero. The decreasing sequence of finite minima does not prove its limit zero. The exact linear rail formula computes each level without quadratic loops; uniform BigInt denominator starts D=3 with numerators (2,4), then multiply by 2^(2·3^k)−1 at each lift.

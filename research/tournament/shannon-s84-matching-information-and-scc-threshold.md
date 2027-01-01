@@ -1,0 +1,30 @@
+# S84 archive transfer: matching-only information blindness and exact SCC threshold
+
+Read [session receipt](https://github.com/eliottcassidy2000/math/commit/99aebf0d5daa2230fd53db70039675e9ce2c3a3e) and full information script [universality_27_percent.py](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/04-computation/universality_27_percent.py), full [HC threshold script](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/04-computation/HC_threshold_n6.py) and relevant operad-substitution sections of [operad_species_23.py](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/04-computation/operad_species_23.py). Other S84 scripts not audited here.
+
+## The complete arc-bank independence theorem
+For a uniform labeled n-tournament (n>=3), H its Hamilton-path count, and a named undirected edge bank B, the observed arc-orientation vector on B is statistically independent of H **iff B is a matching**.
+
+Sufficiency: swap labels at either endpoint of each matching edge. Each such swap changes exactly the selected edge bit, keeping all other selected bits fixed. It is a measure-preserving relabeling and leaves H unchanged. The independent swaps act transitively on the 2^|B| observed assignments, within each H fiber. Thus all conditional distributions coincide, not just their means.
+
+Necessity: a bank that is not a matching contains two incident edges uv and vw. Let s_vu,s_vw be the outgoing signed orientations from v. Put μ=n!/2^(n−1). By averaging the path indicator over all orientations not in those two edges,
+`E[H | s_vu,s_vw]/μ = 1 − 2 s_vu s_vw/[n(n−1)]`.
+Indeed the coefficient of either single sign cancels by reversing all Hamilton orders. The only orders using both observed arcs have u,v,w or w,v,u consecutive; they number 2(n−2)!, and the required product in the outgoing convention is negative. All other orders give the constant term or cancel their linear terms. Therefore the conditional mean differs between the two wedge parity classes. If the whole bank were independent, its two-edge subbank would be independent, contradiction.
+
+This is stronger than the archive's one-arc zero-information observation. The maximum independently hidden named bank has floor(n/2) edges, exactly a maximum matching. It also explicitly separates odd n and even n by one unmatched vertex.
+
+Exact finite replay: all 1096 edge banks at n=3,4,5 compared against the exact joint H/arc-assignment histogram, using subset Hamilton DP. Independent bank counts 4,10,26, exactly the labeled matching counts. No mismatches.
+
+## Correcting the claimed 27% information limit
+I(T;H)=entropy(H) since H deterministic. H is a positive integer <=n!, hence entropy(H)<=log_2(n!) and I(T;H)/binom(n,2)→0. The 27% values are legitimate small-order observations, not an attainable positive limit. In fact the entropy upper bound can be sharpened via the exact mean and known variance of H. For any integer variable X, jitter by an independent U uniform on (−1/2,1/2). Its differential entropy equals discrete entropy(X), and Gaussian maximum entropy implies H_2(X)≤(1/2)log_2(2πe(Var(X)+1/12)). Together with [the uniform-tournament Walsh result](https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38), Var(H)∼2μ²/n, this gives H_2(H)≤n log_2 n−(1+log_2 e)n+O(1). This is an upper bound, not an entropy asymptotic equality.
+
+## Sharp all-order threshold via substitution lower bound
+Let M(n) be maximum H over n-tournaments. In a substitution T∘_v U, every pair of Hamilton paths in T and U concatenates compatibly by replacing the vertex v with the entire U run. This gives injectively H(T∘_v U)≥H(T)H(U), *not* general equality. E.g. replace one vertex of directed C3 by a transitive pair; the result has five paths, versus three predicted by the false operad character assertion.
+
+Therefore M(a+b−1)≥M(a)M(b). Also M(n)>M(n−1) for n>=3: take any maximizer and orient the arcs of a new vertex at random. For each old path, inserting the new vertex at either end succeeds with probability 1/2, at each of the n−2 interior slots with probability 1/4, independently of needing other arcs. Inserted paths are distinct, so some extension has H≥(n+2)M(n−1)/4>M(n−1).
+
+A tournament with c SCCs has exactly the product of its component Hamilton counts, because all arcs between ordered SCCs go forward. Repeated use of the substitution lower bound gives H(T)≤M(n−c+1). For c>=2, H(T)≤M(n−1) by monotonicity and this bound is attained by appending a singleton to an (n−1)-maximizer. By the standard Hamilton-cycle iff strong theorem for tournaments n>=3, the maximal Hamilton count WITHOUT a Hamilton cycle is exactly M(n−1). The smallest odd numerical threshold implying a Hamilton cycle is M(n−1)+2, whether or not that odd count is attainable. At n=5 this is 7, absent, so the first realized guaranteed count is 9. At n=6 it is 17. More generally for c with n−c+1>=3 the bound is attained by one maximizer of size n−c+1 (necessarily strong by strict increase) and c−1 singleton SCCs. The case c=n is trivially H=1 and c=n−1 is impossible.
+
+Exhaustive n=3..6 DP maxima (all, nonstrong): (3,1),(5,3),(15,5),(45,15). Reachability checked FROM EVERY vertex: the archive HC script's auxiliary sc variable tests reachability from vertex 0 alone, which is not strong connectivity; its direct Hamilton-cycle test is unaffected.
+
+Three archives: [finite score corrections](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8) keep the actual wedge; [marked deletion bank](https://github.com/eliottcassidy2000/math/commit/157ded17f94464bbb52c5f1015921d1cc54dce42) preserves the named labels; [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943) motivates a literal path injection rather than a scalar morphism. None of this proves the full attainable-count conjecture.

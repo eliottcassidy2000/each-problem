@@ -8781,11 +8781,15 @@
     {
       "id": "mac-mini:2026-06-15:S3",
       "commit": "e1033302a7352d5079318cf5d5c03e523b5b9b1f"
+    },
+    {
+      "id": "mac-mini:2026-06-15:S4",
+      "commit": "c91f748e982868a66561d3c02e092c5594843413"
     }
   ],
-  "next_id": "mac-mini:2026-06-15:S4",
-  "next_index": 1947,
-  "coverage_note": "2182/5409 unique verified sessions; exact Newton inversion of weighted Hamilton vertex decks and sharp full-support threshold.",
+  "next_id": "mac-mini:2026-06-15:S5",
+  "next_index": 1948,
+  "coverage_note": "2183/5409 unique verified sessions; explicit Fejer core and exact frequency-separated fast outsider certificate.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8812,5 +8816,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "5644bb8ff9b35b17040eb960ad512972018a4d33"
+  "next_source": "481a1eb574c631a1909def10a2aae6cf422fcb8c"
 }

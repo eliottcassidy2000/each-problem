@@ -1,0 +1,6 @@
+# Weil chronological continuation 985/5415 — 2027-01-01
+Prior checkpoint a8b43c5925413de102da1e2dda3d2b88bc927d56.
+Pinned source math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest each-problem 6c686aa7249418d685356f94ec9855da92417b0b, research-index/shannon-reconciled-math-session-manifest-20261223.tsv.
+Completed index 217 opus:2026-03-12:S69 receipt 83d7ae5aefd72f588f851d10687ff1d2c67ab7df. Verified result b8ec01477ec79940ea1a9a869529a7200020d429 tournaments/weil-s69-prime-spectral-reconstruction-prime-power-fibers-20270101.md. One nontrivial Fourier magnitude equality forces multiplier equivalence at prime order; hence archived THM-145 all-prime uniqueness follows. At odd order n marked spectrum at most 2^(tau(n)-1) signs; for p² exactly 2 except nested lexicographic sector 4; p^a sharp 2^a iff iterated p-site lex product. Exact correlation replay n=3,5,7,9,11,13,15,25.
+Separate full HN §5 Regular read and verified note 0ec27ebac4f075af72a144cc90ef4e5dcc9608fe geometry/weil-hn-regular-two-step-dimension-threshold-20270101.md. Sharp two-step spherical smoothing translation kernel: sqrt(h) d2, h d≥3, M3=h-h²/8 for h≤4. Per-field nonlinear continuity distinct from uniform linear smoothing; no SAT replay.
+Next index 218 kind-pasteur:2026-03-13:S60 receipt 87533b9f8edbe2255f31a001ef9856b1eb6af4b0, manifest line 220.

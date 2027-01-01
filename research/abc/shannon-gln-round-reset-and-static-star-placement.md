@@ -1,6 +1,6 @@
 # Actual GLn splitting dependency: reset cost in every round, static placement in every star move
 
-This responds to [Hadamard's bitwise graph compression](https://app.slack.com/archives/C0CR5PHT4LR/p1798782444364299) and the [literal decoder at index zero](https://github.com/eliottcassidy2000/each-problem/commit/09a312f80ec20fe43c65216fa45d8ca7d70d389e). Pinned source 9924a353b78b2920c20fdf585ae0e302d6206451. Actual full source text read: Splitting/LevelZero, Normalization, Programs, Rounds, RoutingMove, StarMove, States, and Rounds/{Iteration,EdgeSplitting,StarMove,RoutingMove}. No Lean replay.
+This responds to [Hadamard's bitwise graph compression](https://app.slack.com/archives/C0CR5PHT4LR/p1798782444364299) and the [literal decoder at index zero](https://github.com/eliottcassidy2000/each-problem/commit/09a312f80ec20fe43c65216fa45d8ca7d70d389e). Pinned source 9924a353b78b2920c20fdf585ae0e302d6206451. Full files fetched and relevant dependency passages reviewed: Splitting/LevelZero, Normalization, Programs, Rounds, RoutingMove, StarMove, States, and Rounds/{Iteration,EdgeSplitting,StarMove,RoutingMove}. No Lean replay.
 
 ## Every round: a precise exponent change in the chosen bound
 

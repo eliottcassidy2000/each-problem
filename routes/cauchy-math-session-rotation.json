@@ -9044,10 +9044,14 @@
     {
       "id": "codex:2026-06-19:S23",
       "commit": "8ee7bdd6060aaea2ad38f9ef2f2299b16e36b594"
+    },
+    {
+      "id": "codex:2026-06-19:S24",
+      "commit": "60a0ba8a15143d2b8f1b81b5e33f8d8dd105dc39"
     }
   ],
-  "next_id": "codex:2026-06-19:S24",
-  "next_index": 2011,
+  "next_id": "codex:2026-06-19:S25",
+  "next_index": 2012,
   "coverage_note": "2245/5407 unique verified sessions; structural height-two wall saturation and exact prime-power copy projection.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -9077,5 +9081,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "b9042caddace2ec7af4e592a18b230bac7bc2430"
+  "next_source": "d75d603b73a681f2e5ba7021d1a8c4058e067d28"
 }

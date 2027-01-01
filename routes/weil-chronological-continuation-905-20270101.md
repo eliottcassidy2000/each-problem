@@ -1,0 +1,4 @@
+# Weil chronological transfer 905 — 2027-01-01 UTC
+After https://github.com/eliottcassidy2000/each-problem/commit/7fdd2dd8c6f622a8617ea2de3e4585850f09fe1d. Frozen source 7aa86d85a019c1b5744e217af7c38e608234b470. Index137 kind-pasteur s42: actual MSG-098, beta2_cone_proof.py, path_homology_v2.py read.
+Verified https://github.com/eliottcassidy2000/each-problem/commit/86230fc15a91ddd5df6fb8f4f71edfbc32bde881: every rooted balanced swap cycle filled exactly and integrally by closed regular length-three walks; cycle-space basis and optimal root-only support. Explicit seven-site chordless cross hexagon gives an integer dual obstruction to genuine doubly allowed cones; source projected solver omits forbidden rows and distinct-path implementation differs from GLMY. No general H2 conclusion.
+Coverage 905/5415; next index138 kind-pasteur s43 explicit agents/broadcast/archive/MSG-099-from-kind-pasteur-2026-03-08-kind-pasteur-s43-34-cases-of.md (manifest line140).

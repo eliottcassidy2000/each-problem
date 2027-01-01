@@ -4,8 +4,8 @@
   "count": 5393,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3003,
-  "next_id": "kind-pasteur:2026-07-05:S7",
+  "next_index": 3004,
+  "next_id": "kind-pasteur:2026-07-05:S8",
   "completed": [
     {
       "index": 2283,
@@ -11362,6 +11362,19 @@
         "f237ea299a5b1e6a0690496b9db5ce04ea360a42",
         "36ae5d68a3a924296e69f22d69c8aff7cd5db817",
         "05b1b1785b6289e26588c9b5b4656419e1a3e83c"
+      ]
+    },
+    {
+      "index": 3003,
+      "id": "kind-pasteur:2026-07-05:S7",
+      "source": "3ea8a1881b517acef9c8debb26ab224d15f7d634",
+      "output": "lonely-runner/erdos-named-03003-kps-s7-exact-comb-tail-compression.md",
+      "commit": "0ff0e2863e4296264c91eedbea8932752419878d",
+      "proof": "exact one-comb mass envelope gives six sharp single-envelope tail cutoffs and strict multi-peel ladder",
+      "support": [
+        "e2a36dfe224ef09857bb5b80262c700b6470bd7f",
+        "92e16a3d20a83418c3dd472497ff41868500a373",
+        "1b0f5cecef53a6a77093919504106ce6d860eb9e"
       ]
     }
   ],

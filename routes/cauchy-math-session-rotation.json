@@ -9120,11 +9120,15 @@
     {
       "id": "codex:2026-06-19:S41",
       "commit": "e9ce24c0b584e813ede91af0296ee9a9f2ff3711"
+    },
+    {
+      "id": "codex:2026-06-19:S42",
+      "commit": "9939dc67826abb1bfad804b23dce013a77e8f113"
     }
   ],
-  "next_id": "codex:2026-06-19:S42",
-  "next_index": 2030,
-  "coverage_note": "2265/5407 unique verified sessions; complete B13 all-height far discrepancy maximum and exception counts.",
+  "next_id": "kind-pasteur:2026-06-19:s9",
+  "next_index": 2031,
+  "coverage_note": "2266/5407 unique verified sessions; complete B14 all-height shell-gated maxima and exception census.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9153,5 +9157,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md"
+  "next_source": "agents/broadcast/MSG-1152-from-kind-pasteur-2026-06-19-kps-s9-lrc-max-min-spectral-g.md"
 }

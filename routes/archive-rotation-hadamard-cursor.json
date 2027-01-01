@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 615,
-  "next_index": 327,
+  "completed": 616,
+  "next_index": 328,
   "completed_records": [
     {
       "index": 5125,
@@ -5578,6 +5578,15 @@
       "abstract": "15a8efe386c34699c43807a4649c83252028905b",
       "numerology": "701f97ea0167e33d117e26fea50b625ca293867b",
       "translation": "8d3bc9e791ba2cd5cc62be7e0409d73290264601"
+    },
+    {
+      "index": 327,
+      "raw_index": 327,
+      "id": "opus:2026-03-14:S71e",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/ca6d1b10895e1f24595e5376d83c66429cf8a593",
+      "abstract": "38df1046f24db963f1483b745a3fdc8bb60214a2",
+      "numerology": "39732ef541aabeda64a4ba97972d1a9ed4b3aff1",
+      "translation": "c0c1d2879bd8c00f67747bb4b22095892bac9090"
     }
   ],
   "initial_manifest_count": 378,
@@ -5596,6 +5605,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 327,
-  "next_id": "opus:2026-03-14:S71e"
+  "raw_next_index": 328,
+  "next_id": "opus:2026-03-14:S71f"
 }

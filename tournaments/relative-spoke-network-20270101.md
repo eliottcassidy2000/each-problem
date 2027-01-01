@@ -4,7 +4,7 @@ Transfer 912 from actual [Opus S43](https://github.com/eliottcassidy2000/math/co
 
 ## 1. Relative spokes
 
-Let G be any loopless digraph, v a vertex, R_p=Omega_p(G)/Omega_p(G-v). Let S be the set of incident directed arcs (both directions counted separately if present). R1 is free on S. Reverse the sign of each incoming arc in its basis so that the relative boundary of every basis element is +v (outgoing arcs may instead all be negated; what matters is a common sign). With the usual boundary [b]-[a], choose minus the outgoing arcs and plus the incoming arcs to obtain +v.
+Let G be any loopless digraph, v a vertex, R_p=Omega_p(G)/Omega_p(G-v). Let S be the set of incident directed arcs (both directions counted separately if present). R1 is free on S. With the usual boundary [b]-[a], choose minus the outgoing arcs and plus the incoming arcs as the basis, so the relative boundary of every basis element is +v.
 
 The allowed 2-path basis for Omega2 consists of:
 * individual paths whose shortcut is an arc or whose shortcut is irregular (equal endpoints);

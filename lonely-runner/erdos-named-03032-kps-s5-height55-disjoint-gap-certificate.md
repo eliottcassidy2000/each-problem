@@ -77,8 +77,8 @@ function run(B){
  }
  return {B,top:top.length,nodes,charts};
 }
-console.log(run(50)); // undefined
-console.log(run(55)); // undefined
+console.log(run(50)); // {B:50,top:372,nodes:53786,charts:71}
+console.log(run(55)); // {B:55,top:443,nodes:147134,charts:101}
 ```
 
 Height 60 was tried with the same recurrence but interrupted before completion; no conclusion at 60 from this run. Arithmetic comparisons use integer residues and BigInt bitmasks. The reduced chart grid includes every possible maximizing rational, not a sampled approximation.

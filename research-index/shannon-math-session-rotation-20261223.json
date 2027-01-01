@@ -5200,10 +5200,18 @@
       "output": "a000568/shannon-s71t-golden-norm-bandwidth-and-joint-prime-gates.md",
       "commit": "e5dcf4a16d50a8eb3255ea2d688585ab47cfeff7",
       "proof": "Full golden norm sufficient through order 8; formal integral joint prime gates; all-order bounded count affine exclusion; 20k sampled n9 boards"
+    },
+    {
+      "index": 342,
+      "raw_index": 343,
+      "id": "opus:2026-03-14:S71u",
+      "output": "a000568/shannon-s71u-h5-fiber-components-and-golden-norm-criterion.md",
+      "commit": "4166561334c19e1a479bf881ac5d657f73715f87",
+      "proof": "All-order H=5 fiber components and Cayley product, complete norm arithmetic, 33856 exact board census"
     }
   ],
-  "next_index": 342,
-  "next_id": "opus:2026-03-14:S71u",
+  "next_index": 343,
+  "next_id": "opus:2026-03-14:S72",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -5232,6 +5240,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 343,
+  "raw_next_index": 344,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

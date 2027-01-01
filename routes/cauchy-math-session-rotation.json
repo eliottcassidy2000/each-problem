@@ -9080,11 +9080,15 @@
     {
       "id": "codex:2026-06-19:S33",
       "commit": "4b69b644de57eddd23de1d1a3c0dec2f81a2d777"
+    },
+    {
+      "id": "codex:2026-06-19:S34",
+      "commit": "992173f7f9a5b44f8b78a45655a701a3502e7117"
     }
   ],
-  "next_id": "codex:2026-06-19:S34",
-  "next_index": 2020,
-  "coverage_note": "2245/5407 unique verified sessions; structural height-two wall saturation and exact prime-power copy projection.",
+  "next_id": "codex:2026-06-19:S35",
+  "next_index": 2021,
+  "coverage_note": "2256/5407 unique verified sessions; full all-order single-hole AP upper-clearance distribution and maximum.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",

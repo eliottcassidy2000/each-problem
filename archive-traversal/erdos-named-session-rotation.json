@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3037,
-  "next_id": "kps:2026-07-05:S10",
+  "next_index": 3038,
+  "next_id": "kps:2026-07-05:S17",
   "completed": [
     {
       "index": 2283,
@@ -11805,6 +11805,20 @@
         "9f052ff5326c397f2ad4acab752b682d805f5923",
         "830a3e0a544bacc63ea0ad4ff0d84c9bc95952f7",
         "research/collatz-negative-shadow-height-length-rigidity-and-terminal-charge.md"
+      ]
+    },
+    {
+      "index": 3037,
+      "id": "kps:2026-07-05:S10",
+      "source": "07c7cce5ab82961a012f33770e058600cef106bf",
+      "output": "lonely-runner/erdos-named-03037-kps-s10-coprime-high-margin-template-obstruction.md",
+      "commit": "c7506d2c7b6dcdef5910fcc9ac43a48366e0e338",
+      "proof": "pairwise coprime arbitrarily close high-margin families defeat all fixed rational templates; later S11 prior refutation credited",
+      "support": [
+        "THM-861",
+        "THM-862",
+        "THM-3356",
+        "04-computation/lrc_q50_refutation_kps_S11.py"
       ]
     }
   ],

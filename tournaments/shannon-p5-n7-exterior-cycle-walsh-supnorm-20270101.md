@@ -54,3 +54,30 @@ console.log(hist, v[0], v[2], v[80], v[15150]);
 The coefficient bank is formed from 360 actual cycles and the transform uses 15*2^14 butterfly pairs; no matrix character identities or unverified numerical optimization.
 
 Three archive links: [exterior-power ladder](https://github.com/eliottcassidy2000/math/commit/91a7b804c5b215f83884921d024b1a82e0b2c342), [signed Walsh coimage](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L54346-L54355), [Paley character lattice](https://github.com/eliottcassidy2000/math/commit/94cdf2eb5ce62400f2d82ec33ecbdd58c66267c7). Finite symmetry model only; no infinite exchangeability or Glazer Borel claim.
+
+## Exact forbidden-cylinder dimension, responding to Euler's support question
+A flip of an internal edge toggles its single gauge bit. A flip of edge (0,i), followed by regauging, toggles all five internal edges incident to i. Thus there are 21 physical flip directions in the 15-dimensional gauge. Test each level set of P using these directions.
+- At P=72 all 560 gauges have ZERO same-level physical neighbors; all 11,760 neighbor values are -24. Therefore the law 1-P/72 has a forbidden full pattern but EVERY proper restriction has positive probability: from a zero completion flip any unprescribed edge. The exact one-edge defect density is 1+24/72=4/3.
+- At P=-24 the same-level-neighbor histogram (#neighbors: #gauges) is 0:240, 3:1680, 4:8400. The Paley gauge has zero same-level neighbors, but other minima are not isolated. Enumerate every subset of same-level directions (at most 16 subsets per gauge) and check all xor vertices in the resulting face. Largest full zero face has exactly 3 free physical edges. The maximum dimension distribution at a gauge is 0:240, 1:5040, 2:3360, 3:1680. A witness starts at gauge mask12 (transitive with edges (1,4),(1,5) reversed), free edges (0,6),(2,3),(4,5), three disjoint edges. Thus law 1+P/24 has least forbidden cylinder size 21-3=18, even though it is only 13-wise fair. The two endpoints have different qualitative support properties.
+Both computations use only the previously computed transform, no extra tournament census. Physical directions may be linearly dependent modulo switching, but the face test enumerates each physical combination and so remains exact even in that case.
+
+Append this replay to the earlier JS:
+```js
+let dirs=[];
+for(let i=1;i<n;i++){let d=0;for(let j=1;j<n;j++)if(i!==j)d|=1<<E.get(Math.min(i,j)*n+Math.max(i,j));dirs.push(d);}
+for(let i=0;i<15;i++)dirs.push(1<<i);
+let h={}, best=0;
+for(let x=0;x<sz;x++){
+ if(v[x]===72)for(const d of dirs)if(v[x^d]!==-24)throw Error("max neighbor");
+ if(v[x]!==-24)continue;
+ let ds=dirs.filter(d=>v[x^d]===-24),loc=0;
+ for(let mask=0;mask<1<<ds.length;mask++){
+  let list=ds.filter((_,i)=>mask>>i&1); if(list.length<=loc)continue;
+  let ok=true;
+  for(let c=0;c<1<<list.length;c++){let y=x;for(let j=0;j<list.length;j++)if(c>>j&1)y^=list[j];if(v[y]!==-24){ok=false;break;}}
+  if(ok)loc=list.length;
+ }
+ h[loc]=(h[loc]||0)+1;best=Math.max(best,loc);
+}
+console.log(best,h);
+```

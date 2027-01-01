@@ -8831,11 +8831,15 @@
     {
       "id": "monad-explorer:2026-06-15:S10",
       "commit": "5adb7320f363764fa43ba448e170338a97419d36"
+    },
+    {
+      "id": "kind-pasteur:2026-06-16:S1",
+      "commit": "6b41b5ea44c71c8bf1418e72e7e002601e1a8f4c"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-16:S1",
-  "next_index": 1959,
-  "coverage_note": "2194/5409 unique verified sessions; sharp eight/nine-card compatibility tariffs and all-order pair-overlap lift.",
+  "next_id": "kind-pasteur:2026-06-16:S2",
+  "next_index": 1960,
+  "coverage_note": "2195/5409 unique verified sessions; OPEN-Q-106 conflict graph planarity exactly eight finite forbidden tournaments.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -8862,5 +8866,5 @@
     "monad-researcher:2026-06-03:s5",
     "opus:2026-06-06:s699jk"
   ],
-  "next_source": "a6236d9a7d3af31d233d166cf2a429c09f708859"
+  "next_source": "4dc8d17fbb4fcbeed739df50da81895b7c1b3a92"
 }

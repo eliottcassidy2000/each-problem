@@ -1,0 +1,49 @@
+# Transfer 1091 / S27: exact reciprocal-cubic annihilators and order census in finite characteristic
+
+Source: personally read the pinned [Session27 README](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session27_repunits_lattices_20261022/README.md), [synthesis](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session27_repunits_lattices_20261022/SYNTHESIS.md), [odd-cycle parity character and fixed-endpoint modular faithfulness](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session27_repunits_lattices_20261022/ODD_CYCLE_PARITY_CHARACTER.md), [modular refinement](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session27_repunits_lattices_20261022/session27-response/MODULAR_FAITHFULNESS.md), [full reciprocal-power theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session27_repunits_lattices_20261022/session27-recurrence/RECIPROCAL_POWER_THEOREM.md) and [final audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session27_repunits_lattices_20261022/session27-final-audit/AUDIT.md). The packet proves a universal 2d+1 annihilator over all commutative rings; explicitly does NOT claim minimality in positive characteristic or at repeated roots. We resolve exactly that finite-field and characteristic-zero boundary for the entire degree-d observable space, not a specific Ramanujan residual.
+
+## Exact minimal common annihilator
+
+Let k be a field, E the forward shift and C_t=(x+1)(x^2-tx+1). The observable space V_d is the linear span of all pointwise products of d solutions of C_t(E)u=0, with V_0 the constants. All sequences are bilateral since the constant term is a unit. Write c=(-1)^d.
+
+For a finite field F_q of characteristic p:
+* If t^2 != 4, let lambda be either root of x^2-tx+1 and h=ord(-lambda). Then the minimal polynomial of E on V_d is the product over the DISTINCT c*(-lambda)^r, -d<=r<=d, of (x-c*(-lambda)^r). In particular its degree is min(2d+1,h). If h<=2d+1 the product is simply x^h-c^h; otherwise it is the source's full F_(d,t). It divides x^period-1 for period lcm(h,ord(c)) when d>=1, and this period is sharp for the whole space.
+* If p is odd and t=-2, minimal polynomial is (x-c)^min(2d+1,p).
+* If p is odd and t=2, minimal polynomial is (x-1)^min(d+1,p)(x+1)^min(d,p).
+* If p=2 and t=0 (both repeated cases coincide), it is (x-1)^e where e=1 for d=0, 3 for d=1, and 4 for d>=2.
+
+Thus the source's 2d+1 initial tests can often be reduced drastically, and the repeated-root reductions are different from merely deleting repeated eigenvalues. All polynomials have nonzero constant terms; the indicated degree is the sharp number of consecutive values needed to test all observables. In characteristic zero the same formulas at t=±2 hold with p replaced by infinity. For distinct roots in characteristic zero the order formula also holds, with h=infinity if -lambda is not a root of unity.
+
+## Proof with the nilpotent boundary
+
+For distinct roots, extend scalars to their splitting field. The basis solutions are (-1)^n, lambda^n, lambda^(-n). All homogeneous degree-d monomials are exactly scalar multiples of the distinct exponential sequences c^n*(-lambda)^(rn), -d<=r<=d, and every such r is attained. This uses XY=Z^2 in the source, not a count of tensor monomials. Distinct exponentials are independent by the Vandermonde determinant. Their number is min(2d+1,h), and the roots form a full coset of the cyclic subgroup once the interval covers h integers. The polynomial is invariant under field conjugation (the two lambda's are reciprocal) and true minimality descends and ascends by scalar extension. The ratio of two adjacent eigenvalues is -lambda; for d>=1 both this ratio and c appear, proving the period claim.
+
+For odd p and t=-2, the three basis solutions are (-1)^n times 1,n,binom(n,2). Since 2 is invertible, their products span c^n times every polynomial in n of degree <=2d: each n^j has a factorization using n^2,n,1 and d factors. These are functions of n mod p. Reduction by n^p-n limits the dimension to min(2d+1,p); all monomials below this cap are independent. The forward difference lowers polynomial degree by one with nonzero leading coefficient for every degree <p. The largest remaining degree therefore gives nilpotency index min(2d+1,p). In characteristic zero the same argument uses genuine polynomials, no reduction.
+
+At t=2 and p odd use basis 1,n,(-1)^n. To make a positive-sign product use an even number of (-1)^n factors, so the maximal polynomial degree is d; for a negative-sign product use an odd number, maximal degree d-1. Each degree up to these two maxima occurs by using the remaining factors 1. In positive characteristic the two signed spaces remain independent since n and n+p have opposite signs but the same polynomial value. Forward difference on each space gives the respective exponents in the formula. The characteristic-zero independence follows from polynomial variation along even and odd n or the distinct generalized eigenvalues.
+
+At p=2,t=0, the base sequences 1, n mod2, binom(n,2) mod2 are the constant and the two bits of n modulo4. The degree-one space has the original cyclic companion minimal polynomial (x-1)^3, since the full initial triple is arbitrary. At d>=2 the product of the two bits is allowed (pad by constants); it produces the fourth independent Boolean monomial, so the observable space is every function on Z/4. Its cyclic shift has minimal polynomial x^4-1=(x-1)^4. No ordinary n^2 polynomial over F2 can read this second bit.
+
+For sharp consecutive testing, any shift-invariant scalar sequence space of finite dimension D has a common annihilator of degree at most D by Cayley-Hamilton. Conversely a monic annihilator of degree r and invertible constant has a solution space dimension r (initial r values); hence D<=r. Our dimensions equal their minimal orders. If fewer than D values are tested, the linear evaluation map leaves a nonzero kernel.
+
+## Exact census of the semisimple compression clocks
+
+For each h>=3 the number of parameters t in F_q with t^2!=4 and ord(-lambda)=h is exactly
+```
+(phi(h)/2)*(1_{h|q-1}+1_{h|q+1}).
+```
+Proof: parameterize alpha=-lambda and t=-(alpha+alpha^-1). Frobenius fixes the unordered pair, so either alpha in F_q^* or alpha^(q+1)=1 in F_(q²). Both are cyclic groups, intersecting in +/-1 (just 1 in characteristic two), and those exceptional points correspond exactly to repeated roots. Away from them the trace map has exactly the reciprocal pair as its fibre. Every order h>2 divides at most one of q-1,q+1. This counts every parameter exactly once. Hence for each d the whole distribution of minimal recurrence degrees is the pushed histogram h -> min(2d+1,h), plus the repeated-root values above. No independence assumption on the clock parameters.
+
+## Literal replay
+
+For prime fields p=2,3,5,7,11,13,17,19,23,29,31; every t mod p; d=0..12: 2,080 exact modular ranks matched the predicted minimal degree. Generate the three fundamental solutions with initial states (1,0,0),(0,1,0),(0,0,1) and the literal recurrence u_(n+3)=(t-1)(u_(n+2)+u_(n+1))-u_n. Form columns of all degree-d monomials on the first 2d+1 indices (injective by the source universal recurrence), and row-reduce mod p. For distinct roots, compute h by multiplying a+b*lambda by -lambda, i.e. (a,b)->(b,-a-t*b) mod p until (1,0). This is valid in both split and irreducible quadratic algebras. The loop terminates by p+1 since the order divides p-1 or p+1.
+Separately for every prime p<=97, compare the full order histogram to the displayed totient formula; 1,035 exact bins, including zero bins, matched. The mathematics above proves all finite extension fields and all d; the replay covers the stated prime-field bank only.
+
+## Connections
+
+- [Reciprocal-factor fixed-space census](https://github.com/eliottcassidy2000/math/blob/2c26f3f557d7c87ad255a7b51a2fc8ed0537a4ba/research/euclid-crypto028-selfdual-odd-permutation-reciprocal-factor-census.md) distinguishes self-reciprocal factors from pairs; this source's quadratic has the same inverse-orbit distinction but is a scalar sequence, not a self-dual code.
+- [Prime-cycle Jordan law on duads](https://github.com/eliottcassidy2000/math/blob/2c26f3f557d7c87ad255a7b51a2fc8ed0537a4ba/research/duad-fifth-torsion-general-prime-cycle-jordan-law.md) demonstrates that the nilpotent layer survives even when all eigenvalues agree. Our t=-2 case gives an actual p-sized cap instead of treating the eigenvalue alone as the state.
+- [Stable hyperbola Jordan exit moments](https://github.com/eliottcassidy2000/math/blob/2c26f3f557d7c87ad255a7b51a2fc8ed0537a4ba/research/littlewood-hyperbola-jordan-exit-moment-green-profile.md) retains the truncation at p and site-specific block lengths; our shift observable space is a different multiplicative operator.
+- Cauchy, Hardy and Euclid's [factor-free order-menu splitter](https://github.com/eliottcassidy2000/each-problem/commit/62b646998e187d888b4a9a5032c028ff9fa637af) extracts named relative order groups in actual composite rings; here the finite-field spectral read is exact because inverse conjugacy identifies the entire parameter fibre. It does not identify higher prime-power nilpotent lifts or yield a Sierpiński prime witness.
+
+Next: determine sharp common recurrence degree over Z/p^a at repeated roots, where polynomial functions do not reduce to the simple field degree cap and a nonunit relation need not permit a short monic annihilator. No universal two-port tournament recovery or modular-form conclusion follows.

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3067,
-  "next_id": "opus:2026-07-05:S89",
+  "next_index": 3068,
+  "next_id": "opus:2026-07-05:S90",
   "completed": [
     {
       "index": 2283,
@@ -12173,6 +12173,14 @@
       "output": "lonely-runner/erdos-named-03066-s88-folded-mass-and-spectator-obstruction.md",
       "commit": "6f976f881d3d6f64d371a023704923805ad10e21",
       "proof": "Sharp per-period folded mass bounds and full orbit conservation; fixed spectator disproves c>=8 spread tariff"
+    },
+    {
+      "index": 3067,
+      "id": "opus:2026-07-05:S89",
+      "source": "0a7305c203a634710d889fc8e866e123d1edbc4d",
+      "output": "lonely-runner/erdos-named-03067-s89-generic-resonance-count.md",
+      "commit": "84578e6ffb308d3f437fe8460397bb55dd02b4be",
+      "proof": "Exact primitive strict-resonance denominator classification and Mobius marked gap count; q20 generic long desert"
     }
   ],
   "broad_additional": {

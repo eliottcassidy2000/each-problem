@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3088,
-  "next_id": "kind-pasteur:2026-07-06:s30",
+  "next_index": 3089,
+  "next_id": "kind-pasteur:2026-07-06:s31",
   "completed": [
     {
       "index": 2283,
@@ -12383,6 +12383,19 @@
         "b4eabcb81636b4a3ef35f1556ec076a2a61be1b1",
         "eed957ff3c94dde33acc5c89646b84591598d1fc",
         "ae973e9c9888d777773b7ac3f187add3ca72f898"
+      ]
+    },
+    {
+      "index": 3088,
+      "id": "kind-pasteur:2026-07-06:s30",
+      "source": "cd8dc400a13c8406e109c6a6ee9b27231e1e3a79",
+      "output": "lonely-runner/erdos-named-03088-s30-permutation-harmonic-syndrome.md",
+      "commit": "7b67188ae41b929f2b38e87621a151f1444ac224",
+      "proof": "cyclic permutation second-difference syndrome has three vanishing moments and exact prime distance four",
+      "support": [
+        "cd8dc400a13c8406e109c6a6ee9b27231e1e3a79",
+        "9f052ff5326c397f2ad4acab752b682d805f5923",
+        "25155afa4b2099c7e80367009c7b0e8de3f83a95"
       ]
     }
   ],

@@ -9767,11 +9767,16 @@
       "id": "codex:2026-06-22:S88",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49934",
       "commit": "b0e9d98c111ad14d97e027ba586efa60efd1cb42"
+    },
+    {
+      "id": "codex:2026-06-22:S89",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49888",
+      "commit": "177dd7ddcd9d88ba6e15c34705dcd6dc12ce7eec"
     }
   ],
-  "next_id": "codex:2026-06-22:S89",
-  "next_index": 2167,
-  "coverage_note": "2402/5404 verified; S88 exact first-death span.",
+  "next_id": "codex:2026-06-22:S90",
+  "next_index": 2168,
+  "coverage_note": "2403/5404 verified; S89 sharp origin-decoy exchange.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9803,5 +9808,5 @@
     "kps:2026-06-21:S28",
     "codex:2026-06-22:S87"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49888"
+  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49851"
 }

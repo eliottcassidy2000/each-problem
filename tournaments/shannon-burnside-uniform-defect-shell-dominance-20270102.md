@@ -8,7 +8,7 @@ where m_j counts the parts j, and the exact constant
     C=(4k^2-r^2+4k+r)/2 + sum_(i<j) gcd(l_i,l_j).
 This follows by subtracting the pair-orbit count: among moved vertices the counts are sum (l_i-1)/2 plus the pairwise gcds, and between fixed and moved vertices the orbit loss is (n-s)2k.
 
-At fixed k with 3k<=n, the all-triangle permutation dominates every other type in its shell. More strongly, define
+At fixed k as n grows, the all-triangle permutation dominates every other type in its shell. More strongly, define
     T_k(n)=(n)_(3k)/(3^k k!) * 2^(-2kn+3k^2+k).
 For every n>=144 and every 2<=k<=floor(n/3), the ENTIRE shell sum R_{n,k} satisfies the uniform expansion
     R_{n,k}/T_k(n)

@@ -3,9 +3,9 @@
 [Volume 1: complete historical ledger passes 1–2524](https://github.com/eliottcassidy2000/each-problem/blob/c3666a45c08416c842bd0cbebf1c27a00b3542ad/research-index/littlewood-math-session-cycle-ledger-20261223.md).
 [Immutable reconciled manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md). Math snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Random anchor index 5150; visit 5150..5412 then 0..5149. No reset, no duplicate. All new work belongs in each-problem.
 
-Completed: **2538/5413** unique named sessions. Next: **2275 (next raw ordinal 2278)**.
+Completed: **2573/5413** unique named sessions. Next: **2310 (next raw ordinal 2313)**.
 
-Completed set indices 5150..5412 and 0..2274.
+Completed set indices 5150..5412 and 0..2309.
 
 | Pass | Reconciled index | Source | New result | Scope and replay |
 |---:|---:|---|---|---|

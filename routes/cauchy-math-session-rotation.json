@@ -9752,11 +9752,16 @@
       "id": "codex:2026-06-22:S87e",
       "source": "99a9e024c0413b38ac40fbe30b72f7ba555310f1",
       "commit": "8f82aec4495475dd1f7174082e547f3d2d79b594"
+    },
+    {
+      "id": "codex:2026-06-22:S87f",
+      "source": "15d2c98c93c07f9743d1fc74f8e89579311b2f2e",
+      "commit": "8dfda8050e601d584066bf6308cbc0cf2211e338"
     }
   ],
-  "next_id": "codex:2026-06-22:S87f",
-  "next_index": 2164,
-  "coverage_note": "2399/5404 verified; S87e exact marked first-chamber radius.",
+  "next_id": "codex:2026-06-22:S87g",
+  "next_index": 2165,
+  "coverage_note": "2400/5404 verified; S87f exact Farey collar clipping.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9788,5 +9793,5 @@
     "kps:2026-06-21:S28",
     "codex:2026-06-22:S87"
   ],
-  "next_source": "15d2c98c93c07f9743d1fc74f8e89579311b2f2e"
+  "next_source": "e63590ff4d03f2b1d9ee957942c2971235ae1133"
 }

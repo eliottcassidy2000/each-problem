@@ -9503,11 +9503,16 @@
       "id": "kind-pasteur:2026-06-21:s31b",
       "source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1268-from-kind-pasteur-2026-06-21-kps-s31b-hp0cap-elementary-co.md",
       "commit": "fd40259738a7e2b4f105367b43631cb6dab9a595"
+    },
+    {
+      "id": "kps:2026-06-21:S25",
+      "source": "cdf0033f4a2041a850ec1951b54fd8dab132da6e",
+      "commit": "53ef27de1d4434bd6f7cb282d2218cbdfcaa4b36"
     }
   ],
-  "next_id": "kps:2026-06-21:S25",
-  "next_index": 2115,
-  "coverage_note": "2350/5407 verified; exact counterexample to one-sided independent decorrelation on unbounded primitive rail, periodic signed endpoint residual and nonzero residue mean. No independent Lean build.",
+  "next_id": "kps:2026-06-21:S26-wf8",
+  "next_index": 2116,
+  "coverage_note": "2351/5407 verified; exact one-outsider global maxima for all integer f>=15 over anchored bounded bases, unique fixtures in k=8..12, 162137 exact boards. No unrestricted LRC proof.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9536,5 +9541,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "cdf0033f4a2041a850ec1951b54fd8dab132da6e"
+  "next_source": "698c302d8121bde39335de153fda2994dd94df2e"
 }

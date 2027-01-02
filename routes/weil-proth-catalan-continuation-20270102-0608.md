@@ -1,0 +1,9 @@
+# Sierpinski carry continuation, 2027-01-02 06:08 UTC
+Chronological lap cursor still 1029/5415, 70cd2214ff20bbd76c70c65e28c6cf007c3c0792. Next index262 S93 source 72a1b97e3d9c9694710f0dcdcfab4105da4f4454.
+New supplemental research after transfer 1029:
+- 1d3c5105ed01ac08f62d49bd181e60be2135c721: global positive second carry q with z²(k²z+Tcq)=(kc+q)²; z|(kc+q), if q<0 joint budget bounds |kc+q|<z so q=-kc and Tv=kc odd, impossible. q=0 previous cusp equality excluded. Valid for high-height chart d>=r>=2, T>4k³+4k². Hence c>=sqrt(U), z²<4k² sqrt(U)/T at ANY d/r, not merely 6r/8r.
+- 027834227cc4f6b018ad7abc757d8021ff2350af: 8/31 floor using sign of adjacent Catalan differences and p=1..5. Main file exact readback verified after concurrent 409 and additive retry.
+- 4742ee35dc551ea7771da252ac67a8b4594aab68: 54/211 floor via quadratic Catalan moment orthogonal polynomial, first two pure terms zero and all remaining positive, perturb negative. Degree2 p0..7 closes d<=49r/5-O_k(1) using the preceding 8/31. Exact readback verified.
+- ad3ff2c971438f22b0b47a75ecc9112cb0508e07: 11/43 floor and arbitrary degree ell sign law; within same degree gate G_ell(p)=p+2ell+1+(3ell+3)/(2p-1); degree1 p1, degree2 p0,1, degree3 p0..6 closes d<=10r-O_k(1). Exact readback verified. Shared Slack.
+- Conditional ABC quarter-limit 6eace5fb785499dbd0a8ffd81000c3e00690b8b5, with exact gcd D|k. Not an unproved consequence of the Catalan hierarchy. No prime witness for any of 21181,22699,24737,55459,67607.
+Next useful proof gap: initialize first degree-one p1 signed mark D1 at ratio d/r>10. Global q>0, joint z²<=sqrt(U)/T currently only bounds its perturbation by U^(1/4)/T^(5/2), so initial sign ceases to follow at 10r. Later-degree gate alone does not fix it. Try new simultaneous sign identities or exact signed correction, not blindly extrapolating Catalan.

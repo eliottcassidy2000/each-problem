@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3065,
-  "next_id": "opus:2026-07-05:S87",
+  "next_index": 3066,
+  "next_id": "opus:2026-07-05:S88",
   "completed": [
     {
       "index": 2283,
@@ -12157,6 +12157,14 @@
       "output": "lonely-runner/erdos-named-03064-s86-cofinite-resonance-and-fixed-difference-deserts.md",
       "commit": "34746c6efa29083aaf8f3d541e5ccba306adb6a2",
       "proof": "Cofinite strict seven-offset resonance denominator census; fixed-difference net sandwich and primitive long desert avoiding all q<=13"
+    },
+    {
+      "index": 3065,
+      "id": "opus:2026-07-05:S87",
+      "source": "f3fc1a73c5e176a81eeba19155fb8ea88b68be8e",
+      "output": "lonely-runner/erdos-named-03065-s87-seven-residue-desert-extremizers.md",
+      "commit": "46d8ee1c0070d360d9832f2f0d58877d5b6bbc34",
+      "proof": "Exact all-height q7 net-component drift widths and cyclic word equality census"
     }
   ],
   "broad_additional": {

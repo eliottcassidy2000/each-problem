@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3109,
-  "next_id": "kind-pasteur:2026-07-06:s51",
+  "next_index": 3110,
+  "next_id": "kind-pasteur:2026-07-06:s52",
   "completed": [
     {
       "index": 2283,
@@ -12667,6 +12667,19 @@
         "bb20cadff37ffcf466508ee2c082514169c63b05",
         "a1726ae866e7a4cd0ab333cd6e79ba5476029d64",
         "6ce8f9a9f85d675113bb5f01ebaca70b55482c67"
+      ]
+    },
+    {
+      "index": 3109,
+      "id": "kind-pasteur:2026-07-06:s51",
+      "source": "3329b4111b30d2dc665be32016e5b245968ac839",
+      "output": "lonely-runner/erdos-named-03109-s51-prescribed-prime-power-first-covering-denominator.md",
+      "commit": "f74558a417492490a7f921090c0984373a3afc0b",
+      "proof": "every prime power q>=14 can be the first covering denominator on a primitive arbitrarily compressed nontranslate row; 25 rows, 38612 earlier tests",
+      "support": [
+        "8dcd4c47803a5c915cc8ac67d25e388161e9c069",
+        "9fa4a94ab9a22f92b8b7f3082ed73699bd1c7d83d",
+        "e89af5ec9fe113a652735599f5f2b884fe56a005"
       ]
     }
   ],

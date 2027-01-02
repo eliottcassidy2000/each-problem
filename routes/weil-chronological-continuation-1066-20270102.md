@@ -1,0 +1,3 @@
+# Chronological continuation 1066 / 5415
+
+Prior cursor [1065](https://github.com/eliottcassidy2000/each-problem/commit/a333faa18aeffd1a3ef01df85d9263f3969a5f80). Completed index 298 kind-pasteur S107h from math `32b4c109a71562ba5247d0a556dc8429f7a4e54f`: [checked new result](https://github.com/eliottcassidy2000/each-problem/commit/b0404dfaa55962e41d3cb8cd8f2192db52201f72). Actual 208-line script and 169-line output read. Next index 299 kind-pasteur S107i `979796f53b525b519f48c37f4ad8d62414ddfabb` (manifest line 301). No skip/redraw. Scope: exact trace/necklace valuation, not forbidden-count coverage.

@@ -1,0 +1,26 @@
+# Scope: exact mutual-mask envelope and the first local consistency failure
+
+Personal full reading of [§25 A common sweep at the four corners of a square](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/sections/scope.tex) and [scope.rs](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/verification/scope.rs) through EOF. The source uses n=2/4 layers according to gap parity; actual sweep Shots retain four pipe, Map and Ray indices, and joint closed transitions. The Beam meet-in-middle join preserves named Chords; `pick` checks all Zones and all Voice marks. Positive depths use the joint serial keys and four Tracks. `hear` unions reports for the same posting; a direct vote supplies the whole Ray set, and the marked unions are computed from the original grouped posting snapshot. This is a safe reduction, not claimed to be its strongest possible abstract reduction.
+
+## Full named clique envelope
+Fix a joined Choir and a single Link. Let R be its candidate row (using only voted postings), M_x the reported mask for x, taking all Rays when directly voted and empty if no vote. For each physical endpoint mark let X_i be its set of Ray witnesses. Equation (scope-masks) gives, separately for every actual edge using this Link, a physical set A satisfying
+ A subset R;  A meets every X_i;  x,y in A implies y in M_x.
+In particular each member has a self report. Define V={x in R:x in M_x} and undirected adjacency x~y iff y in M_x and x in M_y. Then the exact family of sets consistent with these displayed axioms is precisely the cliques in V meeting every X_i. Actual geometry may impose further constraints not encoded here.
+
+Consequently the strongest safe pointwise restriction based only on these axioms is U, the union of all such cliques. Each y belongs to U iff a clique containing y meets all marks. This is the satisfiability system with bits z_x: z_y=1, OR_(x in X_i intersect V) z_x for every i, and not(z_x and z_w) for each incompatibility. The equivalence is literal. It remains sound even when several physical edges share a Link, because every actual A is one of the cliques. No claim that such a clique is itself geometrically realizable.
+
+## Symmetric local propagation and its limit
+The source only intersects the union of M_x over x in X_i. A stronger inexpensive abstract filter uses mutual adjacency and iterates on the current candidate set:
+ R' = {y in R : for every i there is x in X_i intersect R with x~y},
+with loops at all self-reporting vertices. Starting from V, the descending iteration reaches the greatest fixed point in at most |V| strict reductions. Every admissible clique survives, so U is contained in this fixed point. This is at least as strong as the original one-round one-way filter on the same snapshot. It does not require the original Sweep to insert any new Rays.
+
+But fixed-point support is not exact clique support. Smallest example in the following exhaustive bank: R={0,1,2,3}, closed neighborhoods bitmasks 13,14,7,11, marks {0,1},{0,2},{1,2}. All four survive local propagation; only 0,1,2 belong to an admissible clique. Indeed 3 is incompatible with 2, and 0 and 1 are incompatible. The three marks then force both 0 and 1 for any putative clique containing 3. Cliques {0,2},{1,2} show all other vertices truly survive.
+
+An unsatisfiable example with no local deletions uses three disjoint two-element marks; choices are bits and adjacency across marks requires opposite bits. Every vertex sees a witness in every mark, but a clique selecting all three would require three pairwise different bits.
+
+The barrier is substantive in arbitrary abstract banks: given a 3-SAT instance, make one ray per literal occurrence, one mark per clause, and join distinct rays unless their literals are contradictory. Add a universal required ray y. A clique containing y hits every mark iff one can choose simultaneously consistent literals satisfying each clause, iff the formula is satisfiable. Thus exact marked clique survival is NP-complete for unrestricted finite banks; the actual Section 25 physical tables may admit further structural compression. For a fixed number of marks, simply choose one witness per mark and check compatibility with y and each other; this finite search is exact. Empty marks reject immediately. This all-way constraint is the information that cannot be obtained from independent pairwise refinements alone.
+
+## Independent replay
+All 44213 banks with 1..4 rays, reflexive symmetric masks, all triples of nonempty marks (unordered with repetition): independently enumerated cliques, compared their union to the mutual local fixed point. No unsound deletion; 120 strict gaps. First gap above. No full SAT replay, nor a counterexample to source soundness.
+
+Archive lenses: [literal contact constraints](https://github.com/eliottcassidy2000/each-problem/commit/f69b29fd6c8748f921d237f79e42e3cbb289e886), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871), [full bad-indicator span](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633).

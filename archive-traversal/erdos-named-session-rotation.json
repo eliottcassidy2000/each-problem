@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3100,
-  "next_id": "kind-pasteur:2026-07-06:s42",
+  "next_index": 3101,
+  "next_id": "kind-pasteur:2026-07-06:s43",
   "completed": [
     {
       "index": 2283,
@@ -12550,6 +12550,19 @@
         "fb335bd639a9dc765c7156baa89b84d910030f5c",
         "12bd0223b3b46109b9fbc50af621aed600aded16",
         "319d400bf4be8706c3430c9909439661bbc04080"
+      ]
+    },
+    {
+      "index": 3100,
+      "id": "kind-pasteur:2026-07-06:s42",
+      "source": "3255fd1cf88b391761a00d0e1f522f119d57fef9",
+      "output": "lonely-runner/erdos-named-03100-s42-signed-wall-residue-cycle.md",
+      "commit": "26320608a4729b9af521539bcc9b0e9574634bad",
+      "proof": "closed-wall local signed successor criterion and exact 431420 residue multiset count, 352716 support checks",
+      "support": [
+        "8837fd75c00c3e519fce3425bc1ebe2b0bbe545b",
+        "62be2508392f457c9ab8eb75c0dbfa6f5f6ba94c",
+        "146b7752ecb3b83cd8fbd742ad015d948df1cd93"
       ]
     }
   ],

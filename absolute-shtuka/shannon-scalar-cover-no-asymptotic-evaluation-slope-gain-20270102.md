@@ -1,0 +1,22 @@
+# Scalar Kummer comparison alone cannot improve the all-sheet asymptotic evaluation slope
+
+Continuation of [tame normalized scalar cover](https://github.com/eliottcassidy2000/each-problem/commit/041630b7998bddebda4bed8b4a3ebea9b0b4aa62) and [general contact flattening and wild open](https://github.com/eliottcassidy2000/each-problem/commit/724c98ad3efbc62013ec9e6f764b0c49871c59f2). This gives a concrete obstruction to a candidate effective nonvanishing norm; it does not prove a global arithmetic inequality.
+
+Let B and C have the tame finite-free bases e_alpha and f_(alpha,J) over Z[1/ell][F,H], with alpha=(i,j,k), scalar residue J, s_p the marked contact sum, E=v_p(P), m_p=2E+1_[ell not divide E], M=product p^m_p, eta^ell=M. Put
+ R_bad=product_{p|P, ell not divide m_p}p.
+Compare degree m∈(1/ell)Z sections with the SAME finite ell-denominator bound on coefficients (for instance coefficients in ell^(-K)Z, K fixed in both models). This restriction is necessary: unrestricted Z[1/ell] coefficients have no positive archimedean minimum. No additional meromorphic different powers or exceptional inverse ideal twists are included here.
+
+Evaluate at F=0,W=1, H=ab, U^ell=a/c,V^ell=b/c. Consider the maximum of the absolute value over all geometric complex evaluation points, and over ALL scalar complex conjugate roots for C. Consider only sections whose evaluation is nonzero, and let lambda_B(m,K),lambda_C(m,K) be their minimum positive such norms whenever the common set of degree-compatible characters is nonempty.
+
+For a basis element of degree q_alpha=(i+j+k)/ell, a coefficient at degree m is a polynomial homogeneous in F,H of integral degree m−q_alpha>=0, and at F=0 only the multiple of H^(m−q_alpha) survives. For fixed degree residue, k is uniquely determined by (i,j) in [0,ell−1]. Thus the evaluation of each surviving basis generator is a distinct Fourier character on the geometric root labels (U,V), and for C also on the eta root label J. There is no duplication within a fixed-degree bank. All these character values have unit modulus after their positive amplitude is removed. Complex Fourier orthogonality implies the maximum absolute value of any nonzero evaluation is at least the largest modulus of its character coefficients (indeed its root-mean-square already is). Therefore the minimum positive norm is EXACTLY the minimum nonzero individual-generator amplitude times ell^(−K), attained by a single monomial H^(m−q_alpha).
+
+For each same alpha,J compare the scalar basis amplitude with the original one. All geometric root factors, H powers and the common coefficient bound cancel. The ratio is
+ prod_{p|P} p^(J m_p/ell + ceil((E s_p−J m_p)/ell)−ceil(E s_p/ell))
+ = prod_{p|P} p^(([Jm_p−Es_p]_ell−[−Es_p]_ell)/ell).
+Every exponent belongs to [−(ell−1)/ell,(ell−1)/ell]; at primes outside R_bad it is exactly zero. Since J=0 is the old B basis, this proves the exact degree-uniform bound
+ R_bad^(-(ell−1)/ell) lambda_B(m,K) <= lambda_C(m,K) <= lambda_B(m,K).
+Taking logarithms bounds the largest possible gain of the scalar repair in this comparison by ((ell−1)/ell) log R_bad, independent of degree m and of K. Thus for fixed contact data the difference of normalized evaluation slopes divided by m tends to zero. If arithmetic data vary, the same inequality explicitly charges log R_bad/m; no uniform limit is asserted without height control.
+
+The exceptional-valuation line-bundle tariff in the preceding local proof is extra structure, not a free additional gain. A scalar normalization is finite-free over the polynomial base, but neither adding this scalar character nor taking its all-sheet norm manufactures a new degree-proportional nonvanishing inequality. To obtain a new slope one would need justified degree-growing twists (with their tame and wild pole costs), a different norm with coherent marked-sheet constraints, or global input beyond this finite Kummer coefficient bank. Choosing one favorable complex branch instead of all scalar conjugates would discard the Fourier lower bound and would need a separate proof controlling cancellation. Global integral sections with Q-zero specializations and simultaneous archimedean/Frobenius gluing remain open.
+
+This is a genuine exact norm-comparison obstruction, derived from the actual normalized coefficient lattice, and explicitly separates local repair from the requested absolute arithmetic theorem.

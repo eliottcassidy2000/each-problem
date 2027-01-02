@@ -2,7 +2,9 @@
 
 Source: [codex S82](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L50770), actual [LRCFourteenSkeleton](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lean/TournamentH7/TournamentH7/LRCFourteenSkeleton.lean), [GoodSet](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lean/TournamentH7/TournamentH7/LRCGoodSet.lean), [Gk8SingleFar](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lean/TournamentH7/TournamentH7/LRCGk8SingleFar.lean). The current file is a later revision, not the original S82 checkout. The glue assumes hsmall; it does not prove it.
 
-## Exact correction
+## Exact correction (independent replay of a later archived correction)
+
+After this replay, the next chronological source draw located [mac-mini S65cont16](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L18465-L18489), which already states the same exact minima and the failed k<=2 floor. The result below independently confirms that prior audit by a different single-grid/zeta compiler; the new contribution here is the explicit finite-clock lift.
 
 For 13 distinct positive speeds, write P for those <=13 and E for the co-offsets of the k others. Let G(P) be the slow-time event that every p in P is at distance >=1/14 from an integer. For 1<=k<=6 the maximal circular gap of E phases is >1/7 everywhere. At k=7 it is >1/7 except where seven distinct phases are equally spaced; any such time lies in one of the finite equations frac((b-a)x)=1/7, a!=b. Thus W(P,E)=mu(G(P)) for 1<=k<=7. For k=0 the actual union in GoodSet is EMPTY even when G(P) is not.
 

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3078,
-  "next_id": "kind-pasteur:2026-07-06:s21",
+  "next_index": 3079,
+  "next_id": "kind-pasteur:2026-07-06:s21b",
   "completed": [
     {
       "index": 2283,
@@ -12261,6 +12261,19 @@
       "output": "lonely-runner/erdos-named-03077-s20g-exact-shear-return-conductor.md",
       "commit": "b42d4377106273154ea03350713a45accff44856",
       "proof": "Exact normalized-minor gcd shear return; sharp 1/5 two-base grid gate, 166650 checks"
+    },
+    {
+      "index": 3078,
+      "id": "kind-pasteur:2026-07-06:s21",
+      "source": "bea3f01a30115c6fec581b03d20aa28364eb1154",
+      "output": "lonely-runner/erdos-named-03078-s21-multiple-ladder-farey-mass.md",
+      "commit": "d62bb149359f220f3e02776acf0788386f1bfb55",
+      "proof": "All-k Farey ladder maxima, exact multi-resonant upper-tail measure and 4680 checks",
+      "support": [
+        "3b99c9b7b035eb3e504d85c860bd09127450eb78",
+        "319d400bf4be8706c3430c9909439661bbc04080",
+        "8ea158c6390a49d667a430eb8957418519bde9fc"
+      ]
     }
   ],
   "broad_additional": {

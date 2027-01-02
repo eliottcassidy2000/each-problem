@@ -9518,11 +9518,16 @@
       "id": "mac-mini:2026-06-21:S6",
       "source": "5aeddd40c65e2dff60746b2296ded86c558ab9df",
       "commit": "6f20c61dac9f8ed6a5de28f1f5c39cbb0640a383"
+    },
+    {
+      "id": "mac-mini:2026-06-21:S7",
+      "source": "350ff7176f2540a3e32a96ab0b017f36296c16cf",
+      "commit": "4cc0105031a4ed26ea209a41eb5ab95d64d110b2"
     }
   ],
-  "next_id": "mac-mini:2026-06-21:S7",
-  "next_index": 2118,
-  "coverage_note": "2353/5405 verified; exact real one-interval far maxima plus correction to integer dilation requiring q-phase averaging, uniform anchored nonmultiple cap. No unrestricted LRC.",
+  "next_id": "mac-mini:2026-06-21:S9",
+  "next_index": 2119,
+  "coverage_note": "2354/5405 verified; source S7 priority credited, exact two-phase odd-component matching tariff closes even anchored k12 two/three odd family for all heights. No general LRC.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9553,5 +9558,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "350ff7176f2540a3e32a96ab0b017f36296c16cf"
+  "next_source": "9343752ff57ed01394c9623b4ce2afa2fd002e20"
 }

@@ -31,6 +31,10 @@ because the signed sum over nonempty subsets of a transitive block is (1-1)^{t_i
 
 This is a multiaffine polynomial in the at most seven free transitive block values, with at most thirteen quotient sites once there is no common triangle vertex. For singleton core sites a_i=1. The criterion and polynomial are jointly exact, and an arbitrary inflation not satisfying the capacity gate must NOT be counted with this formula.
 
+## Sparsity consequence
+
+For H(T)<=X, disregard external blocks occurring in no quotient directed cycle, since they do not affect the polynomial. Each remaining external size t_i satisfies H(T)>=2^{t_i}-1: use any quotient cycle containing i, whose nonnegative contribution is at least a_i-1, and the initial one. All other cycle contributions are nonnegative. There are at most seven such external blocks and a finite (absolute) number of quotient patterns with at most thirteen named sites. Consequently the number of distinct H<=X attained by this no-common-triangle complete-conflict branch is O((log(X+1))^7). In particular it has zero natural density and, by the prime number theorem, zero relative density among positive primes. This is a rigorous obstruction to using ONLY the non-one-apex complete-conflict subfamily to realize almost all counts or primes. It makes no claim about density of the one-apex family or the union of all tournaments.
+
 ## Finite controls
 
 Exhaustively enumerated all tournaments through n=7 for the pairwise triangle-intersection and common-vertex tests, in particular 184 non-common cases at n=5, 4128 at n=6, 68544 at n=7. For all 184 at n=5 and first 1000/2000 at n=6/7, explicitly found the <=6-site triple kernel, verified every triangle uses at least two core sites, checked monotone outside adjacency and the module bound. A literal example n=7 is upper-triangle lex LSB-first word 184 (bit1 earlier->later): core {0,1,2,3,4}, outside transitive module {5,6} with both beating {1,2,3,4} and dominated by 0. This has no common triangle vertex and no disjoint triangles; the capacity condition permits its outside module to be enlarged while preserving complete conflict.

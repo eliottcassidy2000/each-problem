@@ -25,8 +25,7 @@ the zero lane bin absorbs all rejected positive mass. The result proves independ
 For L={7,11,13,17,19,23,29,31}, t=2, P_L≈0.9557230896322392. Literal JS prime replay for 7≤p≤10^6, p≠67607 (78,494 primes):
   old histogram [61831,1294,3602,631,11136]
   augmented [62542,1237,3449,601,10665]
-  3440 primes rejected by the added bank (711 previously positive, 44.3% of the augmented rejects were not previously required; the exact relevant count is 711). 
-Correction: 711/3440≈20.7%, not 44.3%; 711/16663≈4.27% of prior positive prime candidates are rejected. The observed positive-bin survival is 15952/16663≈0.95733, close to the predicted 0.95572. Counts exclude 2,3,5 and k.
+  3440 primes rejected by the added bank, of which 711 had previously been positive. Thus 711/3440≈20.7%; 711/16663≈4.27% of prior positive prime candidates are rejected. The observed positive-bin survival is 15952/16663≈0.95733, close to the predicted 0.95572. Counts exclude 2,3,5 and k.
 
 ## One shared discrete log, not four
 In the exact sieve, compute m=ord_p(2) by factoring p−1 (using a segmented factor sieve; no general factoring oracle needed for bounded sieve primes), and d=gcd(M,m). Compute H=2^(m/d), K=(-k)^(m/d). The subgroup <2^M> equals the roots of x^(m/d)=1 in F_p^*, so a lane survives iff K H^r=1. This one exponentiation pair plus a table of order ≤d≤360 tests all lanes exactly. For an admitted reference r0, use one discrete logarithm (base 2^M, order m/d) for j0 satisfying (2^M)^j0=(-k*2^r0)^(-1). Every other admitted r has r−r0 divisible by d, and 

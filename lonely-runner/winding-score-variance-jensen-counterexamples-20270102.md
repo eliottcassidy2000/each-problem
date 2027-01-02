@@ -53,3 +53,5 @@ console.log(L.map(E=>[E,read(E,2),read(E,7)]));
 ```
 
 This complements the prior [complete winding-tournament gap alias](https://github.com/eliottcassidy2000/each-problem/commit/3cd5bbcfbce730bda117fca96b066070558a6571) and [homometry obstruction](https://github.com/eliottcassidy2000/each-problem/commit/b83b7c0b60cc438e87a18073945726c225599e52). An exact score extremum is a different problem from physically named gap and sector support.
+
+Historical priority note: the immediately following [KPS S31m](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1297-from-kind-pasteur-2026-06-22-kps-s31m-honest----jensen-rou.md) already explicitly retracts the Jensen route on computed evidence. The present contribution is the exact pair-kernel proof and explicit rational witness table, not priority for the negative observation.

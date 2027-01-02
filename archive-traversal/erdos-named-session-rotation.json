@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3054,
-  "next_id": "opus:2026-07-05:S76",
+  "next_index": 3055,
+  "next_id": "opus:2026-07-05:S77",
   "completed": [
     {
       "index": 2283,
@@ -12028,6 +12028,19 @@
         "2bf9f12598e52b115cb7e9123d27d0ad5f47aa14",
         "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
         "0d181b43d51f4d5f9031045961a41beca6bf8151"
+      ]
+    },
+    {
+      "index": 3054,
+      "id": "opus:2026-07-05:S76",
+      "source": "03549e208e7989f4541352fce7257b732b848c2e",
+      "output": "lonely-runner/erdos-named-03054-s76-two-lift-all-height-gap.md",
+      "commit": "476bdae4550cc8d99615c9d101aa200359a3c545",
+      "proof": "All-height two-lift rigidity, unique 2/25 exception below 2/23; 226 bounded checks",
+      "support": [
+        "2bf9f12598e52b115cb7e9123d27d0ad5f47aa14",
+        "5624e881308fa4b14d91afbe81db98cef110f2b8",
+        "13415bfb9e62e383f7ef224b4f90b7998dc8661c"
       ]
     }
   ],

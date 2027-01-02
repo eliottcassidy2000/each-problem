@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3094,
-  "next_id": "kind-pasteur:2026-07-06:s36",
+  "next_index": 3095,
+  "next_id": "kind-pasteur:2026-07-06:s37",
   "completed": [
     {
       "index": 2283,
@@ -12465,6 +12465,20 @@
         "8ea158c6390a49d667a430eb8957418519bde9fc",
         "34c151531c6fd698d51c0199bfd3745a600a3fd6",
         "6ebfdb4cab610e6c3061eddd17c04a7b7d0b28b6"
+      ]
+    },
+    {
+      "index": 3094,
+      "id": "kind-pasteur:2026-07-06:s36",
+      "source": "657c77846415430de603e501a042642a7e9a09c2",
+      "output": "lonely-runner/erdos-named-03094-s36-all-peak-residue-ladder.md",
+      "commit": "63b383046ac3d933de8b97dba20b60e6f7df0473",
+      "proof": "all global peaks and two signed slopes give exact residue ladder beyond 4W^3; unconditional doubled AP parity example and conditional 2nW cutoff",
+      "support": [
+        "653f07d59249eb336684049b752a58b649a49620",
+        "d222daeb8cddf028d49fb15e3b3e57631402b6e8",
+        "14bf0135f00a23cec89d1d181ef9f5ebdcc6d182",
+        "de4d7a48fced64193cf86f41671ecb6fff3f7c52"
       ]
     }
   ],

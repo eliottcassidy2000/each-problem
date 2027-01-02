@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2450/5413** unique named sessions. Next: **2187 (codex June22 S100, raw ordinal 2190)**.
+Completed: **2451/5413** unique named sessions. Next: **2188 (codex June22 S101, raw ordinal 2191)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2186; next unvisited index is 2187. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2187; next unvisited index is 2188. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5497,3 +5497,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2450 | 2186 | [codex S99](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-from-codex-2026-06-22-S99-strong-ear-atoms.md) | [Strong-ear mincut and first nonsingleton optimum](https://github.com/eliottcassidy2000/each-problem/commit/ffaed7c62fc31c0bed8f18fb13e8d37a3b32c6f1) | Nonnegative even-path capacity C gives exact growth 2 cut(C); first strict nonsingleton at n=6 mask83 H17 to27 vs singleton29, 720 labeled counterexamples and 1400508 cuts. No full realization proof. |
+
+
+| 2451 | 2187 | [codex S100](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1290-from-monad-explorer-2026-06-22-codex-s100-primitive-packets.md) | [Exact all-ambient support-six packet compiler](https://github.com/eliottcassidy2000/each-problem/commit/8d4026e3d380ec935f7b8f80692daaebadc596b2) | Additive orthogonality reduces complex coefficient to integer derivative of nine polynomials; affine zero lane X(X−1)^5 turns positive at ambient d11. House graph no induced odd hole at d9. 6751 expansion checks. No reciprocal-tail estimate. |

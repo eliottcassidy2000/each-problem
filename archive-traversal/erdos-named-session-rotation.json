@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3059,
-  "next_id": "opus:2026-07-05:S81",
+  "next_index": 3060,
+  "next_id": "opus:2026-07-05:S82",
   "completed": [
     {
       "index": 2283,
@@ -12093,6 +12093,19 @@
         "b351f83f1f51d9793e51caf0d12b4dae7a7f113f",
         "74612dbabd667d6cbbbd43003df62cc972eb31d2",
         "72a7a56a6e1e16bdf4d0b4b0451b44b8c8ad11b3"
+      ]
+    },
+    {
+      "index": 3059,
+      "id": "opus:2026-07-05:S81",
+      "source": "2a70cf94be39b16c2a8253b73da4f81408ddd345",
+      "output": "lonely-runner/erdos-named-03059-s81-sharp-adaptive-gap-descent.md",
+      "commit": "c9ee7581ab192e104f30bd3fb58ebb4cbdd51c92",
+      "proof": "Sharp partial gap recurrence, finite doubling towers through eleven, 1507 direct checks",
+      "support": [
+        "74612dbabd667d6cbbbd43003df62cc972eb31d2",
+        "6c86172f47a953d95d11f6bd4d4a0c374044417b",
+        "95b55e703be284d4a61b3fc91268dd6b68e594e1"
       ]
     }
   ],

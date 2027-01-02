@@ -30,6 +30,8 @@ Start with 0→1→...→n−1 and every arc pointing forward. Reverse just one 
     H=1+2^(ℓ−2).
 In the even-graph register all such boards are just one rooted triangle on vertices (0,i+1,j), with n−3 isolates. Under root-preserving relabeling of the other vertices they have the SAME graph class. For every n≥3 this single rooted unlabelled class conceals exactly n−2 distinct H values, namely 3,5,9,...,1+2^(n−2), with multiplicity n−ℓ+1 for each ℓ. All suppress to the empty core. At ℓ=n the board is strong, so even requiring strongness does not prevent exponential H hidden behind an empty terminal core. The transitive board with H=1 also has the same empty core.
 
+Independent subset/last-vertex dynamic programming verifies the one-backward-arc formula for all 220 free-arc positions at orders 3..12.
+
 An independent second family is the ordered join of k directed triangles and any number of singleton pads, whose backward arcs are (3r,3r+2). Their even shadows are k rooted triangles with disjoint nonroot vertices; each cancels by suppression and H=3^k by SCC factorization. Thus the empty core loses both SCC products and the exponentially large H of individual strong boards.
 
 This makes the S96 obstruction structural and all-order; the actual labelled input can reconstruct H, but either forgetting the fixed ordering or taking even-graph minors can destroy it. No assertion about Chan–Pak's missing values follows from this failure.

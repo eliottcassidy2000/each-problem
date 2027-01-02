@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3090,
-  "next_id": "kind-pasteur:2026-07-06:s32",
+  "next_index": 3091,
+  "next_id": "kind-pasteur:2026-07-06:s33",
   "completed": [
     {
       "index": 2283,
@@ -12409,6 +12409,20 @@
         "f2763976b0ece4910671deca100d9b6872f88f81",
         "e4e5ef1c496213328ac9e52685bc59fee1860b9b",
         "50539f3c09859efc552ff8f149eee5f6bb131afd"
+      ]
+    },
+    {
+      "index": 3090,
+      "id": "kind-pasteur:2026-07-06:s32",
+      "source": "6f81a3d1330e3b8f1d4aeb23e242ed79a9a163c5",
+      "output": "lonely-runner/erdos-named-03090-s32-all-spacing-two-perturbation-certificate.md",
+      "commit": "2ab85eebfe2d5240ad5b79f08cdb6c1cb4e2d49f",
+      "proof": "all-spacing exact two-clock certificate for two bounded defects of 1+id; strict 2/25 except AP",
+      "support": [
+        "6f81a3d1330e3b8f1d4aeb23e242ed79a9a163c5",
+        "753116cc9d98c3e91f71a750f44c8306f3da4e9d",
+        "0baba769757cec940c861d932f0c8b1ac1954012",
+        "8cbe801a47a75d4252a65e59696523b2e9b30c7c"
       ]
     }
   ],

@@ -9687,11 +9687,16 @@
       "id": "codex:2026-06-22:S84",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50740",
       "commit": "2da9c97fcfcc99a6344aec623547ae089a8ddbe5"
+    },
+    {
+      "id": "codex:2026-06-22:S85",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50707",
+      "commit": "87f72eeb13be750a7dd1b6e09e625e83778ababd"
     }
   ],
-  "next_id": "codex:2026-06-22:S85",
-  "next_index": 2151,
-  "coverage_note": "2386/5405 verified; S84 shifted sector cover density probe bound.",
+  "next_id": "codex:2026-06-22:S85b",
+  "next_index": 2152,
+  "coverage_note": "2387/5405 verified; S85 fixed sector probes have sharp order 1/L error.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9722,5 +9727,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50707"
+  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50675"
 }

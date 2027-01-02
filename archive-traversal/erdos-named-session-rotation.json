@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3099,
-  "next_id": "kind-pasteur:2026-07-06:s41",
+  "next_index": 3100,
+  "next_id": "kind-pasteur:2026-07-06:s42",
   "completed": [
     {
       "index": 2283,
@@ -12534,6 +12534,21 @@
         "84b2a7af4d3a6b234a1c201be5c74508cd001d44",
         "85e6a75bae20cc66c92c557aa67f253d0acc2dcb",
         "c157ae2f97832b14dcc0569491255e29fbe41e76",
+        "319d400bf4be8706c3430c9909439661bbc04080"
+      ]
+    },
+    {
+      "index": 3099,
+      "id": "kind-pasteur:2026-07-06:s41",
+      "source": "9bfbd656ab840b33544fa7ecd4d4e0d43945ce96",
+      "output": "lonely-runner/erdos-named-03099-s41-mod25-obstruction-and-complete-height56-gap-certificate.md",
+      "commit": "0f826736bb22627aa0d3830ba1fa458df75486ad",
+      "proof": "mod25 exact sign-class obstruction, counterexample to unconditional observer, complete first-gap exclusion through W56 for sets avoiding multiples25",
+      "support": [
+        "b9dd875f12846fab480dcf05cc40e1567bf0a73b",
+        "cfd8626b8d9b217b7a2ead7880f2415c770c7bec",
+        "fb335bd639a9dc765c7156baa89b84d910030f5c",
+        "12bd0223b3b46109b9fbc50af621aed600aded16",
         "319d400bf4be8706c3430c9909439661bbc04080"
       ]
     }

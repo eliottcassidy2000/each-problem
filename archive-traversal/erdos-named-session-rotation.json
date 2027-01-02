@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3084,
-  "next_id": "kind-pasteur:2026-07-06:s26",
+  "next_index": 3085,
+  "next_id": "kind-pasteur:2026-07-06:s27",
   "completed": [
     {
       "index": 2283,
@@ -12331,6 +12331,19 @@
       "support": [
         "2c26f3f557d7c87ad255a7b51a2fc8ed0537a4ba",
         "28172af47368fd4ccdcc2fe8783b41ee24fef242"
+      ]
+    },
+    {
+      "index": 3084,
+      "id": "kind-pasteur:2026-07-06:s26",
+      "source": "8d29460533aaebd8fc332369354cae95e1303a08",
+      "output": "lonely-runner/erdos-named-03084-s26-annihilator-compactness-short-relation.md",
+      "commit": "0b0ae5fd99f0cb17a85d7fe63d869cbc82b7eab0",
+      "proof": "projective discontinuity, coefficient-7 relation gate, exact persistent annihilator compactness and rank-one exclusion",
+      "support": [
+        "b20501f4bff1be2bf0e612c0dfaf415bce7e0d7f",
+        "ed5ae779827a87785c3b5317b7bf6fa275898b76",
+        "4556f033eba7a6165976f7b6b45c49a26d3e5eb8"
       ]
     }
   ],

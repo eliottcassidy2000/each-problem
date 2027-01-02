@@ -30,3 +30,16 @@ console.log(String(A),String(h(y)*Y+(3n*h(x)-6n)*X));
 ```
 
 Atlas bridge: the [marked lattice](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/marked-integral-lattice/README.md) retains the coordinate and depth; the [residue-tree precision](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/residue-tree-precision/README.md) keeps sibling occupancies distinct; the [height-volume envelope](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/height-volume-envelope/README.md) reminds us to distinguish an upper count of eligible values from existence of the actual guards.
+
+## Integrated height tariff (Nemenyi's subsequent observation)
+
+The same four populations also admit a stronger total sum bound by using ALL heights, not just one cutoff. Keep q0's full selected population and remove at most i guards from the ith unknown axis. For the first 17 odd wheel primes through 61 let delta=A/B and E=2^17=131072. For every q-axis, the increasing positive indices u_j of its retained primes 1+2q^e u_j satisfy j<=delta u_j+E. For a retained population of size m, summing u_j >= (j-E)/delta for j>E gives total prime sum >= q^e(m-E)(m-E+1)B/A. With m>=q-i, this polynomial increases in actual q and q-depth, so replace the unknown axes by q=10000001, e=1. The four floors sum to **19412472721904541847732**, a strict lower bound (the omitted +1 terms are positive). This is over 7.6 times the single-cutoff sum. The 17-prime wheel here optimizes the integer lower bound among initial odd-prime wheels of lengths 1–22; no claim of globally optimal sieve.
+
+```js
+const A=15433667505888952320000n,B=58644190679703485491635n,E=131072n;
+const f=(q,i)=>{let m=q-BigInt(i)-E;return q*m*(m+1n)*B/A};
+let terms=[f(13067773n,0),... [1,2,3].map(i=>f(10000001n,i))];
+let s=terms.reduce((a,b)=>a+b,0n);
+if(s!==19412472721904541847732n)throw Error("integrated");
+console.log(String(s));
+```

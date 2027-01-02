@@ -3,9 +3,9 @@
 [Volume 1: complete historical ledger passes 1–2524](https://github.com/eliottcassidy2000/each-problem/blob/c3666a45c08416c842bd0cbebf1c27a00b3542ad/research-index/littlewood-math-session-cycle-ledger-20261223.md).
 [Immutable reconciled manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md). Math snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Random anchor index 5150; visit 5150..5412 then 0..5149. No reset, no duplicate. All new work belongs in each-problem.
 
-Completed: **2536/5413** unique named sessions. Next: **2273 (next raw ordinal 2276)**.
+Completed: **2537/5413** unique named sessions. Next: **2274 (next raw ordinal 2277)**.
 
-Completed set indices 5150..5412 and 0..2272.
+Completed set indices 5150..5412 and 0..2273.
 
 | Pass | Reconciled index | Source | New result | Scope and replay |
 |---:|---:|---|---|---|
@@ -21,3 +21,4 @@ Completed set indices 5150..5412 and 0..2272.
 | 2534 | 2270 | [KPS S35 reflection](https://github.com/eliottcassidy2000/math/commit/f3991f9e5e082066ec54069b0675b1117e46f662) | [Exact five-residue prime grid obstruction](https://github.com/eliottcassidy2000/each-problem/commit/7f8a9899e0be1bac42325bb4257ba557359dcc6a) | Fixed core {1..11,13}, any prime D>2520 fails iff w≡0,±12,±24 modD. Exact four strict arcs, small residue <=156, blockers12,24 only, other longest surviving arc ≥1/2520. 48984 clips. Prime divisor bank degree5 replaces313 offsets. Not universal or Sierp prime occurrence. |
 | 2535 | 2271 | [KPS S36 reflection](https://github.com/eliottcassidy2000/math/commit/faaad948df2a1b286ec1d38ec1c5d5db0bd3a44c) | [Cyclotomic Fourier zeros and primitive hidden periods](https://github.com/eliottcassidy2000/each-problem/commit/eaf13961e3aa80c99a1cd316142997cd25710f63) | Exact jump polynomial zeros iff cyclotomic factor divides; essential period from surviving gcd; primitive E0,1,2,5 q4 proxy and E0,1,2,4,6,8 q3 true gap have exact period1/2. Exact Bernoulli endpoint covariance. 11906 small-span banks found10 hidden periods. Not uniform decorrelation. |
 | 2536 | 2272 | [KPS S36b reflection](https://github.com/eliottcassidy2000/math/commit/d1543d0b6c759c7e2b97e210e8e5e7d5e89e3ee0) | [Convex true-gap clip and bounded-span census](https://github.com/eliottcassidy2000/each-problem/commit/cb07a2a8359330d78d1e135ee0b02c3cff5b21dc) | One sublevel clip per order cell, exact mass minimum 8152/24255, normalized R min67053/84241 over 1586 primitive span<=12 cores and 1441454 admissible pairs k8..13. Corrected source ratio vs absolute floor, no unbounded claim. |
+| 2537 | 2273 | [KPS S37 reflection](https://github.com/eliottcassidy2000/math/commit/dc2c2928038d2ac2c46d44e5bc7df34644ea08cd) | [Exact small-defect spectrum and global one-sided gap](https://github.com/eliottcassidy2000/each-problem/commit/6c11e7b66fb00e299a80ccc0d474d206bc23a7ae) | In partition regime m>=2D+2 ML=1/(m−ell+1) exactly, ell positive partition parts; Dirichlet AP prefix upper, least missing denominator lower. Exact multiplicity p(D,ell). Giri–Kravitz Theorem1.4 disproves source's no-right-gap inference. 2176 modular/prefix checks. No general LRC theorem. |

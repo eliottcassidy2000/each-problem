@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3056,
-  "next_id": "opus:2026-07-05:S78",
+  "next_index": 3057,
+  "next_id": "opus:2026-07-05:S79",
   "completed": [
     {
       "index": 2283,
@@ -12054,6 +12054,19 @@
         "476bdae4550cc8d99615c9d101aa200359a3c545",
         "0611a4a35c52a79f2b5970773da4d8fc94ab7cf9",
         "2bf9f12598e52b115cb7e9123d27d0ad5f47aa14"
+      ]
+    },
+    {
+      "index": 3056,
+      "id": "opus:2026-07-05:S78",
+      "source": "6d79074772d2452c6bd91bcec3f5f69ed7e648d1",
+      "output": "lonely-runner/erdos-named-03056-s78-high-lift-cross-cover-counterfamily.md",
+      "commit": "b351f83f1f51d9793e51caf0d12b4dae7a7f113f",
+      "proof": "Cross-lift modulus coverage and primitive full-residue infinite ladder with clearance exactly 1/12; 46 exact replays",
+      "support": [
+        "5b392cf77b0d0253e1fd3a993f5bd48935a8b9b1",
+        "5624e881308fa4b14d91afbe81db98cef110f2b8",
+        "a28d426d16622698263dd4fd09e6ffa0e5a314ac"
       ]
     }
   ],

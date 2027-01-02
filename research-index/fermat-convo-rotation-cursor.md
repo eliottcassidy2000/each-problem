@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed reading **56/115**, with 55 linked extension receipts. Next **C005**. Continue C005…C063. C003 was read and checked; its extension's publication is pending separate approval. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed reading **57/115**, with 56 linked extension receipts. Next **C006**. Continue C006…C063. C003 was read and checked; its extension's publication is pending separate approval. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -115,3 +115,4 @@
 |C003|Read full range [19017,24357), checksum verified; extension publication pending.|
 
 |C004|[Shared-clock quotient order profiles and exact Sweep offset chains](https://github.com/eliottcassidy2000/each-problem/commit/5dcec5c9efa2865f19207eefd7283b204e750c15) (range [24357,34126), checksum verified; actual HN §23 Sweep read to EOF).|
+|C005|[Synchronized ternary-lift Collatz block certificate and physical endpoint spread](https://github.com/eliottcassidy2000/each-problem/commit/7ee3ffd1fcb0ce5100a6afa7c00852ce01d9b53f)|

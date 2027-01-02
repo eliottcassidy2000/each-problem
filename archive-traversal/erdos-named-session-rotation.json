@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3082,
-  "next_id": "kind-pasteur:2026-07-06:s24",
+  "next_index": 3083,
+  "next_id": "kind-pasteur:2026-07-06:s25",
   "completed": [
     {
       "index": 2283,
@@ -12308,6 +12308,18 @@
       "output": "lonely-runner/erdos-named-03081-s23-residue-split-correction-doubling-cycle.md",
       "commit": "53e090102e82cfad566597fb1d9bc3c7d906718f",
       "proof": "Infinite full-residue counterexamples; exact complementary sections doubling-cycle witness law, 2924 checks"
+    },
+    {
+      "index": 3082,
+      "id": "kind-pasteur:2026-07-06:s24",
+      "source": "0141a568436f3e26a8703be88d9d0d1feac2ee84",
+      "output": "lonely-runner/erdos-named-03082-s24-divisibility-bank-denominator31.md",
+      "commit": "be1b22dab4658a952c8eb9279984c123a5595a61",
+      "proof": "height-24 exact denominator 31 cutoff and optimal three residual rational witnesses",
+      "support": [
+        "2c26f3f557d7c87ad255a7b51a2fc8ed0537a4ba",
+        "51551bc86a37d71b15ef2d23dac432c91cc8e256"
+      ]
     }
   ],
   "broad_additional": {

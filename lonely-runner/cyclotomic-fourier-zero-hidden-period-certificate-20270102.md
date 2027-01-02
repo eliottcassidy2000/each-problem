@@ -62,7 +62,8 @@ return results
 An additional exhaustive small-span search (q=3..7, W<=11, stopping after ten nontrivial primitive periods) checked 11906 cases and found the examples above, with 1575 constant indicators. For each nonconstant indicator, the possible period denominators divide both D and the number of positive jumps; the search tests these divisors by exact translation of the signed jump bank.
 
 ```js
-/* append to the definitions above, instead of the AP results loop */\nlet cases=0,constant=0,hits=[];
+/* append to the definitions above, instead of the AP results loop */
+let cases=0,constant=0,hits=[];
 for(let q=3;q<=7;q++)for(let W=q-1;W<=11;W++)for(let mask=0;mask<2**(W-1);mask++){let E=[0,W];for(let i=1;i<W;i++)if(mask>>(i-1)&1)E.push(i);if(E.length<q||E.reduce(gcd,0)!==1)continue;E.sort((a,b)=>a-b);for(let mode of ["cover","gap"]){let {D,J,count}=jumps(E,q,mode);cases++;if(count===0){constant++;continue}for(let k of divisors(gcd(D,count/2)).reverse())if(k>1){let good=true;for(let i=0;i<J.length;i++)if(J[i]&&J[i]!==J[(i+D/k)%D]){good=false;break}if(good){hits.push({E,q,mode,k,D,count});break}}}if(hits.length>=10)return{cases,constant,hits}}
 return{cases,constant,hits}
 ```

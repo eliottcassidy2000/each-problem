@@ -52,7 +52,7 @@ function low(k,H){let {ok,used,count}=guard(k),veto=0;let ds=candidates(k,M).map
   if(S.size)throw Error('survivor '+[k,h,peak,checks]);}
  return {k,M,H,T,tagBits,max,peak,initialHeights:total,checks,pass,tagPass,starts,veto,used,count,allowedFullTags:ok.slice(4096).reduce((a,b)=>a+b,0)};
 }
-let D=0;while(3**(D+1)<=M)D++;console.log(K.map((k,i)=>low(k,(D+1)*Gs[i]+D*(Math.ceil(Math.log2(k))+2)+Math.floor(Math.log2(M))+1))));
+let D=0;while(3**(D+1)<=M)D++;console.log(K.map((k,i)=>low(k,(D+1)*Gs[i]+D*(Math.ceil(Math.log2(k))+2)+Math.floor(Math.log2(M))+1)));
 ```
 
 Exact outputs:

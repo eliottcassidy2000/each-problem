@@ -1,4 +1,4 @@
-# 24737: weighted disjoint outsider carriers force every finite cover period above 5.775e62
+# 24737: weighted disjoint outsider carriers force every finite cover period above 5.775e65
 
 2027-01-02. This is an unconditional lower bound on finite covering periods, not a positive prime witness or proof of Sierpiński minimality. It combines the 15 independently certified exact order menus with Hadamard's [five disjoint outsider carriers](https://app.slack.com/archives/C0CR5PHT4LR/p1798861746159519) and the arbitrary-height [million-prime screen](https://github.com/eliottcassidy2000/each-problem/commit/ef4b7e86ead0019645cbfe3432d3c7e32ff80153). The new operation is to price **each disjoint carrier separately** and multiply its forced prime-size floor by the old order-antichain minimum. No chirp, upper bound on the period, or premise that a finite covering period exists is used.
 
@@ -27,7 +27,7 @@ Thus the S-part of M is at least R, and the disjoint outside-support product is 
 
     M > 577532518482062167196209506041622928500565944000000000000000000
 
-(>5.775*10^62). This is independent of the sibling-depth E divisor used elsewhere (E in this note merely denotes the support clock). In particular there are at least three distinct outside-S primes above one million, two of them above ten million. The 15-menu minimum can also be replaced by any strengthened certified S-primary lower bound, with no recomputation of the five outsider tariffs.
+(>5.775*10^65). This is independent of the sibling-depth E divisor used elsewhere (E in this note merely denotes the support clock). In particular there are at least three distinct outside-S primes above one million, two of them above ten million. The 15-menu minimum can also be replaced by any strengthened certified S-primary lower bound, with no recomputation of the five outsider tariffs.
 
 ## Exact replay
 

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3064,
-  "next_id": "opus:2026-07-05:S86",
+  "next_index": 3065,
+  "next_id": "opus:2026-07-05:S87",
   "completed": [
     {
       "index": 2283,
@@ -12149,6 +12149,14 @@
       "output": "lonely-runner/erdos-named-03063-s85-exact-comb-farey-optimizers.md",
       "commit": "c29853a2976ff7c2454e884e820169ee32fa065e",
       "proof": "All consecutive combs exact Farey optimizer law; primitive sparse saturation counterexample; 5050 combs through b=100."
+    },
+    {
+      "index": 3064,
+      "id": "opus:2026-07-05:S86",
+      "source": "18012009f98f47e576352d4c9495a87a6c11e4dd",
+      "output": "lonely-runner/erdos-named-03064-s86-cofinite-resonance-and-fixed-difference-deserts.md",
+      "commit": "34746c6efa29083aaf8f3d541e5ccba306adb6a2",
+      "proof": "Cofinite strict seven-offset resonance denominator census; fixed-difference net sandwich and primitive long desert avoiding all q<=13"
     }
   ],
   "broad_additional": {

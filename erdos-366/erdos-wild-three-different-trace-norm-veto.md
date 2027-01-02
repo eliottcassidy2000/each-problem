@@ -18,14 +18,14 @@ For val 0, take x a unit and set t=y/x. Divide the norm by Norm(u)*x^3. Its resi
 
 ## Canonical #366 chart
 Let b=2A,D=AP, f=T^3-3DT-b, 3 not dividing A, and assume N=AP^3, N-1 powerful. Choose t=+/-1 congruent -A mod3, C=f(t), B=1-D. In the totally ramified cases:
-* If v3(C)=1, the shifted polynomial is Eisenstein, its discriminant exponent is 3 since powerfulness and the identity C=2t(N-1) mod9 exclude the B=0 mod3 branch. Basis theta, eta=theta^2-2D.
+* If v3(C)=1, the shifted polynomial is Eisenstein, its discriminant exponent is 3 since powerfulness and the identity C=2t(N-1) mod9 WHEN B=0 mod3 exclude that branch. Basis theta, eta=theta^2-2D.
 * If v3(C)=2, B=0 mod3 (if B is a unit a 3-adic root follows by Y=3z and Hensel after division by9). Then Y=theta-t has val_P 2, Y^2/3 val1; {1,Y,Y^2/3} is an integral basis by distinct valuations, the index is 3, and the order discriminant has valuation5 (unique lowest term -4(3t)^3 C). Field different exponent is 3. The trace-zero basis is theta, (eta-2t theta)/3.
 * In the remaining cases, if B is a unit and C divisible9 the indicated linear root exists. If B divisible3 and C divisible27, Y=3z gives a monic cubic with nonzero quadratic coefficient mod3 (so no triple root; a simple root lifts or it is irreducible unramified). Not totally ramified.
 
 Thus all actually totally ramified 3-not-dividing-A cases fall in the explicit (4,6,0) table under the necessary local powerfulness guard v3(N-1)!=1. The 3|A cases have separate d=5 behavior (peers derive their unit table); no new global conclusion claimed.
 
 ## Exact sampled replay
-On A,P=1..80 with 3 not dividing A and v3(N-1)!=1, enumerated primitive coefficients mod9 in the two valid bases, reading norm mod81. 2,232 cases: branch I 1,908, branch II 324. Their val0 actual units always either {1,2,7,8} or {2,4,5,7}, while val1 ALL units and val2 NONE. The pattern of four residues is a sampled specialization; the general theorem gives exactly four and a formula, not an unproved assertion that only these two subsets appear.
+On A,P=1..80 with 3 not dividing A and v3(N-1)!=1, enumerated primitive coefficients mod9 in the two valid bases, reading norm mod81. 2,232 cases: branch I 1,908, branch II 324. Their val0 actual units always either {1,2,7,8} or {2,4,5,7}, while val1 ALL units and val2 NONE. The pattern of four residues is a sampled specialization; the general theorem gives exactly four and a formula, not an unproved assertion that only these two subsets appear. A separate collaborator independently exhausted the appropriate coefficient residues modulo 729 in the canonical index-three branch; our general different argument does not require that finite exhaustion.
 
 ```js
 const mod=(x,m)=>(x%m+m)%m;

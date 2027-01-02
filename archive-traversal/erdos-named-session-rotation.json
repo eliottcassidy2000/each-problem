@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3063,
-  "next_id": "opus:2026-07-05:S85",
+  "next_index": 3064,
+  "next_id": "opus:2026-07-05:S86",
   "completed": [
     {
       "index": 2283,
@@ -12141,6 +12141,14 @@
       "output": "lonely-runner/erdos-named-03062-s84-three-passenger-sharp-window.md",
       "commit": "53006e2a0f971474294451367d86cc4777a54cb9",
       "proof": "Exact three-core width 2/39 and sharp third passenger interval; 299 rational cases; full-gap and doubling-tower budgets"
+    },
+    {
+      "index": 3063,
+      "id": "opus:2026-07-05:S85",
+      "source": "30014ef3b3c9da7cc0554865bf6429d3c2125d7e",
+      "output": "lonely-runner/erdos-named-03063-s85-exact-comb-farey-optimizers.md",
+      "commit": "c29853a2976ff7c2454e884e820169ee32fa065e",
+      "proof": "All consecutive combs exact Farey optimizer law; primitive sparse saturation counterexample; 5050 combs through b=100."
     }
   ],
   "broad_additional": {

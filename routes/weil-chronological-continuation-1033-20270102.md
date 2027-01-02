@@ -1,0 +1,5 @@
+# Chronological continuation 1033 (2027-01-02)
+
+Previous verified cursor 29432583c5f5b3e1e6b3ae4e7068dd8f1f045df1 (1032/5415). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest 6c686aa7249418d685356f94ec9855da92417b0b.
+Transfer 1033/5415 index265, kind-pasteur:2026-03-14:S96, source d437a285e2bab0707c4f919720ac48cd44abad49. Both actual receipts, full script and output read (source crashes part5). Output 9147767a20916ac8e9ae847afec6db791ccd391d: strict |E_(p-1)(omega)|>H_max(p) for every Paley prime p>=11, elementary block upper plus nearest-pole bound, exact 5/6-site census and Eulerian recursion. Exact fixed-board random relabel averaging. Supplemental Sierpinski 37fb34bea8f55ad18a6528cadbb8e077465adc9f: every composite n>=220 surviving primes<=101 and known Fermat-prime sieve has Fermat-liar index >=103, all 51 odd indices excluded with 30,600 periodic phase +25,245 literal small-height product checks; no actual prime witness. Both files exact readback verified.
+Next index266, kind-pasteur:2026-03-14:S97, source 2e300257f7ac5e53b4386ed10262550989add45b, manifest line268.

@@ -45,4 +45,13 @@ let out=[];for(let d=3;d<=31;d+=2){
 return out;})());
 ```
 
-Pinned archive links: [two root-system registers](https://github.com/eliottcassidy2000/math/commit/045b0b21798078fce55bd453b35ec412721545aa), [Frobenius rank versus gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249), [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f). This is a deep-order dyadic unit invariant; the original a=1 logarithmic layer is not asserted to have this same factor law, and the class group still needs global units.
+Pinned archive links: [two root-system registers](https://github.com/eliottcassidy2000/math/commit/045b0b21798078fce55bd453b35ec412721545aa), [Frobenius rank versus gluing](https://github.com/eliottcassidy2000/math/commit/b01dd16e92e0953c8363628ba4082b7d0681c249), [prime determinant order](https://github.com/eliottcassidy2000/math/commit/58bd143224ce0b6775f90081dc01476b27f8619f). This is a deep-order dyadic unit invariant; the original a=1 logarithmic layer is not asserted to have this same factor law, and the class group still needs global units. See the addendum for the separate original-depth correction.
+
+
+## Addendum: the original depth a=1
+
+Use the same formula with s_i=max(2,i), but delete exactly ONE cyclic factor Z/2 from the resulting list (the odd part remains unchanged). Here is why.
+
+The proof of the log lattice on R_1∩(1+4O) works verbatim by taking the generators 1+2^{s_i}mu^i, including s_1=2. The same determinant comparison and marked pivots therefore compute the quotient by ±1 and R_1∩(1+4O). The full R_1^× contributes exactly one further generator u=1+2mu: its mod4 image, together with −1, exhausts the four residues 1+2(c_0+c_1mu), c_i∈F2. These four residues are distinct since f>=2.
+
+The class of u has order two because u² belongs to R_1∩(1+4O), and is NOT divisible by 2 in the previous quotient: log u mod4O is 2(mu−mu²), which is nonzero because mu and 1+mu are units in O/2O. The log images of squares are all in 4O; the previously factored subgroup's log images are also in 4O. In a finite abelian 2-group an order-two element outside twice the group splits off a cyclic order-two summand (use the decomposition into cyclic powers of two; it has a nonzero component on an order-two factor). Quotienting by u therefore deletes exactly one factor Z/2. This yields the original skew-generated order unit group, without identifying a logarithm with the raw coefficient lattice.

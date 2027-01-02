@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3091,
-  "next_id": "kind-pasteur:2026-07-06:s33",
+  "next_index": 3092,
+  "next_id": "kind-pasteur:2026-07-06:s34",
   "completed": [
     {
       "index": 2283,
@@ -12423,6 +12423,20 @@
         "753116cc9d98c3e91f71a750f44c8306f3da4e9d",
         "0baba769757cec940c861d932f0c8b1ac1954012",
         "8cbe801a47a75d4252a65e59696523b2e9b30c7c"
+      ]
+    },
+    {
+      "index": 3091,
+      "id": "kind-pasteur:2026-07-06:s33",
+      "source": "c97438565626f54dc64feb0930039f01234330c9",
+      "output": "lonely-runner/erdos-named-03091-s33-all-spacing-near-and-separated-far.md",
+      "commit": "9b73dbaf24e43a196bd04d455f7e4bae5016f9db",
+      "proof": "all-spacing 1.5m exact near addition certificate and separated far/mixed safe interval theorem",
+      "support": [
+        "c97438565626f54dc64feb0930039f01234330c9",
+        "c32339b42f1c827212b5e5b6be84154a300d83fd",
+        "abc366678e7755a8943aa940afa50494fa5239b4",
+        "325b88374071362a4d76d40521f58f85c0f9a2e0"
       ]
     }
   ],

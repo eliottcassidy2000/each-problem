@@ -1,0 +1,5 @@
+# Chronological continuation 1034 (2027-01-02)
+
+Previous verified cursor 44cb675fb686708f1754b836968244e58972f79e (1033/5415). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest 6c686aa7249418d685356f94ec9855da92417b0b.
+Transfer 1034/5415: index266 kind-pasteur:2026-03-14:S97, source 2e300257f7ac5e53b4386ed10262550989add45b. Actual script, both receipts, existing 81-line output tail and later Fano cube note read. Output 196e0f8533f7438bb97cf1875af99497ed51a5cd: independent directed-cycle orientation of an arbitrary STS(n) has normalized mean H=e(1−3/(2n)+O(n^-2)), by consecutive marked Steiner windows, uniform factorial bound and explicit overlap correction. Literal 5,040 and 362,880 permutation censuses for Fano7 and affine9. The displayed finite second binomial moment (n−5)/(2(n−2)) is for n>=7 (n=3 has zero); asymptotic theorem unaffected. Exact readback verified. The Fano subgraph is inherited from prior archive not a new embedding claim.
+Next index267 kind-pasteur:2026-03-14:S98, source 459402ec016781c0bac519837f96486a3b26df28, manifest line269.

@@ -1,0 +1,56 @@
+# S167 — directed-cycle gluing is not full cocycle exactness
+
+Source: [S167 actual carrier atlas session](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L47001-L47025), [program and literal gauges](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/04-computation/lrc14_cocycle_carrier_atlas_codex_s167.py). Its tournament of proof carriers is a preference relation, not automatically a certificate transport category. We give the exact obstruction if the edges are actually equipped with additive integral transports.
+
+## Complete gluing theorem for an oriented graph
+
+Give each arc u→v an integer value a_uv, and assign its reverse the negative value when walking the underlying graph. Exactness means a_uv=p_v−p_u for some integer vertex potential. On a connected graph, exactness is equivalent to vanishing on every signed closed walk, and can be checked by fixing a spanning tree, constructing potentials along its edges, and checking each remaining edge. This leaves m−n+1 independent fundamental cycle tests, with no torsion.
+
+On a tournament, the spanning tree can be the star at any chosen root. The root triangles, one for each non-root edge, form an integral cycle basis of size (n−1)(n−2)/2. Importantly their signed walks include transitively oriented triples: a_uv+a_vw−a_uw=0 is a necessary path-composition condition even when the triple is transitive. Checking only *directed* triangles does not enforce it.
+
+## What checking every directed cycle actually proves
+
+Let the strongly connected components have sizes n_i and internal edge counts m_i. The lattice of signed cycles in one strong component is generated integrally by directed cycles: every edge belongs to a directed cycle, so their sum gives a positive integral circulation c. For any integral circulation z, choose a large integer K with z+Kc nonnegative. Nonnegative integral circulations split into directed cycles by following positive flow until it closes and subtracting one unit. The same holds for Kc, so their difference z is in the directed cycle span.
+
+All directed cycles lie within a strongly connected component. Thus requiring zero transport around every directed cycle forces a separate potential within each component, but need not glue these potentials between components. After fixing their constants, contract the internal trees and keep every cross edge as a separate edge of the component multigraph (not just a single edge for each component pair). The remaining quotient is a free abelian obstruction lattice of rank
+
+    m_cross − s + 1
+
+where s is the number of strong components. Equivalently the directed-cycle checks have rank Σ_i(m_i−n_i+1) inside the total cycle rank m−n+1; the difference is the displayed cross-component rank. A constructive repair is to select s−1 cross edges connecting the components as a tree and then check all other cross edges after internal gauge fixing. Multiple edges between the same components carry two-edge signed cycle checks; substituting one unmarked condensation edge loses these tests.
+
+## Exact S167 audit
+
+The source has 16 vertices and hence 120 edges, 105 independent signed cycle constraints. The proof gauge has ten strong components, nontrivial ones of size five and three, with 13 internal edges and 107 cross edges. The exploration gauge is transitive, hence sixteen singleton strong components. Reconstruct both literal gauges from their source vectors and enumerate simple directed cycles inside components.
+
+| Gauge | directed triangles | rank of triangle rows | rank of directed cycles length≤4 | rank of all directed-cycle rows | residual after all directed cycles |
+|---|---:|---:|---:|---:|---:|
+| proof | 4 | 4 | 7 | 7 | 98 |
+| exploration | 0 | 0 | 0 | 0 | 105 |
+
+The proof-gauge triangles leave 101 dimensions untested even modulo potential. There are three additional directed quadrangles supplying the missing internal rank, with a unit-pivot minor (integral saturated span, verified in replay), and one directed five-cycle supplying no further rank. Thus the full directed-cycle test fixes the componentwise gauges integrally but leaves exactly 98 independent cross-component constraints. The transitive exploration gauge leaves all 105, despite having no directed cycle at all.
+
+This is a precise obstruction to taking the source's cycle-count/SCC fingerprint as a substitute for actual path gluing. The table is about arbitrary integral additive edge data on the declared carrier graph, not about any assumed physical LRC cochain. It does not say the true certificate transport has 98 failures; it says 98 independent checks remain unless other theorems guarantee them.
+
+## Standalone exact gauge replay
+
+Literal score dictionaries transcribed programmatically from the pinned S167 source. Reconstruct the source comparison including ties, compute SCCs by reachability, and enumerate directed cycles inside them. Rank over F2 provides the lower bound, and the internal cycle-space dimensions give a matching upper bound for length≤4; an integer elimination with ±1 pivots certifies saturation in this specific table. The rank routine only performs integer operations; a full rank result with unit pivots exhibits a unimodular minor.
+
+```js
+console.log((()=>{
+const C=[["labelled_packet_master_cocycle",{"predicate":3,"fiber":3,"local":2,"closedness":3,"coboundary":2,"boundary_atom":3,"descent":3,"named_residual":3,"formal":2,"lrc14":3,"cross_domain":2}],["haar_zipper_zeta",{"predicate":3,"fiber":3,"local":3,"closedness":3,"coboundary":2,"boundary_atom":2,"descent":2,"named_residual":3,"formal":3,"lrc14":3,"cross_domain":2}],["endpoint_credit_winding",{"predicate":3,"fiber":3,"local":3,"closedness":3,"coboundary":3,"boundary_atom":3,"descent":1,"named_residual":3,"formal":2,"lrc14":3,"cross_domain":2}],["carry_crt_cocycle",{"predicate":3,"fiber":3,"local":3,"closedness":2,"coboundary":2,"boundary_atom":2,"descent":3,"named_residual":2,"formal":2,"lrc14":3,"cross_domain":2}],["owner_deletion_derivative",{"predicate":3,"fiber":3,"local":3,"closedness":2,"coboundary":2,"boundary_atom":1,"descent":3,"named_residual":2,"formal":2,"lrc14":3,"cross_domain":2}],["ramanujan_exact_period_trace",{"predicate":2,"fiber":3,"local":2,"closedness":3,"coboundary":3,"boundary_atom":2,"descent":2,"named_residual":2,"formal":3,"lrc14":3,"cross_domain":3}],["fejer_toeplitz_moment",{"predicate":3,"fiber":2,"local":2,"closedness":3,"coboundary":3,"boundary_atom":2,"descent":2,"named_residual":2,"formal":3,"lrc14":3,"cross_domain":2}],["boundary_moment_multichart",{"predicate":2,"fiber":3,"local":2,"closedness":3,"coboundary":2,"boundary_atom":2,"descent":2,"named_residual":3,"formal":2,"lrc14":3,"cross_domain":2}],["product_rule_tiling",{"predicate":2,"fiber":3,"local":3,"closedness":3,"coboundary":2,"boundary_atom":2,"descent":3,"named_residual":2,"formal":3,"lrc14":3,"cross_domain":3}],["farey_k33_determinant",{"predicate":2,"fiber":3,"local":2,"closedness":2,"coboundary":1,"boundary_atom":2,"descent":3,"named_residual":3,"formal":2,"lrc14":3,"cross_domain":3}],["c27_unital_transfer",{"predicate":2,"fiber":3,"local":2,"closedness":2,"coboundary":1,"boundary_atom":3,"descent":3,"named_residual":3,"formal":1,"lrc14":3,"cross_domain":3}],["root_packet_boundary",{"predicate":1,"fiber":2,"local":3,"closedness":3,"coboundary":3,"boundary_atom":1,"descent":2,"named_residual":2,"formal":3,"lrc14":1,"cross_domain":3}],["metagraph_transfer_cocycle",{"predicate":1,"fiber":2,"local":2,"closedness":2,"coboundary":2,"boundary_atom":1,"descent":3,"named_residual":2,"formal":2,"lrc14":2,"cross_domain":3}],["sequence_shadow_difference",{"predicate":1,"fiber":2,"local":2,"closedness":2,"coboundary":2,"boundary_atom":0,"descent":3,"named_residual":1,"formal":1,"lrc14":1,"cross_domain":3}],["octahedral_hodge_current",{"predicate":1,"fiber":2,"local":2,"closedness":3,"coboundary":2,"boundary_atom":1,"descent":2,"named_residual":3,"formal":2,"lrc14":1,"cross_domain":3}],["ocf_activity_coimage",{"predicate":1,"fiber":2,"local":2,"closedness":2,"coboundary":2,"boundary_atom":1,"descent":2,"named_residual":3,"formal":2,"lrc14":1,"cross_domain":3}]],F=Object.keys(C[0][1]),W={predicate:2,fiber:2,local:2,closedness:3,coboundary:1,boundary_atom:1,descent:2,named_residual:2,formal:1,lrc14:2,cross_domain:4},N=C.length;
+const score=(i,w)=>F.reduce((a,f)=>a+C[i][1][f]*(w?W[f]:1),0);
+function cmp(i,j,w){if(w&&score(i,true)!==score(j,true))return score(i,true)>score(j,true);let s=F.reduce((a,f)=>a+Math.sign(C[i][1][f]-C[j][1][f]),0);return s?s>0:score(i,false)!==score(j,false)?score(i,false)>score(j,false):i<j}
+let pos=Array.from({length:N},()=>Array(N).fill(-1));let m=0;for(let i=0;i<N;i++)for(let j=i+1;j<N;j++)pos[i][j]=pos[j][i]=m++;
+function rank(rows){let b=new Map();for(let row of rows){let x=row.reduce((a,v,i)=>v?a|(1n<<BigInt(i)):a,0n);while(x){let i=x.toString(2).length-1;if(b.has(i))x^=b.get(i);else{b.set(i,x);break}}}return b.size}
+function unitRank(rows){let A=rows.map(r=>[...r]),r=0;while(r<A.length){let p=-1,c=-1;for(let i=r;i<A.length&&p<0;i++)for(let j=r;j<m;j++)if(Math.abs(A[i][j])===1){p=i;c=j;break}if(p<0)break;[A[p],A[r]]=[A[r],A[p]];for(let row of A)[row[c],row[r]]=[row[r],row[c]];if(A[r][r]===-1)A[r]=A[r].map(x=>-x);for(let i=r+1;i<A.length;i++){let z=A[i][r];if(z)A[i]=A[i].map((x,j)=>x-z*A[r][j])}r++}return r}
+function audit(w){let E=C.map((_,i)=>C.map((_,j)=>i!==j&&cmp(i,j,w))),reach=E.map((row,i)=>row.map((b,j)=>b||i===j));for(let k=0;k<N;k++)for(let i=0;i<N;i++)for(let j=0;j<N;j++)reach[i][j]||=reach[i][k]&&reach[k][j];
+let comps=[];for(let i=0;i<N;i++)if(!comps.some(a=>a.includes(i)))comps.push(Array.from({length:N},(_,j)=>j).filter(j=>reach[i][j]&&reach[j][i]));let rows=[],byLen=[],cycles=[];
+for(let comp of comps)for(let start of comp){function dfs(path){let v=path.at(-1);if(path.length>=3&&E[v][start]){let a=Array(m).fill(0);for(let i=0;i<path.length;i++){let u=path[i],z=path[(i+1)%path.length];a[pos[u][z]]=u<z?1:-1}cycles.push({len:path.length,a,path:path.map(i=>C[i][0])})}for(let z of comp)if(z>start&&!path.includes(z)&&E[v][z])dfs([...path,z])}dfs([start])}
+for(let k=3;k<=Math.max(3,...comps.map(c=>c.length));k++){let R=cycles.filter(c=>c.len<=k);byLen.push({k,count:R.length,rank:rank(R.map(c=>c.a)),unitRank:unitRank(R.map(c=>c.a))})}
+let hist={};for(let row of E){let s=row.filter(Boolean).length;hist[s]=(hist[s]||0)+1}
+return{hist,comps:comps.map(c=>c.map(i=>C[i][0])),byLen,triangles:cycles.filter(c=>c.len===3).map(c=>c.path),cycleRank:m-N+1,inter:m-comps.reduce((a,c)=>a+c.length*(c.length-1)/2,0),s:comps.length}}
+return [audit(false),audit(true)];
+})())
+```
+
+For connection to the [S166 threshold-cube theorem](https://github.com/eliottcassidy2000/each-problem/commit/8f90a1d8609645871b62ee5093469dcdbd0e6798): local pairwise or triangle tests must not be confused with all higher-order physical owner marks. The cube obstruction and the cross-SCC graph obstruction live on different domains; a map between them would be a further theorem. The present result addresses the source's abstract exactness protocol, not its global O1–O6 or LRC14 claim.

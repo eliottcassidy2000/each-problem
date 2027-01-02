@@ -17,7 +17,7 @@ The six menus in Erdős's proof force at least seven primes from the supplied un
 ```
 The primality and exact doubling-order certificates are in the linked signed -109 proof.
 
-The complete S'-smooth part of P−1 is 6, and that of Q−1 is 54. Their gcd is exactly 6. Under the published primality of P, three outside primes (1913,3472967,13067773) are forced and the nontrivial quotient after saturation by 2D forces a fourth, as in Erdős. They do not count toward the eight from S'. Under the separate Q-primality hypothesis the two prime factors 3187,655507 of Q−1 are forced by the exact nonunit residue tests:
+The complete S'-smooth part of P−1 is 6, and that of Q−1 is 54. Their gcd is exactly 6. Under the published primality of P, three outside primes (1913,3472967,13067773) are forced and the nontrivial quotient after saturation by 2D forces a fourth, as in Erdős. They do not count toward the eight from S'. Under the separate Q-primality hypothesis the two prime factors 3187,655507 of Q−1 are forced by the exact nonidentity residue tests:
 ```
 2^((Q-1)/3187) mod Q != 1, residue modulo 1000000007 = 629822492
 2^((Q-1)/655507) mod Q != 1, residue modulo 1000000007 = 175003870

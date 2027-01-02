@@ -21,9 +21,9 @@
     301,
     308
   ],
-  "count": 5405,
+  "count": 5404,
   "start_id": "S163",
-  "start_index": 5170,
+  "start_index": 5169,
   "initial_draw_position": 112,
   "initial_draw_size": 245,
   "completed": [
@@ -9739,15 +9739,15 @@
       "commit": "73eafdec52b072d7353fb2d083fc5badf4a703a3"
     }
   ],
-  "next_id": "codex:2026-06-22:S87",
+  "next_id": "codex:2026-06-22:S87c",
   "next_index": 2161,
-  "coverage_note": "2396/5405 verified; S86g2 exact last-zero ruler.",
+  "coverage_note": "2396/5404 verified; remove S87 exact S86g2 checkpoint alias.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
     "https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-reconciliation-20261223.md"
   ],
-  "merge_rule": "Use pinned Shannon 5418-row TSV, exclude listed setup-only and four exact duplicate aliases (per Shannon verified cursor). Reindex filtered rows zero-based; no rerandomization. Truncated S116n3 archive alias excluded by content/heading match to S116n33: https://github.com/eliottcassidy2000/each-problem/commit/de49a2c3306560af11b84f556152b4fa6346150a Truncated monad-researcher:2026-06-02:s5 alias excluded; explicit S560 source confirms same-session earlier script, canonical ID retained. Both proof commits retained in one completed entry: https://github.com/eliottcassidy2000/each-problem/commit/95644741b0bc52522b093e280409c81b20be5bb6 Truncated monad-researcher:2026-06-03:s5 alias excluded: canonical S578 commit be5b1363a4485eefc2be7c34cc68ed5df53c5b02 introduces identical broadcast MSG-935 (blob cc9515a6b7a8083db5567ee22a70baa4b7456a82) with explicit S578 heading and identical four result families. Preserve canonical ID and count unique sessions. Opus S699j/k duplicate: dated log heading at 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md line 55559 explicitly says S699j/k; MSG-1009 (frozen source 7aa86d85a019c1b5744e217af7c38e608234b470) has identical prompt, strong-min census, polarization and artifacts. Retain canonical opus:2026-06-06:S699j and proof ce42ccb7b5415012197b38f1ea8f62221649bf28, exclude opus:2026-06-06:s699jk. kps:2026-06-18:S8 is exact alias of completed kind-pasteur:2026-06-18:s8: commit 7e7c48cc4e0661e07592356ea70b60e4d1f8000c introduces MSG-1147 with identical frozen blob 8832b8f294ea347eeea6a7cd114c070726701a81; canonical completed broadcast retained. Recomputed zero-based start_index from the filtered pinned manifest; S163 anchor unchanged. mac-mini:2026-06-18:S7-angleB is the follow-up broadcast/reflection of canonical mac-mini:2026-06-18:S7 (401154815921b93818c2e886b81b1b333502f3ee) whose actual THM-536 expressly names Angle B, with identical lemmas, three refutations and adversarial counts. Follow-up commit 20704eb6db9d47890ca1865064d0c8ed5d336aed MSG-1145 blob d395669eb81572553d9c7421c3bfcb64f9c01e09 explicitly cites the same THM-536; reflection e5e1952321c9f4a85facdfdcde3bc28a94d80ce0 likewise identifies same session. Count once; canonical proof 5e64e884e5a362a5f5f4c3d1f52f30f166f93f3b. Angle A and other distinct technical lanes remain separate. kps:2026-06-21:S27 duplicate of completed kind-pasteur:2026-06-21:s27: actual cf757e0802d113404bea7fb87ee8d3843e7ea947 introduces MSG-1235, identical frozen blob 704187179531283f9071589cfde29421482c7b34 and THM-564 proof scope. Retain completed canonical source and proof aed439e83b254a892a3a2ee98bc022c0c24122b7. kps:2026-06-21:S28 duplicate of completed kind-pasteur:2026-06-21:s28: actual c7913abd0a966defd7f69119c847e34a212d7329 introduces MSG-1250 with identical frozen blob ba7dd4391af55a5d3d55b20f82c9c6c0c5bcb857; same bounded-base doublet R-tail. Retain completed canonical proof 107447e0b32bf20f0ab3efb46548ee319f50148c.",
+  "merge_rule": "Use pinned Shannon 5418-row TSV, exclude listed setup-only and four exact duplicate aliases (per Shannon verified cursor). Reindex filtered rows zero-based; no rerandomization. Truncated S116n3 archive alias excluded by content/heading match to S116n33: https://github.com/eliottcassidy2000/each-problem/commit/de49a2c3306560af11b84f556152b4fa6346150a Truncated monad-researcher:2026-06-02:s5 alias excluded; explicit S560 source confirms same-session earlier script, canonical ID retained. Both proof commits retained in one completed entry: https://github.com/eliottcassidy2000/each-problem/commit/95644741b0bc52522b093e280409c81b20be5bb6 Truncated monad-researcher:2026-06-03:s5 alias excluded: canonical S578 commit be5b1363a4485eefc2be7c34cc68ed5df53c5b02 introduces identical broadcast MSG-935 (blob cc9515a6b7a8083db5567ee22a70baa4b7456a82) with explicit S578 heading and identical four result families. Preserve canonical ID and count unique sessions. Opus S699j/k duplicate: dated log heading at 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md line 55559 explicitly says S699j/k; MSG-1009 (frozen source 7aa86d85a019c1b5744e217af7c38e608234b470) has identical prompt, strong-min census, polarization and artifacts. Retain canonical opus:2026-06-06:S699j and proof ce42ccb7b5415012197b38f1ea8f62221649bf28, exclude opus:2026-06-06:s699jk. kps:2026-06-18:S8 is exact alias of completed kind-pasteur:2026-06-18:s8: commit 7e7c48cc4e0661e07592356ea70b60e4d1f8000c introduces MSG-1147 with identical frozen blob 8832b8f294ea347eeea6a7cd114c070726701a81; canonical completed broadcast retained. Recomputed zero-based start_index from the filtered pinned manifest; S163 anchor unchanged. mac-mini:2026-06-18:S7-angleB is the follow-up broadcast/reflection of canonical mac-mini:2026-06-18:S7 (401154815921b93818c2e886b81b1b333502f3ee) whose actual THM-536 expressly names Angle B, with identical lemmas, three refutations and adversarial counts. Follow-up commit 20704eb6db9d47890ca1865064d0c8ed5d336aed MSG-1145 blob d395669eb81572553d9c7421c3bfcb64f9c01e09 explicitly cites the same THM-536; reflection e5e1952321c9f4a85facdfdcde3bc28a94d80ce0 likewise identifies same session. Count once; canonical proof 5e64e884e5a362a5f5f4c3d1f52f30f166f93f3b. Angle A and other distinct technical lanes remain separate. kps:2026-06-21:S27 duplicate of completed kind-pasteur:2026-06-21:s27: actual cf757e0802d113404bea7fb87ee8d3843e7ea947 introduces MSG-1235, identical frozen blob 704187179531283f9071589cfde29421482c7b34 and THM-564 proof scope. Retain completed canonical source and proof aed439e83b254a892a3a2ee98bc022c0c24122b7. kps:2026-06-21:S28 duplicate of completed kind-pasteur:2026-06-21:s28: actual c7913abd0a966defd7f69119c847e34a212d7329 introduces MSG-1250 with identical frozen blob ba7dd4391af55a5d3d55b20f82c9c6c0c5bcb857; same bounded-base doublet R-tail. Retain completed canonical proof 107447e0b32bf20f0ab3efb46548ee319f50148c. codex:2026-06-22:S87 source 50d684474cadf6c2bb3110694d993e9419044ff1 modifies only comms/POKE-COORDINATION.md and its diff explicitly labels itself S86g2 concrete p0 PartA bridge checkpoint, cites commit 84def3de and repeats identical three theorems and transcript names. Count as exact checkpoint alias of completed codex:2026-06-22:S86g2 (proof 73eafdec52b072d7353fb2d083fc5badf4a703a3). S163 anchor unchanged; remove one earlier manifest row from index.",
   "previous_merged_inventory": {
     "source": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
     "additive_sources": [
@@ -9770,7 +9770,8 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB",
     "kps:2026-06-21:S27",
-    "kps:2026-06-21:S28"
+    "kps:2026-06-21:S28",
+    "codex:2026-06-22:S87"
   ],
-  "next_source": "50d684474cadf6c2bb3110694d993e9419044ff1"
+  "next_source": "80df8573da8497b38941dae0108a73b08bc4da35"
 }

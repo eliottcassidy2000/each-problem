@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3073,
-  "next_id": "kind-pasteur:2026-07-06:S20",
+  "next_index": 3074,
+  "next_id": "kind-pasteur:2026-07-06:s20d",
   "completed": [
     {
       "index": 2283,
@@ -12221,6 +12221,14 @@
       "output": "lonely-runner/erdos-named-03072-s19-absolute-prime-power-cluster-gcd.md",
       "commit": "11549f076290449a40d0d1af23cdc22d635026af",
       "proof": "Exact rotated grid ceiling and absolute prime-power gcd caps via 592 nested valuation profiles"
+    },
+    {
+      "index": 3073,
+      "id": "kind-pasteur:2026-07-06:S20",
+      "source": "f1b0319a96e34ab6fb8f9be1391405b47eace8ab",
+      "output": "lonely-runner/erdos-named-03073-s20-sharp-pair-overlap-seven-lifts.md",
+      "commit": "f8415ecc7c34dc2933c7f7d794c613281e064212",
+      "proof": "Exact shifted-comb pair overlap and seven-lift ratio/phase exclusion; 24500 exact checks"
     }
   ],
   "broad_additional": {

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3074,
-  "next_id": "kind-pasteur:2026-07-06:s20d",
+  "next_index": 3075,
+  "next_id": "kind-pasteur:2026-07-06:s20e",
   "completed": [
     {
       "index": 2283,
@@ -12229,6 +12229,14 @@
       "output": "lonely-runner/erdos-named-03073-s20-sharp-pair-overlap-seven-lifts.md",
       "commit": "f8415ecc7c34dc2933c7f7d794c613281e064212",
       "proof": "Exact shifted-comb pair overlap and seven-lift ratio/phase exclusion; 24500 exact checks"
+    },
+    {
+      "index": 3074,
+      "id": "kind-pasteur:2026-07-06:s20d",
+      "source": "0cd2b69dd4e1f73b05e91a687dbbc2d4d4c0eb1b",
+      "output": "lonely-runner/erdos-named-03074-s20d-seven-comb-explicit-height-reduction.md",
+      "commit": "838554d444e2c9789e326f125c3e79291fc8ce8f",
+      "proof": "Uniform positive high-rank torus mass and explicit finite primitive-height reduction for seven shifted combs"
     }
   ],
   "broad_additional": {

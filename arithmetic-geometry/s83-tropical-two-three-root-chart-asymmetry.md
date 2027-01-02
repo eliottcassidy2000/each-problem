@@ -1,0 +1,13 @@
+# S83: identical tropical roots, unequal literal 2/3-adic fibers
+
+AI-assisted source transfer from the actual [tropical valuation section](https://github.com/eliottcassidy2000/math/blob/7a4dbdf73a956d4976f3e0d9f293180e72f9fa0a/04-computation/sporadic_tropical_langlands.py#L225-L303). Let f(x)=(x−2)(x−3). At either prime 2 or 3 the tropical min function is min(2t,t,1), breaks at 0,1, as in source; the marked topology of the local maps is different.
+
+At 2, f maps both parity classes bijectively and isometrically to 2Z_2. Indeed f(x)-f(y)=(x-y)(x+y−5) and the second factor is odd whenever x,y share parity. The roots 2 and 3 supply solutions mod2; the derivative 2x−5 is always a unit, so lift uniquely to any even target. Every target mod2^a that is even has EXACTLY two preimages (one from each parity), every odd target none.
+
+At 3, the two root classes x=0,2 mod3 similarly map isometrically and bijectively to 3Z_3. But the third class x=1 mod3 is genuinely folded: f(x)=(x−5/2)^2−1/4 with x−5/2 in 3Z_3. Its image is exactly −1/4+9(Z_3)^2, disjoint from 3Z_3. A noncentral point in this image has two roots, while the exact center −1/4 has one. Haar image measure in Z_3 is 1/3+ (1/9)·(3/8)=3/8: squares have even valuation, with one of the two unit classes, so square measure sum_(j>=0)3^(−2j−1)=3/8. Joint 6-adic image measure is (1/2)(3/8)=3/16 (CRT), not obtained from the common tropical polygon alone.
+
+**Finite exact fiber census.** For m>=2, the folded part modulo 3^m has S(m−2) image values where S(0)=1 and S(n)=1+sum_(0<=j<=floor((n−1)/2))3^(n−2j−1), the number of square residues modulo 3^n. Thus total image size 3^(m−1)+S(m−2). On ordinary target multiples of 3, multiplicity two. On folded target y with v_3(y+1/4)=2r<m and unit part a square modulo 3, multiplicity 2·3^r; at the central residue multiplicity 3^floor(m/2). These follow by factoring x−5/2=3^r u, lifting each of the two unit square roots and counting the free r digits. All other multiplicities zero. Combine with the exact 2-adic multiplicity by CRT. The total valuation generating function for uniform independent 2/3-adic coordinates is
+    E[t^v2(f(x)) u^v3(f(x))] = t/(2−t) · (1+u)/(3−u).
+Indeed exactly one of the consecutive factors is even; modulo 3 two distinct root classes each contribute a geometric tail, and the third class has valuation zero. The two charts are independent under product Haar, not necessarily under a bounded-height positive-integer itinerary.
+
+This identifies a concrete marked register omitted by the tropical picture: real Newton valuations give the same root breakpoints at 2 and 3, but only the ternary map has a ramified center and growing finite precision fibers. This is an arithmetic chart distinction, not a Collatz or Chan–Pak proof.

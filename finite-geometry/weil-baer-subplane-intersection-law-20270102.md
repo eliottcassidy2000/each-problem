@@ -1,0 +1,23 @@
+# Transfer 1053 — Baer subplane intersection law and an emergent S3 distribution
+
+Source: kind-pasteur S106e, [2f00a40](https://github.com/eliottcassidy2000/math/commit/2f00a40de4ca00cd5fd56fa906716ceb722fb497), 598-line script and 516-line output. The source links 360 = |A6| = number of Baer subplanes of PG(2,4) = undirected Hamilton cycles of K7. Those equal counts do not establish bijective carriers or a tournament count obstruction. 360/7 is rational, and most undirected Hamilton cycles in a tournament are neither consistently oriented direction. Here is a geometric strengthening of the actual Baer count.
+
+For prime power q let b=q²+q+1, v=q⁴+q²+1, N=q³(q³+1)(q²+1). Fix a Baer subplane S of PG(2,q²). Every other Baer subplane meets S in one of:
+empty, point, pair, noncollinear triple, a full F_q subline, or a full subline plus one off-line point.
+
+**Proof of classification.** Four points in general position form a projective frame, and determine a unique Baer subplane: a projectivity maps the frame to the standard frame, which lies in the standard F_q subplane, and every Baer subplane containing this frame is the same. Indeed, any two ordered frames inside PG(2,q) are related by a unique projectivity defined over F_q, and projectivities on PG(2,q²) are uniquely determined by a frame. Similarly three distinct collinear points determine a unique F_q subline by sharp triple transitivity of PGL2 on the projective line. If an intersection has three collinear points it therefore contains that whole subline. Two off-line points would make a frame by choosing two subline points off the line joining the off-line points (q+1≥3). If there are no collinear triples and at least four points, there is a frame. This proves all possibilities.
+
+**Incidence counts.** PGL3(q²) acts transitively on Baer subplanes with stabilizer PGL3(q), hence N. It acts transitively on points, pairs, and ordered noncollinear triples. Double counting gives point incidence L1=q³(q+1)(q²+1), pair incidence L2=q²(q+1)², noncollinear triple incidence L3=(q+1)². On a line there are q(q²+1) F_q sublines (PGL2 quotient); each subline has q²(q+1) containing Baer planes by counting marked lines. A marked subline plus an off-line point lies in exactly q+1 planes: transitivity follows by choosing three distinct subline points and then an off-line point, and the remaining stabilizer acts transitively on off-line points. More explicitly, after fixing the line and subline, translations in the affine complement map any off-line point to any other. Double counting b q² such marks in a plane versus v q(q²+1) q⁴ marks in the ambient plane gives q+1.
+
+**Exact intersection distribution.** Write M, L, T, P, U, Z for counts of other planes of types line+point, line, noncollinear triple, pair, point, empty. Then
+- M=b q³, from the line+point marks, each in q other planes.
+- L=b(q²−1), from subline marks after subtracting M.
+- T=b(b−1)q²/6 (L3−1) − M binom(q+1,2) = b q⁴(q²−1)/6.
+- P=binom(b,2)(L2−1)−M binom(q+2,2)−L binom(q+1,2)−3T.
+- U=b(L1−1)−(q+2)M−(q+1)L−3T−2P.
+- Z=N−1−M−L−T−P−U.
+All expressions count actual physical intersection types, with collinear and noncollinear triples kept distinct even at q=2. At q=2, (Z,U,P,T,L,M)=(16,42,168,56,21,56). Thus the size histogram including S is (16,42,168,77,56,0,0,1). In particular the source's 360 is not merely a group order: one of these planes has exactly 16 disjoint companions. Independent enumeration normalized every invertible 3×3 matrix over F4 by scaling its first nonzero entry to 1, applied it to the seven nonzero binary vectors, normalized each resulting point similarly, and deduplicated the 360 masks on the 21 points. The exact histogram agreed. F4 arithmetic uses X²+X+1. All formulas evaluated without negative counts for integers q=2…20 (geometry applies to prime powers).
+
+**Large-q limit.** N~q⁸; M=O(q⁵), L=O(q⁴), T~q⁸/6. The leading terms in the pair equation cancel, so P=O(q⁷); U~q⁸/2 and Z~q⁸/3. For two uniformly random independent Baer subplanes, the limiting intersection-size law is supported at 0,1,3 with masses 1/3,1/2,1/6, exactly the fixed-point distribution on S3. This is a numerical distribution identity, not a constructed permutation correspondence. A useful next question is whether the asymptotic S3 types arise canonically as Frobenius orbit types of a marked semilinear fixed-point equation, and whether the finite corrections encode its repeated-root stratum.
+
+No new restriction on arbitrary tournament Hamilton path counts or polygon constructibility follows. The precise geometry does not prove Chan–Pak.

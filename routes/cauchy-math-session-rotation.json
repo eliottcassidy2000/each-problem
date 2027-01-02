@@ -9498,11 +9498,16 @@
       "id": "kind-pasteur:2026-06-21:S31",
       "source": "d635ec0b37d7d77e7c73b020904f7792365018ce",
       "commit": "4d2aaf4ea3c0f28932452aad401bb1d4b416af53"
+    },
+    {
+      "id": "kind-pasteur:2026-06-21:s31b",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1268-from-kind-pasteur-2026-06-21-kps-s31b-hp0cap-elementary-co.md",
+      "commit": "fd40259738a7e2b4f105367b43631cb6dab9a595"
     }
   ],
-  "next_id": "kind-pasteur:2026-06-21:s31b",
-  "next_index": 2114,
-  "coverage_note": "2349/5407 verified; false small-cluster premise corrected, all actual 13-speed families with at most two distinct absolute speeds >13 proved by exact finite width certificates. Lean source audit not kernel replay.",
+  "next_id": "kps:2026-06-21:S25",
+  "next_index": 2115,
+  "coverage_note": "2350/5407 verified; exact counterexample to one-sided independent decorrelation on unbounded primitive rail, periodic signed endpoint residual and nonzero residue mean. No independent Lean build.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9531,5 +9536,5 @@
     "kps:2026-06-18:S8",
     "mac-mini:2026-06-18:S7-angleB"
   ],
-  "next_source": "agents/broadcast/MSG-1268-from-kind-pasteur-2026-06-21-kps-s31b-hp0cap-elementary-co.md"
+  "next_source": "cdf0033f4a2041a850ec1951b54fd8dab132da6e"
 }

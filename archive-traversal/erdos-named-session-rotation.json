@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3071,
-  "next_id": "opus:2026-07-05:S93",
+  "next_index": 3072,
+  "next_id": "kind-pasteur:2026-07-06:S19",
   "completed": [
     {
       "index": 2283,
@@ -12205,6 +12205,14 @@
       "output": "lonely-runner/erdos-named-03070-s92-seven-runner-one-two-locking.md",
       "commit": "c1e21193ac46ddeb910e13bbb77a5daf0abee432",
       "proof": "Seven essential runners at rational 1:2 mean-clock relation give fixed positive desert and refute even subcluster spread bound"
+    },
+    {
+      "index": 3071,
+      "id": "opus:2026-07-05:S93",
+      "source": "946fc9c3d97e94462c4d1f9f9007bdb70afdb6c2",
+      "output": "lonely-runner/erdos-named-03071-s93-exact-clear-gap-and-pinning-census.md",
+      "commit": "1464bbe3a625257f986bd66cecad796442aafc5c",
+      "proof": "Exact gap compiler, sharp spread entry 24/13 and ratio24/11, all-numerator q13 positional census"
     }
   ],
   "broad_additional": {

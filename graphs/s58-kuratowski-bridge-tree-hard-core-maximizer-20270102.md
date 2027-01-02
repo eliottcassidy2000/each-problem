@@ -42,7 +42,7 @@ For m=2,n=7 the original disjoint product is 11²*53⁷=142140047920277. The max
 
 ## 3. Replay
 
-The weighted tree maximum was checked over all labelled trees through 7 blocks for every possible type count m,n, using the Prüfer decoder and exact BigInt branch DP: 144,373 values. For trees through five blocks, 2,535 distinct deterministic port assignments were tested against the concentrated value by exact independent-set filtering inside each block. No larger value found. The proof is all sizes and all assignments.
+The weighted tree maximum was checked over all labelled trees through 7 blocks for every possible type count m,n, using the Prüfer decoder and exact BigInt branch DP: 144,373 values. For trees through five blocks, 2,535 deterministic port-assignment tests were tested against the concentrated value by exact independent-set filtering inside each block. No larger value found. The proof is all sizes and all assignments.
 
 ```js
 const total=s=>s===0?11n:53n,occ=s=>s===0?2n:18n,un=s=>total(s)-occ(s),pow=(x,n)=>x**BigInt(n);

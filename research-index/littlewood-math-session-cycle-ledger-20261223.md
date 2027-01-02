@@ -1,4 +1,6 @@
-# Littlewood math archive cycle progress
+# Littlewood math archive cycle progress — volume 1 (closed at pass 2524)
+
+**[Current ledger continues in volume 2 from pass 2525](https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-ledger-volume2-20270102.md).** The history below remains intact.
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 

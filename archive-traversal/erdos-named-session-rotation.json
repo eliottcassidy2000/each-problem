@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3086,
-  "next_id": "kind-pasteur:2026-07-06:s28",
+  "next_index": 3087,
+  "next_id": "kind-pasteur:2026-07-06:s29",
   "completed": [
     {
       "index": 2283,
@@ -12357,6 +12357,19 @@
         "99e248d4d6170348b7a75073f947f61f5ac64352",
         "1ffa92a73cef3667e45dc43da5623cb57a9ce754",
         "7b0497b2e1ec95400ac2daef897c23cc46ada96b"
+      ]
+    },
+    {
+      "index": 3086,
+      "id": "kind-pasteur:2026-07-06:s28",
+      "source": "21d7cf7668c7745ab593e156d3b7e8a75fb93db7",
+      "output": "lonely-runner/erdos-named-03086-s28-all-height-single-replacement-minima.md",
+      "commit": "8a734acf3b51736f911a703e475b9000de2ee979",
+      "proof": "all-height exact minimum for each arbitrary single replacement and residue lift, interval cutoff <=308",
+      "support": [
+        "1ffa92a73cef3667e45dc43da5623cb57a9ce754",
+        "6d91ee00282b2881fcf5d48d2cd6b17f0238487c",
+        "0d181b43d51f4d5f9031045961a41beca6bf8151"
       ]
     }
   ],

@@ -9620,10 +9620,15 @@
       "id": "mac-mini:2026-06-21:S22",
       "source": "6da5f7a17a257c4e7255e6378be60cd1f2a9bdc5",
       "commit": "825777c0db2fb94500c174910a4b3daad9c905ae"
+    },
+    {
+      "id": "mac-mini:2026-06-21:s24",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1258-from-mac-mini-2026-06-21-mac-mini-s24-the-gk8-concentr.md",
+      "commit": "1645cf55d08c1a39e8d83db79d422c3df50b06de"
     }
   ],
-  "next_id": "mac-mini:2026-06-21:s24",
-  "next_index": 2138,
+  "next_id": "opus:2026-06-21:S1",
+  "next_index": 2139,
   "coverage_note": "2372/5405 verified; S21c bounded larger-core rotation cap, complete 38549 six-nonzero core census.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -9655,5 +9660,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "7aa86d85a019c1b5744e217af7c38e608234b470:agents/broadcast/MSG-1258-from-mac-mini-2026-06-21-mac-mini-s24-the-gk8-concentr.md"
+  "next_source": "59e77f3b4dd20865ba44cf0b07fac830827b9f28"
 }

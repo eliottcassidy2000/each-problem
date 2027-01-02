@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3098,
-  "next_id": "kind-pasteur:2026-07-06:s40",
+  "next_index": 3099,
+  "next_id": "kind-pasteur:2026-07-06:s41",
   "completed": [
     {
       "index": 2283,
@@ -12521,6 +12521,20 @@
         "6d91ee00282b2881fcf5d48d2cd6b17f0238487c",
         "12990671b75180477e70756b43697d6f270bbebd",
         "34e8fb7c33fcc0403456a30ab82efd756626f0a1"
+      ]
+    },
+    {
+      "index": 3098,
+      "id": "kind-pasteur:2026-07-06:s40",
+      "source": "62556237a86574d4f62dff9be20e810e10654d9e",
+      "output": "lonely-runner/erdos-named-03098-s40-dilated-boundary-divisor-cover-all-order.md",
+      "commit": "ab5d7e65983c109f9e9f44da7d2dc6ae95877631",
+      "proof": "divisor-cover tail cutoff, exact all-order targeted nonaligned AP boundary census unique N6",
+      "support": [
+        "84b2a7af4d3a6b234a1c201be5c74508cd001d44",
+        "85e6a75bae20cc66c92c557aa67f253d0acc2dcb",
+        "c157ae2f97832b14dcc0569491255e29fbe41e76",
+        "319d400bf4be8706c3430c9909439661bbc04080"
       ]
     }
   ],

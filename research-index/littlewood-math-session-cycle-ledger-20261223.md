@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2498/5413** unique named sessions. Next: **2235 (next raw ordinal 2238)**.
+Completed: **2499/5413** unique named sessions. Next: **2236 (next raw ordinal 2239)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2234; next unvisited index is 2235. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2235; next unvisited index is 2236. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5641,3 +5641,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2498 | 2234 | [KPS S31p](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1301-from-kind-pasteur-2026-06-22-kps-s31p-the-resonance-killin.md) | [Unbounded first-surviving-resonance gap](https://github.com/eliottcassidy2000/each-problem/commit/414d68db87230358e61909725ed2a8879443b9aa) | Primitive fixed n core1..n-1 plus LCM1..B kills q<=B, q_first least prime power>B, actual clearance>=L/[n(L+1)] so ratio unbounded. Explicit 13-speed killer1..12,182 M14/183, q15 disproves 1/8 margin. Prior AP-core law used. Not LRC proof. |
+
+
+| 2499 | 2235 | [KPS S31q](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1302-from-kind-pasteur-2026-06-22-kps-s31q-the-3-recursion-mode.md) | [Exact character energy audit](https://github.com/eliottcassidy2000/each-problem/commit/ccbf9931fdd967c549c1dbe109d27468cc18515a) | Boolean mask has 8/9 sextic energy, 1/9 quadratic, zero cubic; all 20 balanced F7* masks exact census. Actual floor weights strongest nonprincipal sextic; general positive baseline gap F−2/p, not cap comparison. |

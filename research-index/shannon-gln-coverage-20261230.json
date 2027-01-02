@@ -352,10 +352,13 @@
     "AbcConjecture/Foundations/Preliminaries/HadamardSpaces/Busemann.lean",
     "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/InductiveMean.lean",
     "AbcConjecture/Foundations/HadamardValuedLattices/Cells.lean",
-    "AbcConjecture/Foundations/HadamardValuedLattices/ValuedLattice.lean"
+    "AbcConjecture/Foundations/HadamardValuedLattices/ValuedLattice.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/ChainDistance/JointLaw.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/ChainDistance/TriangleInequality.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/LatticeChains.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 231,
+  "lexicographic_cursor": 233,
   "passes": [
     {
       "full_files": [
@@ -1457,8 +1460,17 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/87de1d3459b4fb21d268a6e2bc23d47dccb2492f",
       "finding": "Actual cells and valuation modules. Split defect symmetric submodular, exact closure on generating cells; sharp exponential common-refinement defect; monotone greedy approximate joint measure with exact marginals and sharp two-cell error."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/HadamardValuedLattices/ChainDistance/JointLaw.lean",
+        "AbcConjecture/Foundations/HadamardValuedLattices/ChainDistance/TriangleInequality.lean",
+        "AbcConjecture/Foundations/HadamardValuedLattices/LatticeChains.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/4199eaa78c7293e62e4cc3f0cd6da97f567b4e6b",
+      "finding": "Actual ChainDistance full EOF and LatticeChains dependency: comonotonic quantile convex-order triangle, all extended Lp distances, sharp squared-deficit transport and direction split. 20,000 coordinate checks, no Lean replay."
     }
   ],
-  "scope": "325/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 325
+  "scope": "328/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 328
 }

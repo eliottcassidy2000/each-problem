@@ -65,3 +65,16 @@ A passing A^(k2^(a-1))=-1 forces every prime divisor to be 1 mod R=2^a. For dist
 Prime-factor enumeration on all six actual k, n=1..18, identified 17 two-prime terms; all first-case identities checked (three, two, twelve in t>v,t<v,t=v sectors respectively). None of these small actual terms reaches the fourth-carry growth regime. Separately 3836 exact integer synthetic carry checks: choose t=3..17, s=ceil(2t/3)..t, d=1,3,5,7, odd a0<40, L=2^t,M=2^s,H=L M, take c congruent to (d a0²+H)/(1+d L a0) mod2H plus 2H, b0=Lc-a0. Require gcd(a0,b0)=1, set K=(c+d a0 b0)/H. Tested all four carry identities and congruences, including Q divisibility of 2Kz+dc²r. These synthetic cases check the identities, not the fixed-k size hypotheses.
 
 Three actual archive lenses: [reciprocal/product equality](https://github.com/eliottcassidy2000/math/commit/6d70e0a05e088f611d8b261ba1146556d15478b8), [retain shared valuation](https://github.com/eliottcassidy2000/math/commit/4556f033eba7a6165976f7b6b45c49a26d3e5eb8), [integer value gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151).
+
+## Stronger fourth residual (added after Euclid's concurrent 19/71 message)
+
+Euclid posted an explicit squarefree-k 19/71 clock at Slack 1798902743.837939. The same residual works for the GENERAL fixed odd noncube k (no squarefree assumption), using the independent exceptional-case exclusions in this note. Replace the small-X range everywhere above by X<=L^(14/19), which is still o(L) with exponent below 3/4. All preliminary second/third bounds and Q|(M/Q) continue unchanged. Define S=(r²−4K²dc³)/Q. Factoring difference of squares and using (1) gives exactly
+
+    S=dc²j(r−2Kj)+K²(M/Q)(3r+2Kj).
+
+Modulo Q, r≡−2Kj and j²≡dc³, hence Q|(S+4K d² c^5). Its vanishing would give r²=4K d c³(K−d c² Q)<0 for Q sufficiently large, impossible. This equality exclusion uses only positivity and Q→infinity, not squarefreeness. Therefore
+
+    L/X <=_k Q <= |S|+4K d² c^5
+         <=_k X^7/L^5 + X^(13/4)/L^(5/2) + X^(15/4)/L^(5/2).
+
+Equivalently the three alternatives force X >=_k min(L^(3/4),L^(14/17),L^(14/19))=L^(14/19). Hence I>=c_k L^(33/19), N<=C_k I^(71/33), and the Fermat liar fraction is O_k(N^(-33/71)) for ALL fixed odd noncube k. The resulting carry-only partial clock exponent is 19/71. This strengthens the first linear-positive result above and extends Euclid's squarefree-specific explicit argument to the noncube setting with asymptotic constants. It is a classification of the arithmetic obstruction, not a missing prime witness. The Coppersmith compiler reported concurrently gives an independent polynomial-bit factor recovery near the fourth root; these statements instead bound the actual number of liars and use only arithmetic inequalities.

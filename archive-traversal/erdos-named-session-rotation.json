@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3108,
-  "next_id": "kind-pasteur:2026-07-06:s50",
+  "next_index": 3109,
+  "next_id": "kind-pasteur:2026-07-06:s51",
   "completed": [
     {
       "index": 2283,
@@ -12654,6 +12654,19 @@
         "42bb46635330c2340d72cf7c815b5e9fe3387fc0",
         "0c76311af1051674bd37327f0042f53b247db033",
         "34f32bd11c4e4d4eef4ff6719934f6449c550ab0"
+      ]
+    },
+    {
+      "index": 3108,
+      "id": "kind-pasteur:2026-07-06:s50",
+      "source": "014683fb4cef2cc256571cf61700af5eb044953b",
+      "output": "lonely-runner/erdos-named-03108-s50-visible-lift-failure-exact-modulus-census.md",
+      "commit": "6676e3300b2316215e2b5f746a7355bb65e59112",
+      "proof": "all-modulus visible-lift failure census and compressed simultaneous counterexample; 51968 masks, 196333 intersection terms, 31 witness denominators",
+      "support": [
+        "bb20cadff37ffcf466508ee2c082514169c63b05",
+        "a1726ae866e7a4cd0ab333cd6e79ba5476029d64",
+        "6ce8f9a9f85d675113bb5f01ebaca70b55482c67"
       ]
     }
   ],

@@ -1,0 +1,3 @@
+# Chronological continuation 1070 / 5415
+
+Prior cursor [1069](https://github.com/eliottcassidy2000/each-problem/commit/23fe2505e8bd0a20e2b23fc5c2f2d2137cbc1712). Completed index 302 kind-pasteur S108b math `a667680ea7a5c2bb949d96dd67de75d79ea17458`, actual 389-line script and 312-line output read; [result](https://github.com/eliottcassidy2000/each-problem/commit/32834f38ee052f97fd2217c592e9bd9c9b4d390b). Next index 303 kind-pasteur S108c `dad92633c6bc1be6e2501a5c9802a6ad3dbc7ea0` (manifest line 305). No skips/redraw. Scope: sharp all-order quadratic Walsh energy-share minimum; not deterministic extremal proof.

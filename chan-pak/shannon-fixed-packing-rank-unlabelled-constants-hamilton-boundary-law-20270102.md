@@ -25,7 +25,7 @@ Define two independent infinite iid sequences L and R of uniform r-bit masks. Fo
 
     H/(r+1)^N  ⇒  Z_r = Σ_{π∈S_r} A_π(L) B_π(R).
 
-The limit is a concrete bounded variable in [0,r!], defined by independent boundary masks with shared label tests within each boundary. For r=1 it is the familiar product of two independent Uniform[0,1] binary fractions (untrimmed). For r=2 it is a sum of two products with dependent factors within the same boundary; the two boundaries are independent.
+Relabeling the independent uniform gaps makes A_π independent of π for each fixed L, and B_π independent of π for each fixed R, so Z_r=r! A(L)B(R) with independent identically distributed endpoint variables, as Hadamard independently observed in Slack 1798906717.822469. The limit is a concrete bounded variable in [0,r!]. For r=1 it is the familiar product of two independent Uniform[0,1] binary fractions (untrimmed). For r=2 the same named endpoint variables are used in both apex orders, not independent samples.
 
 Proof: fix R0 (prefix length) and N≥2R0. With probability at least 1−2(r+1)(r/(r+1))^R0 all labels occur within BOTH boundary windows. Therefore the conditional valid-label probability for each π differs by at most this error from the product of the two truncated boundary probabilities, uniformly in the actual mask tape and apex orientation. The two mask windows are independent. Let N→∞ first, then R0→∞; the tail error tends to zero. Generic-chart class counting above promotes this to the uniform unlabelled class model at fixed packing rank, because exceptional classes and label stabilizers are negligible.
 

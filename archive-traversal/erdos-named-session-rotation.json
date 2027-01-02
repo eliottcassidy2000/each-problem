@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3070,
-  "next_id": "opus:2026-07-05:S92",
+  "next_index": 3071,
+  "next_id": "opus:2026-07-05:S93",
   "completed": [
     {
       "index": 2283,
@@ -12197,6 +12197,14 @@
       "output": "lonely-runner/erdos-named-03069-s91-exact-seven-comb-physical-telescope.md",
       "commit": "1ff66d6d3edc5cf127b801de31565ac626307e3b",
       "proof": "Exact sharp-leading physical seven-comb bound under F>39D by trimmed no-collision telescope; 59597 component checks"
+    },
+    {
+      "index": 3070,
+      "id": "opus:2026-07-05:S92",
+      "source": "65d92d2fa3f4a05dffbf668a1a53417d4ab095b6",
+      "output": "lonely-runner/erdos-named-03070-s92-seven-runner-one-two-locking.md",
+      "commit": "c1e21193ac46ddeb910e13bbb77a5daf0abee432",
+      "proof": "Seven essential runners at rational 1:2 mean-clock relation give fixed positive desert and refute even subcluster spread bound"
     }
   ],
   "broad_additional": {

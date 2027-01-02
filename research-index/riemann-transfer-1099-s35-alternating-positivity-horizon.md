@@ -10,7 +10,7 @@ Let G^+_k(t) be the matrix indexed by A_k with entries t^c(sigma^-1 tau), c the 
 - For every k>=2m+3 it fails PSD.
 - For every nonnegative integer t the matrix remains PSD at every k, by restriction of the actual tensor character (including t=0, the zero matrix).
 
-Thus for t>=0 its PSD criterion is t is a nonnegative integer OR t>= (k-2)/2. The first failure of a noninteger formal dimension on even permutations is 2floor(t)+3, compared with floor(t)+2 on the full symmetric observer. In particular t=7/2 fails at order5 on S_k but not until order9 on A_k. Formal t=57/2 first fails at order59 instead of30.
+Thus for t>=0 its PSD criterion is t is a nonnegative integer OR t>=ceil((k-2)/2). The first failure of a noninteger formal dimension on even permutations is 2floor(t)+3, compared with floor(t)+2 on the full symmetric observer. In particular t=7/2 fails at order5 on S_k but not until order9 on A_k. Formal t=57/2 first fails at order59 instead of30.
 
 Proof. For k>=2, on all S_k truncate the central class function f(sigma)=t^c(sigma) to even elements, i.e. replace it by (f+sgn*f)/2 (pointwise sign twist). The resulting convolution matrix is block diagonal on the two parity cosets, with two identical copies of G^+_k(t) after a left translation. The source's classical content formula
 P_lambda(t)=prod_{(i,j) in lambda}(t+j-i)

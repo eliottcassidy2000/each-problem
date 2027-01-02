@@ -1,0 +1,44 @@
+# S101: the E-series continues through the heptagon as a marked integral splitting
+
+AI-assisted note. Both original receipts at [S101](https://github.com/eliottcassidy2000/math/commit/4c85a4648f2ae1451b41bea81fef531fde81e584) and its full [script](https://github.com/eliottcassidy2000/math/blob/52900edf798a83f10987e0b5393d6213c379481b/04-computation/golay_dynkin_chain.py), [output](https://github.com/eliottcassidy2000/math/blob/52900edf798a83f10987e0b5393d6213c379481b/05-knowledge/results/golay_dynkin_chain.out) were read. The source compares many numbers but does not construct a tournament-to-Moonshine functor. In particular three direct copies of H8 have minimum weight four, not eight, and E8^3 has roots while the Leech lattice is rootless. Gluing and isometry are different operations. D-series diagrams also branch. 168=2*84 is true, but 84 is not binomial(9,4)=126; a specified transitive tournament has one, not 120, Hamilton path.
+
+## 1. General marked star decomposition
+
+Let T(p,q,r) be the integral symmetric form with vertex diagonal 2 and edge entries −1 for a three-armed tree whose arms have lengths p−1,q−1,r−1, p,q,r>=2. Write N=p+q+r−2 and Delta=pq+qr+rp−pqr. The form has determinant Delta. Its cokernel is precisely Z/g plus Z/(|Delta|/g), g=gcd(p,q,r), allowing Z/0=Z; factors of order 1 may be omitted.
+
+Proof: the chain A_{a−1} has determinant a by its two-term recurrence and inverse entry (a−1)/a adjacent to the center. Schur complement of the three chains is 2−sum (a−1)/a=sum 1/a−1. This also proves that at most one negative eigenvalue is possible and characterizes positive definite, singular, indefinite cases by the sign of Delta.
+
+For the integral presentation, use a,b,c for arm leaf classes and z for the central class in the cokernel. Each successive chain equation forces consecutive multiples of its leaf, so the three end equations are pa=z,qb=z,rc=z. The central equation is a+b+c=z. Eliminate z to obtain the 3×3 presentation diag(p,q,r)−J. Its entries have gcd1; all two-minors are divisible by g, and specific two-minors are −p,−q,−r. Its determinant is −Delta. This proves the stated Smith factors, including rank deficiency at Delta=0, without division by p,q,r.
+
+If gcd(p,q)=1 and Delta≠0, the long-arm leaf e is an actual generator of the cyclic cokernel. Its self-linking for the inverse Gram form is Delta(p,q,r−1)/Delta(p,q,r), by the cofactor identity deleting that leaf (r=2 gives a zero-length residual arm, the same formula applies). Since Delta(r)=pq−(pq−p−q)r, consecutive Delta values are coprime when p and q are coprime. The denominator is therefore exactly |Delta|, proving generation rather than merely group order. The even-form discriminant quadratic value of this named generator is half that fraction mod 1. No hidden inverse denominators remain.
+
+## 2. Integral continuation of (2,3,r), beyond positive type
+
+Here Delta=6−r and the matrix has r+3 vertices; the marked long leaf self-linking is (7−r)/(6−r). r=3,4,5 give E6,E7,E8, but the next two steps are not merely a formal determinant sequence. **There is an integral orthogonal lattice isomorphism**
+`T(2,3,6) ≅ E8 ⊕ [0]`,
+`T(2,3,r) ≅ E8 ⊕ U ⊕ A_(r−7)   (r>=7)`,
+where U has basis of square-zero vectors with pairing −1, A0 is the empty lattice. Thus the heptagonal arm r=7 is even unimodular Lorentzian of signature (9,1), whereas r=6 carries a primitive radical; every r>=8 adds an ordinary A-chain discriminant. This is the exact positive-to-affine-to-indefinite transition.
+
+Proof: let e be the final E8 arm node, A its 8×8 Gram. Since A is unimodular, the vector w=A^(-1)e is integral. Its square is e^T A^(-1)e=2 by the leaf cofactor. The next node u has pairings −e with E8, so replacing u by u+w gives a vector v orthogonal to E8 of square zero. When present, the following node t has square two and pairs −1 with v. Replace t by t+v, a square-zero vector pairing −1 with v, giving U. If there is a third new node s, its only pairing with U is −1 with t+v, so s−v is orthogonal to both and still has square two. All subsequent chain entries unchanged. These integral column replacements are triangular unimodular changes, not just rational lattice equivalences. The stated decomposition follows; the literal leaf is retained for r>=9, and at r=8 its projected tail vector is s−v. The generator value for r>=8 is (r−7)/(r−6), precisely A_{r−7}'s end value.
+
+## 3. Native graph obstruction (contrast with the marked port test)
+
+No positive E6,E7,E8 Cartan lattice is integrally congruent to the ordinary reduced Laplacian of a connected nonnegatively weighted INTEGER multigraph with the same rank. Indeed an even integral cut lattice forbids bridges: a cut isolating a bridge has square 1. For any chosen spanning tree of a bridgeless graph every tree edge has an alternative crossing its fundamental cut. Replacing it gives a distinct spanning tree for each of the N tree edges, plus the original. By the matrix-tree theorem determinant ≥N+1. This contradicts 3,2,1 for ranks 6,7,8. Positive integer weights are interpreted as parallel copies. Indefinite continuation is also not a positive graph Laplacian. Thus the peer rank-one linking port criterion is a legitimate synthetic lattice analogy but does not automatically become a native tournament Laplacian realization.
+
+## 4. S100 correction upon reading its previously missed companion script
+
+Actual [projective geometry deep script](https://github.com/eliottcassidy2000/math/blob/5bf996ed956d37058abeb59d2ac946b5b76bc702/04-computation/projective_geometry_deep.py) and output now read. Both repeat the wrong Paley7 literal counts; exact directed cycle enumeration below gives (c3,c5,c7)=(14,42,24), with seven disjoint triangle pairs. These are the ONLY possible disjoint pairs of odd simple cycles at order7. Hence alpha1=80, alpha2=7, and OCF H=1+2*80+4*7=189; no unexplained discrepancy. The coordinate Frobenius of PG(2,4) has order2 and hence fixes seven individual points and swaps seven pairs, not three sets of size seven as element-orbits. The Baer partition is a different group action, as proved in [the previous transfer](https://github.com/eliottcassidy2000/each-problem/commit/c5823a151a630e47b1fb21afe3b81a11ef5fb832).
+
+## Reproducible exact matrix checks
+
+```js
+const det=A=>{A=A.map(r=>r.map(BigInt));let n=A.length,p=1n,s=1n;for(let k=0;k<n-1;k++){if(A[k][k]===0n){let i=k+1;while(i<n&&A[i][k]===0n)i++;if(i===n)return 0n;[A[i],A[k]]=[A[k],A[i]];s=-s;}let d=A[k][k];for(let i=k+1;i<n;i++)for(let j=k+1;j<n;j++)A[i][j]=(A[i][j]*d-A[i][k]*A[k][j])/p;for(let i=k+1;i<n;i++)A[i][k]=0n;p=d;}return n?s*A[n-1][n-1]:1n;};
+const star=(p,q,r)=>{let n=p+q+r-2,A=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>i===j?2:0));let j=1;for(let a of [p,q,r]){let last=0;for(let s=1;s<a;s++){A[last][j]=A[j][last]=-1;last=j++;}}return A;};
+let checks=0;
+for(let p=2;p<=8;p++)for(let q=2;q<=8;q++)for(let r=2;r<=12;r++){let A=star(p,q,r),d=BigInt(p*q+p*r+q*r-p*q*r);if(det(A)!==d)throw Error('det');if(det(A.slice(0,-1).map(x=>x.slice(0,-1)))!==BigInt(p*q+p*(r-1)+q*(r-1)-p*q*(r-1)))throw Error('leaf');checks++;}
+const A=star(2,3,5),k=A.length-1,b=A.map((r,i)=>i===k?1:0),v=A.map((_,i)=>{let R=A.map((r,j)=>r.map((x,l)=>l===i?b[j]:x));return Number(det(R));});
+if(v[7]!==2)throw Error('port');
+for(let r=6;r<=30;r++){let G=star(2,3,r),n=G.length;let basis=Array.from({length:n},(_,j)=>Array.from({length:n},(_,i)=>+(i===j)));for(let i=0;i<8;i++)basis[8][i]+=v[i];if(r>=7){basis[9]=basis[9].map((x,i)=>x+basis[8][i]);if(r>=8)basis[10]=basis[10].map((x,i)=>x-basis[8][i]);}let Q=basis.map(a=>basis.map(b=>a.reduce((s,x,i)=>s+x*b.reduce((t,y,j)=>t+G[i][j]*y,0),0)));for(let i=0;i<n;i++)for(let j=0;j<n;j++){let target=0;if(i<8&&j<8)target=A[i][j];else if(r>=7&&i>=8&&i<10&&j>=8&&j<10)target=(i===j?0:-1);else if(i>=10&&j>=10)target=i===j?2:Math.abs(i-j)===1?-1:0;if(Q[i][j]!==target)throw Error("splitting "+r+" "+i+" "+j);}if(det(basis)!==1n)throw Error('basis');}
+let C={};let triangles=[];for(let l of [3,5,7]){C[l]=0;for(let i=0;i<7;i++){function go(P,s){if(P.length===l){if([1,2,4].includes((i-P.at(-1)+7)%7)){C[l]++;if(l===3)triangles.push(s);}return;}for(let j=i+1;j<7;j++)if(!(s>>j&1)&&[1,2,4].includes((j-P.at(-1)+7)%7))go(P.concat(j),s|1<<j);}go([i],1<<i);}}let pairs=0;for(let i=0;i<triangles.length;i++)for(let j=i+1;j<triangles.length;j++)if(!(triangles[i]&triangles[j]))pairs++;text({checks,port:v,C,pairs});
+```
+539 general determinant and leaf-cofactor cases, 25 integral marked basis changes r6..30, exact Paley7 counts. For the E8 leaf the computed integral orthogonalization vector in the center, short arm, middle arm, then long arm labeling is (6,3,4,2,5,4,3,2). These are checks of the proof, not evidence for an unrestricted tournament/Moonshine identification.

@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2474/5413** unique named sessions. Next: **2211 (codex June22 S126, raw ordinal 2214)**.
+Completed: **2475/5413** unique named sessions. Next: **2212 (codex June22 S127, raw ordinal 2215)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2210; next unvisited index is 2211. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2211; next unvisited index is 2212. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5569,3 +5569,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2474 | 2210 | [codex S125](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L48444-L48466) | [Jacobsthal prime tariff](https://github.com/eliottcassidy2000/each-problem/commit/3ca51cb121004f5e696e18ff90b3c185acc2fb2a) | Exact single-doubling iff, max successful displacement among N<=X asymptotic log X; CRT limiting distribution and mean, density bank d=2..25. 1023 breakpoint checks. No unrestricted census. |
+
+
+| 2475 | 2211 | [codex S126](https://github.com/eliottcassidy2000/math/commit/cd254d6b0dd0f1c0521f44f46d638dca2dfd4667) | [23-clock bounded certificate](https://github.com/eliottcassidy2000/each-problem/commit/46b271a031eebde619265466439b10a1a06a665f) | 13 disjoint bad masks partition [1,24], 10 further masks force AP/GW by direct implications. 552 comparisons; eliminates all other 13-subsets without assumptions. Known bounded outcome, new small certificate. |

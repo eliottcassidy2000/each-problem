@@ -38,7 +38,7 @@ Take any primitive V (including the truly tight AP or GW parent) and any finite 
 This is an exact accumulation mechanism at 1/2, related to Eliott's topology/ladder question. It does not claim a new transcendence relation or an unrestricted LRC result. In the even-g case the endpoint is already attained; in the odd-g case this is a rational reciprocal sequence, not a geometric sequence unless translation heights are chosen geometrically.
 
 ## Exact replay
-483 primitive triples, 909 peaks, three translates each above the explicit cutoff.
+161 primitive base triples, 483 translated tuples (three translates each), 909 peaks, all above the explicit cutoff.
 ```js
 const gcd=(a,b)=>b?gcd(b,a%b):a;
 function eg(a,b){if(!b)return [a,1,0];let [g,x,y]=eg(b,a%b);return [g,y,x-Math.floor(a/b)*y]}

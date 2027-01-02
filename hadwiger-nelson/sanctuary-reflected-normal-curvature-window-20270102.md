@@ -1,0 +1,19 @@
+# Section 33 Sanctuary: sharp signed curvature window from reflected normals
+
+Read the complete pinned [sanctuary.tex](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/sections/sanctuary.tex) from start to EOF: live-joint exclusion, alignment and exceptional ends, Dust Lemma and its local graph proof, quantitative reflected-normal remark, clopen synchronization with protected firm comparisons. The following is a conditional local differential-geometric refinement of the normal remark, not a claim that an exceptional continuum actually exists (the manuscript excludes such continua).
+
+The source gives, for nearby T--T pairs with the same palettes, y=x+n, y'=x'+n', d=x'-x, |n|=|n'|=1,
+ |n-n'|^2+2|d dot(n+n')| <= |d|^2,
+and the analogous inequality when the ends are interchanged. In particular the normal is 1-Lipschitz in each endpoint separately.
+
+**Rolling-disk consequence.** Writing u=n'-n and D=|d|, the displayed inequality implies
+ |d dot n| <= (D^2-|u|^2)/4 + D|u|/2 <= D^2/2
+(using |u|<=D). Thus |d+n|>=1 and |d-n|>=1. Both open unit disks tangent to the x-patch at x, with centers x±n, exclude all nearby x' in the paired patch. Applying the same statement at y gives tangent unit disks there too. This is a statement about the local paired patch, not a global reach bound for other components.
+
+**Sharp curvature window for a local continuum graph.** Suppose a paired family forms a continuous local graph over a line, with its projection transverse to these normals, and has the two reflected-normal inequalities above. The rolling-disk estimate implies every limiting secant at x is tangent to n, and the continuous unit normals determined by the pairs therefore make the graph C^1. More explicitly the graph difference quotient converges to the unique slope perpendicular to n; locally n has a fixed nonzero vertical component, so the slopes stay bounded. The normal is Lipschitz in x, hence the slope is locally Lipschitz in the horizontal parameter, giving C^{1,1}. Parameterize by arclength s, tangent T, and choose signed curvature kappa via dn/ds=-kappa T almost everywhere. Then |kappa|<=1, and the partner y=x+n has derivative (1-kappa)T. The source's inverse Lipschitz comparison makes the speed positive and >=1/2 (orientation chosen consistently), while the 1-Lipschitz normal estimate in the partner coordinate gives |kappa|<=1-kappa. Therefore
+                  -1 <= kappa <= 1/2.
+The partner's signed curvature with the same n is kappa/(1-kappa), so its interval is [-1/2,1]. Reversing the partner normal to -n restores the original signed interval [-1,1/2]. The tangential stretch is exactly 1-kappa in [1/2,2].
+
+The endpoints are sharp for the abstract inequalities: concentric short circular arcs of radii 1 and 2 with unit radial partner displacement. For the inner radius-one arc choose n radially outward (kappa=-1), and for the outer radius-two arc choose n radially inward (kappa=1/2). For any pair of points on the concentric arcs the chord difference is orthogonal to the sum of the radial normals, and the normal-difference length equals the inner chord length, hence both literal inequalities hold. This demonstrates geometric sharpness without asserting that the color/legal-joint hypotheses can realize those arcs.
+
+Connections: [Surgery two-shape spindle](https://github.com/eliottcassidy2000/each-problem/commit/5c8c61b006cb94b9d39c6c38ab148e46968e0eb5), [Pods quadratic XOR seam](https://github.com/eliottcassidy2000/each-problem/commit/db9076ac1227df19be0a13a57577910b30467730), [Wheel angular tariff](https://github.com/eliottcassidy2000/each-problem/commit/c971911e842463dd9bda14cf36ff0ffc46cfd5c4). This preserves the named normal and the two endpoint metrics before quotienting by token adjacency. No independent full HN or machine-certificate replay.

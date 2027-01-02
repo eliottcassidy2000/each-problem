@@ -1,0 +1,39 @@
+# HN Section 17: exact normal-only trajectory grammar and effective closed direction cover
+
+## Source pass
+
+[Actual HN paper, pinned](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf): complete section 17, extracted lines 4769–5113 of the 12,689-line pdftotext-layout extraction. PDF SHA-256 94b692e32940f7e57da8c3af112f0c4b61b4dee55017efe703f54351376d7c75 and extraction e419513b1fbd26ce4beeb09367242c57d615a14c3c5a45efb0eaf8be4eb72a46 matched. Figure 13 at page 95 was visually inspected: slot rotation on departure from end phase, not arrival. Read the spindle/heat table 29/30, actual Harp enumeration, Charge family recursion, profiles and two-byte lane encoding, and orientation-reversing maps in Turn. The computational assertions remain conditional on source validity and successful completion of the implementation; this is not independent Rust or SAT replay.
+
+## 1. A complete finite poset for the physical normal-only trajectory
+
+At a crown n=4 or5, normals in cyclic order have successive gaps strictly between 0 and3 in 60-degree units, total6. At an anchor cut use N0 as the clock end and choose lifts of all normals beginning at N0. The pose z[0]=0 has d_j=(z[j+1]-z[j]) mod6 with 0<=d_j<=3 and sum6. Write the lifted angles relative to the anchor sample slots as u_j+f_j, 0<f_j<1, u_0=0, u_n=6, f_n=f_0. The physical gaps are d_j+f_(j+1)-f_j.
+
+Consequently the only restrictions on the fractional parts are f_j<f_(j+1) when d_j=0, and f_j>f_(j+1) when d_j=3. For d=1,2 there is no restriction. These directed inequalities form an acyclic graph: the underlying adjacency graph is a cycle, and a directed cycle would require all d=0 or all d=3, both excluded for n>=3 and sum6 except the impossible all3 at n=2. Thus every good pose occurs for some actual normal configuration, by choosing fractions in (0,1) in a topological order. Set the anchor phase to -f_0; the clock convention is then exact.
+
+At a beat, pin exactly the crossed normals to f_j=0 and let all other f_j be in (0,1). This is feasible iff no pinned vertex has an incoming strict precedence. Equivalently d_j=0 forbids crossing j+1 at that beat and d_j=3 forbids crossing j. The local source tests are exactly this criterion in the normal-only subsystem: d'_j=d_j+b[j]-b[j+1] must stay in 0..3 and simultaneous adjacent crossings must have original gap 1 or2. There is no further obstruction among the normal coordinates.
+
+Moreover the entire once-around normal schedule is exact: an ordered partition of the n marked normals into nonempty simultaneous beat groups is realizable iff its group ordering strictly extends the precedence edges. The necessity follows from the angular offsets; sufficiency follows by assigning a distinct increasing fractional value to each group and constructing the normals as above. Equivalently any sequence of legal normal-only advances that crosses each normal exactly once satisfies the precedence edges (for example a d=0 edge cannot cross its successor before its predecessor or together). It returns to its anchor pose by equation (17). It does not follow that arbitrary accompanying pipes or contact profiles are realizable.
+
+## 2. Exact counts and transfer matrices
+
+Number of good poses is [z^6](1+z+z^2+z^3)^n. To count the legal pose/one-beat pairs incl. empty mask, use the two-state matrix indexed by bits a=b[j], b=b[j+1], entry y^a times:
+```
+M00=1+z+z^2+z^3, M01=z+z^2+z^3,
+M10=1+z+z^2,     M11=z+z^2.
+```
+The coefficient of z^6 y^k in trace(M^n) counts exactly k crossed normals. For whole schedules with exactly k nonempty beats, let F_m=[z^6]trace(T_m(z)^n), where T_m is indexed by ordered phase labels u,v=1..m and its entry is z+z^2+1_(u<v)+z^3 1_(u>v). Then number of schedules is sum_(m=0..k) (-1)^(k-m) binom(k,m) F_m, by inclusion-exclusion of unused phase labels. This is a literal cyclic boundary transfer, not a sample of normal placements.
+
+Exact replay enumerating compositions d and masks, and dynamic programming over subsets of the precedence DAG:
+- D (n=4): 44 good poses; 304 pose/mask pairs, by crossed count [44,112,102,40,6]. Whole schedules by number of beats 1..4: [6,158,540,432], total1136.
+- P (n=5): 135 good poses; 1310 pose/mask pairs, by count [135,405,460,245,60,5]. Whole schedules by beats 1..5: [5,500,3735,7560,4455], total16255.
+All 44*16+135*32=5024 local mask tests agree with the simple precedence criterion. Only the normal-coordinate component of Harp is enumerated here; no pipe or solver count asserted.
+
+## 3. Effective closed four-color direction cover
+
+Peer [Gauss's algebraic fan](https://app.slack.com/archives/C0CR5PHT4LR/p1798851200209779), [Euler's measurable 4-coloring](https://app.slack.com/archives/C0CR5PHT4LR/p1798851218464639) and [Parmenides' infimum-zero defect](https://app.slack.com/archives/C0CR5PHT4LR/p1798851241571389) give the precise finite bank of directions. Here is an effective height/clearance certificate, not just density. Let d=2h generators g_j=v_i,w_i in Q(zeta_P,omega) (P>3 prime, omega sixth root), as in Gauss's injective construction. They are algebraic integers of absolute value1 in every embedding, and have no integral relation. Desired target phases alpha=(1/3,2/3) per pair. Fix epsilon in (0,1/24), choose H=ceil(8d epsilon^(-d-1)), T=ceil(4(dH)^(P-2) epsilon^(-d)).
+
+Let f_epsilon on R/Z be the tent max(1-|x|/epsilon,0) on the centered arc. Fourier coefficients epsilon*sinc(pi k epsilon)^2 are nonnegative, sum1, and the sum outside |k|<=H is at most 2/(pi^2 epsilon H). Expand product f_epsilon(xi dot g_j-alpha_j) and average over xi in [-T,T]^2. The zero frequency is epsilon^d. The total absolute contribution of terms outside the box |k_j|<=H is at most 2d/(pi^2 epsilon H)<epsilon^d/4. For each other nonzero k in the box, the algebraic integer beta=sum k_j g_j is nonzero; both its complex-conjugate embeddings have modulus |beta|. Its other 2(P-1)-2 embeddings have modulus <=dH, so |beta| >= (dH)^(-(P-2)) by the integer field norm. Integration of its real and imaginary characters bounds the average magnitude by 1/(sqrt(2) pi T |beta|), hence at most epsilon^d/4. Total Fourier coefficient absolute mass is 1. The averaged tent product is therefore strictly positive. Some xi in the indicated finite square meets every target with error <epsilon.
+
+In particular the closed cover by four phase strips {xi dot x mod1 in [c/4,(c+1)/4]}, c=0,1,2,3, is proper for every named direction. Two endpoints in the same closed quarter can differ by at most 1/4 on the circle, whereas every named generator and its six-direction difference has phase distance >=1/3-2epsilon>1/4. The strictly positive uniform direction perturbation radius delta=(1/12-2epsilon)/(2 sqrt(2)T) preserves propriety by Cauchy-Schwarz. Thus the source's closed-cover variant is attainable on an OPEN union of finitely many direction arcs, with an explicit algebraically bounded frequency. Three phase strips instead have worst monochromatic density <=6epsilon (same overlap law as the peer); that defect can be made arbitrarily small with this finite effective bound. This does not give a four-color cover for the full unit circle. The frequency bound is intentionally coarse and not a claim of minimal height.
+
+Three archive lenses: [winding-window marked transfer](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [physical seven-power clocks](https://github.com/eliottcassidy2000/math/commit/24a4dd4e3c4ad634d66ed1cd9046f83b7e85ac60), [clopen endpoint language](https://github.com/eliottcassidy2000/math/commit/99e248d4d6170348b7a75073f947f61f5ac64352): retain the exact angular order, slot transport and positive-width clearance separately from the later combinatorial contact feasibility.

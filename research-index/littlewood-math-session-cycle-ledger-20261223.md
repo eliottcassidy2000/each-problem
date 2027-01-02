@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2502/5413** unique named sessions. Next: **2239 (next raw ordinal 2242)**.
+Completed: **2503/5413** unique named sessions. Next: **2240 (next raw ordinal 2243)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2238; next unvisited index is 2239. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2239; next unvisited index is 2240. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5653,3 +5653,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2502 | 2238 | [KPS S31t](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1305-from-kind-pasteur-2026-06-22-kps-s31t-the-3-set-venn-bonfe.md) | [Exact missing-sector Newton remainder](https://github.com/eliottcassidy2000/each-problem/commit/9e428a6a00facd8cb5e09c961ae0a68d450158e9) | Phase polynomial product 1−(1−z)^a; exact signed binomial remainder by m parity, two-sector occupancy (2,2) disproves pointwise third upper; physical integrated third bound equivalent to explicit m-stratum inequality. 10,922 checks; no unrestricted LRC conclusion. |
+
+
+| 2503 | 2239 | [KPS S31u](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1306-from-kind-pasteur-2026-06-22-kps-s31u-honest-correction.md) | [Sharp spread-far pairwise occupancy obstruction](https://github.com/eliottcassidy2000/each-problem/commit/1033f8e1181867329c12310b3f0f3f6169108790) | Pairwise uniform five labels/four missing sectors allows exact 20/49 coverage, explicit 147-weight law; three-wise distinct-site U3 alone gives 60/343, six labels 120/343. Abstract law, no physical integer-clock realization or LRC closure. |

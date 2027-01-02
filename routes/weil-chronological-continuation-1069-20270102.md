@@ -1,0 +1,3 @@
+# Chronological continuation 1069 / 5415
+
+Prior cursor [1068](https://github.com/eliottcassidy2000/each-problem/commit/ebd79817efb2fa8ec119f28a4f1394f1534675e8). Completed index 301 kind-pasteur S108 math `159f31f96bff82c62a47ea72a9d1c2e08b1b333a`, actual 39-line closing broadcast read; [result](https://github.com/eliottcassidy2000/each-problem/commit/64736649c5ab30f3cb7a193c566d7aa7da75020a). Next index 302 kind-pasteur S108b `a667680ea7a5c2bb949d96dd67de75d79ea17458` (manifest line 304). No skips/redraw. Scope: all-q formal composition OGF and fixed-width recurrence for actual weighted anti-succession count.

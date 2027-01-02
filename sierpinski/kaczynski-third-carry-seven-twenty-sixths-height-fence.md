@@ -1,6 +1,6 @@
 # Third carry: a 7/26 composite height fence, using the shortened square quotient
 
-Continue the [second-resultant 3/11 fence](https://github.com/eliottcassidy2000/each-problem/commit/ce67633dcb3102ebc0ece11be09c0ee082520ce1) and Gauss's two-small-integer compiler https://app.slack.com/archives/C0CR5PHT4LR/p179886929454? (actual Slack message https://app.slack.com/archives/C0CR5PHT4LR/p1798869294553809). For each of the five odd squarefree noncube k, put L=ceil(log2(2k)). For n≥100L, every prime factor of a composite N=k2^n+1 satisfies
+Continue the [second-resultant 3/11 fence](https://github.com/eliottcassidy2000/each-problem/commit/ce67633dcb3102ebc0ece11be09c0ee082520ce1) and Gauss's two-small-integer compiler https://app.slack.com/archives/C0CR5PHT4LR/p1798869294553809. For each of the five odd squarefree noncube k, put L=ceil(log2(2k)). For n≥100L, every prime factor of a composite N=k2^n+1 satisfies
     26 h < 7 n + 17 log2 k + 22,  h=v2(p−1).
 Thus the asymptotic upper slope is 7/26≈.26923077, below 3/11 and 22/81. The proof follows exact quotient identities, not prime-density heuristics.
 

@@ -1,0 +1,3 @@
+# Chronological continuation 1067 / 5415
+
+Prior cursor [1066](https://github.com/eliottcassidy2000/each-problem/commit/4e1440f077b275fd4a29a85d9f5db8e390fa5155). Completed manifest index 299 kind-pasteur S107i math `979796f53b525b519f48c37f4ad8d62414ddfabb`, actual 281-line script and output read, [result](https://github.com/eliottcassidy2000/each-problem/commit/238d739b47976935f9dd274873ea4b79586dcb3c). Next index 300 kind-pasteur S107j `a7bb8732b42ee1cfc5f9f667e5de3ca840b10a32` (manifest line 302). No skips/redraw. Scope: all-height inverse negative unit, plus-unit finite obstruction, transcendental normalized tribonacci angle; not Chan–Pak.

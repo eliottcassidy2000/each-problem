@@ -1,0 +1,28 @@
+# Conditional Hamilton mean from induced cards: an exact nine-site obstruction and weighted probe tariff
+
+Transfer 1012, kind-pasteur:2026-03-14:S75. Manifest receipt af67d3fa91c675e3a802764defb4f74c358c472a is metadata; actual source agents/broadcast/archive/MSG-200-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s75-e.md at frozen 7aa86d85a019c1b5744e217af7c38e608234b470 read. S75's level-two formula is correct, but its scalar extrapolation to all support shapes misses the number of components. The corrected [even-path overlap formula](https://github.com/eliottcassidy2000/each-problem/commit/5fdecdb3d5288ccd6fb9cc142d13587a6d1a93bf) underlies this new conditional-observer result. AI-assisted proof.
+
+Let T be uniform on n labeled vertices, and S a fixed s-site subset, 3≤s<n. Write X_A=H(T[A])/(|A|!/2^(|A|−1)) for nonempty cards; singleton/two-site cards are constant 1. Let M_(n,S)=E[X_[n] | all actual arcs on S].
+
+**Theorem 1.** M_(n,S) lies in the real linear span of the ordinary induced-card Hamilton counts X_A, A⊆S, iff s≤8. (For s≤2 the expectation is constant as well.) Starting at nine sites, even the entire vector of ordinary smaller-card counts does NOT suffice for *linear* recovery of the conditional mean. This is not a claim of nonlinear indistinguishability.
+
+The even-path Walsh formula: on a fixed linear forest F of k even edges in r positive-length even paths, the normalized coefficient is ±2^r/(|A|)_k if all its vertices lie in A, zero otherwise. Derivation: expand over adjacent edges of a Hamilton permutation, contract each path, orient its two ways; paths with an odd number of edges cancel. The sign is independent of card size. Define a support-degree feature Y_(U,k) by summing the reference signs times 2^r times Walsh characters of all such F with vertex support exactly U and k edges. The nonzero features have
+K(u)={2j : ceil(u/3)≤j≤floor((u−1)/2)}, u=|U|,
+since r=u−2j with 1≤r≤j. Different (U,k) features have disjoint character supports, so they are linearly independent. Then
+X_A = 1 + sum_(U⊆A) sum_(k∈K(|U|)) Y_(U,k)/(|A|)_k .
+Conditioning on arcs of S preserves exactly the modes with U⊆S, hence
+M_(n,S)=1+sum_(U⊆S) sum_(k∈K(|U|)) Y_(U,k)/(n)_k .
+For u≤8 the set K(u) has at most one element. In increasing subset size, subtract the already recovered proper-subset terms from X_U, then multiply by (u)_k. This reconstructs every feature used in M.
+
+For u=9, K={6,8}; if s=9, the coefficient on a full-support feature can only come from X_S. It would need the scalar multiplier (9)_6/(n)_6 and (9)_8/(n)_8 simultaneously, impossible for n>9. For odd s≥11, K(s) includes s−1 and s−3; for even s≥12, includes s−2 and s−4; again incompatible full-support scalars. For s=10, full-support degree 8 forces the multiplier b=(10)_8/(n)_8 on X_S. At any U of size 9, the degree-8 feature then forces the coefficient of X_U to be zero. The degree-6 feature would need b=(10)_6/(n)_6, contradiction. This deals with every n>s≥9, without a dimension estimate or an unjustified use of full-deck rank.
+
+**Theorem 2 (weighted exact replacement).** For t>0 define the mean-normalized path polynomial P_A(t)=E_(permutation of A) prod_(successive u,v)(1+t A_uv), with A_uv the signed arc, so P_A(1)=X_A. For all nonempty cards of size ≤s, the full family of conditional means (all n larger than the observed card) is recoverable by a common bank of q distinct positive weights t, where the optimal number of distinct weights is
+q = max_(u≤s)|K(u)| = floor((s+3)/6), s≥3.
+This is a uniform reconstruction problem across the smaller observation sizes, not a lower bound if an arbitrary larger card is also permitted as a probe.
+
+Proof. P_A(t)=1+sum_(U⊆A,k) t^k Y_(U,k)/(|A|)_k. Having recovered proper-subset features, on U the remaining system has columns t^k/(u)_k for consecutive even values k in K(u). Factor the lowest power and apply Vandermonde in t². Hence q weights suffice, and the procedure recovers the entire marked support-degree bank, not just one conditional mean. Necessity: choose an observation size u attaining q. Only the full U card's probe weights have nonzero projection onto the span of its full-support features. The coefficient vectors (1/(n)_k)_{k∈K(u)} as n ranges over all integers >u span that |K(u)|-dimensional space: a vanishing linear combination multiplied by (n)_max K gives a polynomial with distinct degrees, identically zero only when every coefficient is zero. Thus fewer than q full-card probes cannot reconstruct all the conditional means on that observation size. The formula for q follows by the elementary six-residue check of floor((u−1)/2)−ceil(u/3)+1.
+
+The first missing register has actual representatives on nine vertices: three two-edge paths (degree six), and a single eight-edge path (degree eight). They have exactly the same vertex support but different ambient-size normalization. Neither their score variance nor unmarked counts distinguish the requisite weighting. This is a structural obstruction to linear compression, not a new Chan–Pak theorem.
+
+## Exact finite control
+For every s=3..100, formed K(s) by direct enumeration of j,r with 2j+r=s and 1≤r≤j; verified the six-residue formula and running maximum, and explicitly tested the full-support obstruction for s=9..100 (with s10 using u9). At s=9,n=10 the two incompatible normalized scalars are (9)_6/(10)_6=2/5 versus (9)_8/(10)_8=1/5. At s=10,n=11 the corresponding degree-eight and degree-six scalars are 3/11 versus 5/11. All these identities are exact; no full-board enumeration is required for the all-order proof. The source's level-four scalar law at n5 sees only one supported shape and misses this first full-support collision.

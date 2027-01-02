@@ -1,0 +1,32 @@
+# S56: Poisson tariff for diffuse locked score fibres, and hub obstruction
+
+Transfer 1122/5047; pinned math 7aa86d85a019c1b5744e217af7c38e608234b470, 2026-10-25 S56 RMQ/LCA. Actual navigation, README, SYNTHESIS, score-forest-counts/REPORT and COROLLARIES, audit-forest-mirror/REPORT and cycle-moves/REPORT read; also inspected hierarchy-covers and correlated-gluing. The source proves the classical identity nonempty labelled score fibres of a free graph G = unrooted forests of G, and exact path counts via weighted Prüfer contraction. Here is a new all-size asymptotic on that observer.
+
+## Diffuse locks
+Let L_n be any simple graph of locked edges on n named vertices (not necessarily a forest), |E(L_n)|/n→c>=0, maximum degree o(n). Write F(G) for its unrooted spanning forest count. Then
+
+F(K_n−L_n)/F(K_n) → exp(−2c).
+
+More strongly if U is a uniformly chosen unrooted forest of K_n, X=|E(U)∩E(L_n)| converges in law to Poisson(2c). Counts are uniform over forest states / labelled score fibres in the scalar identity, NOT uniform over tournament orientations.
+
+Proof. First the number k of components of U is o(n) in probability and mean. Root each component in any way and add a new distinguished vertex adjacent to those roots. The resulting tree on n+1 labels has new-vertex degree k, hence Prüfer word length n−1 with exactly k−1 occurrences of that distinguished vertex. The number of rooted forests with k components is binom(n−1,k−1)n^(n−k). The unrooted number is no larger and the total forest bank contains n^(n−2) spanning trees. Summing over k>=epsilon n gives an exponentially vanishing probability (bound binom by 2^n); bounded k/n then gives mean convergence. Thus |E(U)|/n→1 in probability and in every fixed moment.
+
+Second, any fixed r-edge nonempty forest S on v incident vertices and h=v−r components has inclusion probability O_r(n^(−r)). To prove uniformly, condition on the multiset of component sizes of U; their label partition is uniform among matching sizes, and each component is an independent uniform Cayley tree. For an injective placement of a fixed component of S containing t vertices within a size-s tree, required edges have joint probability t/s^(t−1), or for several disjoint S-components in that tree the product by weighted Prüfer contraction (each component contracted to a block; root weights are its sizes). Summing over placements, each required component contributes at most t*s choices after its probability is charged, independently of whether placements share the host component. Summing over host assignments gives O_r(n^h) expected embeddings of S into U. Exchangeability divides by (n)_v, proving the bound. If S has a cycle its probability is zero.
+
+For r pairwise disjoint prescribed edges the inclusion probability is asymptotic to (2/n)^r. Indeed there are (|E(U)|)_r ordered distinct r-tuples of forest edges. The expected number with an adjacent pair is O_r(n^(r−1)): for two adjacent edges the preceding inclusion bound times O(n³) possible placements gives O(n), and at most n^(r−2) extensions. Thus the expected ordered matching count is n^r(1+o(1)). Divide by the complete ordered matching count (n)_(2r)/2^r. This requires no giant-component assumption.
+
+Now among ordered distinct r-tuples of locked edges, the number with an adjacent pair is O_r(n^(r−1) Delta(L_n))=o(n^r); their total probability by the fixed-forest bound is o(1). The matching tuples contribute ((cn)^r+o(n^r))*(2/n)^r. Hence E[(X)_r]→(2c)^r for each fixed r. Factorial moments and Bonferroni give P(X=0)→exp(−2c) (indeed the Poisson limit by the standard factorial-moment criterion). The desired ratio is exactly that avoidance probability.
+
+For path and cycle locks c=1, ratio tends to exp(−2); for a perfect matching c=1/2 it tends to exp(−1). No claim of isomorphism-class or Hamilton count asymptotics.
+
+## Hub obstruction and exact continuum
+
+The maximum-degree proviso matters: lock a star of l_n leaves with l_n/(n−1)→alpha in [0,1]. Then the ratio tends to (1−alpha)exp(−alpha), not exp(−2alpha). At alpha=1 it tends to zero.
+
+Proof: the tree component containing the named center has size tending to infinity in probability, since components of size ≤B cover at most Bk vertices, and mean k/n→0. Conditional on its size s, the center's degree has Cayley Prüfer law 1+Bin(s−2,1/s). Thus it tends to 1+Poisson(1). Given that degree D, its neighbor set is uniformly distributed among the D-subsets of the other n−1 labels by exchangeability. The avoidance probability is binom(n−1−l_n,D)/binom(n−1,D), converging for each fixed D to (1−alpha)^D, uniformly bounded by 1. Tightness and the limiting degree law therefore yield (1−alpha)*exp(−alpha). The full-star obstruction can also be seen directly: its avoidance fraction is the chance of a named isolated vertex, at most E k/n→0. This shows why the total sparse edge count alone loses a physical hub.
+
+## Exact tests and connection
+
+A standard-library weighted Prüfer contraction recurrence (different output than source, same proved contraction identity) computed complete, path, matching and full-star forest counts and all path factorial moments through n=18; source path totals agree through n=14. At n=18 complete count 228359487335194570528, path 31404054519248544016, ratio .137520253 (limit .135335283); matching ratio .360676840 (limit .367879441), full star .023739671. Half-star ratio at n=22 is 392175951670955585598189736 / 1296922170326967017021456192 = .3023897352; limit .3032653299. These controls complement rather than replace the proof (decimal ratios are illustrations). The exact numerator and denominator for the last ratio also equal 49021993958869448199773717 / 162115271290870877127682024 after reduction.
+
+Three source lenses: https://github.com/eliottcassidy2000/math/commit/53a2ae41afdbd705d6232117ec14f28be9f3e179 (Walsh mass versus independent signs); https://github.com/eliottcassidy2000/math/commit/12de24f9d0d44d083644bb8d4d8cb7e560ff475d (score moment versus Hamilton count); https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633 (named bad indicators). Nemenyi's recent all-waggly collision tilt (Slack p1798903195037869) is another example where the distribution of classes differs from raw uniform orientations: the proof here deliberately counts nonempty fibres without orientation multiplicities. The sparse edge-contact distribution, not just the total edge count, controls the limiting deletion ratio. No global Chan–Pak or A000568 theorem.

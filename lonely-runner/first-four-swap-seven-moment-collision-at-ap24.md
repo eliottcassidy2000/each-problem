@@ -13,7 +13,7 @@ The crossed eight-sets have a simple explanation. They are centered at 26, with 
 
 ## Normalize before enumerating
 
-Write $ga-hb=D\ne0$ as in the earlier proof. In increasing order of all sixteen roots, the first eight are holes. Label the smallest $G$ by exchanging sides if necessary. At each root of $ga$, the sign of $hb$ is the same; at each root of $hb$ the sign of $ga$ is opposite. Both polynomials are monic of even degree. Thus a $G$ requires an even number of preceding $H$'s and an $H$ requires an odd number of preceding $G$'s. Exactly one next choice is possible at each step, giving
+Write $ga-hb=D\ne0$ as in the earlier proof. In increasing order of all sixteen roots, the first eight are holes. Label the smallest $G$ by exchanging sides if necessary. A sign constraint at a single root alone is insufficient to force the next letter. Instead use the **common derivative** of $ga$ and $hb$. By Rolle each has one derivative root strictly inside each of its seven gaps; these exhaust the degree seven derivative and are simple. Each of the eight resulting monotonicity intervals contains one root of each polynomial. Since they differ by a nonzero constant, the order of the two crossings reverses in consecutive intervals. The first four pairs are therefore
 $$G,H,H,G,G,H,H,G.$$
 The same forced order holds on the additions. No equal roots occur by the constant difference.
 

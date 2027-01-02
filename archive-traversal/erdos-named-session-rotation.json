@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3092,
-  "next_id": "kind-pasteur:2026-07-06:s34",
+  "next_index": 3093,
+  "next_id": "kind-pasteur:2026-07-06:s35",
   "completed": [
     {
       "index": 2283,
@@ -12437,6 +12437,20 @@
         "c32339b42f1c827212b5e5b6be84154a300d83fd",
         "abc366678e7755a8943aa940afa50494fa5239b4",
         "325b88374071362a4d76d40521f58f85c0f9a2e0"
+      ]
+    },
+    {
+      "index": 3092,
+      "id": "kind-pasteur:2026-07-06:s34",
+      "source": "b2166125367453b2eb265f2ba26994eeac934f0b",
+      "output": "lonely-runner/erdos-named-03092-s34-marked-mediant-germ-supremum.md",
+      "commit": "f6e0970f8e8c8cb68a75cff2c4f1446f6ed4c948",
+      "proof": "exact supremum and attainment of marked rational phase/germ lifts; preserved local peaks can conceal arbitrarily near binding-core global maximum",
+      "support": [
+        "b2166125367453b2eb265f2ba26994eeac934f0b",
+        "42bb46635330c2340d72cf7c815b5e9fe3387fc0",
+        "0c76311af1051674bd37327f0042f53b247db033",
+        "25155afa4b2099c7e80367009c7b0e8de3f83a95"
       ]
     }
   ],

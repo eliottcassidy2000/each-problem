@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3057,
-  "next_id": "opus:2026-07-05:S79",
+  "next_index": 3058,
+  "next_id": "opus:2026-07-05:S80",
   "completed": [
     {
       "index": 2283,
@@ -12067,6 +12067,19 @@
         "5b392cf77b0d0253e1fd3a993f5bd48935a8b9b1",
         "5624e881308fa4b14d91afbe81db98cef110f2b8",
         "a28d426d16622698263dd4fd09e6ffa0e5a314ac"
+      ]
+    },
+    {
+      "index": 3057,
+      "id": "opus:2026-07-05:S79",
+      "source": "8b8c18d4443978bf92fe726c8d6baf2026c7c90a",
+      "output": "lonely-runner/erdos-named-03057-s79-two-window-common-phase-tariff.md",
+      "commit": "74612dbabd667d6cbbbd43003df62cc972eb31d2",
+      "proof": "Exact common-phase two-window tooth tariff for all lengths and maximum-weight matching correction; 116440 direct replays",
+      "support": [
+        "34f2c37518036b5d8e80434af9910a46085146e8",
+        "72a7a56a6e1e16bdf4d0b4b0451b44b8c8ad11b3",
+        "b351f83f1f51d9793e51caf0d12b4dae7a7f113f"
       ]
     }
   ],

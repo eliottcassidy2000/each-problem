@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2487/5413** unique named sessions. Next: **2224 (next raw ordinal 2227)**.
+Completed: **2488/5413** unique named sessions. Next: **2225 (next raw ordinal 2228)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2223; next unvisited index is 2224. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2224; next unvisited index is 2225. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5608,3 +5608,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2487 | 2223 | [KPS S31c](https://github.com/eliottcassidy2000/math/commit/aa36d6091828f68aaafdf6819578064628d9ad70) | [Sharp sector cellwise TV](https://github.com/eliottcassidy2000/each-problem/commit/d4a713b3eede72fb4cb5bc2ffe63c4389caa0dba) | Exact residual-arc TV, sharp 12/(49w) at seven sectors; exact full-cell independence iff q*lcm(E)|w for q>=3; distinct-wall gcd tariff telescopes all events under separated clocks. 117792 grid comparisons; not arbitrary decorrelation. |
+
+
+| 2488 | 2224 | [KPS S31d](https://github.com/eliottcassidy2000/math/commit/e5791f5b827e5536b1a1f947c386321633253fa4) | [Signed miss-dual transport](https://github.com/eliottcassidy2000/each-problem/commit/a4c34a95d348701a323531f9a7421235edb8260e) | Exact transition R_m, antitone individual moments but physically opposite scalar changes for E=1..7 plus 8 or 11 with fixed k8 dual; weighted marked-cell correction and sharp cyclic-mask oscillation, 8184 exact masks. No fixed-cardinality replacement or Lean build claim. |

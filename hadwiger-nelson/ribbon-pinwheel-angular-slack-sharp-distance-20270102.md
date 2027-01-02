@@ -1,0 +1,23 @@
+# Ribbon's Pinwheel distance: sharp quantitative margin from arc slack
+
+2027-01-02. Personal HN section29 read to EOF: [ribbon.tex](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/sections/ribbon.tex) and [ribbon.py](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/verification/ribbon.py). The source proves two/three/four-step distances, the Pinwheel distance and Hairpin Lemmas, then converts them to a finite ribbon model with 29 negative SAT tests (15 short except6, one local,12 step, one outer). Its long-chain conclusion uses induction over named offset windows, then contradictory order comparisons on cycles or local finiteness on infinite chains. It excludes sign changes except on six-cycles. This is a close reading, not a fresh SAT replay.
+
+## A sharp two-angle margin
+
+In the Pinwheel distance proof, x,y carry complementary legal triples, 0<d=|x−y|<=1, and double crowns have the stated visibility condition. The two crossings belong to narrow arcs at the two centers, with directions beta and its shifted opposite, where cos beta=d/2; now angles are radians. Suppose the relevant two narrow arcs have angular lengths at most (1−eta)*pi/3, 0<eta<1. Put alpha=(1−eta)*pi/3. The neighbor directions u,v lie in [beta−alpha,beta+alpha]. Then every pair of corresponding neighbors has distance at least
+
+    sqrt(5 − 4 cos(eta*pi/3)) > 1.
+
+This is the sharp minimum in the enlarged independent angle box (not a claim that equality has a physical crown realization).
+
+Proof: take x=0, y=d e_0, the neighbors e_u and d e_0−e_v. For fixed v the squared distance equals |h|²+1−2 h·e_u with h=d e_0−e_v. All angles in the box are strictly between 0 and pi, while h lies strictly in the lower half-plane. Thus a maximizer of h·e_u over the interval occurs at an endpoint; likewise for v. Opposite endpoints give
+    D_opp² = 4 cos² alpha + (1−2cos alpha)d².
+Among equal endpoints the lower angle beta−alpha is better (larger cos), giving
+    D_eq² = 4+(1−2cos alpha)d²−2d sqrt(4−d²) sin alpha.
+Both are decreasing for 0<=d<=1, since 1−2cos alpha<=0 and d sqrt(4−d²) increases. At d=1 the difference D_eq²−D_opp²=4 sin alpha(sin alpha−sqrt(3)/2)<=0, so the minimum is D_eq²=5−4cos(pi/3−alpha). This yields the formula, attained in the box at d=1 and u=v=beta−alpha. As eta decreases to0 the margin is (pi²/9)eta²+O(eta^4); a linear lower margin uniform in small eta is therefore impossible from only this angular box.
+
+The proof also yields a quantitative three-step separation using the source's exact identity. For two inner arc lengths in [epsilon,1−eta] in 60-degree units, the signed squared-distance difference from 1 has magnitude at least 8 sin²(pi epsilon/6) cos(pi(1−eta)/3), because the sign of the product of sines gives the correct middle-tie sign and the angle difference is at most 2(1−eta). The denominator when turning squared distance into distance is at most4 (three unit edges); for the <1 branch at most2. Thus a uniform positive lower angular length is also needed for a quantitative three-step test. The manuscript gives strict inequalities, but no global uniform eta or epsilon has been established here.
+
+Numerical audit of the independently derived exact bound: 308700 angle-box evaluations (seven eta values, 100 distances, 21x21 angle grid), discrepancy between the sampled minimum and stated sharp value <=4.440892098500626e-16. Samples [{"eta":0.01,"min":1.0001096552568383,"target":1.000109655256838},{"eta":0.05,"min":1.002737184401628,"target":1.0027371844016282},{"eta":0.1,"min":1.0108968387164472,"target":1.0108968387164472},{"eta":0.25,"min":1.0659721829596338,"target":1.0659721829596336},{"eta":0.5,"min":1.239313674927476,"target":1.2393136749274758},{"eta":0.75,"min":1.4736257582079009,"target":1.4736257582079004},{"eta":1,"min":1.7320508075688774,"target":1.7320508075688772}]. These floating-point samples are only a sanity check; the analytic endpoint minimization is the proof.
+
+Connections: [shared endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [common-endpoint min-plus dominance](https://github.com/eliottcassidy2000/math/commit/01643ab0c6f485f3711262accfd87d7c5be32257). A finite angular margin could strengthen the source's abstract comparison clauses only where literal crown data supplies the slack; no general physical SAT filter is asserted.

@@ -9742,11 +9742,16 @@
       "id": "codex:2026-06-22:S87c",
       "source": "80df8573da8497b38941dae0108a73b08bc4da35",
       "commit": "9d13cc80c7a97a227132f16a5f53b4fb772ae249"
+    },
+    {
+      "id": "codex:2026-06-22:S87d",
+      "source": "56aaa51d38f75cb2e1a806f59b74897f723b7300",
+      "commit": "c48f5c6844b024a68915378b73cebd2e1d24a76d"
     }
   ],
-  "next_id": "codex:2026-06-22:S87d",
-  "next_index": 2162,
-  "coverage_note": "2397/5404 verified; S87c grouped box remainder.",
+  "next_id": "codex:2026-06-22:S87e",
+  "next_index": 2163,
+  "coverage_note": "2398/5404 verified; S87d all-cardinality phase-mask minima.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9778,5 +9783,5 @@
     "kps:2026-06-21:S28",
     "codex:2026-06-22:S87"
   ],
-  "next_source": "56aaa51d38f75cb2e1a806f59b74897f723b7300"
+  "next_source": "99a9e024c0413b38ac40fbe30b72f7ba555310f1"
 }

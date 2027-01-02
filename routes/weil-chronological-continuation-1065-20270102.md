@@ -1,0 +1,3 @@
+# Chronological continuation 1065 / 5415
+
+Prior cursor: [1064](https://github.com/eliottcassidy2000/each-problem/commit/2fa83bb92127cd1717978ed376a3084412e7a679). Completed manifest index 297 kind-pasteur S107g at math `2cc546b3bf69f9e3f75eae052e162dd8e8f22bce`: [checked new result](https://github.com/eliottcassidy2000/each-problem/commit/56c62b493488b8f64c0140a4ad931852c9b306ec). Actual source script, output and index additions read. Next index 298 kind-pasteur S107h `32b4c109a71562ba5247d0a556dc8429f7a4e54f` (manifest line 300). No skips or redraw. Scope: random variance estimator, not deterministic extremal theorem or Chan–Pak.

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3089,
-  "next_id": "kind-pasteur:2026-07-06:s31",
+  "next_index": 3090,
+  "next_id": "kind-pasteur:2026-07-06:s32",
   "completed": [
     {
       "index": 2283,
@@ -12396,6 +12396,19 @@
         "cd8dc400a13c8406e109c6a6ee9b27231e1e3a79",
         "9f052ff5326c397f2ad4acab752b682d805f5923",
         "25155afa4b2099c7e80367009c7b0e8de3f83a95"
+      ]
+    },
+    {
+      "index": 3089,
+      "id": "kind-pasteur:2026-07-06:s31",
+      "source": "f2763976b0ece4910671deca100d9b6872f88f81",
+      "output": "lonely-runner/erdos-named-03089-s31-jackson-safe-mass-and-isolated-peak.md",
+      "commit": "5f5a48a59b1a01d2623e2f43584aadacbce6497d",
+      "proof": "uniform Jackson-filtered theta estimate, isolated maximum counterexample and exact prime endpoint derivative",
+      "support": [
+        "f2763976b0ece4910671deca100d9b6872f88f81",
+        "e4e5ef1c496213328ac9e52685bc59fee1860b9b",
+        "50539f3c09859efc552ff8f149eee5f6bb131afd"
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3060,
-  "next_id": "opus:2026-07-05:S82",
+  "next_index": 3061,
+  "next_id": "opus:2026-07-05:S83",
   "completed": [
     {
       "index": 2283,
@@ -12106,6 +12106,19 @@
         "74612dbabd667d6cbbbd43003df62cc972eb31d2",
         "6c86172f47a953d95d11f6bd4d4a0c374044417b",
         "95b55e703be284d4a61b3fc91268dd6b68e594e1"
+      ]
+    },
+    {
+      "index": 3060,
+      "id": "opus:2026-07-05:S82",
+      "source": "3ea54c040ae1cc5563ba61e3160c723a8d7b66b8",
+      "output": "lonely-runner/erdos-named-03060-s82-signed-shadow-orbits-complete-graph-chart.md",
+      "commit": "9941b29a3557ded3586771b37d8ffb1d3a71047b",
+      "proof": "K_p folded star incidence and two disjoint signed orbits of 9984 cover patterns; 9871 primitive high-lift representatives",
+      "support": [
+        "9e879898fb7ab002b461fbc2054037918f20b43e",
+        "99e248d4d6170348b7a75073f947f61f5ac64352",
+        "b351f83f1f51d9793e51caf0d12b4dae7a7f113f"
       ]
     }
   ],

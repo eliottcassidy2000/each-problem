@@ -1,6 +1,6 @@
 # 24737: nine fresh outsider obligations and unconditional finite-period bound 4.41297×10^103
 
-**Theorem.** If k=24737 admits a finite prime covering and M is its common period, then M has at least 27 distinct prime divisors and
+**Theorem.** If k=24737 admits a finite prime covering and M is its common period, then M has at least 29 distinct prime divisors and
 ```
 M >= 44129701759154460761515696648034994867128076164870460181621433508707650319425997013116543594343809478480
 ```
@@ -40,7 +40,27 @@ For -233 and -257 independently replayed the two-sided certificate and recursive
 ```
 For -257 the branch of minimum weight forces the joint product 199·18749·1201905241. For +607 its three alternative lower products are 14556854087, 967042642420843234579, 19447·10^7; for +751 they are 1489357703, 975080397283, 3680341099264276399, 4227230951. The +967 row is checked by full subset enumeration of its five new small prime axes. Distinct obligations charge only fresh parts; all these factors are outside S so their product multiplies m0 without double counting.
 
-Finally U^bitlength(V(-353)) times the saturated small-prime clock annihilates any possible doubling order supported in U or the 664579 primes <=10^7. Exact modular output gcd1, residue 337978757 mod 1000000007 (independently replayed in Python and GMP). Thus one more distinct prime above 10^7 is needed. 18+8+1=27, and multiplying the stated nine tariffs by m0 proves the theorem. If one separately imposes the earlier reported mandatory E=472801963659264, its support lies in S. Recomputing the same 4104 rays with E gives core minimum 426972998012908746743338621951439528281678599229440 =6069033216*m0, so the bound can be multiplied by 6069033216 on that additional premise. The unconditional theorem does not need it.
+Finally U^bitlength(V(-353)) times the saturated small-prime clock annihilates any possible doubling order supported in U or the 664579 primes <=10^7. Exact modular output gcd1, residue 337978757 mod 1000000007 (independently replayed in Python and GMP). Thus one more distinct prime above 10^7 is needed. The +607 and +751 alternatives each require at least TWO fresh distinct primes (as verified by the blockwise gcd tests below); every other carrier requires at least one. Thus 18+10+1=29, and multiplying the stated nine tariffs by m0 proves the theorem. If one separately imposes the earlier reported mandatory E=472801963659264, its support lies in S. Recomputing the same 4104 rays with E gives core minimum 426972998012908746743338621951439528281678599229440 =6069033216*m0, so the bound can be multiplied by 6069033216 on that additional premise. The unconditional theorem does not need it.
+
+## 2a. Joint size/support trade-off
+
+The full core ray minima for at most 18,19,20,21 distinct primes are respectively
+```
+6351480391106662956828832197730851626251627440
+118178189680603284720328326551292903948720
+373367746680153007104463597430977182594960
+70352720576197411067743054176660404733840
+```
+The -257 branches separately require (3,4484369751338291), (1,722375294597052098003983), or (2,846234411127907032765973681139503), where each pair is minimum number of primes and lower product. All other carriers plus the final escape require at least ten fresh distinct primes. Therefore under a cap r on the number of distinct prime divisors of M, minimize the core times the compatible branch tariff over these pairs and the core ray bank. The resulting necessary bounds:
+```
+29 641780515378001079205282446960684144366588214235905802333078695593109125405032679601085293755313136406842971966545840
+30 11941225479630557895629559864993140953469321791329747209293241407134231323498332250797327618336150965636675007920
+31 3984052543996223675958402802956622924581841256040881054715513924799557001223467952239295167597603523295997680
+32 74128878347972054607402409099983916633788622906459079226424067431840089290430548031922236279256333593840
+33 74128878347972054607402409099983916633788622906459079226424067431840089290430548031922236279256333593840
+34 44129701759154460761515696648034994867128076164870460181621433508707650319425997013116543594343809478480
+```
+These need not be attained; each is a lower bound obtained by discarding remaining constraints. The support floor and the weight floor do not attain their minimum on the same row.
 
 ## 3. Exact arithmetic replay
 

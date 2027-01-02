@@ -1,0 +1,35 @@
+# S75 complete transfer: chamber Ehrhart counts and weighted-nacci rates
+
+2027-01-02. Chronological archive record opus:2026-03-14:S75, raw/logical 347. [Pinned source closeout](https://github.com/eliottcassidy2000/math/commit/348f3a60164c4cec98c2bbe6fac4cff525b6ec05). All eight actual scripts personally read through EOF at the archived head 7aa86d85a019c1b5744e217af7c38e608234b470: alpha_ratio_n7_fast.py, nerve_permutohedron.py, cayley_independence.py, max_h_sequence.py, dihedral_keys_connection.py, dehn_invariant_tournament.py, simplex_cuboid_hilbert.py, recurrence_keys_deep.py. The historical alpha_ratio_n7.out is empty at its pin; no result inferred from it. See prior independent [n<=8 census and first n9 counterexample](https://github.com/eliottcassidy2000/each-problem/commit/67a21fcf728d9d88cc9af791b22a0f064b7d7b7a) and [complete strong n9 census](https://github.com/eliottcassidy2000/each-problem/commit/04ff315ad516aba89949fed526d5f122734f7bac).
+
+## 1. Chamber union versus impossible strict inequalities
+
+For H(T) Hamilton paths let U(T) be the union of CLOSED unit-cube permutation chambers corresponding to those paths. It is not the strict all-arc order polytope (which is empty for a cyclic tournament). Each chamber is congruent to the unit orthoscheme and has volume 1/n!, hence U has volume H/n!. All share the full long diagonal, so U is star-shaped about any point on it. Its closed chamber nerve is the full simplex, not the odd-cycle independence complex. In conventional notation chi(independence complex)=1-I(-1), including chi(empty complex)=0.
+
+Fixed n: U(T) and U(T') are scissors-congruent precisely when H(T)=H(T'), directly cutting into congruent chambers and matching pieces. No assertion of complete higher-dimensional Dehn invariants is needed, nor is the independence polynomial a scissors invariant. This is a decomposition in full-dimensional polyhedral pieces with disjoint interiors, allowing shared boundaries as usual.
+
+No two distinct selected chambers share a facet: adjacent permutations differ by swapping consecutive labels and reverse their required path arc. Thus every chamber facet is exposed in the union up to lower-dimensional intersections. The two endpoint facets have (n-1)-volume 1/(n-1)!, the n-1 equal-coordinate facets each sqrt(2)/(n-1)! (orthogonal block basis). For n>=2 total boundary measure is exactly H[2+(n-1)sqrt(2)]/(n-1)!, regardless of cycle polynomial.
+
+## 2. Literal equality strata recover information lost by volume and scissors equivalence
+
+For ordered partition (B_1,...,B_r) of the vertex set into nonempty blocks, define it feasible iff some Hamilton path lists exactly those blocks successively. Let F_r(T) count feasible ordered partitions. Integer points in L*U(T) correspond uniquely to the ordered partition into equal coordinate groups (descending height) and r distinct heights from {0,...,L}. Therefore for every integer L>=0,
+
+#(L U(T) intersect Z^n) = sum_{r=1}^n F_r(T) binom(L+1,r).
+
+Proof for L>0 by the unique equality partition. At L=0 the sole point is represented by the one-block partition, always feasible by the Hamilton path theorem, and the same formula holds. F_n=H and F_{n-1}=(n-1)H: the sole two-element block can be internally refined only in its directed arc order, so each adjacent merge has a unique permitted refinement. Lower strata need not be determined even by the entire cycle polynomial.
+
+Explicit first order-five collision (outneighbor bitmasks, bit i denotes vertex i, 0-based):
+* A=(16,1,3,7,14), H=9, F=(1,26,51,36,9).
+* B=(20,1,2,7,14), H=9, F=(1,24,50,36,9).
+
+Both have I(x)=1+4x (degree <=1 at n5, H=I(2)). Nevertheless their lattice counts differ by 2 binom(L+1,2)+binom(L+1,3), including 28 vs26 at L=1. Exact finite enumeration found no equal-H different-F collision through n4, and this first at n5. Replay: enumerate all n! permutations, retain those whose adjacent bits are arcs, and for each of their 2^(n-1) consecutive cut masks insert the ordered block masks into a set indexed by number of blocks. Sizes are F. Enumerate all orientations for n=3,4,5 to reproduce the first collision. This is a marked lattice invariant, not a Dehn obstruction.
+
+Likewise intersection of two closed permutation chambers is the common equality face from the connected components of their inversion graph. Indeed reversed pairs force equality; each inversion component is contiguous in both orders (an intervening label between ends of one inversion must be inverted with one end). Conversely component order is identical between permutations. If component sizes b_1,...,b_r, the intersection has intrinsic r-volume sqrt(prod b_i)/r!, as its block-coordinate orthogonal metric is diag(b_i). So dimension is number of components, NOT n minus Kendall distance. Even fixed dimension can conceal a different volume.
+
+## 3. Recurrence and Cayley corrections
+
+The source's weighted k-nacci recurrence with coefficient c>0 has Perron root r_k satisfying c+1-r_k=c r_k^(-k) for k>=2 (remove the spurious root 1 of the multiplied equation). For fixed c, r_k->c+1 geometrically, since at every fixed r in (max(1,c),c+1) the equation sum_{j=1}^k c r^(-j)=1 eventually has left side>1. Put a=c+1, delta=a-r_k; then delta=c a^(-k)(1-delta/a)^(-k). The lower bound on r_k>1 yields k delta->0; hence delta~c a^(-k), and the elementary binomial expansion gives delta=c a^(-k)+k c² a^(-2k-1)+O_c(k² a^(-3k)). In particular for c=2 the correct leading rate is 2*3^(-k), not (2/3)^k. The two weights 2 and3 encode two evaluations, not a recurrence for an arbitrarily varying tournament. For fixed higher coefficients I(3)/I(2)->3/2 as alpha1 tends to infinity, but no generic dominance follows.
+
+The adjacent-transposition Cayley generator sum on S_n is not central for n>=3 (a conjugate transposition need not be adjacent), so a representation need not see a scalar character ratio. The natural permutation representation has operator (n-1)I-L_path; eigenvalues n-3+2cos(j*pi/n), j=1,...,n-1 on the standard summand. The regular representation repeats those n-1 values n-1 times in its standard isotypic component. The connected regular bipartite permutohedron graph has exactly two maximum independent sets (parity classes) of size n!/2: if S reaches half, all edges cross S to its complement by counting degree, and connectivity fixes the bipartition. For n>=4 neither parity class can be a Hamilton-path set of one tournament, because one may reverse a named adjacent arc and exchange two other labels to retain parity. General path compatibility is exactly consistency of adjacent required arcs, not consistency of all pairwise relative orders. QR5 is not a tournament (both +/-1 quadratic residues).
+
+The original universal alternating-sum assertion I(-1)<=1 is false at n9, even though the complete strong n9 census has no counterexample. Prior links give exact finite witnesses and support the corrected scope. H=7 exclusion already established separately. This source transfer closes no unrestricted Chan–Pak or extremal conjecture.

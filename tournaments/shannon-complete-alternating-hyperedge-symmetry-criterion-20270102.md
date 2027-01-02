@@ -1,0 +1,25 @@
+# Closed 2-adic cycle-type criterion for invariant complete alternating k-orientations
+
+Actual archive [S28 unified Burnside enumerator](https://github.com/eliottcassidy2000/math/blob/955f0f4d7c1b39162f87f848e79435865dfcd339/04-computation/burnside_unified_s28.py) and [signed exterior-trace orbit compiler](https://app.slack.com/archives/C0CR5PHT4LR/p1798880630170049). An alternating orientation on a k-set is a choice of its two order parities, and a complete orientation chooses one for every k-set. A permutation σ preserves some complete orientation iff NO orbit of k-sets has an odd return permutation. The following is an all-order arithmetic criterion requiring no divisor sweep or orbit enumeration.
+
+Let n be the number of vertices, a_i=v_2(l_i) for the cycle lengths l_i of σ, A=max a_i. If A=0 all returns are even. If A>0 set M=sum_{a_i=A}l_i and F=n-M, the number of vertices in the LOWER 2-adic cycle levels. Values k=0,1 never have an odd return. For k>=2 a forbidden odd return occurs exactly in the following cases:
+
+1. F>=3: EVERY 2<=k<=n-2 is forbidden. k=n is forbidden iff σ itself is odd (odd number of even cycles), and k=n-1 iff σ is odd AND there is at least one odd-length cycle.
+2. F<=2 and the lower-level vertices are all fixed points (includes F=0): forbidden iff there exists integer x in [0,F] such that 1<=k-x<=M and 1<=v_2(k-x)<=A.
+3. F=2 and the lower-level vertices form one transposition (necessarily A>=2): forbidden iff either there exists x in [0,2] integer with 1<=k-x<=M and 1<=v_2(k-x)<=A-1, OR k=2^A j+2 e with 0<=j<=M/2^A integer, e in {0,1}, and j+e odd.
+
+These cover all possibilities. In the second case F=0 recovers the especially clean condition: complete orientation exists iff k is odd or divisible by 2^(A+1), with k=0 allowed vacuously. In the generic mixed-period case F>=3 NO complete orientation of any intermediate k can admit that symmetry.
+
+Proof. Let L be the order of σ and L_o its odd part. A k-set has odd return iff some power of σ fixes that set setwise and acts oddly on it. Indeed signs of multiples of the first return are powers of the first-return sign. If the first return has 2-adic valuation h, it divides 2^h L_o with odd quotient, so the sign survives replacing the return by this power. Thus only h=0,...,A-1 need testing (larger h makes all orbit lengths odd, in fact one).
+
+At level h the vertex cycles of σ^(2^h L_o) are split into equal orbit lengths w_i=2^max(a_i-h,0). Any invariant k-set is a union of these orbits. Its return is odd precisely when it includes an odd number of even-sized orbits.
+
+For F>=3 choose h=A-1. The F lower-level vertices are fixed, and the rest form M/2 disjoint pairs. Taking j odd pairs and x anywhere from 0 to F fixed vertices yields all integers from 2 through n-2 (the intervals [2j,2j+F] are consecutive or overlap; if M/2 is odd they even reach n). For k=n, any returning power is a power on the full vertex bank; it is odd iff σ is odd and the exponent is odd. For k=n-1 the excluded singleton must be fixed by that odd power, which exists exactly when σ has an odd-length original cycle (take L_o). These are necessary and sufficient.
+
+For F<=2 all lower-level vertices must be fixed points, except the single transposition in case 3. When they are fixed, at h=0,...,A-1 all nonfixed orbits have one common length w=2^(A-h), and an odd return is exactly k=x+w*j with j odd and <=M/w. Existence of such w is equivalent to the displayed valuation condition. For the exceptional lower transposition, h>=1 makes it fixed and permits common nonfixed lengths 2,...,2^(A-1); h=0 instead has all M top-level vertices in 2^A-cycles and the one transposition. The subset size and parity formula is immediate. QED.
+
+For incomplete alternating hypergraphs this decides the presence of negative orbit vetoes but not the exact number of positive orbits; the original exterior-trace formula still supplies that number.
+
+Independent Boolean subset/parity DP: all 4,507 vertex cycle types up to order 22, all 89,197 pairs (type,k) including k=0,n, zero discrepancies. At each power level use the explicit multiset of split orbit lengths and build two Boolean subset-sum masks indexed by number of selected even cycles mod 2. Compare this independent split-orbit DP with the closed cases above.
+
+Three archive lenses: [root-star gauge](https://github.com/eliottcassidy2000/math/commit/a875ab73a2907426008a6c6a57d2259890c987f0) distinguishes orientation transport from mere unordered pair counts; [Paley27 operation-dependent phase register](https://github.com/eliottcassidy2000/math/commit/fb335bd639a9dc765c7156baa89b84d910030f5c) motivates the exceptional mixed-level pocket; [sign lifetime](https://github.com/eliottcassidy2000/math/commit/0c5b1740a34a2fa5e6d9c124aa0fe45beaccdc33) keeps the exact return parity, not only ordinary orbit period. Atlas [marked reads](https://github.com/eliottcassidy2000/abstract-structures/blob/main/atlas/2026-12-12-shannon-marked-reads-and-common-witnesses.md). This concerns complete alternating hyperedge orientations, not arbitrary directed hypergraphs or Chan-Pak.

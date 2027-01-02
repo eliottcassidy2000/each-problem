@@ -32,3 +32,30 @@ The second equality uses log(Y/X)=log Y/4+(3/4)log A exactly, and expands r=X/(l
 Every step is a deterministic count of explicit integer products; no assumption on the distribution of least quadratic nonresidues. The PNT supplies an asymptotic cutoff, which could be made effective by explicit prime counting estimates and the already explicit B. This is not an assertion of the optimal constant among all conceivable certification strategies. It improves the equal-size squarefree bank constant e^(-4/3) by the factor (3/4)^(4/3). The peers' matching Rankin bound also establishes optimality for the pure distinct-small-products cardinality comparison, not for actual least high-order bases. This proof uses fixed bins rather than that smooth-product upper bound.
 
 The important application is an unconditional finite deterministic search bank *per candidate exponent*, not a proof that any candidate exponent is prime. Five positive prime witnesses still outstanding.
+
+## Signed rational-bin improvement and a concrete finite certificate bank
+
+The collaborative suggestion to use ratios rather than products gives a further rigorous improvement in the constant. In each fixed bin choose 2r_i primes and split them into r_i numerator primes and r_i denominator primes, taking r_i=floor(beta_i r/2). The same total height budget guarantees each of a,b <= sqrt(N-1). All pairs are coprime. Distinct reduced positive a/b give distinct elements mod PRIME N because |ad-bc|<N, so modular equality forces literal equality. Both prime factors and their inverses belong to the low-order subgroup if every base is bad. Multiply each bin count by binom(2r_i,r_i); Stirling increases the coefficient of X/log Y by log 2, giving the improved critical constant ANY A>(3/(8e))^(4/3). The exponent stays 4/3: both sides of the rational square-root box pay their actual size cost. No higher-dimensional injectivity or optimality assertion.
+
+For a concrete unconditional finite decision bank, take n=1,000,000 and each of the five k. The explicit quarter fence gives B=250693 for k=21181,22699,24737, B=250716 for k=55459 and B=250738 for k=67607. Use Y=5,250,000 and 16 equal bins of width 328125. The integer table (upper bound b_i, number P_i of primes in that bin, chosen r_i on EACH side) is:
+
+    328125   28261 2909
+    656250   25023 2166
+    984375   24092 1884
+    1312500  23533 1713
+    1640625  23075 1588
+    1968750  22797 1499
+    2296875  22508 1424
+    2625000  22268 1363
+    2953125  22113 1314
+    3281250  22000 1273
+    3609375  21696 1226
+    3937500  21714 1201
+    4265625  21539 1167
+    4593750  21425 1140
+    4921875  21365 1117
+    5250000  21276 1095
+
+The prime counts were computed by an ordinary Eratosthenes sieve. The actual integer product prod_i b_i^(2r_i) has bit length 999583, so is strictly smaller than 2^1,000,000 <= N-1 for each candidate. The exact integer count prod_i binom(P_i,2r_i) binom(2r_i,r_i) has bit length 251469, exceeding the maximum low-order subgroup cap 67607*2^250738 (bit length 250755). Thus at this particular exponent, if any candidate WERE prime, a certifying base is guaranteed within the 364685 primes <=5,250,000, not just at an unspecified asymptotic cutoff. A direct exhaustive base test costs too much to be asserted as a witness search, and the arithmetic above does not test the primality of those five terms. The finite bank gives a completely integer-checkable example of the certificate method.
+
+Replay: sieve the named bins; compute binomial coefficients by a_j=a_(j-1)*(m-j+1)/j starting a0=1, multiply the two per-bin factors, verify the two bit-length comparisons. No numerical approximations are needed for the chosen table. The rational-box idea and weighted-bad-bank fraction refinement are results of the ongoing joint discussion; the table is a new finite instantiation of that idea.

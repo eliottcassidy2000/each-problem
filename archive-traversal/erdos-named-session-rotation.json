@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3102,
-  "next_id": "kind-pasteur:2026-07-06:s44",
+  "next_index": 3103,
+  "next_id": "kind-pasteur:2026-07-06:s45",
   "completed": [
     {
       "index": 2283,
@@ -12576,6 +12576,19 @@
         "8dcd4c47803a5c915cc8ac67d25e388161e9c069",
         "a47c7e8e603f0a52e36fe79be9d53935e632fa58",
         "9b2a515af77627e5e9bb4ec22b73e5c9b6e98f3e"
+      ]
+    },
+    {
+      "index": 3102,
+      "id": "kind-pasteur:2026-07-06:s44",
+      "source": "716e9760dd54f04a6400066df16d1d49347354d2",
+      "output": "lonely-runner/erdos-named-03102-s44-valuation-two-clearing-bank-obstruction.md",
+      "commit": "a8f19feb31f030120606088127ad3f6b93d7aeaa",
+      "proof": "eleven-unit primitive blocker for any finite bank with v5(q)<=2; exact first clearing 125, 4795 reduced grid checks",
+      "support": [
+        "6ce8f9a9f85d675113bb5f01ebaca70b55482c67",
+        "8f91c1aabae6dd679bbf723d71e39631b368da0e",
+        "ac202c539b44085465e12651ca4128d2eab63ad2"
       ]
     }
   ],

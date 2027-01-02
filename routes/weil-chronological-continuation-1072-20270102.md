@@ -1,0 +1,3 @@
+# Chronological continuation 1072 / 5415
+
+Previous [1071](https://github.com/eliottcassidy2000/each-problem/commit/9c2dee728c3f2d75823d41e0927c4184b479a782). Completed index 304 kind-pasteur S108d math `9d36d794433c3992b96ba85c7e2568aec5f8f723`, actual script and output read; [new result](https://github.com/eliottcassidy2000/each-problem/commit/b038272d62aa532c198955ac662025795bf59f73). Next index 305 kind-pasteur S108e `cdbfc513b6d131b09aea288a098a772bf2a4ea40` (manifest line 307). No skips/redraw. Scope: false grand formula strictly overcounts every order n≥8; exact occupancy injection, not a universal Hamilton count result.

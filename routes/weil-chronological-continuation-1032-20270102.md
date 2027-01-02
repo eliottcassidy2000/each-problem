@@ -1,0 +1,5 @@
+# Chronological continuation 1032 (2027-01-02)
+
+Previous verified cursor 610c8009f27d8a9f55112620411f88d3a14aaecb (1031/5415). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest 6c686aa7249418d685356f94ec9855da92417b0b.
+Transfer 1032/5415: index264, kind-pasteur:2026-03-14:S95, source d3d8cbe148be060ca497a1a9b51ecac3e5372835. Both source receipts, actual full script and output read. Output f7aff31d18661fa456a7b52578ab62ed273771d6: normalized random tournament Leibniz series tends to pi/4 with L2 O(n^-2/3), using shared-path subset overlap; exact 1024-board five-site census fixes H15 collision. Supplemental peer-triggered proof 260600e012ef3eab6826b37fcae8f4023b8f628b: internal pure-sheet eigenvector gluing is adjoint to reduced CRT evaluation under unimodular top coefficient pairings, hence has identical Smith factors; the direct zero-sum Fourier image is instead full CRT. Both files exact readback verified.
+Next index265, kind-pasteur:2026-03-14:S96, source d437a285e2bab0707c4f919720ac48cd44abad49, manifest line267.

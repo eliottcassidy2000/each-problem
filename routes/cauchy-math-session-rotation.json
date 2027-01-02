@@ -9656,11 +9656,16 @@
       "id": "codex:2026-06-22:S78",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L51008",
       "commit": "80ac56e0035b470cac12d28968c63e5e5c4e4c71"
+    },
+    {
+      "id": "codex:2026-06-22:S79",
+      "source": "ce646549a3ac5f3f41d760f5c75fac44b29365b1",
+      "commit": "b06148ac0dd19d92cfa588650bc0d127b82fcb3d"
     }
   ],
-  "next_id": "codex:2026-06-22:S79",
-  "next_index": 2145,
-  "coverage_note": "2380/5405 verified; S78 arbitrary two-far gK8 dual closed for k=10,11,12.",
+  "next_id": "codex:2026-06-22:S80",
+  "next_index": 2146,
+  "coverage_note": "2381/5405 verified; S79 sharp 14/15 all-bounded q6 contraction.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9691,5 +9696,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "ce646549a3ac5f3f41d760f5c75fac44b29365b1"
+  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50931"
 }

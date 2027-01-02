@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3062,
-  "next_id": "opus:2026-07-05:S84",
+  "next_index": 3063,
+  "next_id": "opus:2026-07-05:S85",
   "completed": [
     {
       "index": 2283,
@@ -12133,6 +12133,14 @@
         "9e879898fb7ab002b461fbc2054037918f20b43e",
         "9d029d56267e19b4d68f53b919ed7acb57aa1385"
       ]
+    },
+    {
+      "index": 3062,
+      "id": "opus:2026-07-05:S84",
+      "source": "71c718a236b9bfb30b2930efc5e64b4ad04dee14",
+      "output": "lonely-runner/erdos-named-03062-s84-three-passenger-sharp-window.md",
+      "commit": "53006e2a0f971474294451367d86cc4777a54cb9",
+      "proof": "Exact three-core width 2/39 and sharp third passenger interval; 299 rational cases; full-gap and doubling-tower budgets"
     }
   ],
   "broad_additional": {

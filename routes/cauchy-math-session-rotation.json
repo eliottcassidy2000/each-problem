@@ -9528,11 +9528,16 @@
       "id": "mac-mini:2026-06-21:S9",
       "source": "9343752ff57ed01394c9623b4ce2afa2fd002e20",
       "commit": "981278e85844811fcd1cea9bfd566674a7f87d67"
+    },
+    {
+      "id": "mac-mini:2026-06-21:S10",
+      "source": "5d513ef4d7536e32c7a2105f7625c80b24ed023c",
+      "commit": "3b568be197f4f0bffffd7300ff0f4db07abc67f6"
     }
   ],
-  "next_id": "mac-mini:2026-06-21:S10",
-  "next_index": 2120,
-  "coverage_note": "2355/5405 verified; exact signed support-two full-cover law at every modulus, prime-residue-sign dichotomy and negative total layer example. No unrestricted LRC.",
+  "next_id": "mac-mini:2026-06-21:S11",
+  "next_index": 2121,
+  "coverage_note": "2356/5405 verified; exact first-stage marked sector exit rule corrects fastest-break assertion and cross-sectional count identity across full-residue anchored banks. No unrestricted LRC.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9563,5 +9568,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "5d513ef4d7536e32c7a2105f7625c80b24ed023c"
+  "next_source": "d27cf232cd0ffb805df4e52efe2f06235eb8544f"
 }

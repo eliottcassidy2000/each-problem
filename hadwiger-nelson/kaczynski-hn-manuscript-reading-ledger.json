@@ -1,8 +1,8 @@
 {
   "source": "OpenAI, The chromatic number of the Euclidean plane is seven, user-attached December 31 version, 248 printed pages",
   "source_hash": "94b692e32940f7e57da8c3af112f0c4b61b4dee55017efe703f54351376d7c75",
-  "scope": "Personal close reading. A detailed-text-read marks the actual full mathematical text of a section read; visual diagrams and code replay are separate where relevant. Page ranges overlap at section transitions, see titles. Prior selective reads are not counted as complete. No raw private attachment reproduced. Revisit §1–5 and §38–39,43–44 as necessary; finish §8–30,32–42 and appendices/references before declaring full reading.",
-  "next": "4",
+  "scope": "Personal close reading of all 44 numbered sections, appendices A/B, contents and all 48 bibliography entries. A detailed-text-read marks actual full mathematical text; relevant manuscript figures inspected separately. This is NOT independent execution of all SAT/table checks or reading every cited external paper. Keep subsequent source code and proof audits distinct. No raw private attachment reproduced.",
+  "next": null,
   "sections": [
     {
       "section": "1",
@@ -41,19 +41,23 @@
       "section": "4",
       "pages": [
         9,
-        13
+        11
       ],
-      "status": "prior-selective-read-revisit",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/7e7ca8c31f51573fc54706748790ba00a6cde751",
+      "notes": "Full text pp9–11: finite obstruction, partial/full density averaging, rational unit directions and continuity. Derived all named-pair merge inequalities.",
+      "figures": "No additional figures"
     },
     {
       "section": "5",
       "pages": [
         14,
-        18
+        19
       ],
-      "status": "prior-selective-read-revisit",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/7e7ca8c31f51573fc54706748790ba00a6cde751",
+      "notes": "Full text pp14–19: weak-star compactness, support cost and stationary reassignment, continuity, regular covers, persistence event selection and recurrence. Contents pp12–13 read.",
+      "figures": "No additional figures"
     },
     {
       "section": "6",

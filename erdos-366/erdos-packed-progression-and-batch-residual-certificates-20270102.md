@@ -1,0 +1,40 @@
+# Erdős 366: proof-producing packed progression covers and batch residual certificates
+
+2027-01-02. [Pinned third scan](https://github.com/NathanNam/erdos366-chebotarev/blob/c2b43a89125f0e896b9c0b48f57ceadfcb0c27ce/search/thirdscan/third.cpp) and [actual audit note](https://github.com/NathanNam/erdos366-chebotarev/blob/c2b43a89125f0e896b9c0b48f57ceadfcb0c27ce/docs/search-note.md) read. Earlier [independent full native replay](https://github.com/eliottcassidy2000/each-problem/commit/ad34d428c84fb7c1f61ec97786510f24afb19e32) confirms all 21,526,908,667 inputs and zero hits; it is not a Lean kernel proof. The following is a distinct certificate format and mathematical soundness lemma: a skeptical kernel can check literal marked covers, without trusting or reconstructing the scanner's prime-root search, byte arithmetic, threading, Newton iteration, or prime-factor stripping algorithm.
+
+## 1. A packed cover of a whole named interval
+
+Fix a verified row coefficient c=y^4 z^5 and block x in [lo,hi], length B. Encode a set by the nonnegative integer whose bit j marks x=lo+j. For an arithmetic progression r mod p, first hit j0>=0 and count s, its bit mask is the geometric integer
+```
+AP(r,p) = 2^j0 * (2^(p*s)-1)/(2^p-1)
+```
+or zero when no hit. This is division with an exact quotient; a simple finite geometric-sum identity and distinct exponents prove the literal membership test.
+
+For a supplied prime p with a verified root r of c r^3=1 mod p, generate its parent mask. When p!=3, derivative 3cr^2 is a unit mod p (including p=2), so exactly one lift r+jp is a root mod p^2. The checker need only verify the supplied lifted residue has remainder zero and the derivative is a unit; expansion mod p^2 proves every other lift is a nonroot. Subtract its AP mod p^2 from the parent mask. Subtraction is safe because this is a subset (no binary borrowing across bits); it marks precisely x having p | (c x^3-1), p^2 not dividing it. For p=3, expansion shows all lifts have the same value mod9, so either reject the full parent mask or reject none. OR the verified guard masks. No root-list completeness is required: OMIT any expensive guards and make up the missing positions with the residual certificate below. Primality certificates for a finite bank of p are shared across all blocks and rows.
+
+## 2. Sparse residual records, no per-position factorization or primality verification
+
+For each *uncovered* x supply positive d_x,q_x with d_x q_x=c x^3-1, and floor-root witnesses a_x,b_x:
+```
+a_x^2 < q_x < (a_x+1)^2,
+b_x^3 < q_x < (b_x+1)^3.
+```
+Do not run Newton's method in the checker; just verify four inequalities. Let L satisfy c hi^3-1<(L+1)^5. Split the uncovered records into manageable chunks, take Q=product q_x and D=product d_x in each chunk. For each chunk supply two gcd/Bezout certificates
+```
+gcd(Q,L!)=1, gcd(Q,D)=1.
+```
+The factorial is a common bound, so the checker does not need a proof that a supplied prime list below L was complete. A verified primorial can replace L! if desired. Gcds may be certified by literal integer Bezout equations, or computed with a kernel-proved Euclidean algorithm; only two common gcds per chunk. For every residual q_x, no prime <=L divides it, and gcd(q_x,d_x)=1. Since q_x<(L+1)^5 it has at most four prime factors with multiplicity. A powerful integer with at most four prime factors is a square or a cube (the only allowed multiplicity patterns are empty, 2, 3, 4, or 2+2). The two floor-root strict intervals therefore prove q_x nonpowerful. A prime of valuation one in q_x remains valuation one in d_x q_x, by coprimality. Crucially, no proof that d_x is smooth, no factorization of q_x, and no per-residual primality certificate is needed. For the scanner's actual small-prime stripping, the two gcd conditions automatically hold simultaneously, even across many residual positions.
+
+## 3. Verify completeness without visiting the entire interval
+
+Let U=2^B-1, G the OR of the supplied guard masks, and R the OR of distinct bits given by supplied residual x labels, all within the block. Verify G|R=U and G&R=0, plus the individual identity and root bounds for each residual. Then any position is either covered by a sound prime valuation-one witness or corresponds to a sound residual record. The geometric-compression proof means the checker processes marked progression guards and actual residual records, not each covered position; distinct chunk records can use a sorted list. Checking exact arithmetic, not hashes, is the trust boundary. The original finite partition and the upper weight bound still have to be proved and combined in Lean. Production use would have significant certificate and memory cost (~1.5 billion survivors in the actual third scan); this is NOT a claim that the whole proof is small or that an entire kernel run has been completed.
+
+## Independent small-scale literal replay
+
+For every coprime squarefree 1<=y,z<=8 and 1<=x<=200 (exclude x=y=z=1), 135 blocks of at most 40 positions; 5,399 predecessors. Generated and checked 5,394 prime guards / 5,136 roots, rejecting 3,564 positions by the packed sieve; 1,835 residual records satisfy both aggregated gcds and strict square/cube intervals. Compared every packed guard membership independently with direct valuation-one trial divisibility. No hits. Actual JavaScript exact BigInt:
+```js
+const mod=(a,b)=>(a%b+b)%b,gcd=(a,b)=>b?gcd(b,a%b):a,prime=n=>n>=2&&Array.from({length:Math.max(0,Math.floor(Math.sqrt(n))-1)},(_,i)=>i+2).every(p=>n%p!==0),sf=n=>Array.from({length:Math.floor(Math.sqrt(n))-1},(_,i)=>i+2).every(i=>n%(i*i)!==0);const floorRoot=(a,k)=>{let l=0n,h=1n;while(h**BigInt(k)<=a)h*=2n;while(l+1n<h){let m=(l+h)/2n;if(m**BigInt(k)<=a)l=m;else h=m}return l};let blocks=0,candidates=0,smallReject=0,residual=0,roots=0,guardCnt=0;const apMask=(r,p,lo,hi)=>{let j=lo+mod(r-lo,p);if(j>hi)return 0n;let s=BigInt(j-lo),k=BigInt(Math.floor((hi-j)/p)+1),d=BigInt(p);return (1n<<s)*(((1n<<(d*k))-1n)/((1n<<d)-1n))};for(let y=1;y<=8;y++)if(sf(y))for(let z=1;z<=8;z++)if(sf(z)&&gcd(BigInt(y),BigInt(z))===1n){let c=BigInt(y)**4n*BigInt(z)**5n;for(let lo=c===1n?2:1;lo<=200;lo+=40){let hi=Math.min(200,lo+39),len=hi-lo+1,U=(1n<<BigInt(len))-1n,L=Number(floorRoot(c*BigInt(hi)**3n-1n,5)),P=1n,cover=0n;for(let p=2;p<=L;p++)if(prime(p)){let s=0n,t=0n;P*=BigInt(p);for(let r=0;r<p;r++)if(mod(c*BigInt(r)**3n-1n,BigInt(p))===0n){roots++;let parent=apMask(r,p,lo,hi);s|=parent;for(let j=0;j<p;j++){let w=r+j*p;if(mod(c*BigInt(w)**3n-1n,BigInt(p*p))===0n)t|=apMask(w,p*p,lo,hi)}}if((t&s)!==t)throw Error("subset");let G=s-t;cover|=G;guardCnt++}let Q=1n,D=1n,R=0n,F=1n;for(let j=2;j<=L;j++)F*=BigInt(j);for(let x=lo;x<=hi;x++){let n=c*BigInt(x)**3n-1n,bit=1n<<BigInt(x-lo),direct=false;for(let p=2;p<=L;p++)if(prime(p)&&n%BigInt(p)===0n&&n%BigInt(p*p)!==0n){direct=true;break}if(direct!==Boolean(cover&bit))throw Error("guard");if(cover&bit){smallReject++;continue}let q=n;for(let p=2;p<=L;p++)if(prime(p))while(q%BigInt(p)===0n)q/=BigInt(p);let d=n/q;if(d*q!==n)throw Error("factor");let a=floorRoot(q,2),b=floorRoot(q,3);if(!(a*a<q&&q<(a+1n)**2n&&b**3n<q&&q<(b+1n)**3n))throw Error("hit "+[x,y,z,q]);R|=bit;Q*=q;D*=d;residual++}if(gcd(Q,F)!==1n||gcd(Q,P)!==1n||gcd(Q,D)!==1n||(cover|R)!==U||(cover&R))throw Error("batch");blocks++;candidates+=len} }text({blocks,candidates,smallReject,residual,roots,guardCnt})
+```
+The beta-lift proof above is the compressed checker alternative to the replay's explicit lift enumeration. The replay compares both factorial and prime-product gcds; the factorial alone suffices for soundness. It is a finite small-scale validation, not the complete 200-bit Hypothesis B or a new Lean verification.
+
+Three archive connections: [named variable-height register](https://github.com/eliottcassidy2000/math/commit/24a4dd4e3c4ad634d66ed1cd9046f83b7e85ac60), [signed CRT fibers](https://github.com/eliottcassidy2000/math/commit/6ce8f9a9f85d675113bb5f01ebaca70b55482c67), [physical pair tariffs](https://github.com/eliottcassidy2000/math/commit/34f32bd11c4e4d4eef4ff6719934f6449c550ab0). The checker retains marked sites, not only the original scanner's row/hit counts.

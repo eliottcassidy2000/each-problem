@@ -9782,11 +9782,16 @@
       "id": "codex:2026-06-22:S91",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49820",
       "commit": "3ed1cfc1434e89b7447d10ee329625c6b4bcdb6e"
+    },
+    {
+      "id": "codex:2026-06-22:S92",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49803",
+      "commit": "9bf32094eb79e74092706d0c0e1a38d995a8d9fb"
     }
   ],
-  "next_id": "codex:2026-06-22:S92",
-  "next_index": 2170,
-  "coverage_note": "2405/5404 verified; S91 sharp sheet budget.",
+  "next_id": "codex:2026-06-22:S93",
+  "next_index": 2171,
+  "coverage_note": "2406/5404 verified; S92 CRT sheet components.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9818,5 +9823,5 @@
     "kps:2026-06-21:S28",
     "codex:2026-06-22:S87"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49803"
+  "next_source": "bb103aac6369a71190fed2ff580d1b545732a094"
 }

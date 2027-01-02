@@ -1,0 +1,5 @@
+# Weil chronological continuation 1062 / 5415
+
+Previous [1061](https://github.com/eliottcassidy2000/each-problem/blob/main/routes/weil-chronological-continuation-1061-20270102.md). Frozen math 7aa86d85a019c1b5744e217af7c38e608234b470; manifest 6c686aa7249418d685356f94ec9855da92417b0b.
+
+Transfer 1062 index294 kind-pasteur S107d ec7f20c0e09a9e4658e254f333322b69ece50339, actual 541-line source and 63-line failed output read. Verified c9b0dbe94c3f1c631150ea928a0f6cbe0c7d7e24: Hamilton-size-biased XOR marked versus radial total variation asymptotic n^-5/2 versus n^-3, exact Krawtchouk transform, 33864 tournament replay and 38 exact identities. Next index295 S107e feed451d9d5f93c6f6ea6fb291ed3af025296211 line297, no skip. Separate Sierpinski 2ec6b7fd2b5ca4e6b524889074054d2d76a2ba90: new signed N=22699+2^1250, exact Fermat residue, complete smooth part 362 through 10^9, 50,847,534 primes checked, yields 1,000,000,007-term coprime arithmetic progression. No positive prime witness. Latest research time 2027-01-02 13:19 UTC.

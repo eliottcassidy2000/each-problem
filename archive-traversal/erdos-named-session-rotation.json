@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3106,
-  "next_id": "kind-pasteur:2026-07-06:s48",
+  "next_index": 3107,
+  "next_id": "kind-pasteur:2026-07-06:s49",
   "completed": [
     {
       "index": 2283,
@@ -12628,6 +12628,19 @@
         "476d846f89d7de3db0942eb86258582da710f367",
         "a59f1469643077faec9e53b117d033eab99e8874",
         "c60cec02f66181ff40d9cfd320d221412215f7e1"
+      ]
+    },
+    {
+      "index": 3106,
+      "id": "kind-pasteur:2026-07-06:s48",
+      "source": "4e0f0bfa6ed77f15fdf0c8dd07c0fe2192a41b8e",
+      "output": "lonely-runner/erdos-named-03106-s48-arithmetic-progression-upper-band-measure.md",
+      "commit": "cca9320b9a0041688e52eacce6249deae6eb71fb",
+      "proof": "exact all arithmetic progression high-band measure and primitive-step parity maximum; translates have finite triangular peak law; 9294 exact comparisons",
+      "support": [
+        "8d6c2f8ddace9a445b6241c709efd369339d82b8",
+        "e13c4223c944e5a7c8c9e542522393d0ea2d20d9",
+        "667096e303b485bff4861a4d8849595133dbc354"
       ]
     }
   ],

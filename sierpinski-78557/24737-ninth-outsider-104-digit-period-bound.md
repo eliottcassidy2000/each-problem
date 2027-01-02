@@ -14,7 +14,7 @@ Exact product equals V(967)=24737·2^967+1 and every base-2 Fermat congruence ho
 Its exact minimal new tariff can be read on the literal three blocks:
 - 97387: predecessor 2·3·16231, and gcd(C,2^((C−1)/16231)−1)=1; forces the fresh prime 16231.
 - 216280602253: predecessor 2²·3⁴·11·13·4668061, where the fresh prime 4668061 is mandatory (delete its predecessor factor and gcd becomes1).
-- The 283-digit block forces BOTH 47 and 730363 by separate deletion tests; both primes are outside B. Their product exceeds16231.
+- The remaining large block forces BOTH 47 and 730363 by separate deletion tests; both primes are outside B. Their product exceeds16231.
 All four primes are trial-certified. Each deletion gcd is exactly one, so these obligations hold for every prime factor of the corresponding block, with no block primality needed. The minimum tariff of the three alternatives is 16231 and each requires at least one fresh prime.
 
 Finally the prior signed −353 witness STILL escapes after saturating the whole support of S, all eight annihilators (including +967), AND all 664,579 primes <=10^7. The exact C++/GMP computation returned gcd=1, final exponentiated residue modulo 1000000007 equal to 735640338. This forces a NINTH outside-bank obligation distinct from the eight, with prime >10^7, so the earlier eight-obligation product bound gains the extra 16231 factor without losing its previous escape tariff.

@@ -12,7 +12,7 @@ r_j = the unique maximizing integer.
 
 Then, uniformly over all graphs of m edges,
 W_j(G) <= 2^j C_j m^(2j) + O_j(m^(2j-1/3)).
-There are graphs attaining 2^j C_j m^(2j)+O_j(m^(2j-1)) whenever n>=r_j+ceil(m/r_j): choose r_j hubs and distribute the m incident edges as evenly as possible over a common pool of ceil(m/r_j) leaves (or use disjoint stars if more vertices are available). Thus the sharp leading maximum is achieved by a bounded number of balanced hubs, not a clique. For j=2 the answer is W_2=P5+4*d_{33} <= m^4/16+O(m^(11/3)), where P5 counts undirected simple length-four path supports and d_{33} counts unordered vertex-disjoint wedges. Two balanced hubs attain the constant 1/16.
+There are graphs attaining 2^j C_j m^(2j)+O_j(m^(2j-1)) whenever n>=r_j+ceil(m/r_j): choose r_j hubs and distribute the m incident edges as evenly as possible over a common pool of ceil(m/r_j) leaves (or use disjoint stars if more vertices are available). Thus the sharp leading maximum is achieved by a bounded number of balanced hubs, not a clique. For j=2 the answer is W_2=4*P5+16*d_{33} <= m^4/4+O(m^(11/3)), where P5 counts undirected simple length-four path supports and d_{33} counts unordered vertex-disjoint wedges. Equivalently the reduced support weight P5+4*d_{33} is asymptotic to at most m^4/16. Two balanced hubs attain these constants.
 
 ## Why only disjoint wedges matter
 

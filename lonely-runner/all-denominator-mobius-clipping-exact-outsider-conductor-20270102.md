@@ -1,6 +1,6 @@
 # All-denominator Möbius clipping and exact outsider clock conductor
 
-Transfer 2531, actual 2267/raw 2270, [KPS S32b reflection](https://github.com/eliottcassidy2000/math/commit/591d9f8637d436fae573f3077476e210176769fa). Actual source diff read; its bounded-span certificate was reported rather than replayed. This is distinct from the earlier S32b broadcast transfer 2509: extend the [marked comb](https://github.com/eliottcassidy2000/each-problem/commit/a8f631e5ec6dea0537f72e7476105db0e73f674f) beyond b<q, a need exposed by [residue-fiber extra resonances](https://github.com/eliottcassidy2000/each-problem/commit/be7ec0ed4f026b6e6a36b2cea930f0b17318c7f21). No general uniform witness floor is claimed.
+Transfer 2531, actual 2267/raw 2270, [KPS S32b reflection](https://github.com/eliottcassidy2000/math/commit/591d9f8637d436fae573f3077476e210176769fa). Actual source diff read; its bounded-span certificate was reported rather than replayed. This is distinct from the earlier S32b broadcast transfer 2509: extend the [marked comb](https://github.com/eliottcassidy2000/each-problem/commit/a8f631e5ec6dea0537f72e7476105db0e73f674f) beyond b<q, a need exposed by [residue-fiber extra resonances](https://github.com/eliottcassidy2000/each-problem/commit/be7ec0ed4f026b7bb07a897ac0b81fa7158a272f). No general uniform witness floor is claimed.
 
 ## Complete-grid count with overlaps
 

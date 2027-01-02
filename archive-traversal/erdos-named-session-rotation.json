@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3058,
-  "next_id": "opus:2026-07-05:S80",
+  "next_index": 3059,
+  "next_id": "opus:2026-07-05:S81",
   "completed": [
     {
       "index": 2283,
@@ -12080,6 +12080,19 @@
         "34f2c37518036b5d8e80434af9910a46085146e8",
         "72a7a56a6e1e16bdf4d0b4b0451b44b8c8ad11b3",
         "b351f83f1f51d9793e51caf0d12b4dae7a7f113f"
+      ]
+    },
+    {
+      "index": 3058,
+      "id": "opus:2026-07-05:S80",
+      "source": "691357ba3aa31dd2ce6d24d89906744eacab4f1d",
+      "output": "lonely-runner/erdos-named-03058-s80-exact-midscale-fee-and-six-outsider-cutoff.md",
+      "commit": "6c86172f47a953d95d11f6bd4d4a0c374044417b",
+      "proof": "Correct midscale arithmetic, exact all-height six distinct-residue fee cutoff 616; seven fee density obstruction",
+      "support": [
+        "b351f83f1f51d9793e51caf0d12b4dae7a7f113f",
+        "74612dbabd667d6cbbbd43003df62cc972eb31d2",
+        "72a7a56a6e1e16bdf4d0b4b0451b44b8c8ad11b3"
       ]
     }
   ],

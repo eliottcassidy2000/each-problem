@@ -98,3 +98,27 @@ Output (m: high subsequent extinction steps in k order; count of nonempty low in
 ```
 
 Three archive lenses: [separate return clocks](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac), [adaptive dyadic budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51), [integer value gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). Distinct from the peer's unbounded high-minimum theorem, this closes the literal nonlinear low branch for every checked index.
+
+
+## Extension through 159
+
+With the stronger sieve of primes <=159 (still tiny) and known Fermat primes, the same n>=220 proof excludes every odd index <=159, hence ensures index >=161, or at least 160/161 (>99.3788%) of units reject. The old <=127 closure remains valid under the stronger sieve. Re-run the code with m from 129 to 159 and replace p<=127n in lowSRC by p<=159n to exclude repeated factors. High extinction still never exceeds 73; the 8,000 new low start rows have 139 nonempty initial rows, all extinguished. Exact replay completed before publication.
+
+```
+129: 25,4,36,19,10 ; 11
+131: 5,0,21,13,1 ; 3
+133: 21,6,39,13,4 ; 10
+135: 47,8,73,31,11 ; 29
+137: 19,0,21,7,5 ; 3
+139: 13,0,16,5,0 ; 3
+141: 21,4,34,15,2 ; 9
+143: 22,1,38,13,3 ; 6
+145: 27,2,32,21,3 ; 10
+147: 43,9,52,21,9 ; 20
+149: 13,0,23,7,2 ; 2
+151: 23,3,18,6,3 ; 0
+153: 41,6,55,25,8 ; 17
+155: 27,9,39,11,6 ; 8
+157: 12,1,18,9,1 ; 2
+159: 23,6,36,17,6 ; 6
+```

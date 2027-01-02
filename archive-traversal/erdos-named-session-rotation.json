@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3069,
-  "next_id": "opus:2026-07-05:S91",
+  "next_index": 3070,
+  "next_id": "opus:2026-07-05:S92",
   "completed": [
     {
       "index": 2283,
@@ -12189,6 +12189,14 @@
       "output": "lonely-runner/erdos-named-03068-s90-all-fourteenfold-lift-masks.md",
       "commit": "c7b9c54c7fa97181de1efabfdb3ba46da8d39898",
       "proof": "Complete 4096 fourteen-fold replacement family clearance and cardinality census"
+    },
+    {
+      "index": 3069,
+      "id": "opus:2026-07-05:S91",
+      "source": "af32825912730b63d758e5bc9b5faeeae0c6c210",
+      "output": "lonely-runner/erdos-named-03069-s91-exact-seven-comb-physical-telescope.md",
+      "commit": "1ff66d6d3edc5cf127b801de31565ac626307e3b",
+      "proof": "Exact sharp-leading physical seven-comb bound under F>39D by trimmed no-collision telescope; 59597 component checks"
     }
   ],
   "broad_additional": {

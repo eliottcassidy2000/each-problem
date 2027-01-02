@@ -350,10 +350,12 @@
     "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/Busemann.lean",
     "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/Enflo.lean",
     "AbcConjecture/Foundations/Preliminaries/HadamardSpaces/Busemann.lean",
-    "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/InductiveMean.lean"
+    "AbcConjecture/Foundations/HadamardValuedLattices/CatInequalities/InductiveMean.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/Cells.lean",
+    "AbcConjecture/Foundations/HadamardValuedLattices/ValuedLattice.lean"
   ],
   "priority_next": [],
-  "lexicographic_cursor": 230,
+  "lexicographic_cursor": 231,
   "passes": [
     {
       "full_files": [
@@ -1447,8 +1449,16 @@
       ],
       "output": "https://github.com/eliottcassidy2000/each-problem/commit/b9ab8badbce3d51df2587baa603cc0cde6adb5ca",
       "finding": "Actual finite-group orbit average. Adaptive conditional-TV contamination coupling, sharp average-distance tariff, bounded differences and mismatch Chernoff tails."
+    },
+    {
+      "full_files": [
+        "AbcConjecture/Foundations/HadamardValuedLattices/Cells.lean",
+        "AbcConjecture/Foundations/HadamardValuedLattices/ValuedLattice.lean"
+      ],
+      "output": "https://github.com/eliottcassidy2000/each-problem/commit/87de1d3459b4fb21d268a6e2bc23d47dccb2492f",
+      "finding": "Actual cells and valuation modules. Split defect symmetric submodular, exact closure on generating cells; sharp exponential common-refinement defect; monotone greedy approximate joint measure with exact marginals and sharp two-cell error."
     }
   ],
-  "scope": "323/129497 complete files read; partial scans excluded. No kernel replay.",
-  "completed_full_count": 323
+  "scope": "325/129497 complete files read; partial scans excluded. No kernel replay.",
+  "completed_full_count": 325
 }

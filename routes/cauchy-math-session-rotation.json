@@ -9757,11 +9757,16 @@
       "id": "codex:2026-06-22:S87f",
       "source": "15d2c98c93c07f9743d1fc74f8e89579311b2f2e",
       "commit": "8dfda8050e601d584066bf6308cbc0cf2211e338"
+    },
+    {
+      "id": "codex:2026-06-22:S87g",
+      "source": "e63590ff4d03f2b1d9ee957942c2971235ae1133",
+      "commit": "46df0763ca783f809beef9e528ad90275fdf8608"
     }
   ],
-  "next_id": "codex:2026-06-22:S87g",
-  "next_index": 2165,
-  "coverage_note": "2400/5404 verified; S87f exact Farey collar clipping.",
+  "next_id": "codex:2026-06-22:S88",
+  "next_index": 2166,
+  "coverage_note": "2401/5404 verified; S87g literal zero joint mass.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9793,5 +9798,5 @@
     "kps:2026-06-21:S28",
     "codex:2026-06-22:S87"
   ],
-  "next_source": "e63590ff4d03f2b1d9ee957942c2971235ae1133"
+  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49934"
 }

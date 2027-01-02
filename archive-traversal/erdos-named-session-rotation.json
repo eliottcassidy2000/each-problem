@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3066,
-  "next_id": "opus:2026-07-05:S88",
+  "next_index": 3067,
+  "next_id": "opus:2026-07-05:S89",
   "completed": [
     {
       "index": 2283,
@@ -12165,6 +12165,14 @@
       "output": "lonely-runner/erdos-named-03065-s87-seven-residue-desert-extremizers.md",
       "commit": "46d8ee1c0070d360d9832f2f0d58877d5b6bbc34",
       "proof": "Exact all-height q7 net-component drift widths and cyclic word equality census"
+    },
+    {
+      "index": 3066,
+      "id": "opus:2026-07-05:S88",
+      "source": "f0baee9967a777190fca7e27dafb7666d1006063",
+      "output": "lonely-runner/erdos-named-03066-s88-folded-mass-and-spectator-obstruction.md",
+      "commit": "6f976f881d3d6f64d371a023704923805ad10e21",
+      "proof": "Sharp per-period folded mass bounds and full orbit conservation; fixed spectator disproves c>=8 spread tariff"
     }
   ],
   "broad_additional": {

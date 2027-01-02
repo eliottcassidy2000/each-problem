@@ -4,7 +4,7 @@
 
 ## 1. Rational anchor theorem
 
-Let k>1 be odd, B>=2, a/b a reduced rational number (b>0), all prime factors of b greater than B. Put U=(-k)^b 2^max(a,0), V=2^max(-a,0), C=|U-V|, H=max(|U|,V). Since k is odd >1, |U| != V; every prime divisor of C is odd. Suppose no prime divisor of C has its doubling order supported entirely on primes <=B.
+Let k>1 be odd, B>=2, a/b a reduced rational number (b>0), all prime factors of b greater than B. Put U=(-k)^b 2^max(a,0), V=2^max(-a,0), C=|U-V|, H=max(|U|,V). Since k is odd >1, |U| != V; C is odd unless a=0; in all cases ignore the prime 2. Suppose no odd prime divisor of C has its doubling order supported entirely on primes <=B.
 
 Let P be the product of primes <=B and let E=B*bitlength(H)+1. Set M=P^E. Choose a positive integer r with br=a mod M (possible since gcd(b,M)=1). Then the B+1 terms k*2^(r+iM)+1, 0<=i<=B, are pairwise coprime.
 

@@ -9732,11 +9732,16 @@
       "id": "codex:2026-06-22:S86g",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50065",
       "commit": "6445b33c5ebbf3ba281d70e24e810069b02e5584"
+    },
+    {
+      "id": "codex:2026-06-22:S86g2",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49997",
+      "commit": "73eafdec52b072d7353fb2d083fc5badf4a703a3"
     }
   ],
-  "next_id": "codex:2026-06-22:S86g2",
-  "next_index": 2160,
-  "coverage_note": "2395/5405 verified; S86g exact weighted semigroup phase optimizer.",
+  "next_id": "codex:2026-06-22:S87",
+  "next_index": 2161,
+  "coverage_note": "2396/5405 verified; S86g2 exact last-zero ruler.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9767,5 +9772,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L49997"
+  "next_source": "50d684474cadf6c2bb3110694d993e9419044ff1"
 }

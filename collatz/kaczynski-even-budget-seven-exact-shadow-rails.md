@@ -27,7 +27,7 @@ Exact replay s=1..10 gives
  A: 2,6,16,29,35,29,19,13,7,6
  B: 2,6,16,31,38,33,23,17,11,10.
 At s=10 the residues in the B intersection project to precisely six mod3^8 cylinders, represented by these rational centers:
- z=h (res3691), 43/64 (5434), 59/128 (1897), 95/128 (4678), 193/256 (5716), 371/512 (52).
+ z=h (res3691), 43/64 (5434), 59/128 (1897), 95/128 (52), 193/256 (5716), 371/512 (4678).
 Their B multiplicities at s=10 are respectively 3,3,1,1,1,1; the A counts are 0,3,0,1,1,1. This bounds the possible support forever. We now show these counts at EVERY s≥10.
 
 ## Four isolated cylinders
@@ -91,4 +91,4 @@ for(let j=11;j<=13;j++){
 ```
 All integer arithmetic is well inside 2^53; the modular half uses addition, not a product of large inverse representatives.
 
-Finally Σ_{s=1}^9 B_s=182 (2+6+16+31+38+33+23+17+11=177? exact sum is 177). Thus for t≥12, 1+6+177+10(t−2−9)=10t+74=10j+64. N7(j)=N6(j)+N7(j−1)−I_j, and N7(13)=44802. Substitution and Pascal summation yield the stated polynomial; N7(14)=70489 and N7(15)=107568 agree with independent replay.
+Finally Σ_{s=1}^9 B_s=177 (2+6+16+31+38+33+23+17+11). Thus for t≥12, 1+6+177+10(t−2−9)=10t+74=10j+64. N7(j)=N6(j)+N7(j−1)−I_j, and N7(13)=44802. Substitution and Pascal summation yield the stated polynomial; N7(14)=70489 and N7(15)=107568 agree with independent replay.

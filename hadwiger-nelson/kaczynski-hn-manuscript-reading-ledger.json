@@ -2,34 +2,40 @@
   "source": "OpenAI, The chromatic number of the Euclidean plane is seven, user-attached December 31 version, 248 printed pages",
   "source_hash": "94b692e32940f7e57da8c3af112f0c4b61b4dee55017efe703f54351376d7c75",
   "scope": "Personal close reading. A detailed-text-read marks the actual full mathematical text of a section read; visual diagrams and code replay are separate where relevant. Page ranges overlap at section transitions, see titles. Prior selective reads are not counted as complete. No raw private attachment reproduced. Revisit §1–5 and §38–39,43–44 as necessary; finish §8–30,32–42 and appendices/references before declaring full reading.",
-  "next": "B",
+  "next": "4",
   "sections": [
     {
       "section": "1",
       "pages": [
         1,
-        2
+        3
       ],
-      "status": "prior-selective-read-revisit",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/7d7c524c5e528873d4694f5e6976347ec5f9bb93",
+      "notes": "Full theorem/history through p3. No claim of independently reading every cited paper.",
+      "figures": "No figures"
     },
     {
       "section": "2",
       "pages": [
         3,
-        7
+        8
       ],
-      "status": "prior-selective-read-revisit",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/7d7c524c5e528873d4694f5e6976347ec5f9bb93",
+      "notes": "Full conceptual proof through p8, ideal comparison product square, crowns, carrier, two-hole and wheel-5 alternatives.",
+      "figures": "Fig.1 p4 inspected"
     },
     {
       "section": "3",
       "pages": [
         8,
-        8
+        9
       ],
-      "status": "prior-selective-read-revisit",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/7d7c524c5e528873d4694f5e6976347ec5f9bb93",
+      "notes": "Full tiling theorem and metric product corollary through p9. General Eisenstein-ideal interval law.",
+      "figures": "Fig.2 p9 inspected"
     },
     {
       "section": "4",
@@ -463,8 +469,10 @@
         243,
         245
       ],
-      "status": "pending",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/7d7c524c5e528873d4694f5e6976347ec5f9bb93",
+      "notes": "Full index of terminology pp243–245; indexed terms read, no separate theorem replay.",
+      "figures": "No figures"
     },
     {
       "section": "References",
@@ -472,8 +480,10 @@
         246,
         248
       ],
-      "status": "pending",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/7d7c524c5e528873d4694f5e6976347ec5f9bb93",
+      "notes": "All 48 bibliography entries read pp246–248; underlying works are not individually claimed read.",
+      "figures": "No figures"
     }
   ]
 }

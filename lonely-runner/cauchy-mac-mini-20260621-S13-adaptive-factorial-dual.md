@@ -42,11 +42,11 @@ For E={0,e1,...,e_(k−1)} and y uniformly distributed on [0,1), let t=7−numbe
 
 All 9892 primitive anchored rows compared exactly. The fixed gK8, gK9, gK11 are those in actual Lean. Every adaptive maximum equals the corresponding fixed-dual maximum (so this does not lower the worst cap in the finite collar); it sharply improves many individual rows. Maximum individual improvement for k=9,10,11,12,13 is respectively 6787/105840, 118873/1513512, 57557/1009008, 3779/112112, 319/24570.
 
-For k=8, exhaustive checking of every primitive anchored row through span23 (244826 rows) found all three optimality inequalities true. Nevertheless this is **not** an all-span theorem. The explicit row E=(0,1,2,12,15,16,21,35) has M=11760 and atom numerator (475,2848,4347,3339,583,120,48). Then −q3+10q5+40q6=−219/11760, strictly negative. Roots 1,2,3,4 improve the source's fixed 1,2,4,5 by 73/39200. This does not contradict the source's pointwise dominance; it corrects extrapolation of optimum dual choice outside the small atlas. A 4999-row deterministic wide sample through span40 yielded 219 such failures.
+For k=8, exhaustive checking of every primitive anchored row through span24 (345304 rows) found all three optimality inequalities true. Nevertheless this is **not** an all-span theorem. The explicit row E=(0,1,2,12,15,16,21,35) has M=11760 and atom numerator (475,2848,4347,3339,583,120,48). Then −q3+10q5+40q6=−219/11760, strictly negative. Roots 1,2,3,4 improve the source's fixed 1,2,4,5 by 73/39200. This does not contradict the source's pointwise dominance; it corrects extrapolation of optimum dual choice outside the small atlas. A 4999-row deterministic wide sample through span40 yielded 219 such failures.
 
 ## Replay (exact integer lattice)
 
-All numbers in the finite check through span23 and the stated witness are less than 2^53 even in the midpoint sector numerators and cross-products, so the integer operations are exact. Division only floors when separated from a bin boundary by a nonzero integer numerator. No approximate integration.
+All numbers in the finite check through span24 and the stated witness are less than 2^53 even in the midpoint sector numerators and cross-products, so the integer operations are exact. Division only floors when separated from a bin boundary by a nonzero integer numerator. No approximate integration.
 
 ```js
 const gcd=(a,b)=>b?gcd(b,a%b):a,lc=(a,b)=>a/gcd(a,b)*b;
@@ -89,8 +89,8 @@ for(let k=8;k<=13;k++){
  console.log(k,n,strict,hist);
 }
 function ok(q){return q[3]<=10*q[5]+40*q[6]&&q[3]+2*q[4]>=10*q[6]&&2*q[1]>=q[3]+8*q[6]}
-let n=0;shapes(8,23,E=>{if(!ok(law(E).q))throw Error("span check");n++});
-if(n!==244826)throw Error("shape count");
+let n=0;shapes(8,24,E=>{if(!ok(law(E).q))throw Error("span check");n++});
+if(n!==345304)throw Error("shape count");
 let w=law([0,1,2,12,15,16,21,35]);
 if(w.M!==11760||w.q.join(",")!=="475,2848,4347,3339,583,120,48"||ok(w.q))throw Error("counterexample");
 ```

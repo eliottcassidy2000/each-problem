@@ -3,9 +3,9 @@
 [Volume 1: complete historical ledger passes 1–2524](https://github.com/eliottcassidy2000/each-problem/blob/c3666a45c08416c842bd0cbebf1c27a00b3542ad/research-index/littlewood-math-session-cycle-ledger-20261223.md).
 [Immutable reconciled manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md). Math snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Random anchor index 5150; visit 5150..5412 then 0..5149. No reset, no duplicate. All new work belongs in each-problem.
 
-Completed: **2531/5413** unique named sessions. Next: **2268 (next raw ordinal 2271)**.
+Completed: **2532/5413** unique named sessions. Next: **2269 (next raw ordinal 2272)**.
 
-Completed set indices 5150..5412 and 0..2267.
+Completed set indices 5150..5412 and 0..2268.
 
 | Pass | Reconciled index | Source | New result | Scope and replay |
 |---:|---:|---|---|---|
@@ -16,3 +16,4 @@ Completed set indices 5150..5412 and 0..2267.
 | 2529 | 2265 | [KPS S31o](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49134-L49143) | [Sharp primitive q-covering difference defect](https://github.com/eliottcassidy2000/each-problem/commit/475a65f370495f08753f18508dd7125c23365443) | Improve partition cutoff sharply to m>=2D+2. First bad row charges a prefix, later rows cannot have consecutive clean pair, hence D>=floor(m/2). Central gap attains threshold and q-covering. At m13 D<=5 exact 19 shapes including AP, min covering defect6. 524287 banks,2176 partitions,498 sharp examples. Not general LRC. |
 | 2530 | 2266 | [KPS S32 reflection](https://github.com/eliottcassidy2000/math/commit/d598e89243a649d895fc2c1bed51d8b9a6a5ff15) | [Residue-fiber resonance apertures](https://github.com/eliottcassidy2000/each-problem/commit/be7ec0ed4f026b7bb07a897ac0b81fa7158a272f) | Exact cross-gap total 1−|h|S_b, r_b occupied residues, radius min(1/(bW),(1−r_b/q)/S_b). All b<=W/2 with r_b<q disjoint incl b>=q. q5 example 25/52 vs generic 44/195. 2370816 exact comparisons. No uniform floor or unrestricted LRC. |
 | 2531 | 2267 | [KPS S32b reflection](https://github.com/eliottcassidy2000/math/commit/591d9f8637d436fae573f3077476e210176769fa) | [All-denominator clipping and exact outsider conductor](https://github.com/eliottcassidy2000/each-problem/commit/ea41591588189bfff9faace1926eeb6c1a680580) | Complete grid count m+f_s with parity half-shift, exact Möbius clipping all b. Reduced unit grid constant iff q divides (b/rad(b))/gcd(v,b/rad(b)), via Ramanujan support. 25200 clip tests,140823 wall cells. No joint independence or general floor. |
+| 2532 | 2268 | [KPS S33 reflection](https://github.com/eliottcassidy2000/math/commit/677edc012fe6ac2684accf0cf0cf95dd6be525c4) | [Exact marked Farey apex-grid converter](https://github.com/eliottcassidy2000/each-problem/commit/b4370faa4e294f39f08b43c28045380ca32efe59) | For shifted V-grid N_b=Σ μ(b/d)g L(nα,nVR_b), exact strict endpoint floor formula. Coprime V error<=BH_B rather than interval count O(B²), generic wide collar hit O(W log q). 19584 exact cases incl57 boundary. No outsider safety guarantee. |

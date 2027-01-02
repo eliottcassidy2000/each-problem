@@ -1,0 +1,15 @@
+# A smaller fixed order suffices for the entire matching-return form
+
+In the notation of the [rank and inertia theorem](https://github.com/eliottcassidy2000/each-problem/blob/bd280d9dd059318949586b638a9c21f6648779e9/tournaments/lagrange-matching-return-connection-rank-and-inertia.md), both shores may have **one fixed size**
+$$N=k+\max(3,1+\lceil k/2\rceil)$$
+or any larger size. This concerns the full raw feature list, even before taking the hook quotient. No optimal size claim.
+
+First, prepend an unmarked source to a shore. In every indexed path cover it must start its path, so that path must be the unique slot * without a prescribed start. It simply prepends to the old * path, making a singleton if the old path was empty. All end prescriptions are respected, since a prescribed end precluded emptiness in the first place. This is an exact bijection, with sink padding on the physical right because we index by its converse. Thus a relation at order N holds also on every smaller nonempty shore by padding.
+
+Now economize the directed forest tests in §3 of the theorem. A singleton is a legitimate path component. As an isolated vertex it carries no Walsh variable and needs no parity bit: its only orientation contributes 1. The degree of a forest with t components is still $n-t$. Only nontrivial paths need a switch vertex to invert the orientation signs.
+
+* When f is positive, make just the f paths with prescribed ends nontrivial. Give each its prescribed start or the one fresh unmarked * start. Make every other used start a singleton. The * slot either has a prescribed end or is empty at the tested minimum slot count. Place unused marks internally in one of the f paths. The exact marked starts are still the ones prescribed. Singleton ends are among those starts, so cannot be designated as forbidden ends once the starts have been identified. Thus the same triangular test on end restrictions works. The cost is at most k original marks, one unmarked start and f switches. Since $f\le s+1$ and $f+s\le k$, this fits the bound.
+* When f is zero and s positive, the * slot is empty at its minimum test. Use singleton starts unless spare marks need to be hidden. In that case choose one used start, insert all spare marks internally, put an unmarked endpoint and allow one switch. At most two extra vertices.
+* For the ordinary H feature use one path with two fresh endpoints, all marks internal, and one switch. At most three extra vertices.
+
+As in the original argument, work by increasing minimum slot count. In each layer the tests with one unmarked start come first; they exclude the all-marked-start competitors. Within each start pattern take f in increasing order. Inverting the binary parity transforms on the nontrivial paths isolates precisely the directed assignments. Padding thereby proves independence on a single order. In particular $N=9$ already suffices at five returns, instead of 23.

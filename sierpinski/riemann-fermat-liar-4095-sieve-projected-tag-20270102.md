@@ -60,3 +60,63 @@ for(int ri=0;ri<5;ri++){int k=K[ri];vector<int>ps=primes;ps.push_back(65537);vec
 ```
 
 Compile with g++ -O3 -std=c++17 replay.cpp -lgmpxx -lgmp.
+
+## Independent full JavaScript replay, completed 08:16 UTC
+
+The complete second implementation now agrees on all five rows, including each aggregate count above and every extinction bound. Below are its detailed start records and the exact modified script, based on Littlewood's prior tagged recurrence.
+
+```
+{"k":21181,"M":4095,"H":403,"T":1024,"tagBits":14,"max":10,"peak":29,"initialHeights":6,"checks":3259818,"pass":24981,"tagPass":3706,"guardReject":21275,"guardUsed":19,"guardLive":10368,"starts":[[1,29,10],[2,11,7],[3,7,7],[4,3,3],[5,9,6],[10,1,1]]}
+{"k":22699,"M":4095,"H":267,"T":1024,"tagBits":14,"max":9,"peak":64,"initialHeights":2,"checks":1089270,"pass":12790,"tagPass":1963,"guardReject":10827,"guardUsed":24,"guardLive":3584,"starts":[[1,64,9],[2,1,2]]}
+{"k":24737,"M":4095,"H":443,"T":1024,"tagBits":14,"max":10,"peak":113,"initialHeights":2,"checks":3555890,"pass":25325,"tagPass":3740,"guardReject":21585,"guardUsed":17,"guardLive":8064,"starts":[[1,113,10],[3,29,7]]}
+{"k":55459,"M":4095,"H":378,"T":1024,"tagBits":14,"max":11,"peak":177,"initialHeights":4,"checks":3037489,"pass":24208,"tagPass":6560,"guardReject":17648,"guardUsed":20,"guardLive":10496,"starts":[[1,177,11],[2,17,3],[3,2,2],[5,3,2]]}
+{"k":67607,"M":4095,"H":305,"T":1024,"tagBits":14,"max":1,"peak":1,"initialHeights":1,"checks":1244880,"pass":13280,"tagPass":1889,"guardReject":11391,"guardUsed":22,"guardLive":2560,"starts":[[7,1,1]]}
+
+```
+
+```js
+const result=(()=>{
+const K=[21181,22699,24737,55459,67607],Gs=[34,17,39,30,20],M=4095,T=1024,tagBits=14,shift=15n,tagMask=(1n<<shift)-1n;
+function gcd(a,b){return b?gcd(b,a%b):a}
+function divisors(N){let d=[];for(let i=1;i*i<=N;i++)if(N%i===0){d.push(i);if(i*i<N)d.push(N/i)}return d}
+function candidates(k,M){let a=new Set;for(let g of divisors(k))for(let f=1;f<=M;f+=2){let d=g*f;if(d>1&&d/gcd(d,k)<=M)a.add(d)}return [...a]}
+function fac(n){let a=[];for(let i=2;i*i<=n;i++)if(n%i===0){a.push(i);while(n%i===0)n/=i}if(n>1)a.push(n);return a}
+function pow(a,n,p){a=(a%p+p)%p;let b=1n;while(n){if(n&1n)b=b*a%p;a=a*a%p;n>>=1n}return b}
+function tag(k,o,p){let s=0;while((o&1n)===0n){o>>=1n;s++}if(!s)return 1;let G=[pow(2n,o,p)],Z=[pow(BigInt(-k),o,p)];
+ for(let j=1;j<s;j++){G.push(G[j-1]*G[j-1]%p);Z.push(Z[j-1]*Z[j-1]%p)}if(G[s-1]!==p-1n)return 0;let bits=[],r=0,b=Math.min(s,tagBits);
+ for(let i=0;i<b;i++){let j=s-1-i,z=Z[j];for(let t of bits)z=z*G[j+t]%p;if(z===p-1n){bits.push(i);r+=2**i}else if(z!==1n)return 0}return 2**b+r}
+function merge(a,b){let m=2**Math.floor(Math.log2(Math.min(a,b)));return ((a^b)&(m-1))===0?Math.max(a,b):0}
+function enc(p,t){return (p<<shift)|BigInt(t)}
+function dec(v){return [v>>shift,Number(v&tagMask)]}
+function put(A,p,t,c){let key=enc(p,t);if(c<(A.get(key)??Infinity))A.set(key,c)}
+const primes=[];for(let p=2;p<=M;p++)if(!primes.some(q=>q*q<=p&&p%q===0))primes.push(p);
+const phase=Array.from({length:T},()=>[]);for(let p of primes){let x=1;for(let j=0;j<T;j++){phase[j].push(x);x=x*2%p}}
+function guard(k){
+ const L=322560,live=new Uint8Array(L).fill(1);
+ let used=0;
+ for(let p of [...primes,65537]){
+  if(p===2||k%p===0)continue;
+  let o=1,x=2%p;while(x!==1){x=2*x%p;o++}
+  if(L%o)continue;
+  x=1;let r=0;while(r<o&&(k*x+1)%p){x=2*x%p;r++}
+  if(r===o)continue;
+  used++;for(let j=r;j<L;j+=o)live[j]=0;
+ }
+ let masks=Array.from({length:11},(_,b)=>new Uint8Array(1<<b));
+ for(let i=0;i<L;i++)if(live[i])for(let b=0;b<=10;b++)masks[b][i&((1<<b)-1)]=1;
+ return {ok:t=>{let b=Math.min(10,Math.floor(Math.log2(t)));return masks[b][t&((1<<b)-1)]},used,live:live.reduce((a,b)=>a+b,0)};
+}
+function low(k,H){let gate=guard(k),guardReject=0;let ds=candidates(k,M).map(d=>({d,c:d/gcd(d,k),f:[2,...fac(d)]})),mask=(1n<<BigInt(T))-1n,cache=new Map,checks=0,pass=0,tagPass=0;
+ function menu(j){if(cache.has(j))return cache.get(j);let A=new Map;for(let {d,c,f} of ds){checks++;if(primes.some((q,i)=>(d*phase[j][i]+1)%q===0))continue;let p=(BigInt(d)<<BigInt(j))+1n;if(p<=BigInt(M))continue;let o=p-1n;if(pow(2n,o,p)!==1n)continue;for(let q of f)while(o%BigInt(q)===0n&&pow(2n,o/BigInt(q),p)===1n)o/=BigInt(q);if(pow(BigInt(-k),o,p)!==1n)continue;pass++;let t=tag(k,o,p);if(!t)continue;if(!gate.ok(t)){guardReject++;continue}tagPass++;let old=[...A],p0=p&mask;put(A,p0,t,c);for(let [key,b] of old)if(b*c<=M){let [s,u]=dec(key),v=merge(t,u);if(v&&gate.ok(v))put(A,s*p&mask,v,b*c)}}let result=[...A].map(([key,c])=>[...dec(key),c]);cache.set(j,result);return result}
+ let max=0,peak=0,total=0,starts=[];for(let h=1;h<H;h++){
+  let bmask=(1n<<BigInt(h+1))-1n,S=new Map;for(let [p,t,c] of menu(h))if((p&bmask)===1n)put(S,p,t,c);
+  if(S.size)total++;let init=S.size;peak=Math.max(peak,init);
+  for(let j=h+1;j<T&&S.size;j++){let Tm=new Map,bmask=(1n<<BigInt(j+1))-1n;for(let [key,b] of S){let [s,u]=dec(key);for(let [p,t,c] of [[1n,1,1],...menu(j)])if(b*c<=M){let v=s*p&mask,z=merge(u,t);if(z&&gate.ok(z)&&(v&bmask)===1n)put(Tm,v,z,b*c)}}S=Tm;peak=Math.max(peak,S.size);if(!S.size){max=Math.max(max,j-h);starts.push([h,init,j-h])}}
+  if(S.size)throw Error('survivor '+[k,h,peak,checks]);}
+ return {k,M,H,T,tagBits,max,peak,initialHeights:total,checks,pass,tagPass,guardReject,guardUsed:gate.used,guardLive:gate.live,starts};
+}
+let D=0;while(3**(D+1)<=M)D++;return K.map((k,i)=>{let a=low(k,(D+1)*Gs[i]+D*(Math.ceil(Math.log2(k))+2)+Math.floor(Math.log2(M))+1);console.log(JSON.stringify(a));return a});
+})();
+console.log(result);
+
+```

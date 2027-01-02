@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2513/5413** unique named sessions. Next: **2250 (next raw ordinal 2253)**.
+Completed: **2514/5413** unique named sessions. Next: **2251 (next raw ordinal 2254)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2249; next unvisited index is 2250. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2250; next unvisited index is 2251. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5686,3 +5686,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2513 | 2249 | [KPS S36](https://github.com/eliottcassidy2000/math/commit/faaad948df2a1b286ec1d38ec1c5d5db0bd3a44c) | [Reflection-even cluster collision and orientation-fiber census](https://github.com/eliottcassidy2000/each-problem/commit/45addbaed08f7ede49636cb3785629194a4f6b85) | Refutes HYP-2871: common full even register, 2^(q−1) orientation words, 2^(q−1−floor((q−2)/2)) non-GOOD at t=1/(q+1), others strict GOOD. q7 16 vs48. For q≥6 explicit split measure≥2/[q(q+1)]. 131,068 exact words, 1,188 collar tests. Not a refutation of LRC. |
+
+
+| 2514 | 2250 | [KPS S36b](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1283-from-kind-pasteur-2026-06-22-kps-s36b-thread-2-re-derived.md) | [Threshold-only wall conductor and physical jump compiler](https://github.com/eliottcassidy2000/each-problem/commit/4fa68804b0ec1c76dd8a71180ae3e02c449c394e) | No collision cuts needed: candidate walls dt=±1/q, exact unique conductor count Σ φ(qh)/φ(q)|R_h|; actual jump from endpoint-group min/max slopes. 3577 clusters, 202903 cells, 199326 walls; 2860 of 11772 active have no jump. Exact mean/Fourier read; not uniform wide bound. |

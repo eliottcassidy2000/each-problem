@@ -1,0 +1,5 @@
+# Weil chronological continuation 1044 / 5415
+
+Previous cursor: `741a6e1459d14eb802129b2371bef8fd8fb909a2` (1043/5415). Frozen math `7aa86d85a019c1b5744e217af7c38e608234b470`, manifest `6c686aa7249418d685356f94ec9855da92417b0b`.
+
+Transfer 1044, index276: kind-pasteur 2026-03-14 S105c; source `ffd90aa256b05e02e8d3db38042ad26d6026f30b`. Actual `04-computation/cone_phi3_extensions.py` (640 lines) and complete `05-knowledge/results/cone_phi3_extensions.out` personally read. Verified `5c56b05b0c0835fd5870edccc176f5377a80f206`: entire meromorphic continuation of cyclotomic zeta (simple poles at every point −j/2+πil/log b for algebraic b>1), exact positive real residue ladder via Lagrange inversion and off-axis nonvanishing via Gelfond-Schneider, and distinct q-variable natural boundary via conductor-marked Lambert series. 201 exact rational coefficient checks. No numerical transcendence or Chan–Pak claim. Next index277 S105d `678c69a0fd4d578c281b40bad9d11e99eec1c855`, line279. No skipped indices.

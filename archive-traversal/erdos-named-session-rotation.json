@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3061,
-  "next_id": "opus:2026-07-05:S83",
+  "next_index": 3062,
+  "next_id": "opus:2026-07-05:S84",
   "completed": [
     {
       "index": 2283,
@@ -12119,6 +12119,19 @@
         "9e879898fb7ab002b461fbc2054037918f20b43e",
         "99e248d4d6170348b7a75073f947f61f5ac64352",
         "b351f83f1f51d9793e51caf0d12b4dae7a7f113f"
+      ]
+    },
+    {
+      "index": 3061,
+      "id": "opus:2026-07-05:S83",
+      "source": "129f2769d82123fec31703e5a6718c5aed89ebcb",
+      "output": "lonely-runner/erdos-named-03061-s83-arbitrary-tower-depth-false-negative.md",
+      "commit": "7743a430725026ce611a3e696c9f1589b54f4d25",
+      "proof": "Arbitrarily deep prime-power grid false negatives with primitive speeds and explicit clearance >3/13; signed limit counterexample",
+      "support": [
+        "99e248d4d6170348b7a75073f947f61f5ac64352",
+        "9e879898fb7ab002b461fbc2054037918f20b43e",
+        "9d029d56267e19b4d68f53b919ed7acb57aa1385"
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3107,
-  "next_id": "kind-pasteur:2026-07-06:s49",
+  "next_index": 3108,
+  "next_id": "kind-pasteur:2026-07-06:s50",
   "completed": [
     {
       "index": 2283,
@@ -12641,6 +12641,19 @@
         "8d6c2f8ddace9a445b6241c709efd369339d82b8",
         "e13c4223c944e5a7c8c9e542522393d0ea2d20d9",
         "667096e303b485bff4861a4d8849595133dbc354"
+      ]
+    },
+    {
+      "index": 3107,
+      "id": "kind-pasteur:2026-07-06:s49",
+      "source": "f2bb364c7b296efc72a0c4bdb9eafa7ab96655f8",
+      "output": "lonely-runner/erdos-named-03107-s49-compressed-mixed-lift-density-obstruction.md",
+      "commit": "6b4493a5dee4f5804d34f1c12e587f68705a9b75",
+      "proof": "compressed mixed L-lift dichotomy false; limiting density (12/13)^11, endpoint certificate (21/23)^11; arbitrary finite real banks defeated with true margin arbitrarily near half",
+      "support": [
+        "42bb46635330c2340d72cf7c815b5e9fe3387fc0",
+        "0c76311af1051674bd37327f0042f53b247db033",
+        "34f32bd11c4e4d4eef4ff6719934f6449c550ab0"
       ]
     }
   ],

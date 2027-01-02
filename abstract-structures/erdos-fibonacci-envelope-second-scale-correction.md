@@ -24,6 +24,6 @@ Indeed the difference of leading branches has nonzero slope -K(phi^(a+2)-phi^a),
 
 For example a=0, k even, tau_0=phi^(-2). The correction difference is
 -(16*pi^2/5)(-1)^(k/2)*(1+tau_0)+(4*tau_0*pi^4/15)(phi^4-1).
-The two parity-of-half-index cases therefore have different signed drift, with no appeal to close decimal constants.
+The two parity-of-half-index cases therefore have different drift coefficients (both positive), with no appeal to close decimal constants.
 
 Reproduce by comparing the exact branch formula with the expansion for k=12,16,... and k=14,18,... separately, at fixed even a and positive tau. This refines Hadamard's log-periodic limit, with no Collatz, physical gate, or proof of unrelated open conjectures inferred.

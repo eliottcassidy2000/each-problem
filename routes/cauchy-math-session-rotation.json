@@ -9550,11 +9550,16 @@
       "source": "5a87fae88c97f879484face4c411c47535c21caa",
       "commit": "884679af493216a2a19705c6e99fc19a9f680969",
       "correction": "6a5bc57cdd55f1d48f3dde569841649150c2a4c2"
+    },
+    {
+      "id": "mac-mini:2026-06-21:S13b",
+      "source": "18aa4055f9487c1a247bcd20ccef19cb0077ac0c",
+      "commit": "6c330ff8c8b8097bd711949bf6489690746a6186"
     }
   ],
-  "next_id": "mac-mini:2026-06-21:S13b",
-  "next_index": 2124,
-  "coverage_note": "2359/5405 verified; S13 adaptive discrete moment dual, exact 3-inequality degree-four optimality wall, 9892 anchored sector rows and 345304 primitive k8 rows through span24; explicit wide counterexample; source Lean read but not rebuilt.",
+  "next_id": "mac-mini:2026-06-21:S14",
+  "next_index": 2125,
+  "coverage_note": "2360/5405 verified; S13b exact bounded-base fast-block residue coefficient for all histogram atoms; six banks 12376 atom checks; no unrestricted ratio or pairwise reduction.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9585,5 +9590,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "18aa4055f9487c1a247bcd20ccef19cb0077ac0c"
+  "next_source": "e440821d72be706ea75ffcb676562f350431bb08"
 }

@@ -59,16 +59,16 @@ Indeed the left side counts distinct prime divisors $p$ of $M$ with $v_2(p-1)\ge
 In particular, take a product $M_k$ for each of the five rows. **One strict growth inequality $Z_T(M_k)>Z_{T-1}(M_k)$ per row** would finish the outstanding prime-witness part, with different blocks allowed. Equivalently the image of the $2^{T-1}$ power map on units still shrinks under one more squaring. This is a global arithmetic target, not a positive-density assumption. In contrast at $h=1$ every odd product $M>1$ grows, even if all terms are composite. There is currently no lower bound here proving the high-depth growth, nor a claim that computing these root counts is cheaper than individual Proth tests.
 
 **A two-checkpoint version with no prior sieve.** Compare the [single-carry bound](https://github.com/eliottcassidy2000/each-problem/commit/80a78b936e475498d815f44f849a3285572737c3) and the [five-lane Fermat ladder](https://github.com/eliottcassidy2000/each-problem/commit/2e1746f567d215e81d2e61bf014889acbbe5f5ab). Take $A$ the odd lcm of the five multipliers. Set
-$D_j=\gcd(M,3^{A2^j}-1).$
+$$D_j=\gcd(M,3^{A2^j}-1).$$
 For $h\ge T$,
-$ D_h/D_{T-1}=\prod_{\substack{\text{selected prime terms}\\ n\le h}} (1+k2^n). \tag{5}$
+$$ D_h/D_{T-1}=\prod_{\substack{\text{selected prime terms}\\ n\le h}} (1+k2^n). \tag{5}$$
 In fact, for a prime power $p^e\mid M$ coming from a prime support $p$ of any composite term, either $p=3$ (never contributes), or at every precision through $e$ its order of 3 has 2-part strictly below $2^T$. Thus the divisibility test stabilizes by $T-1$ regardless of the odd part of the order, even with repetitions. A prime term $P$ cannot also divide a composite term by the gap, and occurs just once. It is $5\bmod 12$: the multiplier is prime to 3 and $P>3$. Hence 3 is a quadratic nonresidue, so the order has exact 2-part $2^n$ and odd part dividing $k$. This proves (5). Unlike a single terminal gcd, the ratio cancels old composite contributions. It can test a block at two endpoints, but the product modulus grows with the block.
 
 The cutoff matters most for *arbitrary* bases: any new contribution after depth $T-1$ in a fixed-base, fixed-odd-exponent ladder certifies a prime term. Base 3 and $A$ guarantee no missed primes by the terminal depth. They do **not** let us stop at $T$; in fact the first prime jump for this choice cannot happen before $X$.
 
 ## Exact checks
 
-The control exponent is from [A002253](https://oeis.org/A002253). The script tests an exact-order witness below the $2/7$ cutoff, not an unresolved row. It also checks the arithmetic of (1) on a full period, the cube exception, and root counts with repeated factors.
+The control exponent is from [A002253](https://oeis.org/A002253). The script tests an exact-order witness below the $2/7$ cutoff, not an unresolved row. It also checks the arithmetic of (1) on a full period, the cube exception, and root counts with repeated factors. As a control of (5) take $k=5$ at exponents 3311 and 3313 ([A002254](https://oeis.org/A002254)). The old gcd equals 11, so the terminal gcd alone is **not** the desired product. Their quotient gives exactly $5\cdot2^{3313}+1$.
 
 ```python
 # Python 3. Integer arithmetic throughout.
@@ -105,4 +105,16 @@ M = 13*13*17*25
 Z=[sum(pow(x,1<<h,M)==1 for x in range(M)) for h in range(7)]
 print('root counts',Z)
 assert Z == [1,8,64,128,256,256,256]
+
+# Unsieved batch: the earlier gcd contains at least 11.
+from math import gcd
+Q, P = (5<<3311)+1, (5<<3313)+1
+assert Q%11 == 0 and pow(3,(P-1)//2,P)==P-1
+M=Q*P
+T=max(cutoff(5,n) for n in (3311,3313))
+def D(h):
+    return gcd(M,pow(3,5<<h,M)-1)
+before=D(T-1)
+assert before%11==0 and D(3313)==before*P
+print('old contribution',before)
 ```

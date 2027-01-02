@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3114,
-  "next_id": "klein:2026-07-06:S150",
+  "next_index": 3115,
+  "next_id": "klein:2026-07-06:S151",
   "completed": [
     {
       "index": 2283,
@@ -12732,6 +12732,19 @@
         "6ce8f9a9f85d675113bb5f01ebaca70b55482c67",
         "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
         "87533b9f8edbe2255f31a001ef9856b1eb6af4b0"
+      ]
+    },
+    {
+      "index": 3114,
+      "id": "klein:2026-07-06:S150",
+      "source": "71167a536ac276e4071830edea0211e8c6ac41c1",
+      "output": "lonely-runner/erdos-named-03114-klein-s150-double-center-exact-supremum.md",
+      "commit": "35d5184c98b24706439cb538274f734000154bc4",
+      "proof": "exact centered-double escape supremum and upper-band interval mass; 96 rows, 199707 numerators",
+      "support": [
+        "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
+        "2e03037b7e8ab1c8835d723c1eb9cb538345592d",
+        "731b1f75b71ae0d398f06a2d234db88d76788871"
       ]
     }
   ],

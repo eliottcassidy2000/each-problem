@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2449/5413** unique named sessions. Next: **2186 (codex June22 S99, raw ordinal 2189)**.
+Completed: **2450/5413** unique named sessions. Next: **2187 (codex June22 S100, raw ordinal 2190)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2185; next unvisited index is 2186. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2186; next unvisited index is 2187. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5494,3 +5494,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2449 | 2185 | [codex S98](https://github.com/eliottcassidy2000/math/commit/573856801228cc1116ba8da9fa4ca3d607b0a50b) | [Conditional unit-atlas moments and prime concentration](https://github.com/eliottcassidy2000/each-problem/commit/b4c120908271f8cdc8f4c9c3e133b78ea36df9ae) | Exact first/second moments on uniform labeled unit rows and mixed gcd quotients; CRT condition on small covering pattern; prime failure O_r(log²p/p) by Gauss bound. 9784 checks, random model not deterministic. |
+
+
+| 2450 | 2186 | [codex S99](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-from-codex-2026-06-22-S99-strong-ear-atoms.md) | [Strong-ear mincut and first nonsingleton optimum](https://github.com/eliottcassidy2000/each-problem/commit/ffaed7c62fc31c0bed8f18fb13e8d37a3b32c6f1) | Nonnegative even-path capacity C gives exact growth 2 cut(C); first strict nonsingleton at n=6 mask83 H17 to27 vs singleton29, 720 labeled counterexamples and 1400508 cuts. No full realization proof. |

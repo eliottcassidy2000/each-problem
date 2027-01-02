@@ -9717,11 +9717,16 @@
       "id": "codex:2026-06-22:S86d",
       "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50505",
       "commit": "19f163c183115eb1d4e7e55216816859669b91d6"
+    },
+    {
+      "id": "codex:2026-06-22:S86e",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50465",
+      "commit": "7a6b37889619c92e0253c11ae536127ed9cdb5e3"
     }
   ],
-  "next_id": "codex:2026-06-22:S86e",
-  "next_index": 2157,
-  "coverage_note": "2392/5405 verified; S86d moving-anchor pointwise exact hitting-bank census.",
+  "next_id": "codex:2026-06-22:S86f",
+  "next_index": 2158,
+  "coverage_note": "2393/5405 verified; S86e exact one-speed witness extension.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -9752,5 +9757,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50465"
+  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L50430"
 }

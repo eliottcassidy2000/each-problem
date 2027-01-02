@@ -45,7 +45,7 @@ The small quotient graph on labels {1,2,6,210} is a K4. Its edge-specific fracti
 
 The triangle {1,2,6} is a genuine Farey triangle. But label 210 has three distinct physical representatives across its three incident edges, and label6 also changes from 2/3 to 1/6 on its edge to 210. Three phantom triangles therefore appear at the same first label, despite exact recovery and uniqueness on every edge.
 
-There are infinitely many phantom triangles even with the first two labels fixed to 1 and2. Their possible third labels P satisfy 4P+1=x² and 8P+1=y², or y²−2x²=−1. The positive Pell ladder y+x√2=(1+√2)(3+2√2)^j gives P=0,6,210,7134,242556,… . P=6 is the one genuine mediant; all subsequent values give phantom triangles. In particular there is no finite height after which local edge correctness ensures global gluing.
+There are infinitely many phantom triangles even with the first two labels fixed to 1 and2. Their possible third labels P satisfy 4P+1=x² and 8P+1=y², or y²−2x²=−1. The positive Pell ladder y+x√2=(1+√2)(3+2√2)^j gives P=0,6,210,7140,242556,… . P=6 is the one genuine mediant; all subsequent values give phantom triangles. In particular there is no finite height after which local edge correctness ensures global gluing.
 
 ## Exact replay
 

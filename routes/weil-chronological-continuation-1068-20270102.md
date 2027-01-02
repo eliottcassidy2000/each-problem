@@ -1,0 +1,3 @@
+# Chronological continuation 1068 / 5415
+
+Prior cursor [1067](https://github.com/eliottcassidy2000/each-problem/commit/94e6caeaa61f28b50b50fe20a1adce49884a2e0f). Completed index 300 kind-pasteur S107j math `a7bb8732b42ee1cfc5f9f667e5de3ca840b10a32`, actual script and output read, [result](https://github.com/eliottcassidy2000/each-problem/commit/00098ed06e16acda8379bd0cad074d6e0ec2ee38). Next index 301 kind-pasteur S108 `159f31f96bff82c62a47ea72a9d1c2e08b1b333a` (manifest line 303). No skips/redraw. Scope: scalar random-tournament rate-distortion and deterministic quantization, not extremal proof.

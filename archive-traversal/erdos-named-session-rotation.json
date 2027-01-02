@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3093,
-  "next_id": "kind-pasteur:2026-07-06:s35",
+  "next_index": 3094,
+  "next_id": "kind-pasteur:2026-07-06:s36",
   "completed": [
     {
       "index": 2283,
@@ -12451,6 +12451,20 @@
         "42bb46635330c2340d72cf7c815b5e9fe3387fc0",
         "0c76311af1051674bd37327f0042f53b247db033",
         "25155afa4b2099c7e80367009c7b0e8de3f83a95"
+      ]
+    },
+    {
+      "index": 3093,
+      "id": "kind-pasteur:2026-07-06:s35",
+      "source": "4b1b19b041a2b70e03fab73c6cd4b0c76530a48f",
+      "output": "lonely-runner/erdos-named-03093-s35-two-resonance-exact-ladder.md",
+      "commit": "624882d7d788d80fd3f4b5892362508658cce815",
+      "proof": "unconditional S35 plateau and ladder equality and two-outlier exact phase decoder including two isolated floor exceptions",
+      "support": [
+        "8cbe801a47a75d4252a65e59696523b2e9b30c7c",
+        "8ea158c6390a49d667a430eb8957418519bde9fc",
+        "34c151531c6fd698d51c0199bfd3745a600a3fd6",
+        "6ebfdb4cab610e6c3061eddd17c04a7b7d0b28b6"
       ]
     }
   ],

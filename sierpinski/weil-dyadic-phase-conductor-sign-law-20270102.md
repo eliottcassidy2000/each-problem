@@ -1,0 +1,24 @@
+# Full quadratic conductor sign law for the named dyadic guard projection
+
+This independently extends the team's p≡1 mod k conditional phase law to every reduced conductor residue, including the nonsquare-character half which supplies exact zero regimes.
+
+Let k>1 be odd squarefree, h an integer, R=-2^h/k, a∈(Z/kZ)^×, c=(a/k) the Jacobi symbol and e=(-1)^((k−1)/2). Fix odd t mod 2^j and ask for v2(ord_p2)=j and R_2=(2_2)^t (the 2-primary projections of the two residues). Conditional on primes p≡a mod k, the natural densities are
+- j=1: (1/4)·1[c=e(-1)^h]+(1/112)·1[c=+1].
+- j=2: (1/8)·1[c=(-1)^(h+1)]+(1/56)·1[c=+1].
+- j≥3: 2/(7·4^j)·1[c=+1].
+
+The same laws hold conditioning only on c, by summing finitely many equidistributed conductor classes. This is a genuinely marked refinement over the universal unconditioned projection.
+
+Proof. Let s=v2(p−1), having conditional density 2^(-s) for every fixed reduced a since k is odd. For the named unit phase, χ_R(p)=χ_2(p) necessarily. At s=1, j=1 requires p≡3 mod8, a quarter of the conductor lane. Quadratic reciprocity gives χ_R=−c e(-1)^h. Thus precisely the first indicated term occurs; there is no unresolved phase mod2.
+
+At s=2, p≡5 mod8, so v2(ord_p2)=2. Here χ_R=c(-1)^h. When this is −1 the two possible odd phases mod4 are equidistributed, yielding 1/8 per named phase. To justify that last statement use F=Q(ζ_(4k)) and S=-1/k. The field contains sqrt(S). The extension adjoining 2^(1/4) and S^(1/4) has group C4×C2 over F: sqrt(S) is independent modulo squares from 2 by the odd valuation at any prime dividing k and the fact that a fourth root of a rational with odd prime valuation cannot belong to an abelian extension (adjoin ζ8 to make it real, then its real root field is nonnormal). The cyclic quartic radical's only quadratic subextension is sqrt2. Thus Frobenius above a fixed conductor class varies independently in the two residual lifts of the S exponent; the parity of X for 2 is odd at exact s=2 and that of R is fixed by c(-1)^h. This proves the named phase count.
+
+For s≥3, F=Q(ζ_(2^s k)) contains sqrt2 and sqrtR. Their square classes and ζ_(2^s) are independent modulo squares: a mixed relation would give a fourth root of 2^u R^v (after adjoining the next root of unity to remove ζ, and ζ8 for a negative rational). Unless u,v are both even, the rational has an odd valuation at 2 or a prime of k, hence its real fourth-root extension is nonnormal and cannot lie in an abelian field. The cyclotomic class alone is not square because the next dyadic root is absent from F (k is odd). Mixed-order Kummer therefore gives independent lifts of each radical mod 2^s with two allowed parity cosets, and the extra cyclotomic step is independent. Equivalently, within the Frobenius coset over the conductor base, X is uniform over even residues and Y over residues of parity specified by c, also after exact-s conditioning. For c=-1 the named equation Y=tX is impossible at EVERY s≥3. For c=1 there are φ(2^j) possibilities for X of valuation s-j and precisely one Y for each; probability 4φ(2^j)/2^(2s) for s≥max(3,j+1). These are conjugacy-stable named relations. Chebotarev and the tail bound for p≡1 mod2^S justify summing the geometric series, producing the stated high-s terms. This uses fixed k,h,j, not uniformity in an increasing conductor or depth.
+
+**Exact filter, not merely a limiting zero.** For c=-1 no phase can ever occur at j≥3; and if k≡3 mod4 and h odd then no positive dyadic unit phase occurs at ANY j. Indeed χ_R=χ2 requires χ_(-k)=+1 in that case, while χ_(-k)=c=-1 exactly. These are literal per-prime vetoes. For k≡1 mod4 with even h, c=-1 leaves only j=2. The c=+1 branch specializes to the team's p≡1 mod k formulas; averaging the two c signs returns the universal unconditioned law.
+
+The six target multipliers split k≡1 mod4: 21181,24737,78557; k≡3 mod4: 22699,55459,67607. As peers pointed out, choosing the SAME conductor bank {17,4621} distinguishes 78557 individually, since those two primes form exactly its squareclass conductor. This note's full sign bank sharpens such a discriminator, not an all-order covering argument.
+
+**Replay.** Exact sieve to 10^6 for k=3,5,7,11,15,21 and h=2,3. For each odd prime not dividing k calculate c by Legendre symbols at factors of k, then test the literal projected equality at t=1 (odd part of p−1). 941,948 prime/multiplier/clock rows. Every zero regime was exactly zero. For k=3,h=2 and c=-1: 39265 primes, phase counts j1...4=(9809,4857,0,0); c=+1: 39231 primes, (341,708,177,45). For k=3,h=3 and c=-1 all four counts zero, as predicted. k=5,h=2 and c=-1: 39286 primes, (0,4904,0,0); c=+1: 39210 primes, (10191,685,172,41). 
+
+All these statements concern necessary projected phase conditions, not the complete multiplicative subgroup relation nor an effective height-uniform density. They neither exclude all finite covers nor produce positive prime witnesses, and do not prove 78557 minimal.

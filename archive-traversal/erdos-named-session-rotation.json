@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3055,
-  "next_id": "opus:2026-07-05:S77",
+  "next_index": 3056,
+  "next_id": "opus:2026-07-05:S78",
   "completed": [
     {
       "index": 2283,
@@ -12041,6 +12041,19 @@
         "2bf9f12598e52b115cb7e9123d27d0ad5f47aa14",
         "5624e881308fa4b14d91afbe81db98cef110f2b8",
         "13415bfb9e62e383f7ef224b4f90b7998dc8661c"
+      ]
+    },
+    {
+      "index": 3055,
+      "id": "opus:2026-07-05:S77",
+      "source": "549de851add52318f0809afbb07956ee130cb3e2",
+      "output": "lonely-runner/erdos-named-03055-s77-four-lift-strict-margin.md",
+      "commit": "a28d426d16622698263dd4fd09e6ffa0e5a314ac",
+      "proof": "144 single-lift rows replay; strict four-lift 2/23 all heights by exact 45755-node recursion",
+      "support": [
+        "476bdae4550cc8d99615c9d101aa200359a3c545",
+        "0611a4a35c52a79f2b5970773da4d8fc94ab7cf9",
+        "2bf9f12598e52b115cb7e9123d27d0ad5f47aa14"
       ]
     }
   ],

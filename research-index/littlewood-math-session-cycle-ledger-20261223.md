@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2508/5413** unique named sessions. Next: **2245 (next raw ordinal 2248)**.
+Completed: **2509/5413** unique named sessions. Next: **2246 (next raw ordinal 2249)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2244; next unvisited index is 2245. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2245; next unvisited index is 2246. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5671,3 +5671,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2508 | 2244 | [KPS S32](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1270-from-kind-pasteur-2026-06-22-kps-s32-the-lrc14-clean-ine.md) | [Fixed rational-neighborhood witness obstruction](https://github.com/eliottcassidy2000/each-problem/commit/a750fabf643db6565263e908d0a333456c92f3f5) | Primitive E=0,R,…,(q−1)R,qR+1, R multiple of denominator L>0 and >2L. Every strict-wide component containing any finite rational bank time trapped radius1/(qR), outsider L kills whole component. q7 R18 L6 exact. Not failure of full witness inequality, only fixed-bank argument. |
+
+
+| 2509 | 2245 | [KPS S32b](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1273-from-kind-pasteur-2026-06-22-kps-2026-06-22-s32b-resonant.md) | [Farey-window disjointness and marked Möbius comb](https://github.com/eliottcassidy2000/each-problem/commit/a8f631e5ec6dea0537f72e7476105db0e73f674f) | All-q sharp width threshold q−2+2/q, exact window mass, divisor-inverted outsider hole integral. Coprime outsider discrepancy O(log q)/v, q7 six speeds ≥13W give positive mass. 24,800 integer comparisons and 3,325 Farey gaps. Not unrestricted LRC. |

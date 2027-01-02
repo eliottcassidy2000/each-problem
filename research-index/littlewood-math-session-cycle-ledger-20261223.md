@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2478/5413** unique named sessions. Next: **2215 (kind-pasteur June22 S30, raw ordinal 2218)**.
+Completed: **2479/5413** unique named sessions. Next: **2216 (kind-pasteur June22 S31, raw ordinal 2219)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2214; next unvisited index is 2215. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2215; next unvisited index is 2216. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5581,3 +5581,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2478 | 2214 | [KPS S29](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1255-from-kind-pasteur-2026-06-21-kps-2026-06-22-s29-thm-527-la.md) | [Rotating sector gap excess](https://github.com/eliottcassidy2000/each-problem/commit/bd64a752ca950ccc12635cb049bb72b242ee6a8d) | Exact projected union for rotated empty cells; p0-D is positive-volume rather than boundary-only. Consecutive k7..13 exact midpoint bank confirms archived witness masses and new deficit. No global floor or finite-height closure. |
+
+
+| 2479 | 2215 | [KPS S30](https://github.com/eliottcassidy2000/math/commit/a5b4839da2a1752a6094d017c583be131bad795d) | [Dense-cover probability normalization](https://github.com/eliottcassidy2000/each-problem/commit/6c5302eaa25c89103655bb70d00f993328cdb7eb) | Whole-line volume comparison is valid but vacuous for positive periodic sets; unit-period repair, sharp interval discrepancy Tp(1-p), exact distinct-difference gap-event bank, generic grid discrepancy. No uniform finite-height or Lean replay. |

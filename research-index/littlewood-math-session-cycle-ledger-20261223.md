@@ -2,9 +2,9 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **2510/5413** unique named sessions. Next: **2247 (next raw ordinal 2250)**.
+Completed: **2511/5413** unique named sessions. Next: **2248 (next raw ordinal 2251)**.
 
-**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2246; next unvisited index is 2247. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
+**Manifest audit:** direct replay of the pinned TSV uncovered 15 intervening named rows omitted by the earlier shorthand S136–S203 traversal. Corrected exact indices below; no completed research discarded or repeated. All 15 previously omitted rows have now been recovered. The completed set consists of indices 5150 through 5412 inclusive and the post-wrap prefix 0 through 2247; next unvisited index is 2248. Continue at the next unvisited row of the immutable manifest, not merely the next numbered S-label. Raw ordinal 34 `SYSTEM:2026-03-05:S1` is a casefold duplicate excluded by reconciliation v4; actual index 34 is raw ordinal 35, and the next raw ordinal remains one greater than actual until the next excluded row.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -5677,3 +5677,6 @@ Source audit: pass265's exact [manifest S2 operational message](https://github.c
 
 
 | 2510 | 2246 | [KPS S33](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1272-from-kind-pasteur-2026-06-22-kps-2026-06-22-s33-witness-ro.md) | [Sharp pair-comb minimum and universal Hunter-tree limit](https://github.com/eliottcassidy2000/each-problem/commit/e676899d4b4ae3154377907fa1de8af0de1b0a4c) | Sharp min 1/[q(2q−1)] attained (1,2q−1), ratio bound (1+a/b)/(2q²). Low-edge clique bound yields high graph component control, q−1 safe floor 2/q−O(sqrt(log q)/q^1.5); asymptotically optimal for uniform Hunter tree certificate only. 169,290 pairs +842,556 triangles. |
+
+
+| 2511 | 2247 | [KPS S34](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1275-from-kind-pasteur-2026-06-22-kps-s34-node-3-spectrum-inter.md) | [Hard Fourier tail marked jump pairing](https://github.com/eliottcassidy2000/each-problem/commit/b40c737a6b53f7d24a592a4fdfd41f542213063b) | H T_H→signed coincident jump dot/(2π²), after subtracting exact diagonal remainder O(H^-2) fixed bank; Cauchy–Schwarz tail tightness tends signed jump cosine. Fold gcd lattice and cancel marked jump orbits. 10,440 numerical inequalities, 74,240 integer fold checks; no uniform wide-bank proof. |

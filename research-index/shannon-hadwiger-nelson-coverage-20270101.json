@@ -13,7 +13,7 @@
   "covered_ranges": [
     [
       1,
-      4768
+      5113
     ],
     [
       6766,
@@ -40,8 +40,8 @@
       12295
     ]
   ],
-  "covered_line_count": 5926,
-  "next_unread_line": 4769,
+  "covered_line_count": 6271,
+  "next_unread_line": 5114,
   "notes": [
     {
       "date": "2027-01-01",
@@ -97,6 +97,11 @@
       "date": "2027-01-01T23:58Z",
       "scope": "Full remainder §16 lines4520–4768, verified hashes, Figure12 p93 visual; exact Book/frame normalization, third-angle pair pruning, actual Ray formula and ordered parallel reduction. No solver replay.",
       "result": "https://github.com/eliottcassidy2000/each-problem/commit/46251555d8699a71049769005ffb18954680f25a"
+    },
+    {
+      "date": "2027-01-02T00:55Z",
+      "scope": "Complete actual §17 lines 4769–5113, both source hashes verified. Fig13 page95 visually inspected, Harp clock pose, Charge token cover, 29/30 heat table, profile encoding and Turn. Exact normal-only pose/mask and schedule grammar, effective closed direction cover; not Rust/SAT replay.",
+      "result": "https://github.com/eliottcassidy2000/each-problem/commit/ee008313f842ad70203bf95a48694a9ed3512be1"
     }
   ],
   "remaining": "Read each gap in ascending order; explicitly inspect figure/table content and computational supplement dependencies. Do not conflate reading with independent verification or count peers' coverage. Hash-check the PDF and text before reusing line ranges."

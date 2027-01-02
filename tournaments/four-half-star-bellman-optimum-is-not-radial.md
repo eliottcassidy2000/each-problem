@@ -1,0 +1,20 @@
+# Optimal four half-star batches: the radius alone gives the wrong decision
+
+In the [adaptive observation problem](https://github.com/eliottcassidy2000/each-problem/commit/94ce1eb9c6ebc364652e6cf8d42dfd6cc989ca14), specialize to budget $2n$ and decisions every half-star. Each batch adds $n/2+O(1)$ new exterior edges at one hub, at most two batches per hub. Work with the limiting normal scores as justified in the [integer reset comparison](https://github.com/eliottcassidy2000/each-problem/commit/e10570068ed89ff57317be07396e21193c88def0). The exterior excludes all candidate hubs, of which four suffice. Extra observed history cannot help predict the fresh signs, so a finite-stage maximization on the scores suffices: one can pre-generate four independent batch sums and apply backward induction. The sign comparison below works also for identical symmetric discrete batch sums. With common batch size $\lfloor(n-4)/2\rfloor$ the normal value follows by the CLT, coupling the four sums to their limits in mean square and bounding the payoff difference for every fixed sequence of choices by Cauchy–Schwarz. Taking conditional expectations and maxima preserves the bound with at most a fixed factor for the finite choice tree. The limiting policies use at most three hubs.
+
+Let $x,y,z,w$ be independent $N(0,1/2)$ scores, $R=x^2+y^2$, $M=\max(x^2,y^2)$. The optimum limiting $n\,{\rm TV}$ in this class is
+$$\tfrac12 E_{x,y}\max\{B(R),G(R,M)\},$$
+where
+$$B(R)=E_{z,w}|(x+z)^2+(y+w)^2-2|,$$
+$$G(R,M)=E_{z,w}\max\{|R+z^2+w^2-2|,\ 2\sqrt{\max(M,z^2)}\,|w|\}.$$
+The function $B$ depends only on $R$ by rotation. The value of opening a third hub, $G$, is nondecreasing in $M$ at fixed $R$. Hence there is an angular threshold at each radius, allowing ties and empty decision regions.
+
+**Proof of optimality.** A last half-batch goes to the largest absolute eligible score: conditional on its magnitude $|w|$, averaging the two signs gives the displayed maximum. If the first hub is immediately completed, the last two batches may optimally be spent on a second hub by the same rule. This payoff is available by exploring two hubs first and completing both. So start with two distinct pilots. At step three one can complete either, leaving the other for step four, or open the third and use the largest-score rule. These give $B,G$ respectively. No other action is needed. Observing full absolute scores rather than just $R$ at this decision is essential.
+
+**Strict obstruction to a radial third-step decision.** At $R=2$, $M=1$, choosing the larger pilot rather than $z$ always yields the same conditional value as the optimal last choice after opening. Indeed for $|z|>1$ the other two scores already contribute 2, so even putting the last batch on $z$ cannot make the terminal total smaller than 2. Equivalently $z^2+w^2\ge2|zw|$. But always finishing $x$ after opening strictly loses to completing both original pilots: conditional on $w$, one has replaced the second increment at $y$ by a fresh one at zero. Averaging over the signs of $z$ shows the improvement is strict when $(1+w)^2+1+z^2$ is near 2 with $|z|>0$ (choose $x=y=1$, $w$ near $-1$ and $|z|$ near 1). Thus $B(2)>G(2,1)$ and the strict inequality persists near the balanced point.
+
+In contrast, for **every** $0<R<2$, $G(R,R)>B(R)$. Put $y=0$. Always finishing $x$ after opening exactly reproduces $B$. Take $|w|$ near $|z|$: then
+$$|R+2z^2-2|<2z^2$$
+whenever $R<2$ and $4z^2>2-R$, so choose $z^2$ in $(\max(R,(2-R)/4),2)$. The alternative of extending $z$ is strictly better there. This proves strict gain and it persists near the axis.
+
+The two comparisons overlap on an open interval just below $R=2$. Conditional on each such radius the Gaussian angle is uniform, so even the best randomized radius-only third-step decision loses strictly. This also strictly improves the policy that chooses by radius whether to complete both pilots or commit two batches to a fresh hub, since $G$ always permits that last option. It does not solve the unrestricted continuous-time control problem.

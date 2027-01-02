@@ -1,0 +1,3 @@
+# Chronological continuation 1071 / 5415
+
+Prior cursor [1070](https://github.com/eliottcassidy2000/each-problem/commit/86f620a81197402d04449c1e4bf6d3d4fd80a77e). Completed index 303 kind-pasteur S108c math `dad92633c6bc1be6e2501a5c9802a6ad3dbc7ea0`, actual 348-line script and 144-line output read; [new result](https://github.com/eliottcassidy2000/each-problem/commit/681ea541aaf96eed9d9112b0fe73b24f2d080328). Next index 304 kind-pasteur S108d `9d36d794433c3992b96ba85c7e2568aec5f8f723` (manifest line 306). No skips/redraw. Scope: relative permutation overlap and mean-matched Poisson approximation, not deterministic Hamilton counts.

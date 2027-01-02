@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3113,
-  "next_id": "klein:2026-07-06:S147",
+  "next_index": 3114,
+  "next_id": "klein:2026-07-06:S150",
   "completed": [
     {
       "index": 2283,
@@ -12719,6 +12719,19 @@
         "6ce8f9a9f85d675113bb5f01ebaca70b55482c67",
         "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
         "0d181b43d51f4d5f9031045961a41beca6bf8151"
+      ]
+    },
+    {
+      "index": 3113,
+      "id": "klein:2026-07-06:S147",
+      "source": "bd3c7e8114d59a943d3cfe9a6759fdc7042af97b",
+      "output": "lonely-runner/erdos-named-03113-klein-s147-carrier-migration-cube.md",
+      "commit": "ec2db4aea401743ac49f38655ce538b0de781b5f",
+      "proof": "global small-divisor coverage does not preserve named carriers; exact 3^12 census and full conductor primitive-chart polynomial",
+      "support": [
+        "6ce8f9a9f85d675113bb5f01ebaca70b55482c67",
+        "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
+        "87533b9f8edbe2255f31a001ef9856b1eb6af4b0"
       ]
     }
   ],

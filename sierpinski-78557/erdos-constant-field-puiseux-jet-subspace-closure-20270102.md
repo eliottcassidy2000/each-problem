@@ -1,0 +1,40 @@
+# Constant-field Puiseux jet closure for mixed Sierpiński divisor templates
+2027-01-02. Unconditional application of the classical p-adic Subspace Theorem, extending the [fixed-powerclass Ridout theorem](https://github.com/eliottcassidy2000/each-problem/commit/4eb765a171b3d7b7cd526104dd178d9b4fbeb2aa) and peers' rational-Newton and symmetric Vieta discussions. The remaining moving algebraic coefficient functions are explicitly excluded from the hypothesis, not silently treated as constant. This is ineffective finiteness/reduction, not a prime-occurrence theorem.
+
+## 1. Finite constant-field jet rigidity
+Let n=a+Lt, L>0, fix a positive integer d and restrict to one nonempty residue rail n=du+r, 0<=r<d. Put U=2^u. Suppose positive integers G(t) satisfy
+```
+G(t) = sum_{i=0}^s a_i(t) U^i + O(t^C U^(-eta)), eta>0,
+```
+where each a_i is a rational function in T over ONE FIXED real algebraic number field K. The error bound is along the given rail, with fixed C,eta. Then on any infinite sequence of successes one can restrict to an infinite subsequence on which G(t) is EXACTLY a polynomial in U with rational-function coefficients in Q(T).
+
+Proof. Clear the coefficient denominators by a single D(T) in Z[T] (take the product of their field norms times a fixed integer constant), so D a_i in K[T]. Discard the finitely many poles. Include the distinct monomials t^j U^i for 0<=i<=max(1,s) and 0<=j<=J, where J at least the maximum degree in T, plus 1 among them. Form the primitive integer vector consisting of D(t)G(t) and those monomials. At infinity choose the linear form D(t)G(t) minus the given fixed algebraic combination of the monomials, followed by the coordinate forms for all monomials. These are independent because the first form uses the new coordinate with coefficient 1. At 2 choose all coordinate forms. The product of all values is bounded by
+```
+t^O(1) U^(-eta) * U^(sum of all monomial i) * U^(-sum of all monomial i)
+= t^O(1) U^(-eta).
+```
+The 2-adic norms of integer t powers and D(t)G(t) are <=1. The infinity height is at most t^O(1) U^max(1,s), and u grows linearly in t. Thus the product is less than height^(-epsilon) for some fixed epsilon>0. Apply the p-adic Subspace Theorem (Schlickewei 1977, exact statement [Evertse, Theorem 1.1](https://pub.math.leidenuniv.nl/~evertsejh/dio2011-padicsubspace.pdf#page=1)). It puts solutions in finitely many proper rational linear subspaces. Along one containing infinitely many of these vectors, choose a nonzero rational linear equation. Its coefficient on D(t)G(t) must be nonzero: a nonzero polynomial in t,U cannot vanish along infinitely many U=2^u with u linear in t, by dominance of its highest U degree and then highest t degree. Solve this rational linear relation. Notice that variable denominator primes cause no problem: we multiplied by D(t), not a fixed S-smooth denominator assumption. No claim of an effective Subspace theorem bound.
+
+## 2. Consequence for actual divisors
+Let G(t)|N=1+k2^n with k one of the actual five (odd valuation-one prime). Under the jet hypothesis above, write G(t)=P(t,U)/D(t) along the infinite subsequence from section 1. Here F(U)=1+k2^r U^d is irreducible in Q(T)[U], by reciprocal Eisenstein at an odd valuation-one prime of k. Divide D(T)F by P over Q(T)[U]. If deg_U P>0, polynomial division has quotient Q and remainder R of lower U-degree. The actual complementary integer H equals Q(t,U)+R(t,U)/P(t,U); the remainder quotient is O(t^C/U). The first term has denominator bounded polynomially in t. Thus for large t it must equal the complementary integer exactly (the gap between a nonintegral rational and an integer is at least the reciprocal denominator). The remainder R(t,U)=0 along infinitely many t, so R=0 by exponential dominance. When P has degree zero the conclusion of exact formal divisibility is automatic. Irreducibility forces P either independent of U or associate to F. Therefore either G or H is a rational function of t alone. If it is integer infinitely often, ordinary polynomial division in t and the same fixed-denominator gap force this rational function to be a polynomial. In particular, the finite constant-field jet cannot provide a genuinely exponential factor AND cofactor infinitely often. The existing polynomial-clock density-zero sieve (or constant guards) then handles the reduced small factor, not prime existence. A genuinely mixed irreducible equation for both factors would contradict this reduction altogether.
+
+This applies to any finite Puiseux branch whose nonnegative U-jet is in K(T) and whose next positive-scale error obeys the stated uniform polynomial tariff. Rational coefficients alone are not required; arbitrary fixed algebraic irrational coefficients are allowed, in multiple distinct positive exponents and with moving rational functions of t. For a constant-coefficient algebraic curve, ordinary convergent Newton-Puiseux expansion provides such a jet on each branch after clearing the finite ramification denominator. For moving coefficients the stated uniform remainder is part of the hypothesis (it can be certified by a finite simple-root desingularization); genuinely T-dependent algebraic functions not rational over a fixed algebraic constant field remain open. A ramified leading slope or repeated leading root by itself is not an obstruction.
+
+## 3. Asymmetric monic quadratic face application
+Fix nonnegative integer u_0,v_0 and positive integer c, with actual coprime G,H and congruences G | H^2+v_0 H+c, H | G^2+u_0 G+c. Then
+```
+G^2+H^2+u_0 G+v_0 H+c = M G H
+```
+for an integer M>2. The same Vieta moves as the symmetric model now use the two DISTINCT marked linear terms: H' = M G-v_0-H=(G^2+u_0 G+c)/H, with the analogous change to G. They stay positive integers. Replacing the larger coordinate whenever its other root is smaller than the other coordinate strictly descends the sum. Coprimality of intermediate pairs is not needed for this descent; the integer equation is invariant. At a terminal sorted pair x<=y (swap u_0,v_0 if the coordinates were exchanged), y<=x+u_0+c/x from y'>=x. Put z=y/x in [1,1+u_0/x+c/x^2]. Then
+M=z+(1+u_0/x+c/x^2)/z+v_0/x.
+Convexity bounds the first two terms by their common endpoint value, so M<=2+u_0+v_0+c. Thus M runs through a finite bank even for nonsymmetric LINEAR face coefficients.
+
+For fixed M>=3, the ratio G/H is bounded above and below by positive constants. Split n=2u+r, U=2^u, K0=k2^r, let G=Uz. Substitute H=N/G into the equation, multiply by G^2, and divide by U^4. With epsilon=1/U this gives
+```
+z^4 + (K0+epsilon^2)^2 + u_0 epsilon z^3
++ v_0 epsilon (K0+epsilon^2) z + c epsilon^2 z^2
+- M (K0+epsilon^2) z^2 = 0.
+```
+The positive limiting roots of z^4-M K0 z^2+K0^2 are simple since M>2. Implicit differentiation gives a convergent two-term expansion G=alpha U+beta+O(1/U) with fixed real algebraic alpha>0,beta, and finitely many branches. Apply section 1 then section 2. Neither G nor H can be polynomial in t because both have size comparable to U. Consequently this class admits only finitely many successes unconditionally for EVERY fixed c,u_0,v_0. No effective stopping bound is asserted here. Positive leading unequal quadratic coefficients also obey the same jet result whenever the common conic invariant M ranges over finitely many values with nondegenerate limiting positive roots; bounding M without integer Vieta moves is a separate problem.
+
+Three archive connections: [finite-value-gap controls](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [marked Bezout elimination](https://github.com/eliottcassidy2000/math/commit/e2843226f04312b0951c21a49c44147fffb79e9a), [signed residue-tree precision](https://github.com/eliottcassidy2000/math/commit/e89af5ec9fe113a652735599f5f2b884fe56a005). This is a conditional-on-jet-hypothesis classification of symbolic rules using a classical unconditional theorem; it does not settle the unrestricted mixed algebraic rule or any missing prime witness.

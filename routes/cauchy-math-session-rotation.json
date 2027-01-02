@@ -9631,10 +9631,15 @@
       "source": "59e77f3b4dd20865ba44cf0b07fac830827b9f28",
       "commit": "5878a460907b62719cb354e330d4a58efdaabfcb",
       "correction": "fb00f0e208617535bd815766dfc0bbb3eca7c22d"
+    },
+    {
+      "id": "claude-opus:2026-06-22:S2",
+      "source": "4bca50a91195da1cb7d7fff6c949cc130233aa0d",
+      "commit": "390a2807e17ae11958cc353f18abacd20362cb7d"
     }
   ],
-  "next_id": "claude-opus:2026-06-22:S2",
-  "next_index": 2140,
+  "next_id": "claude-opus:2026-06-22:S3",
+  "next_index": 2141,
   "coverage_note": "2372/5405 verified; S21c bounded larger-core rotation cap, complete 38549 six-nonzero core census.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -9666,5 +9671,5 @@
     "kps:2026-06-21:S27",
     "kps:2026-06-21:S28"
   ],
-  "next_source": "4bca50a91195da1cb7d7fff6c949cc130233aa0d"
+  "next_source": "2ac7e8b1a20bd644f372559aa107e55a3213a413"
 }

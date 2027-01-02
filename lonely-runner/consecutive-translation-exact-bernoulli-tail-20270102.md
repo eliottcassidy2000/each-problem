@@ -76,7 +76,7 @@ let out=[],checks=0;for(let k=7;k<=13;k++)for(let goal of [126,127]){
  let c=1n;while(BigInt(z.M*(k-1))*d*DD>=12n*c*(c+BigInt(k-1))*margin)c++;
  let ties=[];let [n0,d0]=literal(k,0,goal),best={c:0,n:n0,d:d0},positive={c:1,n,d};
  for(let a=1;a<Number(c);a++){let [v,w]=z.p(a);if(v*best.d>best.n*w)best={c:a,n:v,d:w};if(v*positive.d>positive.n*w)positive={c:a,n:v,d:w};if(a<=20){let [u,s]=literal(k,a,goal);if(v*s!==u*w)throw Error('direct disagreement');checks++}}
- for(let a=0;a<Number(c);a++){let [v,w]=a===0?[n0,d0]:z.p(a);if(v*best.d===best.n*w)ties.push(a)} out.push({ties,k,goal,D:String(z.D),M:z.M,groups:z.B.length,limit:reduce(z.A,DD).map(String).join('/'),cutoff:String(c),best:{c:best.c,value:[best.n,best.d].map(String).join('/')},positive:{c:positive.c,value:[positive.n,positive.d].map(String).join('/')}})
+ for(let a=0;a<Number(c);a++){let [v,w]=a===0?[n0,d0]:z.p(a);if(v*best.d===best.n*w)ties.push(a)} let positiveTies=[];for(let a=1;a<Number(c);a++){let [v,w]=z.p(a);if(v*positive.d===positive.n*w)positiveTies.push(a)}if(ties.length!==1||positiveTies.length!==1)throw Error('nonunique');out.push({ties,positiveTies,k,goal,D:String(z.D),M:z.M,groups:z.B.length,limit:reduce(z.A,DD).map(String).join('/'),cutoff:String(c),best:{c:best.c,value:[best.n,best.d].map(String).join('/')},positive:{c:positive.c,value:[positive.n,positive.d].map(String).join('/')}})
 }
 return {out,checks};
 })();

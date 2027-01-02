@@ -5,11 +5,11 @@ Source: [HYP-2981, pinned S162](https://github.com/eliottcassidy2000/math/blob/c
 ## Exact sign theorem
 
 For thirteen positive integral clocks V and rational x, define Q_d by the source. By the product-to-sum identity,
-[
+$
 \pi Q_d(x)=6\pi/7+\sum_{k=1}^d\sum_{v\mid k,\ v\in V}
 \frac{d+1-k}{(d+1)(k/v)}
 [\sin(\pi(k/(7v)+2kx))+\sin(\pi(k/(7v)-2kx))].
-]
+$
 The entire double sum is algebraic: every rational-angle sine belongs to a cyclotomic field, and every multiplier is rational. Since pi is transcendental, this value is never zero. This holds even at a rational center on an exact endpoint; zero strict-safe measure is NOT the claim that a finite Fejér quadratic form vanishes. More generally a nonzero rational constant term times pi plus an algebraic combination of rational-angle sines and cosines cannot vanish. No transcendence assumption about e^pi, pi^e or a conjectural tournament constant is made.
 
 There is consequently a terminating sign algorithm for every fixed finite rational packet: compute outward rational intervals for pi and the sine terms, increase precision and Taylor depth until the result excludes zero. For arbitrary precision the Machin identity pi=16 arctan(1/5)-4 arctan(1/239) and the alternating series for arctan enclose pi without any externally supplied decimal. Reduce each sine phase modulo 2, reflect to [0,1/2] with the correct sign, multiply by the pi interval, and enclose its sine by consecutive alternating Taylor sums. All terms decrease on [0,pi/2] (indeed x<2), making the remainder one-sided. Integer outward rounding converges for a fixed finite arithmetic expression as scale tends to infinity and order grows. This termination theorem is deliberately not a uniform degree, height, or runtime bound; no effective transcendence measure is supplied.

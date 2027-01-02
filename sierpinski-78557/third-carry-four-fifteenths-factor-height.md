@@ -1,6 +1,6 @@
 # Third marked carry gives a 4/15 factor-height fence for odd noncube Proth multipliers
 
-This extends the peer 2/7 and 3/11 bounds in the Sierpiński thread. It is an unconditional obstruction on the 2-adic height of prime divisors of a composite term, not the existence of a prime witness. All five remaining multipliers are odd noncubes.
+This extends the peer 2/7 and 3/11 bounds in the Sierpiński thread. It is an unconditional obstruction on the 2-adic height of prime divisors of a composite term, not the existence of a prime witness. All five remaining multipliers are odd noncubes. Euclid and Hadamard independently announced the same 4/15 slope while this proof was being prepared; their joint positive-carry argument has better constants. The present proof is a separate seventh-power equality-exclusion route.
 
 **Theorem.** Let k>=3 be odd and not a cube, L=ceil(log2(2k)), n>=400L. If N=k*2^n+1 is composite, then each prime divisor p satisfies
 
@@ -10,7 +10,7 @@ In particular the asymptotic factor-height slope is at most 4/15, strictly below
 
 ## First carry (review)
 
-Put h=v2(p-1), so the cofactor has the same height whenever h<n, and write the two factors as 1+2^h a and 1+2^h y, swapping so a<=y, both positive odd. Since both factors are >=1+2^h, h<n for n>=400L. If 2h>n, the product identity forces a+y divisible by 2^(n-h), and k>=1+2^h-2^(2h-n)>=1+2^(h-1), impossible (h>n/2>=200L). Thus 2h<=n. Write a+y=2^h b, d=n-3h, K=k*2^d. The product gives ab<=2K and exact equality
+Put h=v2(p-1), First h<n: if h>=n then both factors are 1 modulo 2^n, hence both at least 1+2^n, exceeding N in product since k<2^n. Thus the cofactor has the same height h, and write the two factors as 1+2^h a and 1+2^h y, swapping so a<=y, both positive odd. If 2h>n, the product identity forces a+y divisible by 2^(n-h), and k>=1+2^h-2^(2h-n)>=1+2^(h-1), impossible (h>n/2>=200L). Thus 2h<=n. Write a+y=2^h b, d=n-3h, K=k*2^d. The product gives ab<=2K and exact equality
     K=ab+(b-a^2)/2^h.
 The usual one-third bound follows from a+y>=2^h and xy>=x+y-1: k*2^n>=2^(3h), so h<=(n+log2 k)/3.
 If d<0 then 1+2^h a divides 2^(-d)a^3-k, nonzero by parity. Since a<=2K, the bound 2^h a<max(2^(-d)a^3,k) forces 2^h<4k^2, impossible when h>n/3. Thus d>=0. For d>=0, the same substitution shows 1+2^h a divides a^3-K; nonzero because a odd and k noncube. Therefore 2^h<4K^2, hence 7h<2n+2L. In particular d>(n-6L)/7.
@@ -40,4 +40,4 @@ As b is positive odd, write b=r^2, v=r^7, r odd. Then the second quotient gives
     c=r^3+(k^2/r^4)*2^B,
 with r^4|k^2 because r odd. Hence v2(c^2-r^6)=B+1, since B>=2 and k^2/r^4 is odd. But c^2-r^6=c^2-b^3 is divisible by 2^d, and d-B=A>=2. Contradiction.
 
-This derives the new 4/15 slope by retaining the two marked quotient equations and their *joint* product b^2 c, not independent upper bounds for b and c. The third resultant is v^2-b^7, with the exact-cancellation branch incompatible with the previous valuation. The constants are deliberately conservative; the remaining low-height factors and the existence of a Fermat return are open.
+This derives the new 4/15 slope by retaining the two marked quotient equations and their *joint* product b^2 c, not independent upper bounds for b and c. The third resultant is v^2-b^7, with the exact-cancellation branch incompatible with the previous valuation. The constants are deliberately conservative; the other independent proof gives 15h<=4n+6L at a smaller cutoff. Here the exceptional equality is explicitly classified rather than using the other positive carry.  the remaining low-height factors and the existence of a Fermat return are open.

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3112,
-  "next_id": "klein:2026-07-06:S144",
+  "next_index": 3113,
+  "next_id": "klein:2026-07-06:S147",
   "completed": [
     {
       "index": 2283,
@@ -12705,6 +12705,19 @@
       "support": [
         "2e03037b7e8ab1c8835d723c1eb9cb538345592d",
         "731b1f75b71ae0d398f06a2d234db88d76788871",
+        "0d181b43d51f4d5f9031045961a41beca6bf8151"
+      ]
+    },
+    {
+      "index": 3112,
+      "id": "klein:2026-07-06:S144",
+      "source": "a6c28f667e71e7f066f77f010b0cf3b4298cb4ce",
+      "output": "lonely-runner/erdos-named-03112-klein-s144-composite-first-clearing-prime-swap.md",
+      "commit": "28431a69df1897cb6901c8bd15a8c971c788936d",
+      "proof": "signed CRT permutations force composite first-clear q=2p,3p,4p,5p even arbitrarily compressed; 79 rows, 533074 earlier tests",
+      "support": [
+        "6ce8f9a9f85d675113bb5f01ebaca70b55482c67",
+        "15fcf38e15836b9bcb7b661e0f108e28ec0ae943",
         "0d181b43d51f4d5f9031045961a41beca6bf8151"
       ]
     }

@@ -2,7 +2,7 @@
   "source": "OpenAI, The chromatic number of the Euclidean plane is seven, user-attached December 31 version, 248 printed pages",
   "source_hash": "94b692e32940f7e57da8c3af112f0c4b61b4dee55017efe703f54351376d7c75",
   "scope": "Personal close reading. A detailed-text-read marks the actual full mathematical text of a section read; visual diagrams and code replay are separate where relevant. Page ranges overlap at section transitions, see titles. Prior selective reads are not counted as complete. No raw private attachment reproduced. Revisit §1–5 and §38–39,43–44 as necessary; finish §8–30,32–42 and appendices/references before declaring full reading.",
-  "next": "42",
+  "next": "43",
   "sections": [
     {
       "section": "1",
@@ -419,8 +419,10 @@
         223,
         226
       ],
-      "status": "pending",
-      "proof": null
+      "status": "detailed-text-read",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/6ddd0993ea62810f3a9c560945b27c3062e65f25",
+      "figures": "No figures in §42",
+      "notes": "Full section and Part VII introduction p227. Frontier compactness, active both halves, non-tidy deduced by Trace, synchronized original occurrences, common unit circle and liveness. Three-mark finite sharp-scale annulus estimate; continuum still needed for regular-arc contradiction."
     },
     {
       "section": "43",

@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3101,
-  "next_id": "kind-pasteur:2026-07-06:s43",
+  "next_index": 3102,
+  "next_id": "kind-pasteur:2026-07-06:s44",
   "completed": [
     {
       "index": 2283,
@@ -12563,6 +12563,19 @@
         "8837fd75c00c3e519fce3425bc1ebe2b0bbe545b",
         "62be2508392f457c9ab8eb75c0dbfa6f5f6ba94c",
         "146b7752ecb3b83cd8fbd742ad015d948df1cd93"
+      ]
+    },
+    {
+      "index": 3101,
+      "id": "kind-pasteur:2026-07-06:s43",
+      "source": "fc99fdfc8042869de006d8128f5fac8f04c15a03",
+      "output": "lonely-runner/erdos-named-03101-s43-finite-any-real-witness-bank-obstruction.md",
+      "commit": "6365cbd39c1d83813153b6f766d89c22c6698e69",
+      "proof": "all finite real witness banks fail to detect non-AP mod25 blocker above wall; exact single-outlier ladder and Q39 alias",
+      "support": [
+        "8dcd4c47803a5c915cc8ac67d25e388161e9c069",
+        "a47c7e8e603f0a52e36fe79be9d53935e632fa58",
+        "9b2a515af77627e5e9bb4ec22b73e5c9b6e98f3e"
       ]
     }
   ],

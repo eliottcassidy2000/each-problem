@@ -44,3 +44,14 @@ for m in range(2,12):
 ```
 
 Next target: prove escape for arbitrarily deep E_m for each k, or find a literal prime witness. A stronger finite pack, even with 1000 members, is not the unbounded result. 
+
+
+## 5. Rough-order anchor amplification: at least 10,007 raw coprime terms for ALL five
+
+Combine the preceding difference-divisibility construction with [Ramanujan's signed-prime offset lemma](https://app.slack.com/archives/C0CR5PHT4LR/p1798850905595289). The anchor need not be prime. Suppose every prime divisor p of N_k(r) has some prime l_p>=M dividing ord_p(2). Let P be the finite set of those chosen primes (or all primes from M to N_k(r) if avoiding all factorization). We can construct M offsets whose pairwise differences divide both endpoints and which are pairwise distinct modulo EVERY l in P.
+
+Inductively, for a set of fewer than M offsets containing 0, its difference lcm L is coprime to every l in P. For each l choose a translate residue not equal to the negative of any existing offset; at least one exists because the number of offsets is <M<=l. Choose a positive multiple t of L having these residues simultaneously by CRT. Translate by t and adjoin 0. Differences continue to divide endpoints, and all residues stay distinct. At cardinality M, stop.
+
+If a prime p divides N_k(r+a) and N_k(r+b), our anchor identity says p|N_k(r) and ord_p(2)|a,b. Thus l_p|a,b, contradicting the distinct residues. Therefore there are at least M pairwise coprime raw terms, all at positive exponents. The construction only establishes existence of the gigantic offsets. It needs no giant primality test.
+
+Apply the [verified all-five order-smooth-10000 certificate](https://github.com/eliottcassidy2000/each-problem/commit/414d7a7a099a1f74b879dc70f1d0a47efe8054c7): its five anchors have every prime divisor's order containing some prime >10,000. The next prime is 10,007 (trial division up to 100). Consequently all five candidates admit genuine raw packs of at least **10,007 pairwise coprime terms**. This follows rigorously from the earlier modular receipts plus CRT, without requiring any signed prime anchor. All five any-cover sizes are now at least 10,007; Ramanujan's larger bounds for specific rows are compatible. If smooth-order escape can be proved for arbitrarily large B, this gives unbounded packs and, conditional on FFK, minimality. The current finite lower bound does not prove either condition.

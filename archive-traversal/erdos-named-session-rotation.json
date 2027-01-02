@@ -4,8 +4,8 @@
   "count": 5392,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 3104,
-  "next_id": "kind-pasteur:2026-07-06:s46",
+  "next_index": 3105,
+  "next_id": "kind-pasteur:2026-07-06:s47",
   "completed": [
     {
       "index": 2283,
@@ -12602,6 +12602,19 @@
         "e06c80534211e47e102b428a4942b0926331fed8",
         "244fec0433cbe2bf2c5fe0250e756d5b726e60c5",
         "1992ce1b6bb93e0902203211da833e30fc5bc0c1"
+      ]
+    },
+    {
+      "index": 3104,
+      "id": "kind-pasteur:2026-07-06:s46",
+      "source": "c1385cabbfd7855f193e2004cd5326b764eb93ef",
+      "output": "lonely-runner/erdos-named-03104-s46-consecutive-fast-pair-exact-ladder.md",
+      "commit": "319bb0fdb78499426b8a02aa5dec4c7d22dc4f3c",
+      "proof": "exact consecutive fast-pair all-height three-branch formula and synchronized positive double-lift arbitrary finite bank obstruction; 1888927 exact checks",
+      "support": [
+        "9599cdaffe7dbc7563f775c46af8ff53be50682b",
+        "1f0971b9c8b8a2f0db5ddb0660111377921078d6",
+        "8ff71dd707b72a385686785f4ac765c2a442454e"
       ]
     }
   ],
